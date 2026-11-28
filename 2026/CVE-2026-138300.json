@@ -1,0 +1,48 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-7p97-3fp8-35w7",
+  "modified": "2026-11-28T18:30:25Z",
+  "published": "2026-11-28T18:30:25Z",
+  "aliases": [
+    "CVE-2026-138300"
+  ],
+  "details": "CherryTree through 1.7.3 contains a denial of service vulnerability that allows attackers to crash the application through uncaught std::stoi/std::stoll exceptions on malformed XML attributes. Attackers can craft a document with non-numeric or out-of-range char_offset, frame_width, frame_height, col_max, or time attributes to repeatedly crash CherryTree and block access to content.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:N/I:N/A:L"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:P/VC:N/VI:N/VA:L/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138300"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/giuspen/cherrytree/commit/5cb20c93c8833627765876bb31e745d715642acf"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/giuspen/cherrytree/blob/v1.7.3/src/ct/ct_storage_xml.cc#L471-L520"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/cherrytree-through-1.7.3-denial-of-service-via-malformed-xml-attributes"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-248"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-11-28T17:16:44Z"
+  }
+}

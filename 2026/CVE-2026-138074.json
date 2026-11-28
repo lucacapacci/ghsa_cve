@@ -1,0 +1,58 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-6qjj-3rqp-h2pg",
+  "modified": "2026-11-28T18:30:24Z",
+  "published": "2026-11-28T18:30:24Z",
+  "aliases": [
+    "CVE-2026-138074"
+  ],
+  "details": "A vulnerability was found in go-dev-frame sponge up to 1.16.1. The affected element is an unknown function of the file pkg/jwt/option.go of the component JWT. The manipulation results in use of hard-coded cryptographic key\n . The attack may be performed from remote. The exploit has been made public and could be used. The project maintainer announces, that a separate auth certification center will be used to replace this old JWT package.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:L/A:L"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:L/VA:L/SC:N/SI:N/SA:N/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138074"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/go-dev-frame/sponge/issues/153"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/go-dev-frame/sponge"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/cve/CVE-2026-138074"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/submit/1069060"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/vuln/444979"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/vuln/444979/cti"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-11-28T17:16:43Z"
+  }
+}

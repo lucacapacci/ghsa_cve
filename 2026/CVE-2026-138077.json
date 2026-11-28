@@ -1,0 +1,68 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-97wp-2jrj-x99g",
+  "modified": "2026-11-28T18:30:25Z",
+  "published": "2026-11-28T18:30:25Z",
+  "aliases": [
+    "CVE-2026-138077"
+  ],
+  "details": "A security flaw has been discovered in uvwt agentdock up to 1.1.1. This impacts the function runtimeAPIHandler of the file internal/httpx/runtime_api.go of the component Runtime Management API. Performing a manipulation results in missing authentication. The attack can be initiated remotely. The patch is named 69cc02fabbd35f980d471d67306a035f9a5c9a9e. Applying a patch is the recommended action to fix this issue.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:L/A:L"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:L/VA:L/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138077"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/uvwt/agentdock/issues/257"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/uvwt/agentdock/pull/265"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/uvwt/agentdock/commit/69cc02fabbd35f980d471d67306a035f9a5c9a9e"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/uvwt/agentdock"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/cve/CVE-2026-138077"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/submit/1069097"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/vuln/444982"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/vuln/444982/cti"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-287"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-11-28T18:17:27Z"
+  }
+}
