@@ -1,0 +1,64 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-3q78-xjf4-cj6q",
+  "modified": "2026-11-29T06:30:23Z",
+  "published": "2026-11-29T06:30:23Z",
+  "aliases": [
+    "CVE-2026-138167"
+  ],
+  "details": "A vulnerability was found in OpenHands software-agent-sdk up to 1.64.1. Affected by this issue is the function FileSettingsStore.load of the file openhands/agent_server/persistence/store.py of the component agent_server. The manipulation results in incorrect authorization. Attacking locally is a requirement. The exploit has been made public and could be used.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:L/I:L/A:L"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:L/AC:L/AT:N/PR:L/UI:N/VC:L/VI:L/VA:L/SC:N/SI:N/SA:N/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138167"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/OpenHands/software-agent-sdk/issues/6370"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/OpenHands/software-agent-sdk/pull/6435"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/OpenHands/software-agent-sdk"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/cve/CVE-2026-138167"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/submit/1069877"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/vuln/445051"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/vuln/445051/cti"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-285"
+    ],
+    "severity": "LOW",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-11-29T05:18:10Z"
+  }
+}

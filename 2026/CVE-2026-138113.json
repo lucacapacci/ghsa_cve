@@ -1,0 +1,68 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-2f22-7wf2-f678",
+  "modified": "2026-11-29T06:30:23Z",
+  "published": "2026-11-29T06:30:23Z",
+  "aliases": [
+    "CVE-2026-138113"
+  ],
+  "details": "A flaw has been found in metadist synaplan up to 5.6.6. This vulnerability affects the function getUserIdFromRequest of the file backend/src/Controller/LegacyApiController.php of the component Legacy Api PHP WordPress-compatibility Endpoint. Executing a manipulation of the argument user_id can lead to missing authentication. It is possible to launch the attack remotely. The exploit has been published and may be used. Upgrading to version 5.6.7 is able to resolve this issue. This patch is called 644267a350db537327acb719bb1e21de28d8e179. Upgrading the affected component is recommended.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:L/A:L"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:L/VA:L/SC:N/SI:N/SA:N/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "WEB",
+      "url": "https://github.com/metadist/synaplan/security/advisories/GHSA-phrw-3wm4-3xcx"
+    },
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138113"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/metadist/synaplan/commit/644267a350db537327acb719bb1e21de28d8e179"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/metadist/synaplan"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/metadist/synaplan/releases/tag/v5.6.7"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/cve/CVE-2026-138113"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/submit/1074297"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/vuln/445031"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/vuln/445031/cti"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-287"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-11-29T05:18:02Z"
+  }
+}

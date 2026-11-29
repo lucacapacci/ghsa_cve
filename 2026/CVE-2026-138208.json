@@ -1,0 +1,68 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-3p4h-mvrp-h28j",
+  "modified": "2026-11-29T09:31:17Z",
+  "published": "2026-11-29T09:31:17Z",
+  "aliases": [
+    "CVE-2026-138208"
+  ],
+  "details": "A vulnerability has been found in MediaArea MediaInfoLib up to 26.10. Impacted is the function File_Mpeg4::moov_trak_mdia_minf_stbl_stts of the file Source/MediaInfo/Multiple/File_Mpeg4_Elements.cpp of the component MPEG-4 Parser. Such manipulation of the argument track-id leads to out-of-bounds write. The attack can be executed remotely. The exploit has been disclosed to the public and may be used. The name of the patch is 5b7083d89033467a5266243c39846a0046e59451. It is advisable to implement a patch to correct this issue.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:L/I:L/A:L"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:L/VI:L/VA:L/SC:N/SI:N/SA:N/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138208"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/MediaArea/MediaInfoLib/issues/2760"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/MediaArea/MediaInfoLib/pull/2798"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/MediaArea/MediaInfoLib/commit/5b7083d89033467a5266243c39846a0046e59451"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/MediaArea/MediaInfoLib"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/cve/CVE-2026-138208"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/submit/1071161"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/vuln/445077"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/vuln/445077/cti"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-119"
+    ],
+    "severity": "LOW",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-11-29T09:16:56Z"
+  }
+}

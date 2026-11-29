@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-4xf9-5w33-p5g5",
+  "modified": "2026-11-29T09:31:16Z",
+  "published": "2026-11-29T09:31:16Z",
+  "aliases": [
+    "CVE-2026-138346"
+  ],
+  "details": "In Y Soft SAFEQ Cloud PC Client for Windows and macOS before 2026.09.03.4, under specific conditions, an attacker who already has access to a workstation running the PC Client, and who has specific knowledge of the customer's environment and the targeted workstation, could access files on another workstation running the PC Client within the same organization, including locally stored print jobs (local storage or hybrid mode). Access from outside the customer's organization is not possible.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:C/C:H/I:H/A:N"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138346"
+    },
+    {
+      "type": "WEB",
+      "url": "https://docs.ysoft.cloud/docs/latest/safeq-cloud/security-advisory-safeq-cloud-client-update-for-y-soft-safeq-cloud-october-2026"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-639"
+    ],
+    "severity": "HIGH",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-11-29T07:18:00Z"
+  }
+}

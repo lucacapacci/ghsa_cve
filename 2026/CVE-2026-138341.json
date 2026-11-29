@@ -1,0 +1,44 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-hmq6-2445-qpp7",
+  "modified": "2026-11-29T06:30:23Z",
+  "published": "2026-11-29T06:30:23Z",
+  "aliases": [
+    "CVE-2026-138341"
+  ],
+  "details": "In KDE Smb4K before 4.0.7, the mount helper allows mounting shares with an SMB protocol version before 2.1 (e.g., version 1). NOTE: this issue exists because of an incomplete fix for CVE-2025-66003.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138341"
+    },
+    {
+      "type": "WEB",
+      "url": "https://invent.kde.org/network/smb4k"
+    },
+    {
+      "type": "WEB",
+      "url": "https://invent.kde.org/network/smb4k/-/commit/9cf2419fa44821143783daac846e616d88063864"
+    },
+    {
+      "type": "WEB",
+      "url": "https://wiki.samba.org/index.php/UNIX_Extensions"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-424"
+    ],
+    "severity": "HIGH",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-11-29T05:18:12Z"
+  }
+}
