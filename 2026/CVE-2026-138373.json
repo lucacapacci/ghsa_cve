@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-hx5c-c5xx-5jf3",
+  "modified": "2026-11-29T15:30:20Z",
+  "published": "2026-11-29T15:30:20Z",
+  "aliases": [
+    "CVE-2026-138373"
+  ],
+  "details": "Starlink AST before 9.6.0 contains a heap buffer overflow vulnerability in src/frame.c that allows attackers to write out of bounds by supplying unchecked Prm axis permutation values. Attackers can provide a crafted serialised Frame read with astRead() and written with astWrite(), causing Dump() to perform a 4-byte heap write that crashes the application.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:N/I:L/A:H"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:P/VC:N/VI:L/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138373"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/Starlink/ast/pull/103"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/Starlink/ast/commit/80e779ba997a0644610862b50a6d6a93e13e3809"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/Starlink/ast/blob/v9.5.0/src/frame.c#L14397"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/Starlink/ast/releases/tag/v9.6.0"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/starlink-ast-before-9.6.0-heap-buffer-overflow-via-astloadframe-axis-permutation"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-787"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-11-29T14:17:03Z"
+  }
+}

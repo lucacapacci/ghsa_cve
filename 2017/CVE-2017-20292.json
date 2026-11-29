@@ -1,0 +1,52 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-r727-98cx-j83f",
+  "modified": "2026-11-29T18:31:30Z",
+  "published": "2026-11-29T18:31:30Z",
+  "aliases": [
+    "CVE-2017-20292"
+  ],
+  "details": "Cerio DT-300N CenOS 3.0 firmware through 1.1.12 contains an undocumented operator web account with hard-coded default password 1234 that allows unauthenticated attackers to log in. Attackers can authenticate to the web management interface as operator and reach functions including Save.cgi to gain control of the device.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2017-20292"
+    },
+    {
+      "type": "WEB",
+      "url": "https://download.cerio.cc/user_download/fw/indoor/DT-300N/3.0/Cerio_DT-300N_OS30_firmware_v1.1.12.zip"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.exploit-db.com/exploits/42079"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/cerio-dt-300n-cenos-3.0-firmware-through-1.1.12-default-operator-credentials"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.zeroscience.mk/en/vulnerabilities/ZSL-2017-5409.php"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-1392"
+    ],
+    "severity": "CRITICAL",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-11-29T16:17:51Z"
+  }
+}

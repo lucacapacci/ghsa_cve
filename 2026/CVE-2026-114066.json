@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-38r8-4jhq-5h69",
-  "modified": "2026-10-21T03:32:19Z",
+  "modified": "2026-11-29T15:30:18Z",
   "published": "2026-10-21T03:32:19Z",
   "aliases": [
     "CVE-2026-114066"
@@ -26,6 +26,10 @@
     {
       "type": "ADVISORY",
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-114066"
+    },
+    {
+      "type": "WEB",
+      "url": "https://project-feldspar.com/case-studies/trigger.dev.html"
     },
     {
       "type": "WEB",
