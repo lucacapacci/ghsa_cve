@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-cvg6-q922-q66p",
-  "modified": "2026-11-27T12:30:55Z",
+  "modified": "2026-11-29T00:30:21Z",
   "published": "2026-11-19T15:31:22Z",
   "aliases": [
     "CVE-2026-99362"
@@ -54,6 +54,10 @@
     {
       "type": "WEB",
       "url": "https://lists.debian.org/debian-lts-announce/2026/11/msg00069.html"
+    },
+    {
+      "type": "WEB",
+      "url": "http://www.openwall.com/lists/oss-security/2026/11/28/2"
     }
   ],
   "database_specific": {

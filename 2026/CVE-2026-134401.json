@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-vcxr-fgjm-43ff",
-  "modified": "2026-11-24T03:31:33Z",
+  "modified": "2026-11-28T21:30:23Z",
   "published": "2026-11-24T00:31:22Z",
   "aliases": [
     "CVE-2026-134401"
@@ -26,6 +26,10 @@
     {
       "type": "WEB",
       "url": "https://issues.chromium.org/issues/554051967"
+    },
+    {
+      "type": "WEB",
+      "url": "https://lists.debian.org/debian-lts-announce/2026/11/msg00075.html"
     }
   ],
   "database_specific": {

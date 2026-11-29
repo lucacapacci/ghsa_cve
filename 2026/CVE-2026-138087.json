@@ -1,0 +1,58 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-m7cp-9x96-w9cx",
+  "modified": "2026-11-29T00:30:21Z",
+  "published": "2026-11-29T00:30:21Z",
+  "aliases": [
+    "CVE-2026-138087"
+  ],
+  "details": "A flaw has been found in linhaojun857 aurora up to 07e9524caacf6ceb021f3408e73f900f230d05f2. This impacts the function generalKey of the file aurora-springboot/src/main/resources/application-prod.yml of the component JWT Token Service. This manipulation of the argument secret causes use of hard-coded cryptographic key\n . The attack may be initiated remotely. The exploit has been published and may be used. This product uses a rolling release model to deliver continuous updates. As a result, specific version information for affected or updated releases is not available. The project was informed of the problem early through an issue report but has not responded yet.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:L/A:L"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:L/VA:L/SC:N/SI:N/SA:N/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138087"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/linhaojun857/aurora/issues/185"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/linhaojun857/aurora"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/cve/CVE-2026-138087"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/submit/1071383"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/vuln/445004"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/vuln/445004/cti"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-11-28T22:16:52Z"
+  }
+}
