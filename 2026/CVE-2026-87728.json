@@ -1,0 +1,31 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-x59p-xj33-v95j",
+  "modified": "2026-11-30T09:31:18Z",
+  "published": "2026-11-30T09:31:18Z",
+  "aliases": [
+    "CVE-2026-87728"
+  ],
+  "details": "Authorization bypass through User-Controlled key vulnerability in Apache OpenMeetings.\n\n\n\nThis issue affects Apache OpenMeetings: from 4.0.0 before 9.2.0.\n\n\n\nAny OM user can take ownership of any calendar appointment via crafted webservice call\n\n\n\nUsers are recommended to upgrade to version 9.2.0, which fixes the issue.",
+  "severity": [],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-87728"
+    },
+    {
+      "type": "WEB",
+      "url": "https://lists.apache.org/thread.html/rk6pons869zvoo6nhonoqyxnc4z60soy"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-639"
+    ],
+    "severity": null,
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-11-30T08:18:00Z"
+  }
+}

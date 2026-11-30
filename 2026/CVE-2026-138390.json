@@ -1,0 +1,64 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-22gf-j5mj-m4cc",
+  "modified": "2026-11-30T06:33:05Z",
+  "published": "2026-11-30T06:33:05Z",
+  "aliases": [
+    "CVE-2026-138390"
+  ],
+  "details": "A flaw has been found in agent0ai agent-zero up to 2.16. Affected by this vulnerability is the function InfectionChecker.gate of the file plugins/_infection_check/helpers/checker.py. Executing a manipulation can lead to protection mechanism failure. The attack can be launched remotely. The exploit has been published and may be used. The pull request to fix this issue awaits acceptance.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:R/S:U/C:L/I:N/A:N"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:P/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138390"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/agent0ai/agent-zero/issues/2020"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/agent0ai/agent-zero/pull/2078"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/agent0ai/agent-zero"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/cve/CVE-2026-138390"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/submit/1077453"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/vuln/445193"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/vuln/445193/cti"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-693"
+    ],
+    "severity": "LOW",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-11-30T06:17:25Z"
+  }
+}

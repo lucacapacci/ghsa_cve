@@ -1,0 +1,60 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-rqc9-7r3f-6xrj",
+  "modified": "2026-11-30T09:31:16Z",
+  "published": "2026-11-30T09:31:16Z",
+  "aliases": [
+    "CVE-2026-138396"
+  ],
+  "details": "A weakness has been identified in Black-Coffe easy-php-cms 4ca1f761d05fd819b202daf1355ff46881a8f93a/acbb257b2afbf148c8e193d26f277183773572b5. The affected element is the function selectOne of the file db.php. Executing a manipulation of the argument mail can lead to sql injection. The attack may be performed from remote. The exploit has been made available to the public and could be used for attacks. The project was informed of the problem early through an issue report but has not responded yet.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:L/A:L"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:L/VA:L/SC:N/SI:N/SA:N/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138396"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/Black-coffe/easy-php-cms/issues/2"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/Black-coffe/easy-php-cms"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/cve/CVE-2026-138396"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/submit/1078905"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/vuln/445199"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/vuln/445199/cti"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-74"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-11-30T08:17:57Z"
+  }
+}

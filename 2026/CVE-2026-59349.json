@@ -1,0 +1,34 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-82p6-36mq-3g8m",
+  "modified": "2026-11-30T09:31:16Z",
+  "published": "2026-11-30T09:31:16Z",
+  "aliases": [
+    "CVE-2026-59349"
+  ],
+  "details": "SaajSoapMessageFactory , AxiomSoapMessageFactory , and DomPoxMessageFactory do not limit the size of the incoming message they parse.\n\n\n\nA remote client that sends an oversized message to a Spring Web Services endpoint can cause the application to consume an amount of memory proportional to the data it sends, which may result in an OutOfMemoryError for the request being processed.\n\n\n\n Limiting the size of incoming requests is commonly the responsibility of the infrastructure in front of the application, such as a reverse proxy or an API gateway.\n\n\n\nFor the JMS, Mail, and XMPP transports, the message is already fully received by the underlying client library before Spring Web Services processes it, and its size is subject to the limits of the broker or server.\n\n\n\nOn the client side, an oversized response requires the application to call a malicious or compromised server.\n\n\n\n This issue only affects deployments where all the following are true:\n\n\n\n \n\n\n\n The application receives messages over HTTP from untrusted clients. \n\n\n\n No request body size limit is enforced before the message reaches Spring Web Services. \n\n\n\n \n\n\n\n Fixed versions harden the message factories by applying a default maximum message size of 10MB, which can be configured via the maxMessageSize property of each factory.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:L"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-59349"
+    },
+    {
+      "type": "WEB",
+      "url": "https://spring.io/security/cve-2026-59349"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-11-30T08:17:58Z"
+  }
+}

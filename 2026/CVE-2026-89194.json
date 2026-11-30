@@ -1,0 +1,31 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-j29m-697v-cwqf",
+  "modified": "2026-11-30T09:31:18Z",
+  "published": "2026-11-30T09:31:18Z",
+  "aliases": [
+    "CVE-2026-89194"
+  ],
+  "details": "Improper Authentication vulnerability in Apache OpenMeetings.\n\n\n\nThis issue affects Apache OpenMeetings: from 4.0.0 before 9.2.0. Apache OpenMeetings Docker: from 5.1.0 before 9.2.0.\n\n\n\nAn attacker can get authenticated WebSession by following password-protected invitation link without entering password. As a result room files and/or recordings can be accessed by \"guessing\"  their ID.\n\n\n\nUsers are recommended to upgrade to version 9.2.0, which fixes the issue.",
+  "severity": [],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-89194"
+    },
+    {
+      "type": "WEB",
+      "url": "https://lists.apache.org/thread.html/k4kwtjgbq0910wfc9qm0o6kpr3rojt5w"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-287"
+    ],
+    "severity": null,
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-11-30T08:18:00Z"
+  }
+}

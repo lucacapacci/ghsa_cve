@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-gpgm-273m-m2m5",
+  "modified": "2026-11-30T09:31:15Z",
+  "published": "2026-11-30T09:31:15Z",
+  "aliases": [
+    "CVE-2026-133728"
+  ],
+  "details": "Joomla Extension - solidres.com - Unauthenticated information disclosure in variant lookup in Solidshop extension 1.0.0-1.8.0 - The variant lookup of the product page did not restrict results to the published product being viewed, disclosing the price and stock of variants of any product, including unpublished ones.",
+  "severity": [
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133728"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.solidshop.app"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.solidshop.app/blog/solidshop-core-1-9-0-swatches-in-filters-and-on-cards-and-one-download-id"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-862"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-11-30T08:17:56Z"
+  }
+}

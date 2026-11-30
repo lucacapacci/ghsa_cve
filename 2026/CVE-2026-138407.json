@@ -1,0 +1,60 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-9hxh-4jcp-h535",
+  "modified": "2026-11-30T09:31:21Z",
+  "published": "2026-11-30T09:31:21Z",
+  "aliases": [
+    "CVE-2026-138407"
+  ],
+  "details": "A vulnerability has been found in Beetel 777VR1 Broadband Router 01.00.09/01.00.09_55. This issue affects some unknown processing of the component Router Management Console. The manipulation leads to improper authentication. It is possible to initiate the attack remotely. The exploit has been disclosed to the public and may be used. The vendor was contacted early about this disclosure but did not respond in any way.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138407"
+    },
+    {
+      "type": "WEB",
+      "url": "https://gist.github.com/raghav20232023/5b4cc45af31cd12fc10afd0a6fca4660"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/cve/CVE-2026-138407"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/submit/1063785"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/submit/1063786"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/vuln/445230"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/vuln/445230/cti"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-287"
+    ],
+    "severity": "CRITICAL",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-11-30T09:17:23Z"
+  }
+}

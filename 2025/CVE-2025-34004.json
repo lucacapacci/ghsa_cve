@@ -1,0 +1,25 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-8q34-xmvc-8hm2",
+  "modified": "2026-11-30T06:33:01Z",
+  "published": "2026-11-30T06:33:01Z",
+  "aliases": [
+    "CVE-2025-34004"
+  ],
+  "details": "Rejected reason: Rejected via bulk action",
+  "severity": [],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-34004"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [],
+    "severity": null,
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-11-30T04:17:14Z"
+  }
+}

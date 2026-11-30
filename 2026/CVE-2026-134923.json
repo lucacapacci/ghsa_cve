@@ -1,0 +1,25 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-67vr-v53m-26h2",
+  "modified": "2026-11-30T06:33:04Z",
+  "published": "2026-11-30T06:33:04Z",
+  "aliases": [
+    "CVE-2026-134923"
+  ],
+  "details": "Rejected reason: Red Hat Product Security has come to the conclusion that this CVE is not needed.",
+  "severity": [],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-134923"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [],
+    "severity": null,
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-11-30T06:17:22Z"
+  }
+}

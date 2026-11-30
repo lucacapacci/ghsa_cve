@@ -1,0 +1,44 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-4w43-m4hp-cf3f",
+  "modified": "2026-11-30T09:31:21Z",
+  "published": "2026-11-30T09:31:21Z",
+  "aliases": [
+    "CVE-2026-138678"
+  ],
+  "details": "The AIL Framework (ail-project/ail-framework) allowed authenticated users to configure arbitrary outbound HTTP/HTTPS destinations for MISP event export and WebHook notifications. The prior validation only verified that the URL used an http or https scheme and contained a netloc, without checking whether the resolved IP address was public. This permitted a user to direct the server to make requests to internal or private network addresses (loopback, RFC 1918, link-local, cloud metadata endpoints, etc.), effectively enabling a Server-Side Request Forgery (SSRF) attack against the deployment's internal network.\n\nAdditionally, the application followed HTTP redirects and permitted proxy connections, providing two further paths to reach internal services even when the initially configured URL appeared public. DNS resolution was performed only at configuration time and not re-verified at connection time, allowing DNS-rebinding attacks.\n\nThe affected components include the MISP exporter (bin/exporter/MISPExporter.py), the WebHook exporter (bin/exporter/WebHookExporter.py), the Tracker module (bin/lib/Tracker.py), and the user MISP configuration endpoint (bin/lib/ail_config.py). Any authenticated user with the ability to save a MISP URL or a Tracker webhook URL could exploit this issue. The security impact includes unauthorized access to internal services, potential data exfiltration from internal endpoints, and the ability to send authenticated requests to internal APIs using the server's network position.",
+  "severity": [
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:N/VI:N/VA:N/SC:L/SI:L/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138678"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/ail-project/ail-framework/commit/221834638bbbc742ea217fac533a8976a72af848"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/ail-project/ail-framework/commit/cc15f888851e2cfbc5f85e921250aaf3101adfe5"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/ail-project/ail-framework/commit/da3a955fc9c5ed9a4418e1b506fa134f36954e54"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-20"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-11-30T09:17:23Z"
+  }
+}
