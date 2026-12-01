@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-w5r3-2h72-75mx",
+  "modified": "2026-11-30T18:32:20Z",
+  "published": "2026-11-30T18:32:20Z",
+  "aliases": [
+    "CVE-2026-139872"
+  ],
+  "details": "Armatiek XSLWeb through 4.2.0 contains a path traversal vulnerability in the unzip XPath extension function that allows attackers to write files outside the extraction directory via crafted archive entries. Attackers can supply archives with ../ sequences or absolute paths processed by ZipUtils.unzipStream() to overwrite XSLT stylesheets in webapp directories, leading to remote code execution.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-139872"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/Armatiek/xslweb/commit/518c9edc2be904d9928092e2495fb696eac8f618"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/Armatiek/xslweb/blob/v4.2.0/src/main/java/nl/armatiek/xslweb/saxon/functions/zip/Unzip.java#L83-L117"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/Armatiek/xslweb/blob/v4.2.0/src/main/java/nl/armatiek/xslweb/utils/ZipUtils.java#L102-L127"
+    },
+    {
+      "type": "WEB",
+      "url": "https://re-sync.nl/en/blog/xslweb-zip-slip"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/armatiek-xslweb-through-4.2.0-path-traversal-zip-slip-via-unzip-extension-function"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-22"
+    ],
+    "severity": "CRITICAL",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-11-30T17:18:51Z"
+  }
+}

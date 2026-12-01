@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-3grc-6p4v-jr2x",
+  "modified": "2026-11-30T15:32:53Z",
+  "published": "2026-11-30T15:32:52Z",
+  "aliases": [
+    "CVE-2026-138433"
+  ],
+  "details": "A vulnerability has been found in Zylon PrivateGPT up to 0.6.2. This impacts the function retrieve_relevant of the file private_gpt/server/chunks/chunks_service.py of the component Chunks API. Such manipulation of the argument limit/prev_next_chunks leads to allocation of resources. The attack can be executed remotely. The exploit has been disclosed to the public and may be used. The vendor was contacted early about this disclosure but did not respond in any way.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:L"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:L/SC:N/SI:N/SA:N/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138433"
+    },
+    {
+      "type": "WEB",
+      "url": "https://builtbybrayden.github.io/blog/privategpt-062-unauthenticated-by-default/#pgpt-002-ask-for-two-billion-results"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/cve/CVE-2026-138433"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/submit/1065878"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/vuln/445257"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/vuln/445257/cti"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-400"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-11-30T15:17:29Z"
+  }
+}

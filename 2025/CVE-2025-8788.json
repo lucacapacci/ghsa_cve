@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-4pq9-6pp6-g4g3",
-  "modified": "2026-04-29T04:11:50Z",
+  "modified": "2026-11-30T18:31:38Z",
   "published": "2025-08-10T03:30:30Z",
   "aliases": [
     "CVE-2025-8788"
@@ -25,11 +25,23 @@
     },
     {
       "type": "WEB",
+      "url": "https://github.com/portabilis/i-diario/pull/205"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/portabilis/i-diario/commit/821342cd8d952e8bd214cb16145da785a92f5681"
+    },
+    {
+      "type": "WEB",
       "url": "https://github.com/marcelomulder/CVE/blob/main/i-diario/CVE-2025-8788.md"
     },
     {
       "type": "WEB",
       "url": "https://github.com/marcelomulder/CVE/blob/main/i-diario/Stored%20XSS%20endpoint%20planos-de-aula-por-areas-de-conhecimento.(ID)%20in%20multiples%20parameters.md"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/portabilis/i-diario"
     },
     {
       "type": "WEB",
@@ -42,6 +54,22 @@
     {
       "type": "WEB",
       "url": "https://vuldb.com/?submit.625799"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/cve/CVE-2025-8788"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/submit/625799"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/vuln/319316"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/vuln/319316/cti"
     }
   ],
   "database_specific": {

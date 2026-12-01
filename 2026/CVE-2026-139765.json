@@ -1,0 +1,41 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-6v46-46p2-h5x8",
+  "modified": "2026-11-30T15:32:44Z",
+  "published": "2026-11-30T15:32:43Z",
+  "aliases": [
+    "CVE-2026-139765"
+  ],
+  "details": "In the Linux kernel, the following vulnerability has been resolved:\n\nRDMA/hns: Fix missing CQE when UD QP use different SL\n\nDue to the hardware contraint, CQEs may be dropped when a UD QP\nsends with multiple SLs. Pin the SL to the value from the first\npost_send on the QP to avoid this issue.",
+  "severity": [],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-139765"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/27d0f654e7937201a89b4991e50a07e38b2a99ba"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/3547f46c31993d41748f0f7936f9d4dc5b5d4b12"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/476c2c77ce88dcaf9e8c649afff1c3fc79215e51"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/48412ba6e0da6e6bc546d278f79132ed405e7504"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [],
+    "severity": null,
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-11-30T14:20:09Z"
+  }
+}

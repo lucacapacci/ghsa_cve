@@ -1,0 +1,37 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-49vq-5h95-xrwx",
+  "modified": "2026-11-30T15:32:27Z",
+  "published": "2026-11-30T15:32:27Z",
+  "aliases": [
+    "CVE-2026-139341"
+  ],
+  "details": "In the Linux kernel, the following vulnerability has been resolved:\n\nHID: magicmouse: fix null pointer dereference in magicmouse_event()\n\nAdd a guard clause to check if 'msc' and 'msc->input' is NULL\nbefore attempting to access its fields, preventing a general\nprotection fault.",
+  "severity": [],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-139341"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/5b66b65cfd6f697b1addb6159cbece53d20db2fc"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/678220ea65f8e55227eeb89bcdfb8e7adec0eb88"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/c1eb5d7b0dc648f85219c1b9bb667a870289eb9b"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [],
+    "severity": null,
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-11-30T14:18:59Z"
+  }
+}

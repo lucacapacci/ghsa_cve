@@ -1,0 +1,57 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-7w8v-gcc8-83x6",
+  "modified": "2026-11-30T15:32:38Z",
+  "published": "2026-11-30T15:32:38Z",
+  "aliases": [
+    "CVE-2026-139614"
+  ],
+  "details": "In the Linux kernel, the following vulnerability has been resolved:\n\nmtd: block: prevent reclaim I/O during request processing\n\nThe blktrans request callbacks run under dev->lock and may allocate\nmemory with GFP_KERNEL. For example, mtdblock_writesect() uses vmalloc()\nto allocate its eraseblock cache. Direct reclaim can then recurse into\nblock I/O and deadlock on resources held by the request being processed.\nsyzbot reports a circular locking dependency involving the device mutex\nand fs_reclaim.\n\nCommit d5ba1c8ffd0b (\"mtd: don't use PF_MEMALLOC\") removed PF_MEMALLOC\nfrom the MTD request thread. That flag had prevented direct reclaim,\nso its removal made allocations during request processing eligible for\nreclaim without excluding I/O.\n\nWrap request processing in mtd_queue_rq() in a NOIO scope. This covers\nboth the request and background callbacks, including allocations made\nby lower MTD drivers, and prevents reclaim from initiating filesystem\nor block I/O.",
+  "severity": [],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-139614"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/2ff609c66f9d6cd9f2462186331343d97e18a6aa"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/7bf9b7abd92cfd237003c1587dd24aef7d15ee8f"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/940c60048d8b0c93ca798418cdc996d076c42b5b"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/b9474d60eba5e8b73ec51a791c34cb0adb0a1649"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/d498b2ddda99eed28cde177b1620dbcea246a1c4"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/dc188de1ba3e10f8c234b5bc3c64e2d0159cbf7a"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/f1ce933dffb4e051a41e66bc77eb022d9d0fce5b"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/f791e81b0811cc9d233da667e48923aa96823a08"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [],
+    "severity": null,
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-11-30T14:19:43Z"
+  }
+}

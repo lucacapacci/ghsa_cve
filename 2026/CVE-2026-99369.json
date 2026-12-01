@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-c9h4-ggmr-rm8j",
-  "modified": "2026-11-19T15:31:22Z",
+  "modified": "2026-11-30T12:30:27Z",
   "published": "2026-11-19T15:31:22Z",
   "aliases": [
     "CVE-2026-99369"
@@ -13,6 +13,10 @@
     {
       "type": "ADVISORY",
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-99369"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/66a20853f304d7ead726eb1cf1d95bd8463bd612"
     },
     {
       "type": "WEB",

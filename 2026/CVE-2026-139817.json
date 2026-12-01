@@ -1,0 +1,60 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-v876-m9wg-x9gp",
+  "modified": "2026-11-30T21:31:58Z",
+  "published": "2026-11-30T21:31:58Z",
+  "aliases": [
+    "CVE-2026-139817"
+  ],
+  "details": "A security flaw has been discovered in DeepSeek-AI DeepGEMM 2.8.1/2.8.2. The affected element is the function fp8_fp4_mqa_logits of the file csrc/apis/attention.hpp. The manipulation of the argument max_seqlen_k results in out-of-bounds write. It is possible to launch the attack remotely. The project was informed of the problem early through an issue report but has not responded yet.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:L/A:L"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:L/VA:L/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-139817"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/deepseek-ai/DeepGEMM/issues/481"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/deepseek-ai/DeepGEMM"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/cve/CVE-2026-139817"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/submit/1081815"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/vuln/445441"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/vuln/445441/cti"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-119"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-11-30T19:17:57Z"
+  }
+}

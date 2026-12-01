@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-xxrm-3f86-v97j",
-  "modified": "2026-07-13T18:30:54Z",
+  "modified": "2026-11-30T21:31:41Z",
   "published": "2026-07-13T18:30:54Z",
   "aliases": [
     "CVE-2026-61500"
@@ -26,6 +26,14 @@
     {
       "type": "WEB",
       "url": "https://github.com/rejetto/hfs/releases/tag/v3.2.1"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-61500"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.greynoise.io/blog/check-point-security-management-servers-intrusion-campaign"
     },
     {
       "type": "WEB",

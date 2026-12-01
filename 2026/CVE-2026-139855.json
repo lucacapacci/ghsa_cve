@@ -1,0 +1,60 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-pp52-4248-22gc",
+  "modified": "2026-11-30T21:31:58Z",
+  "published": "2026-11-30T21:31:58Z",
+  "aliases": [
+    "CVE-2026-139855"
+  ],
+  "details": "A weakness has been identified in SourceCodester Student Grading System 1.0. This issue affects some unknown processing of the file report_card.php of the component Report Card. Executing a manipulation of the argument student_id can lead to authorization bypass. The attack can be launched remotely. The exploit has been made available to the public and could be used for attacks.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:N/A:N"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-139855"
+    },
+    {
+      "type": "WEB",
+      "url": "https://gist.github.com/anandhu-in/605d46505d08a36e20d9a6f2a99b2949"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/cve/CVE-2026-139855"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/submit/1081991"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/vuln/445703"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/vuln/445703/cti"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.sourcecodester.com"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-285"
+    ],
+    "severity": "LOW",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-11-30T20:17:56Z"
+  }
+}

@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-jh66-gq9h-mr4w",
-  "modified": "2026-11-25T21:30:38Z",
+  "modified": "2026-11-30T21:31:52Z",
   "published": "2026-11-25T21:30:38Z",
   "aliases": [
     "CVE-2026-137068"
@@ -38,6 +38,10 @@
     {
       "type": "WEB",
       "url": "https://gitlab.gnome.org/GNOME/libxml2/-/merge_requests/503"
+    },
+    {
+      "type": "WEB",
+      "url": "https://gitlab.gnome.org/GNOME/libxml2/-/work_items/1163"
     },
     {
       "type": "WEB",

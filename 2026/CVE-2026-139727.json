@@ -1,0 +1,49 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-9vrr-gvmr-w9qq",
+  "modified": "2026-11-30T15:32:42Z",
+  "published": "2026-11-30T15:32:42Z",
+  "aliases": [
+    "CVE-2026-139727"
+  ],
+  "details": "In the Linux kernel, the following vulnerability has been resolved:\n\nscsi: mpi3mr: Fix target device reference leak in device removal handshake\n\nThe device removal handshake looks up the target device to update its state\nbut never drops the reference that the lookup takes.\n\nDrop it once the state has been updated.",
+  "severity": [],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-139727"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/58ddfc3339038e16fa870f8352fb483043e54cd6"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/723208317e99979bfe2f1c06c2443c7fa807a4a1"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/86542a74c0dfcf4d3261484cd7623b7f577ef6df"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/a04b0f3a17e32aa449fd896163a7b40efc29c4f5"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/a52a5c94aba7af7faf8484c9b31ba85fda760680"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/eb5da5496d4e637ae40d6d7707cc12f92f3555af"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [],
+    "severity": null,
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-11-30T14:20:04Z"
+  }
+}

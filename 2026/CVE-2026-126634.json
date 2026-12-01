@@ -1,0 +1,52 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-93x2-m24j-4x4j",
+  "modified": "2026-11-30T12:30:28Z",
+  "published": "2026-11-30T12:30:28Z",
+  "aliases": [
+    "CVE-2026-126634"
+  ],
+  "details": "Incomplete List of Disallowed Inputs vulnerability in Apache Unomi.\n\n\n\nThis issue affects Apache Unomi: from 1.5.2 before 3.1.0, from 4.0.0-rc1 before 4.0.0.\n\n\n\nUsers are recommended to upgrade to version 3.1.0 or 4.0.0, which fix this issue.",
+  "severity": [
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-126634"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/apache/unomi/pull/876"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/apache/unomi/pull/890"
+    },
+    {
+      "type": "WEB",
+      "url": "https://lists.apache.org/thread/7pl4cqk88hw6m3b7t7jgv3c978v3jmtn"
+    },
+    {
+      "type": "WEB",
+      "url": "https://unomi.apache.org/security/cve-2026-126634.txt"
+    },
+    {
+      "type": "WEB",
+      "url": "http://www.openwall.com/lists/oss-security/2026/11/29/2"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-184"
+    ],
+    "severity": "HIGH",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-11-30T11:17:42Z"
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-rqww-r423-g63f",
+  "modified": "2026-11-30T18:32:21Z",
+  "published": "2026-11-30T18:32:21Z",
+  "aliases": [
+    "CVE-2026-139883"
+  ],
+  "details": "PriceBuddy before 1.0.59 contains a missing authorization vulnerability that allows unauthenticated users to refresh any product's prices through the products fetch route. Attackers can iterate sequential product IDs with only a session and CSRF token to trigger scrapes, overwrite price caches, send notifications, and consume AI scraping resources.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:N"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:L/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-139883"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/jez500/pricebuddy/issues/254"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/jez500/pricebuddy/pull/255"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/jez500/pricebuddy/commit/6389e16d3292e3c0f2494a379b2a41be1978dae3"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/jez500/pricebuddy/blob/v1.0.57/app/Http/Controllers/ProductController.php#L14-L17"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/jez500/pricebuddy/blob/v1.0.57/routes/web.php#L12-L16"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/jez500/pricebuddy/releases/tag/v1.0.59"
+    },
+    {
+      "type": "WEB",
+      "url": "https://hackmd.io/@hieund/pricebuddy-product-fetch-missing-authorization"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/pricebuddy-before-1.0.59-missing-authorization-via-post-admin-products-product-fetch"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-862"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-11-30T17:18:53Z"
+  }
+}

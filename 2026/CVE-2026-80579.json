@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-ppqm-p5h9-4x92",
-  "modified": "2026-08-27T06:31:33Z",
+  "modified": "2026-11-30T12:30:26Z",
   "published": "2026-08-27T06:31:33Z",
   "aliases": [
     "CVE-2026-80579"
@@ -18,6 +18,10 @@
     {
       "type": "ADVISORY",
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-80579"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/383c62676ddedb45075dfca9cf00effa953668f6"
     },
     {
       "type": "WEB",

@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-4rh4-9v6w-vw29",
-  "modified": "2026-11-30T06:33:04Z",
+  "modified": "2026-11-30T21:31:56Z",
   "published": "2026-11-30T06:33:04Z",
   "aliases": [
     "CVE-2026-136125"
@@ -26,6 +26,10 @@
     {
       "type": "WEB",
       "url": "https://github.com/openshift/cluster-ingress-operator/pull/1629"
+    },
+    {
+      "type": "WEB",
+      "url": "https://access.redhat.com/errata/RHSA-2026:102899"
     },
     {
       "type": "WEB",

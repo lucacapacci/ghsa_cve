@@ -1,0 +1,33 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-4cvw-w4rr-874v",
+  "modified": "2026-11-30T15:32:51Z",
+  "published": "2026-11-30T15:32:51Z",
+  "aliases": [
+    "CVE-2026-99971"
+  ],
+  "details": "In the Linux kernel, the following vulnerability has been resolved:\n\nexfat: dirty all new pages when extending valid_size\n\nIn the current code, exfat_zero_new_range() does not mark non-uptodate\npages as dirty, which may cause some blocks within a page to not be\nwritten back.\n\nThis commit no longer checks each block in a non-uptodate page\nindividually. Instead, it reads the entire page back into the cache and\nthen writes it back as a whole. This allows concurrent writes and zeroing\noperations to be synchronized using the folio lock.",
+  "severity": [],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-99971"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/03ac97285b699954fa7bc24f8b6cdc1830c94d28"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/8f37990a1a23381fab5e101a322b9ee9377858fa"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [],
+    "severity": null,
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-11-30T14:20:37Z"
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-3g4f-qjw3-jrf2",
+  "modified": "2026-11-30T15:32:06Z",
+  "published": "2026-11-30T15:32:06Z",
+  "aliases": [
+    "CVE-2026-138857"
+  ],
+  "details": "In the Linux kernel, the following vulnerability has been resolved:\n\nxen/privcmd: Only claim ioreqs matching an ioeventfd\n\nThe ioeventfd handler shares its event channel with the userspace device\nmodel. It must only claim requests that match a registered ioeventfd.\nOther requests are left for userspace.\n\nioeventfd_interrupt() currently marks every MMIO write INPROCESS before\nlooking for a match. For an unmatched request it drops the lock and\nrestores READY. Userspace may see INPROCESS and skip it. Restoring READY\ndoes not send another notification. If userspace handles the request at\nthe same time, the READY store may overwrite its state.\n\nFind a matching ioeventfd before changing the request state.\n\nThe lock now protects only the ioeventfd list. Use explicit virt_*mb()\nbarriers for the ioreq shared with Xen.",
+  "severity": [],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138857"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/085c0bf53f3071e01f4cdc530cbc0f35760897b1"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/79ec674264e29993162394b8d2fcdbcab6be1e44"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/908019e5999161ca89da310c05ddbf7fc89c129e"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/b766cd114640acf06d7589232a23ba456478c073"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [],
+    "severity": null,
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-11-30T14:17:41Z"
+  }
+}

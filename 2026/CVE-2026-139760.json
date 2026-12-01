@@ -1,0 +1,49 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-gm4v-gm3x-3gp5",
+  "modified": "2026-11-30T15:32:44Z",
+  "published": "2026-11-30T15:32:43Z",
+  "aliases": [
+    "CVE-2026-139760"
+  ],
+  "details": "In the Linux kernel, the following vulnerability has been resolved:\n\nwifi: mac80211: fix unauthorised port check for encap offload\n\nThe check in ieee80211_tx_dequeue() reads frame_control, addr1 and\naddr2 out of the skb, but for encapsulation offload that's just a\nrandom part of the ethernet addresses, so dropping depends on bits\nin the destination address. This is obviously wrong.\n\nRefactor the check and short-circuit for ethernet format frames,\nit only needs the port-control flag check since those are locally\ngenerated and not forwarded frames.",
+  "severity": [],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-139760"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/0a9967bcf36b152326cfe1689508052f62a893ef"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/2bcf9b1a107ff03566b74178cd5bf93311c66a6f"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/481e7aefc2eb7c79c0732c74f4b814eb186d4ab9"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/84f14832c6c640d7e76029b09a10ef38912af656"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/9bbf1f30feaee7690e073bbe1d4c946bc30846e7"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/d59b9bf7df49367e01b06e82dd0f6e7ad3be493c"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [],
+    "severity": null,
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-11-30T14:20:08Z"
+  }
+}

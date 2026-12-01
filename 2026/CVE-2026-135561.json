@@ -1,13 +1,18 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-42pg-2mc9-3x9c",
-  "modified": "2026-11-24T15:31:55Z",
+  "modified": "2026-11-30T21:31:47Z",
   "published": "2026-11-24T15:31:55Z",
   "aliases": [
     "CVE-2026-135561"
   ],
   "details": "Spoofing issue in the Downloads component in Firefox for Android. This vulnerability was fixed in Firefox 161.",
-  "severity": [],
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:L/I:N/A:L"
+    }
+  ],
   "affected": [],
   "references": [
     {
@@ -24,8 +29,10 @@
     }
   ],
   "database_specific": {
-    "cwe_ids": [],
-    "severity": null,
+    "cwe_ids": [
+      "CWE-451"
+    ],
+    "severity": "MODERATE",
     "github_reviewed": false,
     "github_reviewed_at": null,
     "nvd_published_at": "2026-11-24T14:18:10Z"

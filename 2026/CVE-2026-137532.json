@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-6mvm-jgcr-qmjx",
-  "modified": "2026-11-26T18:30:35Z",
+  "modified": "2026-11-30T21:31:53Z",
   "published": "2026-11-26T18:30:35Z",
   "aliases": [
     "CVE-2026-137532"
@@ -26,6 +26,10 @@
     {
       "type": "ADVISORY",
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137532"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/user-attachments/files/29499131/file-object-idor-20260629.zip"
     },
     {
       "type": "WEB",

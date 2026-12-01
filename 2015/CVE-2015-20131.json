@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-7r2f-h4p3-h5xc",
-  "modified": "2026-11-29T18:31:30Z",
+  "modified": "2026-11-30T18:32:18Z",
   "published": "2026-11-29T18:31:30Z",
   "aliases": [
     "CVE-2015-20131"
@@ -22,6 +22,14 @@
     {
       "type": "ADVISORY",
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2015-20131"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/darkarnium/secpub/blob/master/Vulnerabilities/Multivendor/ncc2/ncc2.rb"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/darkarnium/secpub/blob/master/Vulnerabilities/Multivendor/ncc2/ncc2.txt"
     },
     {
       "type": "WEB",

@@ -1,0 +1,41 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-3r62-m3p3-xc9w",
+  "modified": "2026-11-30T15:32:34Z",
+  "published": "2026-11-30T15:32:34Z",
+  "aliases": [
+    "CVE-2026-139527"
+  ],
+  "details": "In the Linux kernel, the following vulnerability has been resolved:\n\ndrm/msm/a5xx: don't read the GPMU registers on GPUs without a GPMU\n\nOnly a530/a540 have a GPMU.  On the other a5xx parts, reading the\n0xa800-0xac60 GPMU aperture during a crashdump resets the board -- on\nsda660 (a512) a GPU hang thus reboots the SoC instead of recovering.\n\nSplit the GPMU block into its own array and collect it only when a GPMU\nis present.\n\nPatchwork: https://patchwork.freedesktop.org/patch/754867/",
+  "severity": [],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-139527"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/20f4f677801cc8f16093442a183881b8385d1bb9"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/77e3ffcf69065c4ce92c725540e0b4db14f43ad7"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/922c1cb1af60c27049f3c064d857f285e25c0f5f"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/dd1252b51086e917421ddb4f7d1a6def8d256e40"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [],
+    "severity": null,
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-11-30T14:19:29Z"
+  }
+}

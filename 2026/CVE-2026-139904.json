@@ -1,0 +1,48 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-8pww-876w-h9cx",
+  "modified": "2026-11-30T18:32:22Z",
+  "published": "2026-11-30T18:32:22Z",
+  "aliases": [
+    "CVE-2026-139904"
+  ],
+  "details": "Intego NetUpdate through X9 contains an authentication bypass vulnerability in the root daemon com.intego.netupdated that allows local unprivileged users to impersonate trusted clients by exploiting PID reuse. Attackers can race the PID-based code signature check in verifyXPCConnection to call setNetUpdateSettings:completionHandler: and overwrite root-owned settings, redirecting the updater to locally supplied packages.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:H/A:N"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:L/AC:H/AT:P/PR:L/UI:N/VC:N/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-139904"
+    },
+    {
+      "type": "WEB",
+      "url": "https://blog.quarkslab.com/intego_lpe_macos_3.html"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.intego.com"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/intego-netupdate-through-x9-xpc-authentication-bypass-via-pid-reuse"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-290"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-11-30T17:18:53Z"
+  }
+}

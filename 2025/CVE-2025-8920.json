@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-3jw2-chpc-h229",
-  "modified": "2026-04-29T04:11:54Z",
+  "modified": "2026-11-30T18:31:38Z",
   "published": "2025-08-13T18:31:25Z",
   "aliases": [
     "CVE-2025-8920"
@@ -25,11 +25,23 @@
     },
     {
       "type": "WEB",
+      "url": "https://github.com/portabilis/i-diario/pull/205"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/portabilis/i-diario/commit/d076c112b45e3b3e41cbe11de27949b491d922c2"
+    },
+    {
+      "type": "WEB",
       "url": "https://github.com/CVE-Hunters/CVE/blob/main/i-diario/CVE-2025-8920.md"
     },
     {
       "type": "WEB",
       "url": "https://github.com/FeMarb/CVEs/blob/6eeefb2749bb6165557ed4664a0680456131e4de/I-diario/Cross-Site%20Scripting%20(XSS)%20Storage%20in%20endpoint%20_dicionario-de-termos-bncc%20parameter%20Planos%20de%20ensino%20input%20field.md"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/portabilis/i-diario"
     },
     {
       "type": "WEB",
@@ -42,6 +54,22 @@
     {
       "type": "WEB",
       "url": "https://vuldb.com/?submit.629168"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/cve/CVE-2025-8920"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/submit/629168"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/vuln/319879"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/vuln/319879/cti"
     }
   ],
   "database_specific": {

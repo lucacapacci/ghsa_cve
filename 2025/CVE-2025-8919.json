@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-927x-jxxv-p35p",
-  "modified": "2026-04-29T04:11:54Z",
+  "modified": "2026-11-30T18:31:38Z",
   "published": "2025-08-13T18:31:25Z",
   "aliases": [
     "CVE-2025-8919"
@@ -25,11 +25,23 @@
     },
     {
       "type": "WEB",
+      "url": "https://github.com/portabilis/i-diario/pull/205"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/portabilis/i-diario/commit/821342cd8d952e8bd214cb16145da785a92f5681"
+    },
+    {
+      "type": "WEB",
       "url": "https://github.com/CVE-Hunters/CVE/blob/main/i-diario/CVE-2025-8919.md"
     },
     {
       "type": "WEB",
       "url": "https://github.com/FeMarb/CVEs/tree/6eeefb2749bb6165557ed4664a0680456131e4de/I-diario"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/portabilis/i-diario"
     },
     {
       "type": "WEB",
@@ -42,6 +54,22 @@
     {
       "type": "WEB",
       "url": "https://vuldb.com/?submit.629166"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/cve/CVE-2025-8919"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/submit/629166"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/vuln/319878"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/vuln/319878/cti"
     }
   ],
   "database_specific": {

@@ -1,0 +1,49 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-j3h9-whj4-pf2r",
+  "modified": "2026-11-30T15:32:42Z",
+  "published": "2026-11-30T15:32:42Z",
+  "aliases": [
+    "CVE-2026-139724"
+  ],
+  "details": "In the Linux kernel, the following vulnerability has been resolved:\n\nscsi: mpi3mr: Fix out-of-bounds phy array access on link change\n\nThe phy number that comes with a link change is used to index the node's\nphy array without being compared against the number of phys allocated for\nthat node.\n\nCheck it first.",
+  "severity": [],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-139724"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/43abe12c566c3297edcabfb23a1f74ea6d111c0e"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/8547adf828026d313f336bfdaa13c42f4cd39d0d"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/9abe823d7583dd168d73271f51dc6400a77ea27b"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/b47b45c6d56fd5c15dedb93d03ec65e79b21f83d"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/f67caaa2521a3c8f931d1e679d831ba5ca654794"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/fad43bd324832d86862989ddd97a6c7b88d01e0c"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [],
+    "severity": null,
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-11-30T14:20:03Z"
+  }
+}

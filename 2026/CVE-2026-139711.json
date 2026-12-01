@@ -1,0 +1,53 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-j9wr-phjj-qrrw",
+  "modified": "2026-11-30T15:32:42Z",
+  "published": "2026-11-30T15:32:42Z",
+  "aliases": [
+    "CVE-2026-139711"
+  ],
+  "details": "In the Linux kernel, the following vulnerability has been resolved:\n\nPCI: endpoint: pci-epf-vntb: Serialize virtual PCI bus scan\n\nThe virtual PCI bus is scanned without holding the PCI rescan/remove\nlock. This can race with other PCI topology changes.\n\nHold the lock across the bus scan and device addition.",
+  "severity": [],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-139711"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/16c29bfaf3dc3e28cd83a2765232f613e1e2c0d7"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/5e2809a2887d44f5a18b76fc826ebf55c868b71e"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/84c3520c9e8c14b09a5cf645cc4fa7c6d9d61127"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/c70cd8bc2ba0724a4bf3a119302f9222f4aa5b36"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/ce407cd9ae5279b75eeca403198c30a91dae0bdd"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/db1b3078aa425381d5215b858834da50287ba9d2"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/dd8ab259f9665ecdbff815a106234250a4934e3a"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [],
+    "severity": null,
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-11-30T14:20:01Z"
+  }
+}

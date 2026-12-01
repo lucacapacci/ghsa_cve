@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-83mv-34jc-2rpm",
-  "modified": "2026-11-19T15:31:26Z",
+  "modified": "2026-11-30T12:30:27Z",
   "published": "2026-11-19T15:31:26Z",
   "aliases": [
     "CVE-2026-99493"
@@ -13,6 +13,10 @@
     {
       "type": "ADVISORY",
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-99493"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/0f2ca04812f4797d009ccd62910d4a4ecd4c0a80"
     },
     {
       "type": "WEB",

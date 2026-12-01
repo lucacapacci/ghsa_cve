@@ -1,0 +1,48 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-2wrh-p4vh-8q54",
+  "modified": "2026-11-30T18:32:22Z",
+  "published": "2026-11-30T18:32:22Z",
+  "aliases": [
+    "CVE-2026-139905"
+  ],
+  "details": "Intego NetUpdate through X9 contains a time-of-check time-of-use race condition that allows local unprivileged users to escalate privileges by replacing a verified update package before root installation. Attackers can swap the user-writable .pkg in /private/tmp after validateBase64Signature:key: succeeds with an unsigned package whose preinstall script runs as root.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:L/AC:H/AT:P/PR:L/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-139905"
+    },
+    {
+      "type": "WEB",
+      "url": "https://blog.quarkslab.com/intego_lpe_macos_3.html"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.intego.com"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/intego-netupdate-through-x9-local-privilege-escalation-via-toctou-signature-check"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-367"
+    ],
+    "severity": "HIGH",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-11-30T17:18:54Z"
+  }
+}

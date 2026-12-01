@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-8325-mqw9-r2fg",
+  "modified": "2026-11-30T15:32:52Z",
+  "published": "2026-11-30T15:32:52Z",
+  "aliases": [
+    "CVE-2026-137397"
+  ],
+  "details": "A flaw was found in Keylime. During Trusted Platform Module (TPM) quote verification, the system reads Platform Configuration Register (PCR) identifiers from unsigned data rather than the cryptographically signed quote information. An attacker who controls an attestation agent can exploit this flaw to present arbitrary register values as legitimate system measurements. This allows unauthorized files to bypass runtime security policy verification while appearing compliant.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:H/A:N"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137397"
+    },
+    {
+      "type": "WEB",
+      "url": "https://access.redhat.com/security/cve/CVE-2026-137397"
+    },
+    {
+      "type": "WEB",
+      "url": "https://bugzilla.redhat.com/show_bug.cgi?id=2584713"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-345"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-11-30T15:17:17Z"
+  }
+}

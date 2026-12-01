@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-4w43-m4hp-cf3f",
-  "modified": "2026-11-30T09:31:21Z",
+  "modified": "2026-11-30T12:30:27Z",
   "published": "2026-11-30T09:31:21Z",
   "aliases": [
     "CVE-2026-138678"
@@ -30,6 +30,10 @@
     {
       "type": "WEB",
       "url": "https://github.com/ail-project/ail-framework/commit/da3a955fc9c5ed9a4418e1b506fa134f36954e54"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vulnerability.circl.lu/disclosure/8f84aca1-a67e-4b12-8d00-adf494bf4658"
     }
   ],
   "database_specific": {

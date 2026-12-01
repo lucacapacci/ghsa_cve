@@ -1,0 +1,72 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-73vm-hrfq-9rf9",
+  "modified": "2026-11-30T21:31:58Z",
+  "published": "2026-11-30T21:31:58Z",
+  "aliases": [
+    "CVE-2026-139818"
+  ],
+  "details": "A weakness has been identified in vllm-project vLLM up to 0.34.0. The impacted element is the function ProcessorInputs.get_mm_hashes of the file vllm/multimodal/processing/inputs.py of the component Multimodal Processing. This manipulation of the argument uuid causes insufficient verification of data authenticity. The attack can be initiated remotely. Upgrading to version 0.34.1rc0 is sufficient to resolve this issue. Patch name: dfbda4bfc667d74e831075b6dbaf3caa5d659482. The affected component should be upgraded.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:L/A:N"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:N/VI:L/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-139818"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/vllm-project/vllm/issues/66422"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/vllm-project/vllm/pull/66473"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/vllm-project/vllm/commit/dfbda4bfc667d74e831075b6dbaf3caa5d659482"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/vllm-project/vllm"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/vllm-project/vllm/releases/tag/v0.34.1rc0"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/cve/CVE-2026-139818"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/submit/1081833"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/vuln/445442"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/vuln/445442/cti"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-345"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-11-30T19:17:57Z"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-c735-hq32-xgxv",
+  "modified": "2026-11-30T15:32:52Z",
+  "published": "2026-11-30T15:32:52Z",
+  "aliases": [
+    "CVE-2026-137398"
+  ],
+  "details": "A flaw was found in Keylime. During initial enrollment, the registrar accepts an agent's attestation key without verifying that it is a restricted signing key bound to a hardware Trusted Platform Module (TPM). An attacker controlling the agent during enrollment could register an arbitrary signing key to forge integrity quotes, causing the verifier to report an altered or untrusted machine as passing.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:H/A:N"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137398"
+    },
+    {
+      "type": "WEB",
+      "url": "https://access.redhat.com/security/cve/CVE-2026-137398"
+    },
+    {
+      "type": "WEB",
+      "url": "https://bugzilla.redhat.com/show_bug.cgi?id=2584714"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-345"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-11-30T15:17:18Z"
+  }
+}

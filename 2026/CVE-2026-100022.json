@@ -1,0 +1,37 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-6hm9-xjjc-m83f",
+  "modified": "2026-11-30T15:32:01Z",
+  "published": "2026-11-30T15:32:01Z",
+  "aliases": [
+    "CVE-2026-100022"
+  ],
+  "details": "In the Linux kernel, the following vulnerability has been resolved:\n\nrtc: pcf8563: pass the driver data to the alarm interrupt handler\n\npcf8563_irq() takes its dev_id as struct pcf8563, but probe still\nregisters the interrupt with the i2c client. The handler then takes the\nregmap pointer from the wrong structure: the first alarm oopses, the\nlevel-low INT is never acknowledged, and the interrupt gets disabled as\nspurious.\n\nOnly an RTC that has an interrupt (client->irq > 0) reaches this path.",
+  "severity": [],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-100022"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/5831f5fef10030c175e585d51b0e793dc6fef6ab"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/5cc7fddfce17f86c9267eda1109efba234a156e5"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/f711f8f5af0bede8881c85220cacde601774af4e"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [],
+    "severity": null,
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-11-30T14:17:17Z"
+  }
+}

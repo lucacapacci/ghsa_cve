@@ -1,0 +1,57 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-qqjg-2r3p-87c7",
+  "modified": "2026-11-30T15:32:43Z",
+  "published": "2026-11-30T15:32:43Z",
+  "aliases": [
+    "CVE-2026-139742"
+  ],
+  "details": "In the Linux kernel, the following vulnerability has been resolved:\n\ndmaengine: sun6i-dma: Fix use-after-free in error handling paths\n\nIn error handling paths, the for loop frees v_lli in the loop body,\nthen accesses v_lli->v_lli_next and v_lli->p_lli_next in the\nincrement expression, which is use-after-free.\n\nFix by refactoring the cleanup into a helper function sun6i_dma_free_desc()\nthat saves both the next virtual and physical pointers before freeing the\ncurrent node, preventing the use-after-free.",
+  "severity": [],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-139742"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/23225f80c21290a5c74ce668208d0e99074f70e4"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/33df8996d07f9cce03267b9a82b5fc6be639be24"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/67045b9cd61abc008223580e652f87d46239918f"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/8018040c732dbf5fa2af4b63d809b5a269b4d23c"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/8bd642fa60620eb9cfadb1325d97114cf0740ba9"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/8f7cc77013a4081fa23f1f28cbfa5499d1f412c9"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/a521cd3421e69c3c3fe69d24f393bd791c04b21d"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/f472919f4c0650d7fb22bb230eacaada0c6ee951"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [],
+    "severity": null,
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-11-30T14:20:06Z"
+  }
+}

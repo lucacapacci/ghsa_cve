@@ -1,0 +1,41 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-jv66-wc8m-jv3g",
+  "modified": "2026-11-30T15:32:41Z",
+  "published": "2026-11-30T15:32:41Z",
+  "aliases": [
+    "CVE-2026-139708"
+  ],
+  "details": "In the Linux kernel, the following vulnerability has been resolved:\n\ncrypto: inside-secure - Zeroize temporary arrays on stack with sensitive data\n\nkey_tmp[] in safexcel_xcbcmac_setkey() and consts[] / _const[] in\nsafexcel_cmac_setkey() contain crypto key material that should not\nget exposed to the outside once the function is done. Scrub the\narrays with memzero_explicit() to avoid that the data could leak\nvia the stack.",
+  "severity": [],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-139708"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/186eda2a5e7cef8980137bd8d01c4cf3afc095a4"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/542299e66294748425179ddf7338b6e01a8eac77"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/5c87bcb2f98dbfe08efa016af037b0f9701ba381"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/6c90de9f081770455715ad4db339f193e7bf6fe5"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [],
+    "severity": null,
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-11-30T14:20:01Z"
+  }
+}

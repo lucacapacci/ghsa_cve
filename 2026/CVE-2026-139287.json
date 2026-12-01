@@ -1,0 +1,57 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-3jr5-52q7-6r2f",
+  "modified": "2026-11-30T15:32:25Z",
+  "published": "2026-11-30T15:32:25Z",
+  "aliases": [
+    "CVE-2026-139287"
+  ],
+  "details": "In the Linux kernel, the following vulnerability has been resolved:\n\nRDMA/usnic: Bound buffer size to sizeof(buf) in flowinfo_read()\n\nIn flowinfo_read(), 'left' tracks the remaining space in the 512-byte\nstack buffer 'buf', but it is initialized to 'count'.\n\nInitialize 'left' to sizeof(buf) instead of 'count'.",
+  "severity": [],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-139287"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/04be621c532394fe2f9cf3a89ac9c89262501c4d"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/2af04e769ef6a2f23b4212a2857cf981fd6dcdd2"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/66c674942ab419720dafef936aeb96550cc54e00"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/7bc12ba4b3523faa9f1621a5e3a921604886930b"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/875b349f707857929fb5b18b828086ee41e3d5ec"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/9dd8b9a337af844291edcd9139c927d0f7958dbe"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/a9ac13fad8164df78ab4c0ce1dcd52ca4447557c"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/b3fa5795365f81d615c29fb917557385ed0339fc"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [],
+    "severity": null,
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-11-30T14:18:52Z"
+  }
+}

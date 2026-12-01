@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-v2fx-rv96-798r",
+  "modified": "2026-11-30T12:30:28Z",
+  "published": "2026-11-30T12:30:28Z",
+  "aliases": [
+    "CVE-2026-133729"
+  ],
+  "details": "Joomla Extension - phoca.cz - Path Traversal vulnerability in Phoca Commander 1.0.0-6.1.4 - Improper limitation of file and folder names for copy, move, delete and rename actions lead to path traversal vulnerabilities. This issue exists because of an incomplete fix for CVE-2026-66493.",
+  "severity": [
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:N/VI:N/VA:N/SC:H/SI:H/SA:H/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133729"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/PhocaCz/PhocaCommander/releases/tag/6.1.5"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.phoca.cz/phocacommander"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-22"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-11-30T11:17:43Z"
+  }
+}

@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-g84c-rxfj-3j2c",
-  "modified": "2026-09-29T16:59:18Z",
+  "modified": "2026-11-30T15:59:03Z",
   "published": "2026-09-29T16:59:18Z",
   "aliases": [
     "CVE-2026-76844"
@@ -51,10 +51,7 @@
             }
           ]
         }
-      ],
-      "database_specific": {
-        "last_known_affected_version_range": "< 7.4.5"
-      }
+      ]
     }
   ],
   "references": [

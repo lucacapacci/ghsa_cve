@@ -1,0 +1,41 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-gjmx-3h2v-pm47",
+  "modified": "2026-11-30T15:32:42Z",
+  "published": "2026-11-30T15:32:42Z",
+  "aliases": [
+    "CVE-2026-139721"
+  ],
+  "details": "In the Linux kernel, the following vulnerability has been resolved:\n\nscsi: mpi3mr: zero out diagnostic buffer status memory\n\nMemory allocated for the BSG diagnostic buffer status is not zeroed before\nit is copied back to user space. Several fields in this structure are\nreserved and never written by the driver. Use kzalloc() instead of\nkmalloc() to zero out the allocated memory.",
+  "severity": [],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-139721"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/052aea807cfbcefaf5b6ed8202f65da1fc65f4a0"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/bd2f9ad2294ed5852a9a9ac78987e55395569eff"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/c05c3c4c3aa0f5ae8720c4259aac82d40813fe77"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/f8646c03074dcfc24e8c6780c70e76e47cf6e70d"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [],
+    "severity": null,
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-11-30T14:20:03Z"
+  }
+}
