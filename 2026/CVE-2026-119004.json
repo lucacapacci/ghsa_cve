@@ -1,0 +1,34 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-rvvg-6672-3wp7",
+  "modified": "2026-12-01T09:30:25Z",
+  "published": "2026-12-01T09:30:25Z",
+  "aliases": [
+    "CVE-2026-119004"
+  ],
+  "details": "Permission control vulnerability in the contacts module. Impact: Successful exploitation of this vulnerability may affect data integrity.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:N"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-119004"
+    },
+    {
+      "type": "WEB",
+      "url": "https://consumer.huawei.com/en/support/bulletin/2026/11"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-01T07:17:14Z"
+  }
+}

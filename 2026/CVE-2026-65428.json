@@ -1,0 +1,29 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-8ff5-7g5c-f356",
+  "modified": "2026-12-01T15:31:17Z",
+  "published": "2026-12-01T15:31:17Z",
+  "aliases": [
+    "CVE-2026-65428"
+  ],
+  "details": "A vulnerability was discovered in the support daemon service in SR Linux.  An authenticated user could modify system files which could potentially give elevated access to information, allow modification of configuration, or affect system stability and availability.",
+  "severity": [],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-65428"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.nokia.com/we-are-nokia/security/product-security-advisory/cve-2026-65428"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [],
+    "severity": null,
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-01T13:17:17Z"
+  }
+}

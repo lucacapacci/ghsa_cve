@@ -46,7 +46,8 @@
   ],
   "database_specific": {
     "cwe_ids": [
-      "CWE-347"
+      "CWE-347",
+      "CWE-426"
     ],
     "severity": "MODERATE",
     "github_reviewed": false,

@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-fc33-6w3q-538h",
-  "modified": "2026-08-28T17:57:40Z",
+  "modified": "2026-12-01T14:58:43Z",
   "published": "2026-08-28T17:57:40Z",
   "aliases": [
     "CVE-2026-55462"
@@ -28,14 +28,11 @@
               "introduced": "0"
             },
             {
-              "fixed": "8.6.1"
+              "fixed": "8.6.2"
             }
           ]
         }
-      ],
-      "database_specific": {
-        "last_known_affected_version_range": "<= 8.6.0"
-      }
+      ]
     }
   ],
   "references": [
@@ -50,6 +47,14 @@
     {
       "type": "WEB",
       "url": "https://github.com/grokability/snipe-it/commit/374f426f0c6bb7a4f129f7b85051cc1da753a0f5"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/grokability/snipe-it/commit/dafd72af59458eebeff4432b8ad6ed6b913b154f"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/grokability/snipe-it/commit/f4cac9635868c020174361ad7a80b2545a4e7623"
     },
     {
       "type": "PACKAGE",

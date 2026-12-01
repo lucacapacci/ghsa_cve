@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-hpv2-jq93-768m",
-  "modified": "2026-08-19T09:31:22Z",
+  "modified": "2026-12-01T09:30:23Z",
   "published": "2026-08-15T06:32:16Z",
   "aliases": [
     "CVE-2026-72210"
@@ -25,7 +25,15 @@
     },
     {
       "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/6626fb859f4c4772f2f59751d23937716e03f98f"
+    },
+    {
+      "type": "WEB",
       "url": "https://git.kernel.org/stable/c/7ffa8f3d30236e0ab897c30bdb01224ff1fe1c89"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/b06b4fc2138ded8ee0b3dc602991ff6dbb10dd0a"
     },
     {
       "type": "WEB",

@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-5rg8-h4cr-247f",
-  "modified": "2026-10-30T15:32:03Z",
+  "modified": "2026-12-01T09:30:23Z",
   "published": "2025-02-27T21:32:16Z",
   "aliases": [
     "CVE-2025-21801"
@@ -38,6 +38,14 @@
     {
       "type": "WEB",
       "url": "https://git.kernel.org/stable/c/ad19522c007bb24ed874468f8baa1503c4662cf4"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/f1ea5e4370ee98a48cdb0bcdd8ad6f9313adc202"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/f63020862a86afe51ba34ddad3b87cde1a0c128c"
     }
   ],
   "database_specific": {

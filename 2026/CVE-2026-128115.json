@@ -1,0 +1,48 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-wjhv-vvm2-cxv5",
+  "modified": "2026-12-01T09:30:25Z",
+  "published": "2026-12-01T09:30:25Z",
+  "aliases": [
+    "CVE-2026-128115"
+  ],
+  "details": "claw-code versions 0.1.11 through 0.1.16 load stdio MCP server definitions from project-controlled configuration files and start their configured commands during startup tool discovery. A repository can therefore cause a program to execute with the privileges of a user who runs claw-code from that repository, without a workspace-trust decision.",
+  "severity": [
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:A/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-128115"
+    },
+    {
+      "type": "WEB",
+      "url": "https://fluidattacks.com/advisories/miviejo"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/ultraworkers/claw-code"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/ultraworkers/claw-code/blob/0492eb3aa54312eab5ca338b5e7a5d554f86a648/rust/crates/runtime/src/config.rs"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/ultraworkers/claw-code/blob/0492eb3aa54312eab5ca338b5e7a5d554f86a648/rust/crates/runtime/src/mcp_stdio.rs"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-829"
+    ],
+    "severity": "HIGH",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-01T07:17:15Z"
+  }
+}

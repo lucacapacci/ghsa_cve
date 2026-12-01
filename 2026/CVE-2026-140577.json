@@ -1,0 +1,64 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-22cm-h3qg-7hf7",
+  "modified": "2026-12-01T12:31:28Z",
+  "published": "2026-12-01T12:31:28Z",
+  "aliases": [
+    "CVE-2026-140577"
+  ],
+  "details": "A vulnerability was identified in Anurag-cod4fun Voting-System up to 40d49f5728c5936dd5bef9c91ba76a0c67b395f6. This vulnerability affects the function Login of the file login/login.php. The manipulation of the argument email leads to sql injection. The attack may be initiated remotely. The exploit is publicly available and might be used. This product uses a rolling release model to deliver continuous updates. As a result, specific version information for affected or updated releases is not available. The identifier of the patch is 512281238ddbd93b72a8e6b8282ea50fb20123bc. Applying a patch is the recommended action to fix this issue. The vendor was contacted early, responded in a very professional manner and quickly released a fixed version of the affected product.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:L/A:L"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:L/VA:L/SC:N/SI:N/SA:N/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140577"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/Anurag-cod4fun/Voting-System/issues/1"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/Anurag-cod4fun/Voting-System/commit/512281238ddbd93b72a8e6b8282ea50fb20123bc"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/Anurag-cod4fun/Voting-System"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/cve/CVE-2026-140577"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/submit/1091714"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/vuln/446934"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/vuln/446934/cti"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-74"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-01T12:17:32Z"
+  }
+}

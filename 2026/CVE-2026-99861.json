@@ -1,13 +1,18 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-6v3j-f2w7-h25x",
-  "modified": "2026-11-30T15:32:46Z",
+  "modified": "2026-12-01T06:31:30Z",
   "published": "2026-11-30T15:32:46Z",
   "aliases": [
     "CVE-2026-99861"
   ],
   "details": "In the Linux kernel, the following vulnerability has been resolved:\n\nntfs3: fix mapping pairs bounds check for alignment\n\nIn the UpdateMappingPairs action, the expansion check compares the\nunaligned new attribute size with the available record space. The new\nsize is aligned to an 8-byte boundary before the mapping pairs are\nupdated, so the check can underestimate the required space by up to\nseven bytes.\n\nUse the aligned size in the expansion check to ensure that the\nsubsequent update cannot exceed the available record space.",
-  "severity": [],
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H"
+    }
+  ],
   "affected": [],
   "references": [
     {
@@ -45,7 +50,7 @@
   ],
   "database_specific": {
     "cwe_ids": [],
-    "severity": null,
+    "severity": "HIGH",
     "github_reviewed": false,
     "github_reviewed_at": null,
     "nvd_published_at": "2026-11-30T14:20:19Z"

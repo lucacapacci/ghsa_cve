@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-px84-jf5m-hcjv",
-  "modified": "2026-10-14T12:31:32Z",
+  "modified": "2026-12-01T06:31:03Z",
   "published": "2026-10-14T12:31:32Z",
   "aliases": [
     "CVE-2026-109970"
@@ -18,6 +18,10 @@
     {
       "type": "ADVISORY",
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-109970"
+    },
+    {
+      "type": "WEB",
+      "url": "https://access.redhat.com/errata/RHSA-2026:104729"
     },
     {
       "type": "WEB",

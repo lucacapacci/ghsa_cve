@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-vp6q-xgm8-4vhw",
-  "modified": "2025-10-21T18:30:29Z",
+  "modified": "2026-12-01T09:30:22Z",
   "published": "2025-10-21T18:30:29Z",
   "aliases": [
     "CVE-2022-49444"
@@ -34,6 +34,10 @@
     {
       "type": "WEB",
       "url": "https://git.kernel.org/stable/c/921630e2e5124a04158129a8f22f4b425e61a858"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/cf62534bedc66dfa298a074819b87fa1175175b9"
     }
   ],
   "database_specific": {

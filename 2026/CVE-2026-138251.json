@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-wjm8-3f85-p2h2",
+  "modified": "2026-12-01T12:31:26Z",
+  "published": "2026-12-01T12:31:26Z",
+  "aliases": [
+    "CVE-2026-138251"
+  ],
+  "details": "The extension derives the temporary folder of an upload from an identifier supplied by the client and validated this identifier incompletely. A crafted identifier moved the upload and delete operations out of the temporary folder. Attackers could store files in, and recursively delete, any directory writable by the web server process, on every platform. Exploitation requires access to the upload plugin, which by default is restricted to authenticated frontend users. If the integrator cleared the setting \"allowedFrontendGroups\", no authentication is required and the severity increases to critical.",
+  "severity": [
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:N/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138251"
+    },
+    {
+      "type": "WEB",
+      "url": "https://news.typo3.com/security/advisory/typo3-ext-sa-2026-047"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-23"
+    ],
+    "severity": "HIGH",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-01T11:18:55Z"
+  }
+}

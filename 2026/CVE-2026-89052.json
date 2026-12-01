@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-9cmp-4hhr-2px3",
-  "modified": "2026-10-22T00:32:02Z",
+  "modified": "2026-12-01T03:31:10Z",
   "published": "2026-10-22T00:32:02Z",
   "aliases": [
     "CVE-2026-89052"
@@ -18,6 +18,10 @@
     {
       "type": "ADVISORY",
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-89052"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.tp-link.com/en/support/download/archer-c6/v2/#Firmware"
     },
     {
       "type": "WEB",

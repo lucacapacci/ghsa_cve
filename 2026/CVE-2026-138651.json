@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-gfg6-wrj5-v5hp",
-  "modified": "2026-11-30T09:31:14Z",
+  "modified": "2026-12-01T03:31:11Z",
   "published": "2026-11-30T09:31:14Z",
   "aliases": [
     "CVE-2026-138651"
@@ -22,6 +22,14 @@
     {
       "type": "ADVISORY",
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138651"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.chtsecurity.com/news/b0d8a7b0-751a-4411-becb-a110083cf2ee"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.chtsecurity.com/news/b70679de-0c21-4103-962d-e3fb1ba506e0"
     },
     {
       "type": "WEB",

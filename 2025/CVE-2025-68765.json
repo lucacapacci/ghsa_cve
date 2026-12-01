@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-rrcc-67m8-5vg7",
-  "modified": "2026-01-19T15:30:34Z",
+  "modified": "2026-12-01T09:30:23Z",
   "published": "2026-01-05T12:30:29Z",
   "aliases": [
     "CVE-2025-68765"
@@ -25,6 +25,10 @@
     {
       "type": "WEB",
       "url": "https://git.kernel.org/stable/c/4d42aba0ee49c0aa015c50c4f2a07cf8fa1c3a49"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/4f8831ea79acb6d025d6bd396aba007043481aee"
     },
     {
       "type": "WEB",

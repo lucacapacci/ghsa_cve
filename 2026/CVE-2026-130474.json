@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-356h-m9vq-pqhf",
+  "modified": "2026-12-01T09:30:25Z",
+  "published": "2026-12-01T09:30:25Z",
+  "aliases": [
+    "CVE-2026-130474"
+  ],
+  "details": "A signature validation vulnerability exists in Foxit PDF Editor/Reader due to insufficient semantic verification of incrementally updated PDF documents. An attacker may alter the displayed content of a signed document while its digital signature continues to appear valid, enabling content spoofing.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:N/I:H/A:N"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-130474"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.foxit.com/support/security-bulletins.html"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-345"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-01T07:17:16Z"
+  }
+}

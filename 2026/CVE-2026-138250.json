@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-qwqx-w553-529r",
+  "modified": "2026-12-01T12:31:26Z",
+  "published": "2026-12-01T12:31:26Z",
+  "aliases": [
+    "CVE-2026-138250"
+  ],
+  "details": "The extension provides backend modules to manage addresses and to find duplicate addresses. Names of address properties, either stored by a backend user or submitted when using the duplicate finder, were inserted into SQL statements without validation. A backend user with access to these modules could therefore run arbitrary read queries against the database and extract data, such as the password hashes of backend and frontend users. The same weakness existed in the plugin filter and the alphabetical index, which can reference such property names. Exploitation through the duplicate finder requires that it is enabled in the extension configuration, which is not the default. Exploitation through the plugin filter requires a plugin that is configured to filter by such a property.",
+  "severity": [
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:P/PR:L/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138250"
+    },
+    {
+      "type": "WEB",
+      "url": "https://news.typo3.com/security/advisory/typo3-ext-sa-2026-044"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-89"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-01T11:18:55Z"
+  }
+}

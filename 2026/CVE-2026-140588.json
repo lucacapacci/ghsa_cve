@@ -1,0 +1,60 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-cfcj-jrc7-xpvw",
+  "modified": "2026-12-01T15:31:19Z",
+  "published": "2026-12-01T15:31:18Z",
+  "aliases": [
+    "CVE-2026-140588"
+  ],
+  "details": "A flaw has been found in Kinkando Dormitory-Management-System fec1a4d56880483124294772e42369cb319ae99b/4a1e43cc62ec46d92e1380ce2d3baed1a4a24955. This affects an unknown function of the file /dormitory-management-system/database/. Executing a manipulation can lead to files or directories accessible. The attack may be performed from remote. The exploit has been published and may be used. This product utilizes a rolling release system for continuous delivery, and as such, version information for affected or updated releases is not disclosed. The project was informed of the problem early through an issue report but has not responded yet.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:N/A:N"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140588"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/Kinkando/Dormitory-Management-System/issues/2"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/Kinkando/Dormitory-Management-System"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/cve/CVE-2026-140588"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/submit/1092056"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/vuln/446939"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/vuln/446939/cti"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-425"
+    ],
+    "severity": "LOW",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-01T14:18:22Z"
+  }
+}

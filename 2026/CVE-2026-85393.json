@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-86w9-cpqp-85rv",
-  "modified": "2026-10-01T21:09:09Z",
+  "modified": "2026-12-01T14:07:49Z",
   "published": "2026-09-03T21:31:15Z",
   "aliases": [
     "CVE-2026-85393"
@@ -32,14 +32,21 @@
               "introduced": "0"
             },
             {
-              "last_affected": "1.4.0"
+              "fixed": "1.4.1"
             }
           ]
         }
-      ]
+      ],
+      "database_specific": {
+        "last_known_affected_version_range": "<= 1.4.0"
+      }
     }
   ],
   "references": [
+    {
+      "type": "WEB",
+      "url": "https://github.com/digitalbazaar/forge/security/advisories/GHSA-2g46-22mc-6gwp"
+    },
     {
       "type": "ADVISORY",
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-85393"
@@ -53,8 +60,12 @@
       "url": "https://github.com/digitalbazaar/forge/pull/1152"
     },
     {
-      "type": "ADVISORY",
-      "url": "https://github.com/advisories/GHSA-ppp5-5v6c-4jwp"
+      "type": "WEB",
+      "url": "https://github.com/digitalbazaar/forge/pull/1163"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/digitalbazaar/forge/commit/2bce9d477a2ff436e86ff9694ae999f1552aa2bb"
     },
     {
       "type": "PACKAGE",

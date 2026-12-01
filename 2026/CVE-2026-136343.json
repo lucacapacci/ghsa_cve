@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-65w6-hj4g-hphj",
+  "modified": "2026-12-01T15:31:17Z",
+  "published": "2026-12-01T15:31:17Z",
+  "aliases": [
+    "CVE-2026-136343"
+  ],
+  "details": "Joomla Extension - joomdonation.com - Missing brute force protection for download passwords in EDocman < 4.3 - The download password check did not limit the number of attempts, allowing unauthenticated users to brute force document download passwords.",
+  "severity": [
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136343"
+    },
+    {
+      "type": "WEB",
+      "url": "https://joomdonation.com/forum/edocman/83181-edocman-4-3-released---important-security-update.html"
+    },
+    {
+      "type": "WEB",
+      "url": "https://joomdonation.com/joomla-extensions/edocman-joomla-download-manager.html"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-307"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-01T13:17:12Z"
+  }
+}

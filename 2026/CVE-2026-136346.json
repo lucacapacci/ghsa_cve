@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-7wmv-rj9q-p9mx",
+  "modified": "2026-12-01T12:31:28Z",
+  "published": "2026-12-01T12:31:28Z",
+  "aliases": [
+    "CVE-2026-136346"
+  ],
+  "details": "Joomla Extension - joomdonation.com - Exposure of AI service API key in public log file in EDocman < 4.3 - The AI summarizer sent the API key in the request URL and logged the full URL to a log file inside the web root, exposing the API key to unauthenticated users.",
+  "severity": [
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:L/VI:N/VA:N/SC:H/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136346"
+    },
+    {
+      "type": "WEB",
+      "url": "https://joomdonation.com/forum/edocman/83181-edocman-4-3-released---important-security-update.html"
+    },
+    {
+      "type": "WEB",
+      "url": "https://joomdonation.com/joomla-extensions/edocman-joomla-download-manager.html"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-532"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-01T12:17:32Z"
+  }
+}

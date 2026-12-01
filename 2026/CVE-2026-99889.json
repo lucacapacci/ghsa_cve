@@ -1,13 +1,18 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-rq6r-4pwh-976c",
-  "modified": "2026-11-30T15:32:48Z",
+  "modified": "2026-12-01T06:31:30Z",
   "published": "2026-11-30T15:32:47Z",
   "aliases": [
     "CVE-2026-99889"
   ],
   "details": "In the Linux kernel, the following vulnerability has been resolved:\n\nceph: validate encoded xattr name lengths\n\n__build_xattrs() advances over an MDS-provided name length before checking\nthat the name remains in the encoded xattr blob.  On 32-bit clients,\nUINT_MAX wraps the cursor and is stored as a negative internal name\nlength.  A later ordinary listxattr() converts it back to a UINT_MAX memcpy\nsize and corrupts kernel memory.\n\nCheck the name range before advancing and reject name, value, or aggregate\nsizes that overflow the signed internal accounting.\n\nThe malformed blob corrupted kernel state in two baseline boots.  It was\nrejected cleanly twice with this change, while normal and length-only\ncontrols remained safe.",
-  "severity": [],
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H"
+    }
+  ],
   "affected": [],
   "references": [
     {
@@ -49,7 +54,7 @@
   ],
   "database_specific": {
     "cwe_ids": [],
-    "severity": null,
+    "severity": "HIGH",
     "github_reviewed": false,
     "github_reviewed_at": null,
     "nvd_published_at": "2026-11-30T14:20:23Z"

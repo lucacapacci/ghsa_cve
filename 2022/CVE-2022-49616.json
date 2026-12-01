@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-cvgm-m469-rvv5",
-  "modified": "2025-10-23T12:31:16Z",
+  "modified": "2026-12-01T09:30:23Z",
   "published": "2025-10-23T12:31:15Z",
   "aliases": [
     "CVE-2022-49616"
@@ -26,6 +26,10 @@
     {
       "type": "WEB",
       "url": "https://git.kernel.org/stable/c/07a606e1389a63b61cb8cd591026f30529117573"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/0a82ce3da73499c48f65ccdc2d33a2d007e08275"
     },
     {
       "type": "WEB",

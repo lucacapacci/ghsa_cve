@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-xq9p-fmcw-v32r",
-  "modified": "2026-10-05T21:31:37Z",
+  "modified": "2026-12-01T00:30:25Z",
   "published": "2026-10-05T21:31:37Z",
   "aliases": [
     "CVE-2026-71298"
@@ -18,6 +18,10 @@
     {
       "type": "ADVISORY",
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-71298"
+    },
+    {
+      "type": "WEB",
+      "url": "https://access.redhat.com/errata/RHSA-2026:105075"
     },
     {
       "type": "WEB",

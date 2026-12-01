@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-p6vx-979v-rg4c",
-  "modified": "2026-10-05T23:40:43Z",
+  "modified": "2026-12-01T14:51:27Z",
   "published": "2026-10-05T23:40:43Z",
   "aliases": [
     "CVE-2026-104846"
@@ -32,10 +32,7 @@
             }
           ]
         }
-      ],
-      "database_specific": {
-        "last_known_affected_version_range": "<= 1.6.0"
-      }
+      ]
     }
   ],
   "references": [

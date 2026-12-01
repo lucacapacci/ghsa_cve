@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-75p7-4gj6-v3pw",
+  "modified": "2026-12-01T09:30:25Z",
+  "published": "2026-12-01T09:30:25Z",
+  "aliases": [
+    "CVE-2026-130472"
+  ],
+  "details": "An out-of-bounds read vulnerability exists in the Foxit PDF Editor/Reader’s handling of malformed images with soft masks. Insufficient validation of image-decoding data may result in an out-of-bounds read and application crash.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:L/I:N/A:H"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-130472"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.foxit.com/support/security-bulletins.html"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-125"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-01T07:17:15Z"
+  }
+}

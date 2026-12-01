@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-gm44-qgcm-h3mq",
-  "modified": "2025-11-18T18:32:45Z",
+  "modified": "2026-12-01T09:30:23Z",
   "published": "2025-06-18T12:30:49Z",
   "aliases": [
     "CVE-2022-50120"
@@ -26,6 +26,10 @@
     {
       "type": "WEB",
       "url": "https://git.kernel.org/stable/c/16da9f84e26f89e58cac194ff19fefd9de27d975"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/60f59d607b4947a8ea2ba50a596f6d795142db44"
     },
     {
       "type": "WEB",

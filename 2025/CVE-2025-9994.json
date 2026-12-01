@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-866h-762v-8qww",
-  "modified": "2025-11-03T21:34:26Z",
+  "modified": "2026-12-01T03:31:03Z",
   "published": "2025-09-09T15:31:19Z",
   "aliases": [
     "CVE-2025-9994"
@@ -30,7 +30,8 @@
   ],
   "database_specific": {
     "cwe_ids": [
-      "CWE-287"
+      "CWE-287",
+      "CWE-306"
     ],
     "severity": "CRITICAL",
     "github_reviewed": false,

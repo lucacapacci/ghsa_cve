@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-h9qf-xvw8-pmr6",
-  "modified": "2026-11-02T09:30:27Z",
+  "modified": "2026-12-01T09:30:24Z",
   "published": "2026-11-02T09:30:27Z",
   "aliases": [
     "CVE-2026-101170"
@@ -22,6 +22,10 @@
     {
       "type": "WEB",
       "url": "https://consumer.huawei.com/en/support/bulletin/2026/10"
+    },
+    {
+      "type": "WEB",
+      "url": "https://consumer.huawei.com/en/support/bulletin/2026/11"
     },
     {
       "type": "WEB",

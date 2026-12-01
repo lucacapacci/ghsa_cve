@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-9cg4-x5gg-7ww7",
-  "modified": "2026-11-30T18:32:02Z",
+  "modified": "2026-12-01T03:31:06Z",
   "published": "2026-09-22T15:32:35Z",
   "aliases": [
     "CVE-2026-95619"
@@ -26,6 +26,10 @@
     {
       "type": "WEB",
       "url": "https://access.redhat.com/errata/RHSA-2026:102947"
+    },
+    {
+      "type": "WEB",
+      "url": "https://access.redhat.com/errata/RHSA-2026:104803"
     },
     {
       "type": "WEB",

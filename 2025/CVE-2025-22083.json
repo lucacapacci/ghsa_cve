@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-vcjc-q999-g4p2",
-  "modified": "2026-10-15T03:34:46Z",
+  "modified": "2026-12-01T09:30:23Z",
   "published": "2025-04-16T15:34:43Z",
   "aliases": [
     "CVE-2025-22083"
@@ -45,11 +45,19 @@
     },
     {
       "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/4beb02b7abd78af8c5aee9dd32722ccb1c3011e3"
+    },
+    {
+      "type": "WEB",
       "url": "https://git.kernel.org/stable/c/5dd639a1646ef5fe8f4bf270fad47c5c3755b9b6"
     },
     {
       "type": "WEB",
       "url": "https://git.kernel.org/stable/c/63b449f73ab0dcc0ba11ceaa4c5c70bc86ccf03c"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/c8c895a4b74f74b1041879a1305b1bcf2941ef43"
     }
   ],
   "database_specific": {

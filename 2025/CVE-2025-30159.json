@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-fw82-87p8-v6hp",
-  "modified": "2025-05-13T20:02:24Z",
+  "modified": "2026-12-01T15:11:25Z",
   "published": "2025-05-13T20:02:23Z",
   "aliases": [
     "CVE-2025-30159"
@@ -18,7 +18,7 @@
     {
       "package": {
         "ecosystem": "Packagist",
-        "name": "getkirby/kirby"
+        "name": "getkirby/cms"
       },
       "ranges": [
         {
@@ -37,7 +37,7 @@
     {
       "package": {
         "ecosystem": "Packagist",
-        "name": "getkirby/kirby"
+        "name": "getkirby/cms"
       },
       "ranges": [
         {
@@ -56,7 +56,7 @@
     {
       "package": {
         "ecosystem": "Packagist",
-        "name": "getkirby/kirby"
+        "name": "getkirby/cms"
       },
       "ranges": [
         {
@@ -67,6 +67,25 @@
             },
             {
               "fixed": "4.7.1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "Packagist",
+        "name": "getkirby/kirby"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "last_affected": "2.5.14"
             }
           ]
         }

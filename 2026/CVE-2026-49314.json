@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-6932-22ww-rh26",
-  "modified": "2026-09-09T06:31:37Z",
+  "modified": "2026-12-01T09:30:23Z",
   "published": "2026-09-09T06:31:37Z",
   "aliases": [
     "CVE-2026-49314"
@@ -18,6 +18,10 @@
     {
       "type": "ADVISORY",
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-49314"
+    },
+    {
+      "type": "WEB",
+      "url": "https://consumer.huawei.com/en/support/bulletin/2026/11"
     },
     {
       "type": "WEB",

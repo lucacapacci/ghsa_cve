@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-p883-qggf-j55h",
-  "modified": "2025-06-12T15:31:23Z",
+  "modified": "2026-12-01T15:31:06Z",
   "published": "2025-06-12T15:31:23Z",
   "aliases": [
     "CVE-2025-49193"
@@ -42,6 +42,14 @@
     {
       "type": "WEB",
       "url": "https://www.sick.com/.well-known/csaf/white/2025/sca-2025-0007.pdf"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.sick.com/.well-known/csaf/white/2026/sca-2026-0020.json"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.sick.com/.well-known/csaf/white/2026/sca-2026-0020.pdf"
     }
   ],
   "database_specific": {

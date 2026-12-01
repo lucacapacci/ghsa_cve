@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-4r5w-cjwr-98fm",
+  "modified": "2026-12-01T12:31:28Z",
+  "published": "2026-12-01T12:31:28Z",
+  "aliases": [
+    "CVE-2026-136342"
+  ],
+  "details": "Joomla Extension - joomdonation.com - Privilege escalation through database import in EDocman < 4.3 - The backend database import task executed uploaded SQL files without checking for administrative permissions, allowing backend users below Super User to escalate their privileges.",
+  "severity": [
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136342"
+    },
+    {
+      "type": "WEB",
+      "url": "https://joomdonation.com/forum/edocman/83181-edocman-4-3-released---important-security-update.html"
+    },
+    {
+      "type": "WEB",
+      "url": "https://joomdonation.com/joomla-extensions/edocman-joomla-download-manager.html"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-862"
+    ],
+    "severity": "HIGH",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-01T12:17:32Z"
+  }
+}
