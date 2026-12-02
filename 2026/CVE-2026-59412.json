@@ -1,0 +1,38 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-7fwm-gq3j-vgpr",
+  "modified": "2026-12-02T09:30:34Z",
+  "published": "2026-12-02T09:30:34Z",
+  "aliases": [
+    "CVE-2026-59412"
+  ],
+  "details": "When an InetAddressFilter is has a '0 bits' mask it matches both IPv4 and IPv6 addresses.\nA filter of 0.0.0.0/0 should have only matched IPv4 address, likewise a filter of ::0/0 should have only matched IPv6 address.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-59412"
+    },
+    {
+      "type": "WEB",
+      "url": "https://nvd.nist.gov/vuln-metrics/cvss/v3-calculator?vector=AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N&version=3.1"
+    },
+    {
+      "type": "WEB",
+      "url": "https://spring.io/security/cve-2026-59412"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-02T08:17:45Z"
+  }
+}

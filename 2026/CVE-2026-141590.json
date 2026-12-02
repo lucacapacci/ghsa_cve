@@ -1,0 +1,52 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-6w3p-rg4w-p5q9",
+  "modified": "2026-12-02T03:31:29Z",
+  "published": "2026-12-02T03:31:29Z",
+  "aliases": [
+    "CVE-2026-141590"
+  ],
+  "details": "LimeSurvey 6.16.0 before 7.10.0 contains an authorization bypass vulnerability in the participant table restore function of Tokens.php that allows authenticated users to copy other surveys' participant tables. Attackers can post restoretable=Y with oldtable set to tokens_<victim survey id> to steal names, emails, attributes and valid access tokens for submitting responses.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:N"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141590"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/LimeSurvey/LimeSurvey/pull/5531"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/LimeSurvey/LimeSurvey/commit/4bf220e41b62754b595fdf15147f7115e3013c15"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/LimeSurvey/LimeSurvey/blob/7.9.1%2B261102/application/controllers/admin/Tokens.php#L3085-L3089"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/limesurvey-6.16.0-before-7.10.0-authorization-bypass-via-participant-table-restore-oldtable"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-639"
+    ],
+    "severity": "HIGH",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-02T02:17:41Z"
+  }
+}

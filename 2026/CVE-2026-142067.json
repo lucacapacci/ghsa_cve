@@ -1,0 +1,52 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-v2ff-97m8-j9q6",
+  "modified": "2026-12-02T12:30:31Z",
+  "published": "2026-12-02T12:30:31Z",
+  "aliases": [
+    "CVE-2026-142067"
+  ],
+  "details": "FOG Project before 1.5.10.2149 and 1.6.0-alpha.980 before 1.6.0-beta.2737 contains an authorization bypass through user-controlled key vulnerability in SnapinClient (snapinclient.class.php) that loads the snapin task named by the taskid parameter without verifying that it belongs to the host resolved from the mac parameter. Attackers on the imaging network who control a host with a queued snapin task can enumerate sequential task IDs through snapins.file.php and snapins.checkin.php to download every snapin package on the server and alter or spoof completion of other hosts' snapin tasks.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:U/C:H/I:L/A:L"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "WEB",
+      "url": "https://github.com/FOGProject/fogproject/security/advisories/GHSA-h8r4-h54x-hg5g"
+    },
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142067"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/FOGProject/fogproject/commit/1bcfafb7377ff86e7a7630abb4b3d95b2ea09528"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/FOGProject/fogproject/commit/6c339df1a6bc3b549bc6959960b8caf9c2a9ca1e"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/FOGProject/fogproject"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/FOGProject/fogproject/releases/tag/1.5.10.2149"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-639"
+    ],
+    "severity": "HIGH",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-02T12:17:23Z"
+  }
+}

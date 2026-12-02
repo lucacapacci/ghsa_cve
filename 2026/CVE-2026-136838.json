@@ -1,13 +1,18 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-gwmf-cwp5-f2f8",
-  "modified": "2026-11-25T18:30:48Z",
+  "modified": "2026-12-01T21:30:40Z",
   "published": "2026-11-25T18:30:48Z",
   "aliases": [
     "CVE-2026-136838"
   ],
   "details": "Jenkins Subversion Plugin 1327.vc36e0019a_653 and earlier does not restrict URLs to HTTP or HTTPS schemes in the Sventon repository browser, allowing attackers with Item/Configure permission to determine the existence of paths on the Jenkins controller file system.",
-  "severity": [],
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:N/A:N"
+    }
+  ],
   "affected": [],
   "references": [
     {
@@ -20,8 +25,10 @@
     }
   ],
   "database_specific": {
-    "cwe_ids": [],
-    "severity": null,
+    "cwe_ids": [
+      "CWE-284"
+    ],
+    "severity": "MODERATE",
     "github_reviewed": false,
     "github_reviewed_at": null,
     "nvd_published_at": "2026-11-25T17:17:50Z"

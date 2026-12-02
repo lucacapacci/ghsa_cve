@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-cw3c-28rr-qg9h",
+  "modified": "2026-12-01T21:31:04Z",
+  "published": "2026-12-01T21:31:04Z",
+  "aliases": [
+    "CVE-2026-139865"
+  ],
+  "details": "A missing authorization flaw in Kibana allows an authenticated user with low privileges to retrieve stream-derived output for data streams they are not authorized to read. An attacker who has read access to the Streams feature but no Elasticsearch index privileges on a target stream can call a specific internal product API endpoint to obtain completed onboarding data. This data may include raw sampled log fields from the target data stream, leading to an unauthorized loss of confidentiality.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:N"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-139865"
+    },
+    {
+      "type": "WEB",
+      "url": "https://discuss.elastic.co/t/392146"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-862"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-01T21:17:06Z"
+  }
+}

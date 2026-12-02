@@ -1,13 +1,18 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-75h8-wjf3-5q64",
-  "modified": "2026-11-25T09:30:19Z",
+  "modified": "2026-12-01T21:30:38Z",
   "published": "2026-11-25T09:30:19Z",
   "aliases": [
     "CVE-2026-128852"
   ],
   "details": "The Web To Print Shop : uDraw WordPress plugin through 3.4.0 does not validate the type or content of files uploaded through several unauthenticated AJAX actions, allowing unauthenticated users to store SVG files containing JavaScript, which are served from the site's own origin and executed in the browser of any user who opens them, such as an administrator.",
-  "severity": [],
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H"
+    }
+  ],
   "affected": [],
   "references": [
     {
@@ -20,8 +25,10 @@
     }
   ],
   "database_specific": {
-    "cwe_ids": [],
-    "severity": null,
+    "cwe_ids": [
+      "CWE-79"
+    ],
+    "severity": "HIGH",
     "github_reviewed": false,
     "github_reviewed_at": null,
     "nvd_published_at": "2026-11-25T07:17:17Z"

@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-gw3h-w7cr-c2qj",
+  "modified": "2026-12-02T12:30:29Z",
+  "published": "2026-12-02T12:30:29Z",
+  "aliases": [
+    "CVE-2026-125693"
+  ],
+  "details": "Zohocorp ManageEngine ADManager Plus version below 8050 was affected by high-privilege arbitrary code execution vulnerability in the Orchestration module, allowing execution of arbitrary code through the custom script action.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:H/PR:H/UI:N/S:C/C:H/I:H/A:H"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125693"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.manageengine.com/products/ad-manager/admanager-kb/cve-2026-125693.html"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-94"
+    ],
+    "severity": "HIGH",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-02T11:17:36Z"
+  }
+}

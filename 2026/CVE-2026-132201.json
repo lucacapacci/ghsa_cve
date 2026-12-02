@@ -1,0 +1,52 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-m2jp-mwr7-8xp5",
+  "modified": "2026-12-02T06:31:05Z",
+  "published": "2026-12-02T06:31:05Z",
+  "aliases": [
+    "CVE-2026-132201"
+  ],
+  "details": "The Tooltips for WordPress plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'author' parameter in all versions up to, and including, 10.9.3 due to insufficient input sanitization and output escaping. This makes it possible for unauthenticated attackers to inject arbitrary web scripts in pages that will execute whenever a user accesses an injected page. This requires the comment to be approved, which occurs by default for established commenters, and the Avatar block must be present in the comments template, as it is in block themes such as Twenty Twenty-Five.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:C/C:L/I:L/A:N"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-132201"
+    },
+    {
+      "type": "WEB",
+      "url": "https://plugins.trac.wordpress.org/browser/wordpress-tooltips/trunk/js/qtip2/jquery.qtip.js#L630"
+    },
+    {
+      "type": "WEB",
+      "url": "https://plugins.trac.wordpress.org/browser/wordpress-tooltips/trunk/tooltips.php#L1701"
+    },
+    {
+      "type": "WEB",
+      "url": "https://plugins.trac.wordpress.org/browser/wordpress-tooltips/trunk/tooltips.php#L1898"
+    },
+    {
+      "type": "WEB",
+      "url": "https://plugins.trac.wordpress.org/browser/wordpress-tooltips/trunk/tooltips.php#L859"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.wordfence.com/threat-intel/vulnerabilities/id/8d935dde-6fe5-4f0d-8baf-7eb220691677?source=cve"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-79"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-02T04:17:21Z"
+  }
+}

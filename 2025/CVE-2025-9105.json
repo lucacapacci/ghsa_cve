@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-pp8j-wp83-wcpm",
-  "modified": "2026-04-29T04:12:03Z",
+  "modified": "2026-12-02T09:30:24Z",
   "published": "2025-08-18T06:30:30Z",
   "aliases": [
     "CVE-2025-9105"
@@ -25,11 +25,19 @@
     },
     {
       "type": "WEB",
+      "url": "https://github.com/portabilis/i-diario/commit/821342cd8d952e8bd214cb16145da785a92f5681"
+    },
+    {
+      "type": "WEB",
       "url": "https://github.com/marcelomulder/CVE/blob/main/i-diario/CVE-2025-9105.md"
     },
     {
       "type": "WEB",
       "url": "https://github.com/marcelomulder/CVE/blob/main/i-diario/Stored%20XSS%20endpoint%20planos-de-ensino-por-areas-de-conhecimento.(ID)%20in%20multiples%20parameters.md#poc"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/portabilis/i-diario"
     },
     {
       "type": "WEB",
@@ -42,6 +50,22 @@
     {
       "type": "WEB",
       "url": "https://vuldb.com/?submit.627566"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/cve/CVE-2025-9105"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/submit/627566"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/vuln/320427"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/vuln/320427/cti"
     }
   ],
   "database_specific": {

@@ -1,0 +1,52 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-m9wx-7wh2-jjqc",
+  "modified": "2026-12-01T18:31:49Z",
+  "published": "2026-12-01T18:31:49Z",
+  "aliases": [
+    "CVE-2026-141340"
+  ],
+  "details": "dRep before 4.0.5 contains an OS command injection vulnerability that allows attackers to execute commands by supplying crafted genome file names processed with the ANImf algorithm. Attackers can embed $(...), backticks or semicolons in genome file names so the unquoted nucmer and delta-filter commands run via shell=True execute arbitrary commands as the user during comparison or dereplication.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:L/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:H"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:L/AC:H/AT:P/PR:N/UI:P/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141340"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/MrOlm/drep/issues/318"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/MrOlm/drep/commit/dfac5556477ba48c492e789da84dd77847ab85d9"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/MrOlm/drep/blob/v4.0.4/drep/d_cluster/external.py#L715-L738"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/drep-before-4.0.5-os-command-injection-via-genome-file-names-in-animf"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-78"
+    ],
+    "severity": "HIGH",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-01T16:18:27Z"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-9qr9-fg8c-84f7",
+  "modified": "2026-12-02T12:30:31Z",
+  "published": "2026-12-02T12:30:31Z",
+  "aliases": [
+    "CVE-2026-142068"
+  ],
+  "details": "FOG Project 1.6.0-alpha.1328 before 1.6.0-beta.2341 contains a path traversal vulnerability in the filedeletequeue API and the FileDeleter service (filedeleter.class.php), which joins the queued path to the storage root without rejecting ../ sequences and deletes the result recursively over SSH. Authenticated API users can create file delete queue entries with traversal paths to delete files and directories outside the image and snapin storage roots on storage nodes.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:H/A:H"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "WEB",
+      "url": "https://github.com/FOGProject/fogproject/security/advisories/GHSA-6qch-cjx9-4q5m"
+    },
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142068"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/FOGProject/fogproject/commit/f76baa556f44d47fac83fbcc6e2b4eeb8f0442a5"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/FOGProject/fogproject"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-22"
+    ],
+    "severity": "HIGH",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-02T12:17:23Z"
+  }
+}

@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-79fq-725c-j9j9",
-  "modified": "2026-11-25T18:30:45Z",
+  "modified": "2026-12-01T18:31:38Z",
   "published": "2026-11-25T15:31:26Z",
   "aliases": [
     "CVE-2026-125634"
@@ -34,6 +34,10 @@
     {
       "type": "WEB",
       "url": "https://gitlab.com/samba-team/samba/-/merge_requests/4800"
+    },
+    {
+      "type": "WEB",
+      "url": "https://gitlab.com/samba-team/samba/-/merge_requests/4893"
     }
   ],
   "database_specific": {

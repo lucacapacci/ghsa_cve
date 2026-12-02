@@ -1,0 +1,52 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-j23h-pq6f-w7cw",
+  "modified": "2026-12-01T18:31:45Z",
+  "published": "2026-12-01T18:31:45Z",
+  "aliases": [
+    "CVE-2026-140427"
+  ],
+  "details": "Durable Workflow 2.0.0-alpha.1 before 2.46.1 contains a missing authorization vulnerability that allows worker API callers to act on tasks leased by other workers by supplying only a task id. Attackers can use task ids exposed through the poll endpoint to complete, fail, or heartbeat another worker's task, injecting their own commands into workflow runs or hijacking leases.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:H/A:L"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:N/VI:H/VA:L/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "WEB",
+      "url": "https://github.com/durable-workflow/workflow/security/advisories/GHSA-jf6c-f6mj-wcp8"
+    },
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140427"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/durable-workflow/workflow/commit/a74db2cc0b14ff64bba8a7fd64216b2d9f0ab193"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/durable-workflow/workflow/blob/2.46.0/src/V2/Webhooks.php#L238-L254"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/durable-workflow-2.0.0-alpha.1-before-2.46.1-missing-lease-ownership-check-via-task-webhooks"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-639"
+    ],
+    "severity": "HIGH",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-01T16:18:21Z"
+  }
+}

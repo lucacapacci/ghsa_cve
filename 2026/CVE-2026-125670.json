@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-5vv7-3j8q-34mx",
+  "modified": "2026-12-02T12:30:29Z",
+  "published": "2026-12-02T12:30:29Z",
+  "aliases": [
+    "CVE-2026-125670"
+  ],
+  "details": "Zohocorp ManageEngine ADManager Plus version below 8050 was affected by an authorization bypass vulnerability in the Mobile App management actions, allowing authenticated technicians to bypass OU-scoped delegation restrictions and perform unauthorized operations on objects outside their assigned scope.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125670"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.manageengine.com/products/ad-manager/admanager-kb/cve-2026-125670.html"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-863"
+    ],
+    "severity": "HIGH",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-02T11:17:36Z"
+  }
+}

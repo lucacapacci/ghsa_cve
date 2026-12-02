@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-7jh6-9r2c-52v7",
+  "modified": "2026-12-02T09:30:28Z",
+  "published": "2026-12-02T09:30:27Z",
+  "aliases": [
+    "CVE-2026-115220"
+  ],
+  "details": "A flaw was found in insights-core. This vulnerability allows information disclosure when the collection process improperly follows symbolic links in temporary directories. A local attacker with write access to the report upload directory can create a symbolic link pointing to sensitive system files. When a higher-privileged collection routine executes, the contents of the targeted file are copied into the collection archive, exposing restricted data.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:N/A:N"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-115220"
+    },
+    {
+      "type": "WEB",
+      "url": "https://access.redhat.com/security/cve/CVE-2026-115220"
+    },
+    {
+      "type": "WEB",
+      "url": "https://bugzilla.redhat.com/show_bug.cgi?id=2558781"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-59"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-02T07:17:16Z"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-hpv7-v888-w9fp",
+  "modified": "2026-12-01T21:31:05Z",
+  "published": "2026-12-01T21:31:05Z",
+  "aliases": [
+    "CVE-2026-141150"
+  ],
+  "details": "An authorization bypass vulnerability in Elasticsearch allows an authenticated user with read access to an index to manipulate a Point-in-Time (PIT) identifier. A crafted identifier can combine an authorized shard identifier with a reader context from another index, bypassing the required shard-consistency check and returning documents the user is not authorized to read. This advisory covers the unauthorized-read path.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:H/I:N/A:N"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141150"
+    },
+    {
+      "type": "WEB",
+      "url": "https://discuss.elastic.co/t/392140"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-639"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-01T21:17:09Z"
+  }
+}

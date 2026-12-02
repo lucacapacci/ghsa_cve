@@ -1,0 +1,60 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-vw52-r384-2qmf",
+  "modified": "2026-12-02T12:30:31Z",
+  "published": "2026-12-02T12:30:31Z",
+  "aliases": [
+    "CVE-2026-136937"
+  ],
+  "details": "The Transliterator – Multilingual and Multi-script Text Conversion plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'comment' parameter in all versions up to, and including, 2.5.16 due to insufficient input sanitization and output escaping. This makes it possible for unauthenticated attackers to inject arbitrary web scripts in pages that will execute whenever a user accesses an injected page. The exploit bypasses WordPress's save-time kses filter because the payload uses only kses-allowed tags such as &lt;del datetime&gt; and &lt;code&gt;; the malicious script is introduced entirely by the plugin's render-time output buffer transformation, not by any disallowed markup stored in the database.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:L/I:L/A:N"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136937"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/InfinitumForm/wptransliterator"
+    },
+    {
+      "type": "WEB",
+      "url": "https://plugins.trac.wordpress.org/browser/serbian-transliteration/tags/2.5.15/classes/controller.php#L347"
+    },
+    {
+      "type": "WEB",
+      "url": "https://plugins.trac.wordpress.org/browser/serbian-transliteration/tags/2.5.15/classes/controller.php#L48"
+    },
+    {
+      "type": "WEB",
+      "url": "https://plugins.trac.wordpress.org/browser/serbian-transliteration/tags/2.5.15/classes/controller.php#L705"
+    },
+    {
+      "type": "WEB",
+      "url": "https://plugins.trac.wordpress.org/browser/serbian-transliteration/tags/2.5.15/classes/mode.php#L106"
+    },
+    {
+      "type": "WEB",
+      "url": "https://plugins.trac.wordpress.org/changeset/3826329/serbian-transliteration/trunk/classes/controller.php"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.wordfence.com/threat-intel/vulnerabilities/id/637eb5a3-fc92-4cc6-bf18-28c22b29f316?source=cve"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-79"
+    ],
+    "severity": "HIGH",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-02T12:17:21Z"
+  }
+}

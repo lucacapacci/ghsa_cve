@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-v6r9-4384-96r3",
+  "modified": "2026-12-02T12:30:30Z",
+  "published": "2026-12-02T12:30:30Z",
+  "aliases": [
+    "CVE-2026-126044"
+  ],
+  "details": "The Woostify Pro plugin for WordPress is vulnerable to blind SQL Injection via the 'keyword' parameter in all versions up to, and including, 1.9.5 due to insufficient escaping on the user supplied parameter and lack of sufficient preparation on the existing SQL query. This makes it possible for unauthenticated attackers to append additional SQL queries into already existing queries that can be used to extract sensitive information from the database. Although a nonce check is present, the required nonce is publicly emitted on every frontend page via wp_localize_script, making it trivially obtainable by any unauthenticated visitor and providing no effective authorization barrier.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-126044"
+    },
+    {
+      "type": "WEB",
+      "url": "https://woostify.com/product/woostify-pro-add-on"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.wordfence.com/threat-intel/vulnerabilities/id/42d44a07-5618-45a6-9e17-24aca92dd38b?source=cve"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-89"
+    ],
+    "severity": "HIGH",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-02T12:17:18Z"
+  }
+}

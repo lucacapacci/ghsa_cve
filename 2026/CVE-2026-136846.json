@@ -1,13 +1,18 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-xwqm-p9pw-f2c6",
-  "modified": "2026-11-25T18:30:49Z",
+  "modified": "2026-12-01T21:30:41Z",
   "published": "2026-11-25T18:30:49Z",
   "aliases": [
     "CVE-2026-136846"
   ],
   "details": "Jenkins Pipeline DORA Metrics Plugin 40.vdfd2cb_f019d5 and earlier does not correctly perform permission checks in DoraApiAction#doTrends, allowing attackers with Overall/Read permission to view information about jobs they do not have Item/Read permission to.",
-  "severity": [],
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:N/A:N"
+    }
+  ],
   "affected": [],
   "references": [
     {
@@ -20,8 +25,10 @@
     }
   ],
   "database_specific": {
-    "cwe_ids": [],
-    "severity": null,
+    "cwe_ids": [
+      "CWE-284"
+    ],
+    "severity": "MODERATE",
     "github_reviewed": false,
     "github_reviewed_at": null,
     "nvd_published_at": "2026-11-25T17:17:51Z"

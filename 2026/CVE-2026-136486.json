@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-wj58-3hq7-2vxj",
+  "modified": "2026-12-02T06:31:06Z",
+  "published": "2026-12-02T06:31:06Z",
+  "aliases": [
+    "CVE-2026-136486"
+  ],
+  "details": "The Widgetize Pages Light plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'sbm_title' parameter in all versions up to, and including, 3.0 due to insufficient input sanitization and output escaping. This makes it possible for unauthenticated attackers to inject arbitrary web scripts in pages that will execute whenever a user accesses an injected page. The injected payload is stored raw in the otw_sidebars WordPress option and later rendered unescaped as an &lt;option&gt; element's inner text inside the classic-editor Insert Sidebar dialog, triggering execution in any administrator's browser upon accessing that dialog.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:L/I:L/A:N"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136486"
+    },
+    {
+      "type": "WEB",
+      "url": "https://plugins.trac.wordpress.org/browser/widgetize-pages-light/trunk/include/otw_components/otw_form/otw_form.class.php#L263"
+    },
+    {
+      "type": "WEB",
+      "url": "https://plugins.trac.wordpress.org/browser/widgetize-pages-light/trunk/include/otw_components/otw_shortcode/shortcodes/otw_shortcode_sidebar.class.php#L28"
+    },
+    {
+      "type": "WEB",
+      "url": "https://plugins.trac.wordpress.org/browser/widgetize-pages-light/trunk/include/otw_functions.php#L126"
+    },
+    {
+      "type": "WEB",
+      "url": "https://plugins.trac.wordpress.org/browser/widgetize-pages-light/trunk/include/otw_process_actions.php#L135"
+    },
+    {
+      "type": "WEB",
+      "url": "https://plugins.trac.wordpress.org/browser/widgetize-pages-light/trunk/include/otw_process_actions.php#L81"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.wordfence.com/threat-intel/vulnerabilities/id/c61a3b32-654e-4158-832f-0eb6743c9070?source=cve"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-79"
+    ],
+    "severity": "HIGH",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-02T04:17:22Z"
+  }
+}

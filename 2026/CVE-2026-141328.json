@@ -1,0 +1,52 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-f3cc-29f6-gg6m",
+  "modified": "2026-12-01T18:31:49Z",
+  "published": "2026-12-01T18:31:49Z",
+  "aliases": [
+    "CVE-2026-141328"
+  ],
+  "details": "MeepleStats before commit 17b84d0 contains a missing authentication vulnerability that allows unauthenticated attackers to retrieve all user records via the GET /players route. Attackers can request the unprotected endpoint, which returns players_collection documents without field projection, to obtain emails and Werkzeug password hashes for offline cracking.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141328"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/TommyTheHuman/MeepleStats/issues/25"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/TommyTheHuman/MeepleStats/commit/17b84d0210876f38aff8cfc5a0bf1e8b358933af"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/TommyTheHuman/MeepleStats/blob/b84491c/backend/app/routes.py#L211-L221"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/meeplestats-before-commit-17b84d0-unauthenticated-information-disclosure-via-players"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-306"
+    ],
+    "severity": "HIGH",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-01T16:18:25Z"
+  }
+}

@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-9qr7-9g55-grmc",
-  "modified": "2026-11-19T06:30:32Z",
+  "modified": "2026-12-01T21:30:32Z",
   "published": "2026-11-19T06:30:32Z",
   "aliases": [
     "CVE-2026-104357"
@@ -26,6 +26,10 @@
     {
       "type": "WEB",
       "url": "https://bugzilla.redhat.com/show_bug.cgi?id=2576161"
+    },
+    {
+      "type": "WEB",
+      "url": "http://www.openwall.com/lists/oss-security/2026/12/01/23"
     }
   ],
   "database_specific": {

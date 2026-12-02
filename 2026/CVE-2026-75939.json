@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-vhqx-cfmx-mjq9",
-  "modified": "2026-11-30T21:31:44Z",
+  "modified": "2026-12-02T06:31:01Z",
   "published": "2026-09-21T15:32:05Z",
   "aliases": [
     "CVE-2026-75939"
@@ -18,6 +18,10 @@
     {
       "type": "ADVISORY",
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-75939"
+    },
+    {
+      "type": "WEB",
+      "url": "https://access.redhat.com/errata/RHSA-2026:102914"
     },
     {
       "type": "WEB",

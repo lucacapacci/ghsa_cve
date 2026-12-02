@@ -1,13 +1,18 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-h4cw-6vrr-7fq2",
-  "modified": "2026-11-25T09:30:19Z",
+  "modified": "2026-12-01T21:30:38Z",
   "published": "2026-11-25T09:30:19Z",
   "aliases": [
     "CVE-2026-128856"
   ],
   "details": "The Web To Print Shop : uDraw WordPress plugin through 3.4.0 does not restrict the file paths, extensions or contents written by one of its unauthenticated AJAX actions, allowing unauthenticated users to write arbitrary PHP files to a web-accessible directory and execute code on the server.",
-  "severity": [],
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+    }
+  ],
   "affected": [],
   "references": [
     {
@@ -20,8 +25,10 @@
     }
   ],
   "database_specific": {
-    "cwe_ids": [],
-    "severity": null,
+    "cwe_ids": [
+      "CWE-434"
+    ],
+    "severity": "CRITICAL",
     "github_reviewed": false,
     "github_reviewed_at": null,
     "nvd_published_at": "2026-11-25T07:17:17Z"

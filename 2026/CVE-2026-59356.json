@@ -1,0 +1,38 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-2c23-r9cr-59cp",
+  "modified": "2026-12-02T09:30:31Z",
+  "published": "2026-12-02T09:30:31Z",
+  "aliases": [
+    "CVE-2026-59356"
+  ],
+  "details": "Spring GraphQL's Apollo Federation support has default exception handling that includes\nthe full message of any exception that the application does not handle through an\n @EntityMapping method or through a global GraphQlExceptionHandler method.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:L/I:N/A:N"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-59356"
+    },
+    {
+      "type": "WEB",
+      "url": "https://nvd.nist.gov/vuln-metrics/cvss/v3-calculator?vector=AV:N/AC:H/PR:L/UI:N/S:U/C:L/I:N/A:N&version=3.1"
+    },
+    {
+      "type": "WEB",
+      "url": "https://spring.io/security/cve-2026-59356"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [],
+    "severity": "LOW",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-02T08:17:40Z"
+  }
+}

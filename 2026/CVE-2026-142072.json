@@ -1,0 +1,52 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-6rpw-p8h6-63xq",
+  "modified": "2026-12-02T12:30:31Z",
+  "published": "2026-12-02T12:30:31Z",
+  "aliases": [
+    "CVE-2026-142072"
+  ],
+  "details": "Directus 11.0.0 before 12.4.0 contains an incorrect authorization vulnerability in its GraphQL WebSocket subscription handling, which does not carry the client's IP address, user agent, or origin into the connection's accountability, so policies limited by ip_access treat the connection as unrestricted, and a global access cache keyed without the client IP extends the elevated result to the same user's REST and GraphQL HTTP requests. Authenticated users whose admin_access or app_access policy is restricted by ip_access can connect over the GraphQL WebSocket from outside the allowed network to gain administrator access, with their actions logged without IP, user agent, or origin.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:N"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "WEB",
+      "url": "https://github.com/directus/directus/security/advisories/GHSA-jvxj-w2qp-5vmx"
+    },
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142072"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/directus/directus/pull/27813"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/directus/directus/pull/28190"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/directus/directus"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/directus/directus/releases/tag/v12.4.0"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-863"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-02T12:17:24Z"
+  }
+}

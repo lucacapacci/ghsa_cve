@@ -1,13 +1,18 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-x8q5-8233-6722",
-  "modified": "2026-11-25T09:30:20Z",
+  "modified": "2026-12-01T21:30:38Z",
   "published": "2026-11-25T09:30:20Z",
   "aliases": [
     "CVE-2026-132048"
   ],
   "details": "The WP Meta SEO WordPress plugin through 4.5.18 does not check that the user is allowed to edit the post or comment containing an indexed link before rewriting or removing that link, allowing users with a role as low as Contributor to change the target and text of links in, or strip links from, any post or comment.",
-  "severity": [],
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:N/I:H/A:N"
+    }
+  ],
   "affected": [],
   "references": [
     {
@@ -20,8 +25,10 @@
     }
   ],
   "database_specific": {
-    "cwe_ids": [],
-    "severity": null,
+    "cwe_ids": [
+      "CWE-284"
+    ],
+    "severity": "MODERATE",
     "github_reviewed": false,
     "github_reviewed_at": null,
     "nvd_published_at": "2026-11-25T07:17:18Z"

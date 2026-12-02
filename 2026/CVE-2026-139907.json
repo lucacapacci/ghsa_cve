@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-ph7f-hmfp-256r",
+  "modified": "2026-12-01T21:31:05Z",
+  "published": "2026-12-01T21:31:05Z",
+  "aliases": [
+    "CVE-2026-139907"
+  ],
+  "details": "An uncontrolled resource consumption vulnerability was identified in the Filebeat http_endpoint input component. When HMAC validation is configured and the maximum body size is not explicitly restricted, a user-supplied input is processed without size limitations. A specially crafted payload can cause the product to exhaust available memory, resulting in a denial of service.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-139907"
+    },
+    {
+      "type": "WEB",
+      "url": "https://discuss.elastic.co/t/392149"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-770"
+    ],
+    "severity": "HIGH",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-01T21:17:07Z"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-m9c2-w8fj-725h",
+  "modified": "2026-12-02T09:30:29Z",
+  "published": "2026-12-02T09:30:29Z",
+  "aliases": [
+    "CVE-2026-136351"
+  ],
+  "details": "Joomla Extension - joomshaper.com - Unauthenticated disclosure of guest order details in payment success task in Easy Store extension 1.0.0-3.1.1 - The payment success task returned the access token of any guest order for a request-supplied order ID, allowing unauthenticated users to read the guest customer's name, address, email address, phone number and order contents.",
+  "severity": [
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136351"
+    },
+    {
+      "type": "WEB",
+      "url": "https://mysites.guru/blog/easystore-3-1-2-security-release"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.joomshaper.com/easystore"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.joomshaper.com/release/easystore/v3.1.2"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-639"
+    ],
+    "severity": "HIGH",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-02T08:17:37Z"
+  }
+}

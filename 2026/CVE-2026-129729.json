@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-6c7x-73ch-xxx3",
+  "modified": "2026-12-02T12:30:29Z",
+  "published": "2026-12-02T12:30:29Z",
+  "aliases": [
+    "CVE-2026-129729"
+  ],
+  "details": "Out-of-bounds read in the scdemu.sys driver of PowerISO for Windows. The driver does not verify that the ValueLength field matches the size of the buffer received via IOCTL 0x80002018. A local attacker with low privileges could cause the driver to read adjacent kernel memory and copy that data to the Windows Registry.",
+  "severity": [
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:L/AC:L/AT:N/PR:L/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-129729"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.incibe.es/en/incibe-cert/notices/aviso/multiple-vulnerabilities-poweriso-poweriso-computing"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-125"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-02T11:17:37Z"
+  }
+}

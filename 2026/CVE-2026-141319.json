@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-8xrg-fqw4-83r2",
+  "modified": "2026-12-01T18:31:47Z",
+  "published": "2026-12-01T18:31:47Z",
+  "aliases": [
+    "CVE-2026-141319"
+  ],
+  "details": "SQLBot before 1.10.4 contains a hard-coded cryptographic key vulnerability that allows attackers to decrypt stored datasource credentials using a static AES key in backend/apps/datasource/utils/utils.py. Attackers who obtain core_datasource configuration values from backups, exports, or other disclosures can decrypt the AES-128 ECB data to recover plaintext database hosts, usernames, and passwords.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:H/PR:H/UI:N/S:U/C:H/I:N/A:N"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:H/AT:P/PR:H/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141319"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/dataease/SQLBot/issues/1437"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/dataease/SQLBot/commit/6dcad1768739a16138db037fe18b932dd9bd1ccb"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/dataease/SQLBot/blob/v1.10.3/backend/apps/datasource/utils/utils.py#L5-L19"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/dataease/SQLBot/releases/tag/v1.10.4"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/sqlbot-before-1.10.4-hard-coded-aes-key-exposes-datasource-credentials"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-321"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-01T16:18:24Z"
+  }
+}

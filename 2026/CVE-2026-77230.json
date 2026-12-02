@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-3r7p-3996-7mrq",
-  "modified": "2026-11-25T21:30:37Z",
+  "modified": "2026-12-01T18:31:38Z",
   "published": "2026-11-25T21:30:37Z",
   "aliases": [
     "CVE-2026-77230"
@@ -38,6 +38,10 @@
     {
       "type": "WEB",
       "url": "https://github.com/camunda/camunda/commit/fc363d6d0fc7999463f23d98700b292af1737916"
+    },
+    {
+      "type": "WEB",
+      "url": "https://codeant.ai/security-research/cve-2026-77224-camunda-external-task-client-xxe"
     },
     {
       "type": "WEB",

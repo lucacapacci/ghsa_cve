@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-xp33-xg49-2pfj",
+  "modified": "2026-12-01T18:31:49Z",
+  "published": "2026-12-01T18:31:49Z",
+  "aliases": [
+    "CVE-2026-141332"
+  ],
+  "details": "Vanilla Cookbook before 1.9.0 contains a missing authorization vulnerability that allows unauthenticated attackers to retrieve recipe photos through the GET handler of /api/recipe/image/[id]. Attackers who know a photo's UUID from logs, shared links, or earlier public recipes can keep downloading photos of recipes that were later made private.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:L/I:N/A:N"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141332"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/jt196/vanilla-cookbook/issues/506"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/jt196/vanilla-cookbook/commit/1c3b577c690f90a735c9c1a301fd917835fa98e1"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/jt196/vanilla-cookbook/blob/v1.8.0/src/routes/api/recipe/image/%5Bid%5D/%2Bserver.js#L35-L60"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/jt196/vanilla-cookbook/releases/tag/v1.9.0"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/vanilla-cookbook-before-1.9.0-missing-authorization-via-api-recipe-image-id"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-862"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-01T16:18:26Z"
+  }
+}

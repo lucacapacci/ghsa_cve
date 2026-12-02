@@ -1,0 +1,68 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-j4mq-mq5x-x4f4",
+  "modified": "2026-12-02T12:30:30Z",
+  "published": "2026-12-02T12:30:30Z",
+  "aliases": [
+    "CVE-2026-131591"
+  ],
+  "details": "The No External Links plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'comment' parameter in all versions up to, and including, 5.3.0 due to insufficient input sanitization and output escaping. This makes it possible for unauthenticated attackers to inject arbitrary web scripts in pages that will execute whenever a user accesses an injected page. Successful exploitation requires that link shortening be enabled in the plugin settings, that a malicious comment containing a crafted href be approved, and that at least one front-end page view trigger the mask insertion before an administrator opens the Masks screen.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:L/I:L/A:N"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-131591"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/mihdan/mihdan-no-external-links/pull/50"
+    },
+    {
+      "type": "WEB",
+      "url": "https://plugins.trac.wordpress.org/browser/mihdan-no-external-links/tags/5.3.0/admin/MaskTable.php#L182"
+    },
+    {
+      "type": "WEB",
+      "url": "https://plugins.trac.wordpress.org/browser/mihdan-no-external-links/tags/5.3.0/admin/MaskTable.php#L197"
+    },
+    {
+      "type": "WEB",
+      "url": "https://plugins.trac.wordpress.org/browser/mihdan-no-external-links/tags/5.3.0/includes/Main.php#L580"
+    },
+    {
+      "type": "WEB",
+      "url": "https://plugins.trac.wordpress.org/browser/mihdan-no-external-links/tags/5.3.0/public/Frontend.php#L221"
+    },
+    {
+      "type": "WEB",
+      "url": "https://plugins.trac.wordpress.org/browser/mihdan-no-external-links/tags/5.3.0/public/Frontend.php#L873"
+    },
+    {
+      "type": "WEB",
+      "url": "https://plugins.trac.wordpress.org/browser/mihdan-no-external-links/tags/5.3.0/public/Frontend.php#L987"
+    },
+    {
+      "type": "WEB",
+      "url": "https://plugins.trac.wordpress.org/changeset/3828114/mihdan-no-external-links/trunk/admin/MaskTable.php"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.wordfence.com/threat-intel/vulnerabilities/id/265f3f65-3cf3-49a0-9745-e99c2e61c59c?source=cve"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-79"
+    ],
+    "severity": "HIGH",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-02T12:17:19Z"
+  }
+}

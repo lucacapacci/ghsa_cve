@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-8hf6-ghmv-56j3",
+  "modified": "2026-12-01T21:30:59Z",
+  "published": "2026-12-01T21:30:59Z",
+  "aliases": [
+    "CVE-2026-66023"
+  ],
+  "details": "GLPI 11.0.0 through 12.0.2 contains an authorization bypass vulnerability in form destination entity resolution that allows authenticated users with access to a form to create tickets in entities outside their scope. When a form's ticket destination takes its entity from an answer, EntityFieldStrategy returns the entity ID supplied in the Entity item answer and EntityField only checks that the entity exists, without verifying that the submitter has access to it, before the ticket is created under Session::callAsSystem(). Attackers can submit the form with an arbitrary entity ID to place tickets in any entity, triggering that entity's notifications, SLAs and automation rules.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:N/I:L/A:N"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:P/PR:L/UI:N/VC:N/VI:L/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-66023"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/Caycon/cve-advisories/blob/main/2026/GLPI/CVE-2026-66023.md"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/glpi-project/glpi/blob/12.0.2/src/Glpi/Form/Destination/AbstractCommonITILFormDestination.php#L217-L221"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/glpi-project/glpi/blob/12.0.2/src/Glpi/Form/Destination/CommonITILField/EntityField.php#L124-L130"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/glpi-project/glpi/blob/12.0.2/src/Glpi/Form/Destination/CommonITILField/EntityFieldStrategy.php#L95-L160"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/glpi-11.0.0-through-12.0.2-entity-isolation-bypass-via-form-entity-answers"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-639"
+    ],
+    "severity": "LOW",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-01T19:17:16Z"
+  }
+}

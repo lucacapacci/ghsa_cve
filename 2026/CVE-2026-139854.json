@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-c7cj-4xpf-5qm5",
+  "modified": "2026-12-02T00:31:34Z",
+  "published": "2026-12-02T00:31:34Z",
+  "aliases": [
+    "CVE-2026-139854"
+  ],
+  "details": "Missing Authorization (CWE-862) in Kibana can lead to unauthorized cross-space data modification via Accessing Functionality Not Properly Constrained by ACLs (CAPEC-1). A user with limited space access and permission to update alert tags could submit a specially crafted request to an internal product API endpoint, allowing them to add or remove tags from alerts across all spaces in the deployment. This could result in the unintended modification of alert metadata in spaces the user is not authorized to access.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:L/A:N"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-139854"
+    },
+    {
+      "type": "WEB",
+      "url": "https://discuss.elastic.co/t/392160"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-862"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-01T22:17:57Z"
+  }
+}

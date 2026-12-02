@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-xgwg-gwg9-92cx",
-  "modified": "2026-11-09T12:31:38Z",
+  "modified": "2026-12-02T06:31:01Z",
   "published": "2026-11-07T00:31:24Z",
   "aliases": [
     "CVE-2026-50240"
@@ -26,6 +26,14 @@
     {
       "type": "WEB",
       "url": "https://github.com/openshift-pipelines/pipelines-as-code/commit/ac1ff2337fce1ffdf888f513c6202caa95853927"
+    },
+    {
+      "type": "WEB",
+      "url": "https://access.redhat.com/errata/RHSA-2026:105845"
+    },
+    {
+      "type": "WEB",
+      "url": "https://access.redhat.com/errata/RHSA-2026:105922"
     },
     {
       "type": "WEB",

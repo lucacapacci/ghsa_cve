@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-5x99-v6cc-87pg",
+  "modified": "2026-12-02T12:30:29Z",
+  "published": "2026-12-02T12:30:29Z",
+  "aliases": [
+    "CVE-2026-125666"
+  ],
+  "details": "Zohocorp ManageEngine ADManager Plus version below 8050 was affected by a missing authorization vulnerability in the AD Delegation module, allowing unauthorized users to apply delegation templates and potentially escalate privileges beyond their intended permissions.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:N"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125666"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.manageengine.com/products/ad-manager/admanager-kb/cve-2026-125666.html"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-862"
+    ],
+    "severity": "HIGH",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-02T11:17:35Z"
+  }
+}

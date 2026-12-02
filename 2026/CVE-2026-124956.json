@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-4q89-cpp9-mr7f",
+  "modified": "2026-12-01T18:31:50Z",
+  "published": "2026-12-01T18:31:50Z",
+  "aliases": [
+    "CVE-2026-124956"
+  ],
+  "details": "Logitech Rally Bar/Rally Bar Mini/RoomMate/Rally Bar Huddle and Tap IP do not properly validate configuration settings supplied through the BLE interface before using them to construct outbound network requests. Exploitation requires the attacker to be within BLE communication range of the devices and to have physical access to the devices. Fixed in CollabOS 2.2.C and later.",
+  "severity": [
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:P/AC:L/AT:N/PR:N/UI:N/VC:H/VI:L/VA:N/SC:L/SI:L/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-124956"
+    },
+    {
+      "type": "WEB",
+      "url": "https://en.ntc.swiss"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.ntc.swiss/hubfs/NTC_Vulnerability_Disclosure_Policy.pdf"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-88"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-01T17:17:23Z"
+  }
+}

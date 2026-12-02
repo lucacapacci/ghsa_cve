@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-3xfj-hvgj-8jq9",
-  "modified": "2026-11-25T15:31:31Z",
+  "modified": "2026-12-01T18:31:38Z",
   "published": "2026-11-25T15:31:31Z",
   "aliases": [
     "CVE-2026-82493"
@@ -22,6 +22,10 @@
     {
       "type": "ADVISORY",
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-82493"
+    },
+    {
+      "type": "WEB",
+      "url": "https://codeant.ai/security-research/cve-2026-82493-openimis-stored-report-rce"
     },
     {
       "type": "WEB",

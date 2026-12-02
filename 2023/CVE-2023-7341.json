@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-f2q8-wvrq-wwr8",
+  "modified": "2026-12-02T09:30:35Z",
+  "published": "2026-12-02T09:30:35Z",
+  "aliases": [
+    "CVE-2023-7341"
+  ],
+  "details": "The MSI installer\nfor Radmin allows an unprivileged user to trigger a repair of the installation.\nDuring the repair process, an executable is run as SYSTEM from a directory\ncontrolled by the  [EO1] #_msocom_1  .\nThis allows the unprivileged user to replace the executable and thereby execute\ncode as SYSTEM.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-7341"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.cirosec.de/sa/sa-2023-006"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-269"
+    ],
+    "severity": "HIGH",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-02T09:17:09Z"
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-4pcr-6g3p-3p7x",
+  "modified": "2026-12-01T18:31:48Z",
+  "published": "2026-12-01T18:31:48Z",
+  "aliases": [
+    "CVE-2026-141325"
+  ],
+  "details": "Genealogy 5.4.1 before 6.6.0 contains an authorization bypass vulnerability that allows authenticated users to access other tenants' Person records when no current team is selected. Attackers can register two accounts, delete a shared team to null current_team_id, and request PeopleController read routes to disclose other tenants' genealogy data via APP_DEBUG error pages.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:L/I:N/A:N"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:H/AT:P/PR:L/UI:N/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "WEB",
+      "url": "https://github.com/MGeurts/genealogy/security/advisories/GHSA-h68f-3xg9-v25m"
+    },
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141325"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/MGeurts/genealogy/commit/77357b223ab056d3fd143bc717c8a3cfd667bb33"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/MGeurts/genealogy/releases/tag/v6.6.0"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/genealogy-5.4.1-before-6.6.0-cross-tenant-person-disclosure-via-null-team-scope"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-862"
+    ],
+    "severity": "LOW",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-01T16:18:25Z"
+  }
+}

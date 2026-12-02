@@ -1,0 +1,52 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-hp2c-g9p2-9ph6",
+  "modified": "2026-12-01T18:31:48Z",
+  "published": "2026-12-01T18:31:48Z",
+  "aliases": [
+    "CVE-2026-141326"
+  ],
+  "details": "Roster Wizard before commit 4ba357b contains an improper authorization vulnerability in the LeaveViewSet REST API that allows authenticated users to view all staff leave records due to an unfiltered queryset. Any authenticated staff user can call the list action on /api/v1/leave/ to retrieve every employee's leave dates, descriptions and staff member ids.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:N/A:N"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141326"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/galojix/roster-wizard/issues/31"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/galojix/roster-wizard/commit/4ba357b1d1a06f6fbb3838fcc073d83b782ce72b"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/galojix/roster-wizard/blob/3cdf31b226f0cecf9cc4363720c1cde3b9c1e246/roster_wizard/api/views.py#L16-L28"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/roster-wizard-before-commit-4ba357b-information-disclosure-via-api-v1-leave-endpoint"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-863"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-01T16:18:25Z"
+  }
+}

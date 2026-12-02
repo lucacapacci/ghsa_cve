@@ -1,13 +1,18 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-2qr8-9wfx-v9qp",
-  "modified": "2026-11-25T12:31:55Z",
+  "modified": "2026-12-01T21:30:40Z",
   "published": "2026-11-25T12:31:55Z",
   "aliases": [
     "CVE-2026-78111"
   ],
   "details": "Token Exposure in AttachmentTab.jsp in Apache JSPWIKI in the effected version on all platforms exposes the Cross Site Request Forgery protected token via the address bar.\n\n\n\n\nUsers are recommended to upgrade to version 3.0.1 which fixes this issue.",
-  "severity": [],
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:N"
+    }
+  ],
   "affected": [],
   "references": [
     {
@@ -23,7 +28,7 @@
     "cwe_ids": [
       "CWE-202"
     ],
-    "severity": null,
+    "severity": "HIGH",
     "github_reviewed": false,
     "github_reviewed_at": null,
     "nvd_published_at": "2026-11-25T11:17:13Z"

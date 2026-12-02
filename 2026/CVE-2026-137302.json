@@ -1,0 +1,34 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-p5p9-3p5r-r266",
+  "modified": "2026-12-01T21:31:00Z",
+  "published": "2026-12-01T21:31:00Z",
+  "aliases": [
+    "CVE-2026-137302"
+  ],
+  "details": "A cross-site request forgery (CSRF) vulnerability exists in the web interface of HPE Networking Central On-Premises (COP). Successful exploitation could allow a remote attacker to perform actions as the victim user, when certain preconditions are met.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:L/I:H/A:N"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137302"
+    },
+    {
+      "type": "WEB",
+      "url": "https://support.hpe.com/hpesc/public/docDisplay?docId=hpesbnw05189en_us&docLocale=en_US"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [],
+    "severity": "HIGH",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-01T20:18:52Z"
+  }
+}

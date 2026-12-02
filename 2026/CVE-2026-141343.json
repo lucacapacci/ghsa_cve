@@ -1,0 +1,52 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-gcvx-prfm-57cm",
+  "modified": "2026-12-01T18:31:49Z",
+  "published": "2026-12-01T18:31:49Z",
+  "aliases": [
+    "CVE-2026-141343"
+  ],
+  "details": "DLOmix 0.2.8 before 0.4.1 contains an unsafe deserialization vulnerability that allows attackers to execute code by supplying malicious PyTorch model files to InferencePipeline.load. Attackers can publish a crafted model.pt in a Hugging Face Hub repository loaded via from_pretrained, triggering torch.load with weights_only=False to run code with the user's privileges.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:P/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141343"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/wilhelm-lab/dlomix/issues/110"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/wilhelm-lab/dlomix/commit/7d96709b90428570e3082c35a26a438fa8bf6a76"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/wilhelm-lab/dlomix/blob/v0.4.0/src/dlomix/pipelines/predictor.py#L195"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/dlomix-0.2.8-before-0.4.1-unsafe-deserialization-via-inferencepipeline-load"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-502"
+    ],
+    "severity": "HIGH",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-01T16:18:27Z"
+  }
+}

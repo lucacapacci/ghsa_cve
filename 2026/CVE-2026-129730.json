@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-5v98-4pc6-gfrf",
+  "modified": "2026-12-02T12:30:29Z",
+  "published": "2026-12-02T12:30:29Z",
+  "aliases": [
+    "CVE-2026-129730"
+  ],
+  "details": "Heap-based buffer overflow in the scdemu.sys driver of PowerISO for Windows. When building the table of contents of a disc image via IOCTL 0x24000, the driver writes to a fixed-size buffer without limiting the number of tracks specified in the track_count field. A local attacker with low privileges could corrupt kernel memory and cause a system crash.",
+  "severity": [
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:L/AC:L/AT:N/PR:L/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-129730"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.incibe.es/en/incibe-cert/notices/aviso/multiple-vulnerabilities-poweriso-poweriso-computing"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-122"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-02T11:17:37Z"
+  }
+}

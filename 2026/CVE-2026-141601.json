@@ -1,0 +1,48 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-g7pj-cv79-vpp8",
+  "modified": "2026-12-02T03:31:30Z",
+  "published": "2026-12-02T03:31:30Z",
+  "aliases": [
+    "CVE-2026-141601"
+  ],
+  "details": "Snarkdown through 2.0.0 contains a denial of service vulnerability in parse() in src/index.js that rescans the entire accumulated HTML output for each link. Attackers can supply crafted Markdown with many links or deeply nested '[' brackets to cause quadratic processing time, blocking the JavaScript event loop.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:L"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:L/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141601"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/developit/snarkdown/pull/118"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/developit/snarkdown/blob/2.0.0/src/index.js#L86"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/snarkdown-through-2.0.0-denial-of-service-via-quadratic-link-resolution"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-407"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-02T02:17:43Z"
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-3wwc-wcqr-8xg6",
+  "modified": "2026-12-02T12:30:28Z",
+  "published": "2026-12-02T12:30:28Z",
+  "aliases": [
+    "CVE-2026-136599"
+  ],
+  "details": "The CubeWP Framework plugin for WordPress is vulnerable to Stored DOM-Based Cross-Site Scripting via the 'mt_keywords[]' parameter in all versions up to, and including, 1.1.33 due to insufficient input sanitization and output escaping. This makes it possible for unauthenticated attackers to inject arbitrary web scripts in pages that will execute whenever a user accesses an injected page. This is exploitable by Subscriber-level users because the cubewp_frontend_role_caps() filter incorrectly grants edit_posts during XML-RPC requests, allowing a Subscriber to create a draft via metaWeblog.newPost with a crafted mt_keywords[] tag name that survives sanitize_text_field storage intact and is subsequently served to unauthenticated visitors through the public nopriv AJAX endpoints.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:L/I:L/A:N"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136599"
+    },
+    {
+      "type": "WEB",
+      "url": "https://plugins.trac.wordpress.org/browser/cubewp-framework/tags/1.1.32/cube/assets/frontend/js/keyword-suggestions.js#L472"
+    },
+    {
+      "type": "WEB",
+      "url": "https://plugins.trac.wordpress.org/browser/cubewp-framework/tags/1.1.32/cube/classes/class-cubewp-keyword-suggestions.php#L259"
+    },
+    {
+      "type": "WEB",
+      "url": "https://plugins.trac.wordpress.org/browser/cubewp-framework/tags/1.1.32/cube/classes/class-cubewp-keyword-suggestions.php#L29"
+    },
+    {
+      "type": "WEB",
+      "url": "https://plugins.trac.wordpress.org/browser/cubewp-framework/tags/1.1.32/cube/classes/class-cubewp-keyword-suggestions.php#L348"
+    },
+    {
+      "type": "WEB",
+      "url": "https://plugins.trac.wordpress.org/browser/cubewp-framework/tags/1.1.32/cube/functions/admin-functions.php#L3079"
+    },
+    {
+      "type": "WEB",
+      "url": "https://plugins.trac.wordpress.org/changeset/3828141/cubewp-framework/trunk/cube/assets/frontend/js/keyword-suggestions.js"
+    },
+    {
+      "type": "WEB",
+      "url": "https://plugins.trac.wordpress.org/changeset?reponame=&new=3819067%40cubewp-framework%2Ftags%2F1.1.33&old=3800401%40cubewp-framework%2Ftags%2F1.1.32"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.wordfence.com/threat-intel/vulnerabilities/id/e83984da-7098-4bbb-90ac-e1b89ffafb7b?source=cve"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-79"
+    ],
+    "severity": "HIGH",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-02T10:17:15Z"
+  }
+}
