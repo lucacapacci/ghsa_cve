@@ -1,0 +1,44 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-h23w-829v-mx27",
+  "modified": "2026-12-02T18:31:47Z",
+  "published": "2026-12-02T18:31:47Z",
+  "aliases": [
+    "CVE-2026-142236"
+  ],
+  "details": "Nextflow 25.10.6 through 25.10.9 and 26.04.3 through 26.10.7 contains a race condition in AuthCommandImpl.saveAuthToConfig that allows local users to read the Seqera Platform access token. Attackers can open seqera-auth.config between its world-readable creation and chmod to 0600, then read the token to act as the victim.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:N/A:N"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:L/AC:H/AT:P/PR:L/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142236"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/nextflow-io/nextflow/blob/v26.10.7/plugins/nf-tower/src/main/io/seqera/tower/plugin/auth/AuthCommandImpl.groovy#L1089-L1092"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/nextflow-25.10.6-through-25.10.9-and-26.04.3-through-26.10.7-auth-login-token-race"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-732"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-02T17:17:47Z"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-4vpx-x2p6-62xq",
+  "modified": "2026-12-03T12:31:09Z",
+  "published": "2026-12-03T12:31:09Z",
+  "aliases": [
+    "CVE-2026-143224"
+  ],
+  "details": "In the Linux kernel, the following vulnerability has been resolved:\n\nspi: virtio: move teardown to .remove()\n\nThe .remove() callback is not marked as optional for a virtio_driver,\nand thus a missing one is a bug. Moreover, the virtio framework expects\na driver to reset the device it controls during teardown and explicitly\nchecks for this reading the device status and WARNing in case it is\nstill running. Any devm cleanup action gets however called after that\ncheck, leading to the WARN_ON condition to always be true for\nspi-virtio; thus, an empty remove() is not an option.\n\nMove the cleanup actions to the .remove() callback of the driver and\nadapt the surrounding code to the new behavior.",
+  "severity": [],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143224"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/0f453d221d53bbe5ce00c2f80c9948f5570cb55d"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/9060f5ba658c9b0a7332be55b3d8abfc2b08618b"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/feaaed040262e1a74c9e3cff91fd9d27849a4661"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [],
+    "severity": null,
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-03T10:18:01Z"
+  }
+}

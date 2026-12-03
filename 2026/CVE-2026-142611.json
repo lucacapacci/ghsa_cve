@@ -1,0 +1,92 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-cq3g-fj94-c8p3",
+  "modified": "2026-12-03T00:16:13Z",
+  "published": "2026-12-03T00:16:13Z",
+  "aliases": [
+    "CVE-2026-142611"
+  ],
+  "summary": "Laravel: Empty array key validation bypass",
+  "details": "When validated input contains an array element whose key is an empty string, such as `{\"items\": {\"\": {\"name\": \"...\"}}}` in a JSON request, the rules attached to `items.*` are never applied to that element. `ValidationRuleParser` already matches empty segments with `[^\\.]*`, but `ValidationData::extractValuesForWildcards()` and `Validator::getExplicitKeys()` still use `[^\\.]+`, so the element is never gathered and wildcard parameters such as `required_if:users.*.role,admin` are not resolved for it. Rules like `Rule::forEach()` or `array:name,qty` on `items.*` are silently skipped for that element.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:L/A:N"
+    }
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "Packagist",
+        "name": "laravel/framework"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "13.0.0"
+            },
+            {
+              "fixed": "13.43.0"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "Packagist",
+        "name": "laravel/framework"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "12.73.0"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "type": "WEB",
+      "url": "https://github.com/laravel/framework/security/advisories/GHSA-cq3g-fj94-c8p3"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/laravel/framework/pull/62409"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/laravel/framework/commit/ab7761b092f19127ab7c7ff8f68a08fc6651730a"
+    },
+    {
+      "type": "PACKAGE",
+      "url": "https://github.com/laravel/framework"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/laravel/framework/releases/tag/v12.73.0"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/laravel/framework/releases/tag/v13.43.0"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-186"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": true,
+    "github_reviewed_at": "2026-12-03T00:16:13Z",
+    "nvd_published_at": null
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-gjx5-5jjr-xww8",
+  "modified": "2026-12-03T15:31:34Z",
+  "published": "2026-12-03T15:31:34Z",
+  "aliases": [
+    "CVE-2026-143974"
+  ],
+  "details": "HireZoot before 4.2.2 contains an information disclosure vulnerability that leaves resume attachments undeleted because the before_delete_post hook is registered only inside an is_admin() branch. Unauthenticated attackers can list reparented resumes of applications deleted by WP-Cron, WP-CLI, or other plugins via the WordPress REST API media endpoint and download applicants' personal data.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143974"
+    },
+    {
+      "type": "WEB",
+      "url": "https://plugins.trac.wordpress.org/browser/wp-job-openings/tags/4.2.1/wp-job-openings.php#L474"
+    },
+    {
+      "type": "WEB",
+      "url": "https://plugins.trac.wordpress.org/changeset/3798211/wp-job-openings"
+    },
+    {
+      "type": "WEB",
+      "url": "https://wordpress.org/plugins/wp-job-openings/#developers"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/hirezoot-before-4.2.2-resume-exposure-via-incomplete-cleanup-of-deleted-applications"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-459"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-03T14:19:15Z"
+  }
+}

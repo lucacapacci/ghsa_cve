@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-g5cp-h8cc-cvph",
+  "modified": "2026-12-02T15:32:17Z",
+  "published": "2026-12-02T15:32:16Z",
+  "aliases": [
+    "CVE-2026-136004"
+  ],
+  "details": "Authentication Bypass Using an Alternate Path or Channel vulnerability in Netgsm Netgsm netgsm allows Password Recovery Exploitation.This issue affects Netgsm: from n/a through 2.10.4.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:L/A:L"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136004"
+    },
+    {
+      "type": "WEB",
+      "url": "https://patchstack.com/database/wordpress/plugin/netgsm/vulnerability/wordpress-netgsm-plugin-2-10-4-broken-authentication-vulnerability?_s_id=cve"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-288"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-02T13:17:13Z"
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-6cxh-6pr9-4w9h",
+  "modified": "2026-12-02T15:32:20Z",
+  "published": "2026-12-02T15:32:20Z",
+  "aliases": [
+    "CVE-2026-141093"
+  ],
+  "details": "In Eclipse BaSyx Go Components versions 1.0.12 to 1.1.5, the simplification of AASQL conditions resolves the operand of every cast operator twice, so the work doubles with each nesting level. Every `/query` request is simplified this way, with or without ABAC.\n\n\n\nA single request whose condition nests about 40 cast operators, well within the accepted JSON depth, keeps a CPU core busy for hours, and the computation continues after the client disconnects. A caller that may send `/query` requests, which includes unauthenticated callers where ABAC is disabled, can therefore make the services unavailable with a few requests.\n\n\n\nThe issue is fixed in Eclipse BaSyx Go Components v1.1.6.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141093"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/eclipse-basyx/basyx-go-components/pull/946"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/eclipse-basyx/basyx-go-components/releases/tag/v1.1.6"
+    },
+    {
+      "type": "WEB",
+      "url": "https://gitlab.eclipse.org/security/cve-assignment/-/work_items/665"
+    },
+    {
+      "type": "WEB",
+      "url": "https://gitlab.eclipse.org/security/vulnerability-reports/-/work_items/1579"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-400"
+    ],
+    "severity": "HIGH",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-02T15:17:23Z"
+  }
+}

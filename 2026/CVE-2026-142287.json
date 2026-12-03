@@ -1,0 +1,44 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-g3xp-45gh-vcm7",
+  "modified": "2026-12-02T18:31:51Z",
+  "published": "2026-12-02T18:31:51Z",
+  "aliases": [
+    "CVE-2026-142287"
+  ],
+  "details": "Postal through 3.5.0 contains an open redirect vulnerability in the _message_db_pagination partial that allows attackers to control pagination link destinations by injecting host and protocol query parameters. Attackers can send logged-in users crafted message list, suppression list or webhook history URLs whose Previous and Next buttons point to phishing pages imitating Postal.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:N/I:L/A:N"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:N/VI:L/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142287"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/postalserver/postal/blob/3.5.0/app/views/shared/_message_db_pagination.html.haml#L1-L10"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/postal-through-3.5.0-open-redirect-via-host-parameter-in-pagination-links"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-601"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-02T17:17:57Z"
+  }
+}

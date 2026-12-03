@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-5rmw-x332-xcph",
+  "modified": "2026-12-02T21:32:24Z",
+  "published": "2026-12-02T21:32:24Z",
+  "aliases": [
+    "CVE-2026-141460"
+  ],
+  "details": "Cross-site request forgery through client-side path traversal in the generated API path parameters of the web interface in Devolutions Server 2026.3.15.0 and earlier allows a remote attacker to perform unintended actions as an authenticated user via crafted path parameters.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:R/S:U/C:N/I:L/A:N"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141460"
+    },
+    {
+      "type": "WEB",
+      "url": "https://devolutions.net/security/advisories/DEVO-2026-0048"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-352"
+    ],
+    "severity": "LOW",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-02T21:18:10Z"
+  }
+}

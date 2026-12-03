@@ -1,0 +1,52 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-8r7w-vr59-fxvw",
+  "modified": "2026-12-02T18:31:52Z",
+  "published": "2026-12-02T18:31:52Z",
+  "aliases": [
+    "CVE-2026-142296"
+  ],
+  "details": "Zoraxy through 3.3.5 contains an open redirect token leakage vulnerability in the ZorxAuth SSO gateway handleAuthPage handler that allows unauthenticated attackers to steal one-time session codes via the redirect parameter. Attackers can lure a logged-in user to a gateway link redirecting to an attacker-controlled host, then redeem the leaked session_id code at a protected host to hijack the victim's session.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:N"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142296"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/tobychui/zoraxy/blob/v3.3.5/src/mod/auth/sso/zorxauth/gateway.go#L203-L266"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/tobychui/zoraxy/blob/v3.3.5/src/mod/auth/sso/zorxauth/routers.go#L108-L135"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/tobychui/zoraxy/blob/v3.3.5/src/mod/auth/sso/zorxauth/users.go#L471-L489"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/zoraxy-through-3.3.5-session-takeover-via-zorxauth-sso-gateway-redirect"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-601"
+    ],
+    "severity": "HIGH",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-02T17:17:58Z"
+  }
+}

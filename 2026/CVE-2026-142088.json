@@ -1,0 +1,48 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-x8rx-x7x7-wcgq",
+  "modified": "2026-12-02T18:31:39Z",
+  "published": "2026-12-02T18:31:39Z",
+  "aliases": [
+    "CVE-2026-142088"
+  ],
+  "details": "Netatalk 4.0.0 before 4.6.1 contains a stack-based buffer overflow vulnerability in atalkd, where the ZIP GNIREPLY handler in etc/atalkd/zip.c stores a default zone name without enforcing the 32-byte limit and zone_bcast() in etc/atalkd/multicast.c later copies it into a 32-byte stack array using the stored length. Unauthenticated attackers on the same AppleTalk network can answer the GetNetInfo request of a non-seed Phase 2 interface with an overlong zone name to overflow the stack and crash atalkd.",
+  "severity": [
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:A/AC:L/AT:P/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "WEB",
+      "url": "https://github.com/Netatalk/netatalk/security/advisories/GHSA-j38g-qjv7-8xr2"
+    },
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142088"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/Netatalk/netatalk/commit/7e03467a546a8801339e73f37440cfdd5823a150"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/Netatalk/netatalk"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/Netatalk/netatalk/releases/tag/netatalk-4-6-1"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-121"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-02T16:17:53Z"
+  }
+}

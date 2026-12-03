@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-6xf2-2f2r-9mpx",
-  "modified": "2026-12-01T03:31:13Z",
+  "modified": "2026-12-03T12:30:57Z",
   "published": "2026-12-01T03:31:13Z",
   "aliases": [
     "CVE-2026-140094"
@@ -18,6 +18,10 @@
     {
       "type": "ADVISORY",
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140094"
+    },
+    {
+      "type": "WEB",
+      "url": "https://access.redhat.com/kb/7150651"
     },
     {
       "type": "WEB",

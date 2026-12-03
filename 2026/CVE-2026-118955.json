@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-pjxq-46v8-crhq",
+  "modified": "2026-12-03T03:31:33Z",
+  "published": "2026-12-03T03:31:33Z",
+  "aliases": [
+    "CVE-2026-118955"
+  ],
+  "details": "IBM AIX 7.2, and 7.3 and VIOS 4.1 could allow a remote attacker under certain conditions to execute arbitrary commands due to improper neutralization of special elements used in a command.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-118955"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.ibm.com/support/pages/node/7298611"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-77"
+    ],
+    "severity": "HIGH",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-03T02:18:50Z"
+  }
+}

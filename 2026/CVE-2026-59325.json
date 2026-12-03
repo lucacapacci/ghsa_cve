@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-vmhr-r57g-r5j6",
+  "modified": "2026-12-03T09:31:15Z",
+  "published": "2026-12-03T09:31:15Z",
+  "aliases": [
+    "CVE-2026-59325"
+  ],
+  "details": "pkg.installed and pkg.install skipped GPG signature verification for packages installed with the sources parameter on RPM-based systems (yum, dnf, dnf5, and zypper), even with the default skip_verify: False. A package installed by file path through sources was never checked for a valid signature, so an unsigned or tampered RPM could be installed even though signature verification was expected.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-59325"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/saltstack/salt/issues/69905"
+    },
+    {
+      "type": "WEB",
+      "url": "https://saltproject.io/blog/advisory-3006-31-3007-18-3008-6"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-347"
+    ],
+    "severity": "HIGH",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-03T08:17:39Z"
+  }
+}

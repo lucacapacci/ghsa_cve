@@ -1,0 +1,104 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-h359-45mw-f872",
+  "modified": "2026-12-02T21:11:20Z",
+  "published": "2026-12-02T21:11:20Z",
+  "aliases": [
+    "CVE-2026-14967"
+  ],
+  "summary": "BBOT workflow downloads can write outside of the configured output directory",
+  "details": "BBOT's `github_workflows` module could be induced to write a downloaded artifact outside its configured output directory: its path-containment check did not resolve `..`, so a crafted `CODE_REPOSITORY` URL could traverse out of the intended folder. The write is bounded to two directory levels above the output location and its target is determined by the operator's configuration, not the attacker.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:N/I:L/A:N"
+    }
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "PyPI",
+        "name": "bbot"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "1.1.7"
+            },
+            {
+              "fixed": "3.0.0"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "PyPI",
+        "name": "bbot"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "3.0.0.647rc0"
+            },
+            {
+              "fixed": "3.0.0.1407rc0"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "type": "WEB",
+      "url": "https://github.com/blacklanternsecurity/bbot/security/advisories/GHSA-h359-45mw-f872"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/blacklanternsecurity/bbot/pull/3079"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/blacklanternsecurity/bbot/commit/0c5a90f944208fa261104e82084a43df9733ac76"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/blacklanternsecurity/bbot/commit/c1c6ec05ff998e2fba55a14d1026f12563ccd82f"
+    },
+    {
+      "type": "ADVISORY",
+      "url": "https://github.com/advisories/GHSA-rvp7-w75q-9fv2"
+    },
+    {
+      "type": "PACKAGE",
+      "url": "https://github.com/blacklanternsecurity/bbot"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/blacklanternsecurity/bbot/releases/tag/v3.0.0"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/pypa/advisory-database/blob/main/vulns/bbot/PYSEC-2026-3720.yaml"
+    },
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/cve-2026-14967"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-22"
+    ],
+    "severity": "LOW",
+    "github_reviewed": true,
+    "github_reviewed_at": "2026-12-02T21:11:20Z",
+    "nvd_published_at": "2026-07-08T16:16:27Z"
+  }
+}

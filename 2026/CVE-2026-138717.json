@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-g7hq-4q2p-2354",
+  "modified": "2026-12-02T18:31:41Z",
+  "published": "2026-12-02T18:31:41Z",
+  "aliases": [
+    "CVE-2026-138717"
+  ],
+  "details": "A stack-based buffer overflow vulnerability in WatchGuard Endpoint Security's POP3 traffic inspection allows a remote, unauthenticated attacker controlling the POP3 server side of a monitored session to corrupt kernel memory by returning an oversized status response, potentially leading to kernel-mode code execution or a system crash.",
+  "severity": [
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138717"
+    },
+    {
+      "type": "WEB",
+      "url": "https://psirt.watchguard.com/CVE-2026-138717"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-120"
+    ],
+    "severity": "CRITICAL",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-02T17:17:27Z"
+  }
+}

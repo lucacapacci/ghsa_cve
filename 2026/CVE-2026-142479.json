@@ -1,0 +1,64 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-92fg-64jj-f7q5",
+  "modified": "2026-12-03T03:31:31Z",
+  "published": "2026-12-03T03:31:31Z",
+  "aliases": [
+    "CVE-2026-142479"
+  ],
+  "details": "A vulnerability was found in Webkul Bagisto up to 2.4.10. The affected element is the function uploadSwatchImage of the file packages/Webkul/Attribute/src/Repositories/AttributeOptionRepository.php of the component Catalog Attribute Option Swatch Upload. The manipulation of the argument swatch_value results in unrestricted upload. The attack may be performed from remote. The exploit has been made public and could be used. Upgrading to version 2.4.11 is sufficient to fix this issue. The patch is identified as ba23555af3601087589a5e5f6d7573818ba88d45. It is suggested to upgrade the affected component.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:L/I:L/A:L"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:L/VI:L/VA:L/SC:N/SI:N/SA:N/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142479"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/bagisto/bagisto/commit/ba23555af3601087589a5e5f6d7573818ba88d45"
+    },
+    {
+      "type": "WEB",
+      "url": "https://gist.github.com/k4z01/bca784b98599ee51fe0548af0f80bb11"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/bagisto/bagisto/releases/tag/v2.4.11"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/cve/CVE-2026-142479"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/submit/1076938"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/vuln/447949"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/vuln/447949/cti"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-284"
+    ],
+    "severity": "LOW",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-03T01:17:53Z"
+  }
+}

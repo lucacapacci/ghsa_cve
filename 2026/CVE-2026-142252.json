@@ -1,0 +1,48 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-x97w-cw3x-g3g5",
+  "modified": "2026-12-02T18:31:49Z",
+  "published": "2026-12-02T18:31:48Z",
+  "aliases": [
+    "CVE-2026-142252"
+  ],
+  "details": "Komodo through 2.3.4 contains a missing authorization vulnerability in the ListSecrets, ListGitProvidersFromConfig and ListImageRegistriesFromConfig read API handlers that allows authenticated users to query any Server or Builder. Attackers with no permissions on a resource can supply its ID to disclose configured secret names, git provider accounts and image registry account names.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:N/A:N"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142252"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/moghtech/komodo/blob/v2.3.4/bin/core/src/api/read/mod.rs#L388-L440"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/moghtech/komodo/blob/v2.3.4/bin/core/src/api/read/mod.rs#L606-L620"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/komodo-through-2.3.4-missing-authorization-in-listsecrets-and-config-listing-apis"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-862"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-02T17:17:51Z"
+  }
+}

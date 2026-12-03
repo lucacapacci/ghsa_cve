@@ -1,0 +1,52 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-cxpf-xpjr-pg7g",
+  "modified": "2026-12-02T18:31:54Z",
+  "published": "2026-12-02T18:31:54Z",
+  "aliases": [
+    "CVE-2026-142321"
+  ],
+  "details": "Palmr through 3.3.2-beta contains an authorization bypass vulnerability that allows authenticated low-privileged users to delete other users' stored files by registering folders with arbitrary objectName values. Attackers who know another user's object key can create a folder via POST /folders with that key, then delete it via DELETE /folders/:id to remove the victim's file.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:N/I:H/A:H"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:H/AT:P/PR:L/UI:N/VC:N/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142321"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/kyantech/Palmr/commit/6d785dc2b2d13ea41e74ffab6688571f34580b3c"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/kyantech/Palmr/blob/v3.3.2-beta/apps/server/src/modules/folder/controller.ts#L19-L49"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/kyantech/Palmr/blob/v3.3.2-beta/apps/server/src/modules/folder/controller.ts#L349-L370"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/palmr-through-3.3.2-beta-authorization-bypass-via-folder-registration-objectname"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-639"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-02T17:18:02Z"
+  }
+}

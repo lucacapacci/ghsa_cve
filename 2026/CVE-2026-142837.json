@@ -1,0 +1,37 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-c8j2-hpxp-5r92",
+  "modified": "2026-12-03T06:30:35Z",
+  "published": "2026-12-03T06:30:35Z",
+  "aliases": [
+    "CVE-2026-142837"
+  ],
+  "details": "In the Linux kernel, the following vulnerability has been resolved:\n\nclk: qcom: ipq-cmn-pll: Assign .num before accessing .hws\n\nhw_data->hws[] is annotated with __counted_by(num), so hw_data->num\nmust hold the element count before the array is accessed.\nipq_cmn_pll_register_clks() assigns it only after storing the fixed\nrate output clocks and the CMN PLL, and the unwind loop under\nunregister_fixed_clk reads .hws[] with .num still zero. Both are\nout-of-bounds accesses under CONFIG_UBSAN_BOUNDS.\n\nMove the assignment to right after the allocation.",
+  "severity": [],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142837"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/231bbd135772390522be3656b34b49ea3039eccf"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/29d810702de082a48d7afebd86c87d9a15b41ff1"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/324cc3d6fafeebbad8892e25c23e018a98909ec5"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [],
+    "severity": null,
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-03T04:18:19Z"
+  }
+}

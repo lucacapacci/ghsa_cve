@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-hpr8-4q39-55mq",
+  "modified": "2026-12-02T18:31:42Z",
+  "published": "2026-12-02T18:31:42Z",
+  "aliases": [
+    "CVE-2026-138723"
+  ],
+  "details": "An improper initialization vulnerability in WatchGuard Endpoint Security's policy translation component allows an attacker able to submit a policy for translation to corrupt the string values (such as group names, hostnames, URLs, or match patterns) of a subsequently compiled policy belonging to another translation request. Because the affected process retains leftover state from a prior translation that failed partway through, a later, unrelated translation can silently inherit stale data, resulting in a compiled policy whose contents do not match what was submitted, with no error or warning raised.",
+  "severity": [
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:H/VA:N/SC:H/SI:H/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138723"
+    },
+    {
+      "type": "WEB",
+      "url": "https://psirt.watchguard.com/CVE-2026-138723"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-665"
+    ],
+    "severity": "CRITICAL",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-02T17:17:28Z"
+  }
+}

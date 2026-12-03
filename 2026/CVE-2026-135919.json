@@ -1,0 +1,44 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-2rcg-9qgq-7prj",
+  "modified": "2026-12-03T15:31:31Z",
+  "published": "2026-12-03T15:31:31Z",
+  "aliases": [
+    "CVE-2026-135919"
+  ],
+  "details": "Exposure of Data Element to Wrong Session vulnerability in Apache Camel XMPP component.\n\n\n\nThis issue affects Apache Camel: from 4.0.0 before 4.24.0.\n\n\n\nApache Camel's camel-xmpp component kept its own endpoint cache keyed only by the XMPP scheme, host, port and query string, omitting the user and the chat participant that carry identity in an XMPP endpoint URI. Because of that, two routes configured for different participants or different users on the same server could be collapsed onto a single cached endpoint, so a message could be delivered to the wrong participant and messages could be sent through the wrong account's credentials. The fix removes the component-level endpoint cache so that each distinct endpoint URI yields its own endpoint (connections are still shared per account), and ships in Apache Camel 4.24.0, 4.22.3 and 4.18.6.\n\n\n\nUpgrade to Apache Camel 4.24.0, which fixes the issue.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:N"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-135919"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/apache/camel/pull/28262"
+    },
+    {
+      "type": "WEB",
+      "url": "https://camel.apache.org/security/CVE-2026-135919.html"
+    },
+    {
+      "type": "WEB",
+      "url": "https://issues.apache.org/jira/browse/CAMEL-25841"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-488"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-03T13:17:05Z"
+  }
+}

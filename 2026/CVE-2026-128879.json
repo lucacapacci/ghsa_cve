@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-xgjh-p64m-9p4r",
+  "modified": "2026-12-03T03:31:35Z",
+  "published": "2026-12-03T03:31:35Z",
+  "aliases": [
+    "CVE-2026-128879"
+  ],
+  "details": "IBM Langflow OSS 1.0.0 through 1.13.0 logging component is intended to mask credential values before application and request events are written to logs. The masking logic only inspected named fields and did not inspect credentials included in text values such as request URLs and query strings. When a client sent an API key in the query string of a request, the key was written to the server and access logs in clear text. An attacker with read access to these logs could obtain the key and could use it to access the application with the privileges of the key owner.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:N"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-128879"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.ibm.com/support/pages/node/7297616"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-532"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-03T03:18:43Z"
+  }
+}

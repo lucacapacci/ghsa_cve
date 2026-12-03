@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-xgvc-vg3h-q4hw",
+  "modified": "2026-12-03T09:31:13Z",
+  "published": "2026-12-03T09:31:13Z",
+  "aliases": [
+    "CVE-2026-143801"
+  ],
+  "details": "A flaw was found in the Keycloak Admin REST API, which is used to manage users and configurations within a realm. The users/count endpoint fails to properly check if an administrator has permission to view specific users before including them in the total count. This allows a restricted administrator to use the count as an oracle to systematically discover sensitive user information, such as usernames, email addresses, and custom attributes, that they should not be able to access.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:N/A:N"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143801"
+    },
+    {
+      "type": "WEB",
+      "url": "https://access.redhat.com/security/cve/CVE-2026-143801"
+    },
+    {
+      "type": "WEB",
+      "url": "https://bugzilla.redhat.com/show_bug.cgi?id=2589430"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-862"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-03T07:17:27Z"
+  }
+}

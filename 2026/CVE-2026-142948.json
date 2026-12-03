@@ -1,0 +1,57 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-gcmr-jc2v-gggr",
+  "modified": "2026-12-03T06:30:39Z",
+  "published": "2026-12-03T06:30:39Z",
+  "aliases": [
+    "CVE-2026-142948"
+  ],
+  "details": "In the Linux kernel, the following vulnerability has been resolved:\n\ni2c: designware: queue only one read command for block reads\n\ni2c_dw_xfer_msg() pre-queues up to rx_fifo_depth read commands based\non the initial msg.len. For I2C_M_RECV_LEN transfers the real length\nis unknown until the first byte arrives and i2c_dw_recv_len() runs.\nWhen a large initial length is passed, the surplus pre-queued reads\nleave rx_outstanding non-zero after i2c_dw_recv_len() adjusts\nmsg.len, so the completion condition is never met and the transfer\ntimes out. In a loop, this repeatedly times out the controller and\ndisrupts unrelated driver-bound devices on the same adapter.\n\nQueue only one read command while I2C_M_RECV_LEN is pending.\ni2c_dw_recv_len() re-enables TX_EMPTY, and the rest are queued once\nthe device-reported length is known.",
+  "severity": [],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142948"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/25a82a59738578a2ad4175b604e59a63ba8e6d32"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/3a97a6961a2711b7a3ef6c6a431ed2f60464c59e"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/73dae605cad7921800677d982bfaeb81cc930dec"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/91be27bd71ad3c8ddc388923036c0c9620fb77d5"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/963db85cbe0aa9385d73a76aafda8869f39f015a"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/a5032ea3dd7be41ef9d6b372e843709eac94bfdc"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/c4e5888e7962832d93498665395bc20a84fca8a1"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/e73b545330ef7420f7e6269e9d8bcf7c88df29c7"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [],
+    "severity": null,
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-03T04:18:36Z"
+  }
+}

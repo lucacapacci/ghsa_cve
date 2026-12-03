@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-ffc7-qjxf-rgcr",
-  "modified": "2025-08-18T06:30:30Z",
+  "modified": "2026-12-02T18:31:18Z",
   "published": "2025-08-18T06:30:30Z",
   "aliases": [
     "CVE-2025-9107"
@@ -25,11 +25,19 @@
     },
     {
       "type": "WEB",
+      "url": "https://github.com/portabilis/i-diario/commit/d1a58e393c6296d39034683dca4bc25f7c6bfabb"
+    },
+    {
+      "type": "WEB",
       "url": "https://github.com/marcelomulder/CVE/blob/main/i-diario/CVE-2025-9107.md"
     },
     {
       "type": "WEB",
       "url": "https://github.com/marcelomulder/CVE/blob/main/i-diario/Reflected%20XSS%20endpoint%20search_autocomplete%20parameter%20q.md#poc"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/portabilis/i-diario"
     },
     {
       "type": "WEB",
@@ -42,6 +50,22 @@
     {
       "type": "WEB",
       "url": "https://vuldb.com/?submit.627568"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/cve/CVE-2025-9107"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/submit/627568"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/vuln/320429"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/vuln/320429/cti"
     }
   ],
   "database_specific": {

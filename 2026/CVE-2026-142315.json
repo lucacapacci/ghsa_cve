@@ -1,0 +1,52 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-82j2-35fw-6c5j",
+  "modified": "2026-12-02T18:31:53Z",
+  "published": "2026-12-02T18:31:53Z",
+  "aliases": [
+    "CVE-2026-142315"
+  ],
+  "details": "Donetick before 0.1.86 contains a missing authorization vulnerability in the DeleteCircleMember handler that allows registered users to reset other users' active circle by supplying arbitrary member_id values. Attackers who administer their own circle can send DELETE requests to the circle members delete endpoint with arbitrary user IDs, removing victims from shared circles and disrupting chore access.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:L/A:N"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:N/VI:L/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142315"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/donetick/donetick/commit/12d8159783b1cc937ac50e00d5c4b6273b51dc9a"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/donetick/donetick/blob/v0.1.85/internal/circle/handler.go#L390-L445"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/donetick/donetick/releases/tag/v0.1.86"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/donetick-before-0.1.86-missing-authorization-via-circle-member-removal-endpoint"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-639"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-02T17:18:01Z"
+  }
+}

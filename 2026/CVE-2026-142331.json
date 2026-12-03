@@ -1,0 +1,44 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-fvmg-hxjw-38ww",
+  "modified": "2026-12-02T18:31:54Z",
+  "published": "2026-12-02T18:31:54Z",
+  "aliases": [
+    "CVE-2026-142331"
+  ],
+  "details": "Notesnook-sync-server 1.0-beta.6 through 1.0-beta.52 contains an information disclosure vulnerability that allows unauthenticated attackers to retrieve user email addresses via the userId parameter of GET /announcements/active. Attackers can enumerate MongoDB ObjectId user IDs so that AnnouncementController substitutes each account's email into announcement links containing the {{Email}} placeholder.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:L/I:N/A:N"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142331"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/streetwriters/notesnook-sync-server/blob/v1.0-beta.52/Notesnook.API/Controllers/AnnouncementController.cs#L43-L80"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/notesnook-sync-server-1.0-beta.6-through-1.0-beta.52-email-disclosure-via-announcements-active"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-639"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-02T17:18:04Z"
+  }
+}

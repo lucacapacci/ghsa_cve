@@ -1,0 +1,41 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-867w-vw8c-vg9f",
+  "modified": "2026-12-03T12:31:10Z",
+  "published": "2026-12-03T12:31:10Z",
+  "aliases": [
+    "CVE-2026-143275"
+  ],
+  "details": "In the Linux kernel, the following vulnerability has been resolved:\n\nfirmware: cs_dsp: Fix memory leak on cs_dsp_power_up() error path\n\nIf cs_dsp_power_up() fails on or after cs_dsp_load() mark the controls\ndisabled and free the alg regions.",
+  "severity": [],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143275"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/39d31f76ad1b12f1b5e6ef4c15f89e6b3c3f603a"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/659a3915ef934959948f5a8c04201cffddd82e8a"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/dbd74a69f1d0cbd7737cb928d806e6f5c3ff4e73"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/ea5b9ec37ad52c358a7c8ebfcd04e8fdd8a2a365"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [],
+    "severity": null,
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-03T10:18:11Z"
+  }
+}

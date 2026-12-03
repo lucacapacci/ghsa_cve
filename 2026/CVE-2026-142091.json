@@ -1,0 +1,60 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-jhfx-j7pc-g4vj",
+  "modified": "2026-12-02T15:32:17Z",
+  "published": "2026-12-02T15:32:17Z",
+  "aliases": [
+    "CVE-2026-142091"
+  ],
+  "details": "GSV-TTS-Lite before 0.4.8 contains an unsafe deserialization vulnerability in gsv_tts/Loader.py that allows attackers to execute code by supplying malicious voice model checkpoints. Attackers can distribute crafted .ckpt or .pth files that get_gpt_weights() and load_sovits() unpickle with weights_only=False, executing code as the victim user.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:P/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142091"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/chinokikiss/GSV-TTS-Lite/issues/36"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/chinokikiss/GSV-TTS-Lite/commit/7f850448c624b21a9af5c6927cb70ff9ef10adc0"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/chinokikiss/GSV-TTS-Lite"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/chinokikiss/GSV-TTS-Lite/blob/6c049397142f4c9147a85f86b6ba37546e93a188/gsv_tts/Loader.py#L56-L57"
+    },
+    {
+      "type": "WEB",
+      "url": "https://pypi.org/project/gsv-tts-lite/0.4.8"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/gsv-tts-lite-before-0.4.8-unsafe-deserialization-rce-via-torch-load"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-502"
+    ],
+    "severity": "HIGH",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-02T13:17:14Z"
+  }
+}

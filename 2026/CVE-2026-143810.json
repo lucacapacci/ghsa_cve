@@ -1,0 +1,64 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-x4f8-49fx-xfp4",
+  "modified": "2026-12-03T15:31:32Z",
+  "published": "2026-12-03T15:31:32Z",
+  "aliases": [
+    "CVE-2026-143810"
+  ],
+  "details": "A security vulnerability has been detected in Icereed paperless-gpt up to 0.31.0. The affected element is the function renderOCRPromptOverride of the file ocr_prompt.go. Such manipulation leads to improper neutralization of special elements used in a template engine. It is possible to launch the attack remotely. The exploit has been disclosed publicly and may be used. The project was informed of the problem early through an issue report but has not responded yet.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143810"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/icereed/paperless-gpt/issues/1271"
+    },
+    {
+      "type": "WEB",
+      "url": "https://gist.github.com/DReazer/4d3b662179e630c0a3943ad056e961fe"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/icereed/paperless-gpt"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/cve/CVE-2026-143810"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/submit/1080023"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/vuln/448521"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/vuln/448521/cti"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-791"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-03T13:17:07Z"
+  }
+}

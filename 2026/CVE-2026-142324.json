@@ -1,0 +1,48 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-qw33-gc53-8f8x",
+  "modified": "2026-12-02T18:31:54Z",
+  "published": "2026-12-02T18:31:54Z",
+  "aliases": [
+    "CVE-2026-142324"
+  ],
+  "details": "Wishlist through 0.69.0 contains a stored cross-site scripting vulnerability that allows registered users to inject HTML/JavaScript through their username rendered unescaped by BaseModal.svelte. When an administrator opens the user's page and clicks Delete user, the payload executes in the administrator's browser, letting attackers perform administrative actions.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:R/S:C/C:L/I:L/A:N"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:P/VC:L/VI:L/VA:N/SC:L/SI:L/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142324"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/cmintey/wishlist/blob/v0.69.0/src/lib/components/modals/BaseModal.svelte#L46-L50"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/cmintey/wishlist/blob/v0.69.0/src/lib/server/validations.ts#L45-L53"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/wishlist-through-0.69.0-stored-xss-via-username-in-admin-delete-user-dialog"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-79"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-02T17:18:03Z"
+  }
+}

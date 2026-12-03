@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-wvxx-5hwr-cchh",
+  "modified": "2026-12-03T09:31:17Z",
+  "published": "2026-12-03T09:31:17Z",
+  "aliases": [
+    "CVE-2026-111586"
+  ],
+  "details": "Improper limitation of a pathname to a restricted directory in the remote file transfer functionality of TeamViewer Full Client and TeamViewer Host for Linux prior to version 15.84 allows a malicious remote session participant to write attacker-controlled files outside the user-selected destination directory. Exploitation requires the victim to connect to an attacker-controlled TeamViewer client. Insufficient validation of symbolic link targets and intermediate path components causes subsequent file writes to follow the received link. Successful exploitation may lead to arbitrary code execution with the privileges of the affected user. The vulnerability does not itself grant elevated privileges.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:H"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-111586"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1015"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-61"
+    ],
+    "severity": "HIGH",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-03T09:18:26Z"
+  }
+}

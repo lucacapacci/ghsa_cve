@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-6363-4hrx-hr8j",
+  "modified": "2026-12-03T12:31:18Z",
+  "published": "2026-12-03T12:31:18Z",
+  "aliases": [
+    "CVE-2026-137843"
+  ],
+  "details": "An authorization vulnerability in the legacy GrantPermissionRequest handler of Zimbra Collaboration Suite (ZCS) allows a caller acting with authority over a mailbox to grant another local account the loginAs right. The grantee can then use its own credentials for persistent read, send, modification and deletion access to that mailbox. ZCS 10.1.20 blocks loginAs in the GrantRightsRequest handler as part of the correction for CVE-2026-50054, but the separately registered GrantPermissionRequest handler still accepts the same right and writes it to the account ACL. An unrelated ordinary account cannot create the grant without authority over the target mailbox. The legacy route is affected in ZCS 10.1.0 through 10.1.21.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:N"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137843"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/jburgess-r7/zimbra-vulnerability-tracker"
+    },
+    {
+      "type": "WEB",
+      "url": "https://rapid7.com/blog/post/ve-calendar-forgery-and-stored-xss-in-zimbra-part-2"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-863"
+    ],
+    "severity": "HIGH",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-03T12:18:06Z"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-f345-62f6-cx37",
+  "modified": "2026-12-02T18:31:53Z",
+  "published": "2026-12-02T18:31:53Z",
+  "aliases": [
+    "CVE-2026-142317"
+  ],
+  "details": "Habitica through 5.53.1 contains a rate limiter bypass vulnerability that allows unauthenticated attackers to evade throttling by supplying arbitrary x-api-user header values. Attackers can rotate the unvalidated header per request in rateLimiter.js to obtain fresh buckets and perform unthrottled password guessing against the local login route.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:L/I:L/A:N"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:L/VI:L/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142317"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/HabitRPG/habitica/blob/v5.53.1/website/server/middlewares/rateLimiter.js#L91-L112"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/habitica-through-5.53.1-rate-limiter-bypass-via-x-api-user-header"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-307"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-02T17:18:02Z"
+  }
+}

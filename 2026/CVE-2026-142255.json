@@ -1,0 +1,48 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-5j6v-v7fr-83r5",
+  "modified": "2026-12-02T18:31:49Z",
+  "published": "2026-12-02T18:31:49Z",
+  "aliases": [
+    "CVE-2026-142255"
+  ],
+  "details": "osTicket through 1.18.4 contains an authorization bypass vulnerability that allows limited agents or end users to add internal notes to arbitrary tickets and tasks by planting ticketId or taskId in session form data. Attackers can request the help-topic form with an arbitrary ticketId or taskId, then create a ticket to write notes into inaccessible departments and reveal target ticket numbers.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:L/A:N"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:L/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142255"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/osTicket/osTicket/blob/v1.18.4/include/ajax.forms.php#L17-L29"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/osTicket/osTicket/blob/v1.18.4/include/class.ticket.php#L4453-L4498"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/osticket-through-1.18.4-authorization-bypass-via-session-planted-ticketid-in-ajax-forms-php"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-639"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-02T17:17:52Z"
+  }
+}

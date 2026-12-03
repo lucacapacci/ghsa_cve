@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-gfm6-4qp3-m8ch",
-  "modified": "2026-11-12T18:31:48Z",
+  "modified": "2026-12-03T15:31:23Z",
   "published": "2026-11-12T18:31:48Z",
   "aliases": [
     "CVE-2026-127029"
@@ -26,6 +26,14 @@
     {
       "type": "WEB",
       "url": "https://github.com/FreeRADIUS/freeradius-server/commit/e415f818dcdf91626e5e7314b3a4f819ab11f572"
+    },
+    {
+      "type": "WEB",
+      "url": "https://access.redhat.com/errata/RHSA-2026:107672"
+    },
+    {
+      "type": "WEB",
+      "url": "https://access.redhat.com/errata/RHSA-2026:107673"
     },
     {
       "type": "WEB",

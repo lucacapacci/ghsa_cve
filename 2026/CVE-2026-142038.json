@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-pfhp-9jg4-g2fr",
+  "modified": "2026-12-02T18:31:43Z",
+  "published": "2026-12-02T18:31:43Z",
+  "aliases": [
+    "CVE-2026-142038"
+  ],
+  "details": "An uncontrolled resource consumption vulnerability in the malware scanning engine's PowerPoint document parser allows a remote, unauthenticated attacker to exhaust memory and cause a denial of service by submitting a specially crafted PowerPoint document whose internal edit-history records form a reference cycle that the parser never detects, causing it to loop indefinitely while allocating memory on each pass.",
+  "severity": [
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142038"
+    },
+    {
+      "type": "WEB",
+      "url": "https://psirt.watchguard.com/CVE-2026-142038"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-400"
+    ],
+    "severity": "HIGH",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-02T17:17:35Z"
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-wfvc-9jvq-9ffh",
+  "modified": "2026-12-02T15:32:21Z",
+  "published": "2026-12-02T15:32:21Z",
+  "aliases": [
+    "CVE-2026-93357"
+  ],
+  "details": "Advantech WISE-6610 firmware before 1.2.6 on EdgeLink models (WISE-6610-EL and WISE-6610P series) contains a stack-based buffer overflow in the log-message handler of the EdgeLink WebService (/sys/log_message) that allows unauthenticated attackers to crash the service. An oversized timestamp value is copied into a fixed-size stack buffer, so a remote attacker with network access to the EdgeLink web service on TCP port 7443 can repeatedly interrupt it, causing denial of service.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-93357"
+    },
+    {
+      "type": "WEB",
+      "url": "https://advcloudfiles.advantech.com/cms/71864ba6-3c80-4747-baae-c3120b666f7b/Security%20Advisory%20PDF%20File/SECURITY_ADVISORY_WISE-6610_v126.pdf"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.advantech.com/en-us/support/details/firmware?id=1-2K7AXRI"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.advantech.com/en/security-advisory"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/advantech-wise-6610-before-1.2.6-unauthenticated-edgelink-webservice-log-message-stack-overflow"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-121"
+    ],
+    "severity": "HIGH",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-02T15:17:31Z"
+  }
+}

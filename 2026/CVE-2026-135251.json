@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-v4hc-247f-m4gj",
+  "modified": "2026-12-03T00:32:10Z",
+  "published": "2026-12-03T00:32:10Z",
+  "aliases": [
+    "CVE-2026-135251"
+  ],
+  "details": "HashiCorp Consul Community Edition and Consul Enterprise are vulnerable to an authorization bypass in the transaction API that may allow a local ACL token to modify or delete catalog objects imported from a peered cluster. This may disrupt service discovery and routing for imported services in the affected cluster. This vulnerability (CVE-2026-135251) is fixed in Consul Community Edition 2.1.1 and Consul Enterprise 2.1.1 and 1.21.20.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:L/A:L"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-135251"
+    },
+    {
+      "type": "WEB",
+      "url": "https://discuss.hashicorp.com/t/hcsec-2026-63-consul-vulnerable-to-unauthorized-modification-of-peer-imported-catalog-data/78818"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-863"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-02T23:18:32Z"
+  }
+}

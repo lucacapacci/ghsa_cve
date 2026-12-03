@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-jjpr-9cvf-cq55",
-  "modified": "2026-10-08T19:43:17Z",
+  "modified": "2026-12-02T16:17:28Z",
   "published": "2026-10-08T19:43:17Z",
   "aliases": [
     "CVE-2026-107388"
@@ -32,16 +32,17 @@
             }
           ]
         }
-      ],
-      "database_specific": {
-        "last_known_affected_version_range": "<= 11.12.3"
-      }
+      ]
     }
   ],
   "references": [
     {
       "type": "WEB",
       "url": "https://github.com/Borewit/music-metadata/security/advisories/GHSA-jjpr-9cvf-cq55"
+    },
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-107388"
     },
     {
       "type": "WEB",
@@ -67,6 +68,6 @@
     "severity": "MODERATE",
     "github_reviewed": true,
     "github_reviewed_at": "2026-10-08T19:43:17Z",
-    "nvd_published_at": null
+    "nvd_published_at": "2026-10-08T19:17:01Z"
   }
 }

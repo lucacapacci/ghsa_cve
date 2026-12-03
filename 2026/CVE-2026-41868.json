@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-83jv-4966-hfpv",
+  "modified": "2026-12-03T09:31:14Z",
+  "published": "2026-12-03T09:31:14Z",
+  "aliases": [
+    "CVE-2026-41868"
+  ],
+  "details": "A request to the minionfs fileserver backend containing a double slash (for example salt://minionfs/<minion>//etc/shadow) was treated as an absolute path, which discarded the intended cache directory prefix. An authenticated minion can read arbitrary files from the master's filesystem.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:N"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-41868"
+    },
+    {
+      "type": "WEB",
+      "url": "https://saltproject.io/blog/advisory-3006-31-3007-18-3008-6"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-22"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-03T08:17:37Z"
+  }
+}

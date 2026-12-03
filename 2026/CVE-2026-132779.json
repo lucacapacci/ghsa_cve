@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-8jpx-4j5j-qwfq",
-  "modified": "2026-11-23T18:31:51Z",
+  "modified": "2026-12-03T03:31:31Z",
   "published": "2026-11-23T18:31:51Z",
   "aliases": [
     "CVE-2026-132779"
@@ -22,6 +22,10 @@
     {
       "type": "ADVISORY",
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-132779"
+    },
+    {
+      "type": "WEB",
+      "url": "https://lists.debian.org/debian-lts-announce/2026/12/msg00004.html"
     },
     {
       "type": "WEB",

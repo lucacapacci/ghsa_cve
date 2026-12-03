@@ -1,0 +1,29 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-9hjw-rh85-jgpm",
+  "modified": "2026-12-03T15:31:35Z",
+  "published": "2026-12-03T15:31:35Z",
+  "aliases": [
+    "CVE-2026-119783"
+  ],
+  "details": "[This CNA information record relates to multiple CVEs; the\ntext explains which aspects/vulnerabilities correspond to which CVE.]\n\nFor HVM and PVH guests using HAP, Xen defers the TLB flush that follows\na p2m change until the p2m lock is released, so that several changes\ndone under the same locked region issue a single flush.\n\nSome paths that remove a page from the p2m however drop the last\nreference to the page before that flush is done.  The page is then\nfreed, and can be reused, while stale TLB entries still allow the guest\nto access it.",
+  "severity": [],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-119783"
+    },
+    {
+      "type": "WEB",
+      "url": "https://xenbits.xenproject.org/xsa/advisory-535.html"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [],
+    "severity": null,
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-03T15:16:55Z"
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-m884-mw27-phvh",
+  "modified": "2026-12-02T18:31:39Z",
+  "published": "2026-12-02T18:31:39Z",
+  "aliases": [
+    "CVE-2026-142089"
+  ],
+  "details": "Netatalk 4.0.0 before 4.6.1 contains an out-of-bounds read vulnerability in nbp_parse() in libatalk/nbp/nbp_util.c, which returns a non-error value when an NBP type or zone length exceeds the 32-byte field size, so the lookup code keeps the oversized length and nbp_match() compares past the end of the name buffer. Unauthenticated attackers on the same AppleTalk network can send malformed NBP lookup replies while a Netatalk process performs a lookup to read out of bounds and potentially crash the process.",
+  "severity": [
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:A/AC:L/AT:P/PR:N/UI:N/VC:N/VI:N/VA:L/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "WEB",
+      "url": "https://github.com/Netatalk/netatalk/security/advisories/GHSA-23wc-7mmp-x2c9"
+    },
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142089"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/Netatalk/netatalk/commit/671631eaf93f102bf5469e8457d4e4e9672a5597"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/Netatalk/netatalk"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/Netatalk/netatalk/releases/tag/netatalk-4-6-1"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-125"
+    ],
+    "severity": "LOW",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-02T16:17:53Z"
+  }
+}

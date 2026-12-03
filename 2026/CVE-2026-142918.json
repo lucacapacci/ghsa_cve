@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-h3vx-p937-cfgw",
+  "modified": "2026-12-03T06:30:38Z",
+  "published": "2026-12-03T06:30:38Z",
+  "aliases": [
+    "CVE-2026-142918"
+  ],
+  "details": "In the Linux kernel, the following vulnerability has been resolved:\n\ndrm/msm/a6xx: fix use-after-free of OPP in a6xx_pm_resume\n\nThe OPP reference obtained via dev_pm_opp_find_freq_ceil() is dropped\nwith dev_pm_opp_put() before being passed to dev_pm_opp_set_opp(). If\nthe reference count reaches zero, the OPP object may be freed, leading\nto a use-after-free when dev_pm_opp_set_opp() dereferences it.\n\nFix the order of calls: first use the OPP to set the required\nperformance state, then release the reference.\n\nPatchwork: https://patchwork.freedesktop.org/patch/757104/",
+  "severity": [],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142918"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/1f0aa8ec63d2a9ee1d45412f5218114f956da75a"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/6459d1895ca87a901e4e2abbec1a113845c7e908"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/8128ae7af6b4dc95e486c5c0a80839a069df578e"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/e17881b8b9283a4f446d7a8d10922e8c4f544019"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/efcbc434273773e203aa7a674da2c2e3c434ef33"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [],
+    "severity": null,
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-03T04:18:32Z"
+  }
+}

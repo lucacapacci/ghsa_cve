@@ -1,0 +1,104 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-42g6-vcw3-4f24",
+  "modified": "2026-12-03T09:31:12Z",
+  "published": "2026-12-03T09:31:12Z",
+  "aliases": [
+    "CVE-2026-135268"
+  ],
+  "details": "The WP Hotel Booking plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'label_field_date (also label_field_check_out, label_field)' parameter in all versions up to, and including, 2.3.6 due to insufficient input sanitization and output escaping. This makes it possible for authenticated attackers, with contributor-level access and above, to inject arbitrary web scripts in pages that will execute whenever a user accesses an injected page. Elementor's kses_post_deep sanitization is bypassed because the attribute-breakout payload contains no HTML tags at save time, allowing it to be stored unmodified and later parsed by the browser as injected attributes when rendered into a double-quoted placeholder attribute.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:L/I:L/A:N"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-135268"
+    },
+    {
+      "type": "WEB",
+      "url": "https://plugins.trac.wordpress.org/browser/wp-hotel-booking/tags/2.3.6/includes/elementor/widgets/global/search-room.php#L507"
+    },
+    {
+      "type": "WEB",
+      "url": "https://plugins.trac.wordpress.org/browser/wp-hotel-booking/tags/2.3.6/includes/elementor/widgets/global/search-room.php#L571"
+    },
+    {
+      "type": "WEB",
+      "url": "https://plugins.trac.wordpress.org/browser/wp-hotel-booking/tags/2.3.6/includes/elementor/widgets/global/search-room.php#L583"
+    },
+    {
+      "type": "WEB",
+      "url": "https://plugins.trac.wordpress.org/browser/wp-hotel-booking/tags/2.3.6/includes/elementor/widgets/global/search-room.php#L595"
+    },
+    {
+      "type": "WEB",
+      "url": "https://plugins.trac.wordpress.org/browser/wp-hotel-booking/tags/2.3.6/includes/elementor/widgets/global/search-room.php#L645"
+    },
+    {
+      "type": "WEB",
+      "url": "https://plugins.trac.wordpress.org/browser/wp-hotel-booking/tags/2.3.6/includes/elementor/widgets/global/search-room.php#L649"
+    },
+    {
+      "type": "WEB",
+      "url": "https://plugins.trac.wordpress.org/browser/wp-hotel-booking/tags/2.3.6/includes/elementor/widgets/global/search-room.php#L652"
+    },
+    {
+      "type": "WEB",
+      "url": "https://plugins.trac.wordpress.org/browser/wp-hotel-booking/tags/2.3.6/includes/elementor/widgets/global/search-room.php#L688"
+    },
+    {
+      "type": "WEB",
+      "url": "https://plugins.trac.wordpress.org/browser/wp-hotel-booking/tags/2.3.6/includes/elementor/widgets/global/search-room.php#L713"
+    },
+    {
+      "type": "WEB",
+      "url": "https://plugins.trac.wordpress.org/browser/wp-hotel-booking/tags/2.3.6/includes/elementor/widgets/global/search-room.php#L717"
+    },
+    {
+      "type": "WEB",
+      "url": "https://plugins.trac.wordpress.org/browser/wp-hotel-booking/tags/2.3.6/includes/elementor/widgets/global/search-room.php#L720"
+    },
+    {
+      "type": "WEB",
+      "url": "https://plugins.trac.wordpress.org/browser/wp-hotel-booking/tags/2.3.6/includes/elementor/widgets/global/search-room.php#L755"
+    },
+    {
+      "type": "WEB",
+      "url": "https://plugins.trac.wordpress.org/browser/wp-hotel-booking/tags/2.3.6/includes/elementor/widgets/global/search-room.php#L780"
+    },
+    {
+      "type": "WEB",
+      "url": "https://plugins.trac.wordpress.org/browser/wp-hotel-booking/tags/2.3.6/includes/elementor/widgets/global/search-room.php#L784"
+    },
+    {
+      "type": "WEB",
+      "url": "https://plugins.trac.wordpress.org/browser/wp-hotel-booking/tags/2.3.6/includes/elementor/widgets/global/search-room.php#L787"
+    },
+    {
+      "type": "WEB",
+      "url": "https://plugins.trac.wordpress.org/browser/wp-hotel-booking/tags/2.3.6/includes/elementor/widgets/global/search-room.php#L821"
+    },
+    {
+      "type": "WEB",
+      "url": "https://plugins.trac.wordpress.org/changeset?reponame=&new=3839016%40wp-hotel-booking%2Ftags%2F2.3.7&old=3817363%40wp-hotel-booking%2Ftags%2F2.3.6"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.wordfence.com/threat-intel/vulnerabilities/id/b489ec43-f29e-4890-b37e-66834bb14cd2?source=cve"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-79"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-03T07:17:21Z"
+  }
+}

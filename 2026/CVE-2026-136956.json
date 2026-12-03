@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-9jg6-p9r8-7p7c",
+  "modified": "2026-12-03T00:32:08Z",
+  "published": "2026-12-03T00:32:08Z",
+  "aliases": [
+    "CVE-2026-136956"
+  ],
+  "details": "Nexus Repository 3 CE/Pro versions 3.88.0 through 3.98.x are vulnerable to Server-Side Request Forgery (SSRF) in Terraform proxy repositories. A malicious or compromised upstream repository could cause Nexus Repository to send requests to hosts on the internal network, even when the private network protection setting is enabled. This includes requests started by the anonymous user if anonymous access is enabled and the anonymous user has read permission on the repository. An authenticated user, in this record, means an account that has supplied valid credentials, and is not the anonymous user.",
+  "severity": [
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:N/VI:L/VA:N/SC:H/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136956"
+    },
+    {
+      "type": "WEB",
+      "url": "https://help.sonatype.com/en/sonatype-nexus-repository-3-99-0-release-notes.html"
+    },
+    {
+      "type": "WEB",
+      "url": "https://support.sonatype.com/hc/en-us/articles/57946004930323"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-918"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-02T22:18:31Z"
+  }
+}

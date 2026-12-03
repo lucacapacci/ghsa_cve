@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-qgmm-v3v3-wff2",
-  "modified": "2026-10-02T21:32:06Z",
+  "modified": "2026-12-02T21:31:36Z",
   "published": "2026-10-02T21:32:06Z",
   "aliases": [
     "CVE-2026-104988"
@@ -18,6 +18,10 @@
     {
       "type": "ADVISORY",
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-104988"
+    },
+    {
+      "type": "WEB",
+      "url": "https://access.redhat.com/errata/RHSA-2026:107019"
     },
     {
       "type": "WEB",

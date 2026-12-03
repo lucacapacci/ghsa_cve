@@ -1,0 +1,96 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-8h64-cpq2-9h2g",
+  "modified": "2026-12-03T00:09:18Z",
+  "published": "2026-12-03T00:09:18Z",
+  "aliases": [
+    "CVE-2026-142612"
+  ],
+  "summary": "Laravel: Denial of service via crafted JSON request body",
+  "details": "A specially crafted JSON request of ordinary size can make a Laravel application use far too much CPU and memory while it handles the request. An unauthenticated attacker can send a small number of these requests at once to use up every PHP worker and take the application offline.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
+    }
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "Packagist",
+        "name": "laravel/framework"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "13.0.0"
+            },
+            {
+              "fixed": "13.38.0"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "Packagist",
+        "name": "laravel/framework"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "12.74.0"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "type": "WEB",
+      "url": "https://github.com/laravel/framework/security/advisories/GHSA-8h64-cpq2-9h2g"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/laravel/framework/pull/62582"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/laravel/framework/commit/1b8b12d30748af0a1924d61a8061dd4336479459"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/laravel/framework/commit/b7f41a9ca787edd345f3841d56a7397702b11ef9"
+    },
+    {
+      "type": "PACKAGE",
+      "url": "https://github.com/laravel/framework"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/laravel/framework/releases/tag/v12.74.0"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/laravel/framework/releases/tag/v13.38.0"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-770"
+    ],
+    "severity": "HIGH",
+    "github_reviewed": true,
+    "github_reviewed_at": "2026-12-03T00:09:18Z",
+    "nvd_published_at": null
+  }
+}

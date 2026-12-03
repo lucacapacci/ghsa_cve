@@ -1,0 +1,37 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-fhg6-73v4-cchv",
+  "modified": "2026-12-03T12:31:04Z",
+  "published": "2026-12-03T12:31:04Z",
+  "aliases": [
+    "CVE-2026-143059"
+  ],
+  "details": "In the Linux kernel, the following vulnerability has been resolved:\n\ngpio: aspeed: Clear only the acked line's G4 interrupt status\n\nThe G4 interrupt status registers are write-1-to-clear: writing 0 to a\nbit has no effect and writing 1 clears that line's status flag.\naspeed_gpio_irq_ack() clears a line's status through\naspeed_g4_reg_bit_set(), which reads the bank's status register, sets\nthe line's bit and writes the whole value back. That write clears every\ninterrupt pending in the 32-line bank, not just the acked one.\n\naspeed_gpio_irq_handler() reads each bank's status register once and\ndispatches the lines that were set. If another line in the same bank\nlatches an edge after that read and before an ack in the bank, the ack\nclears its status and the handler is never called for it, so the edge\nis lost.\n\nWrite only the line's own bit when clearing the interrupt status on G4.",
+  "severity": [],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143059"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/5d362564bd2982def7e80d7f1e756a97440c7adb"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/9b474ceea9313c26b3c908c7ad154b5dcf252a09"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/ca04ad88b50541505b1b199b65f69ed3fd4f7238"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [],
+    "severity": null,
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-03T10:17:35Z"
+  }
+}

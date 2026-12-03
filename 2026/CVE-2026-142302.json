@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-ff35-vwfp-8q8h",
+  "modified": "2026-12-02T18:31:52Z",
+  "published": "2026-12-02T18:31:52Z",
+  "aliases": [
+    "CVE-2026-142302"
+  ],
+  "details": "Erugo before 0.3.0 contains a brute force vulnerability that allows unauthenticated attackers to bypass email verification by guessing six-digit codes without rate limiting. Attackers can repeatedly submit guesses to POST /api/auth/verify-email to activate accounts for emails they do not control on allowed domains.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:L/I:L/A:N"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:L/VI:L/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142302"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/ErugoOSS/Erugo/commit/9b1d0b19ce3f797e4b93728c6146602e69751b24"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/ErugoOSS/Erugo/blob/v0.2.15/app/Http/Controllers/SelfRegistrationController.php#L125-L165"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/ErugoOSS/Erugo/blob/v0.2.15/routes/api.php#L45-L58"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/ErugoOSS/Erugo/releases/tag/v0.3.0"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/erugo-before-0.3.0-brute-force-via-unthrottled-email-verification-code"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-307"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-02T17:17:59Z"
+  }
+}

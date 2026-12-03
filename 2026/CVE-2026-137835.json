@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-gqxv-qc34-774h",
+  "modified": "2026-12-03T12:31:18Z",
+  "published": "2026-12-03T12:31:18Z",
+  "aliases": [
+    "CVE-2026-137835"
+  ],
+  "details": "A stored cross-site scripting vulnerability in the bundled Attach Mail Zimlet of Zimbra Collaboration Suite (ZCS) allows an unauthenticated sender to execute JavaScript through a crafted email From display name. When a signed-in Classic Web Client user opens the Attach Mail picker, the picker automatically lists messages from the selected folder and inserts the decoded sender name into HTML without encoding it. A delivered message in that folder can therefore execute script during list rendering, allowing access to mailbox data and authenticated actions as the recipient. ZCS 10.1.0 through 10.1.21 are affected.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:N"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137835"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/jburgess-r7/zimbra-vulnerability-tracker"
+    },
+    {
+      "type": "WEB",
+      "url": "https://rapid7.com/blog/post/ve-calendar-forgery-and-stored-xss-in-zimbra-part-2"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-79"
+    ],
+    "severity": "CRITICAL",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-03T12:18:05Z"
+  }
+}

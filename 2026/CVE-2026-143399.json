@@ -1,0 +1,49 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-7925-ffhf-w42p",
+  "modified": "2026-12-03T12:31:14Z",
+  "published": "2026-12-03T12:31:14Z",
+  "aliases": [
+    "CVE-2026-143399"
+  ],
+  "details": "In the Linux kernel, the following vulnerability has been resolved:\n\nudf: validate vat20->lengthHeader and VAT inode size in udf_load_vat()\n\nIn udf_load_vat() (fs/udf/super.c), validate that vat20->lengthHeader is\nat least sizeof(struct virtualAllocationTable20) and does not exceed the\nmapped buffer or VAT inode size so computing the VAT table pointer and\nentry count cannot underflow or read out of bounds.",
+  "severity": [],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143399"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/3408c4a43214d9d4ac707585b90ce89f870b9d8a"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/4385970316764933f7c7fbaa629d5090c2cb5e6c"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/49f771d14578733a350c45e34e1bc6ad14f56952"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/68c94f66d1a4b58a0ee614de1ea2adb81c70a1e7"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/dcbbffbc7d3adfdd1c4cc8480384950ef427dde7"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/e2f8cdae8924e985db48a6bd012b5cbde0cb9ae4"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [],
+    "severity": null,
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-03T10:18:33Z"
+  }
+}

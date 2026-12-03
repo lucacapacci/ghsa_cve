@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-6g43-g9rc-3jwj",
+  "modified": "2026-12-03T09:31:16Z",
+  "published": "2026-12-03T09:31:16Z",
+  "aliases": [
+    "CVE-2026-86548"
+  ],
+  "details": "Improper Access Control when modifying game display configuration settings due to a missing permission check.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:L/A:L"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-86548"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.unisoc.com/en/support/product-security-bulletin/2128398695324090369"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-862"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-03T08:17:41Z"
+  }
+}

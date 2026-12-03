@@ -1,0 +1,49 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-w29m-9v9p-fxhq",
+  "modified": "2026-12-03T06:30:38Z",
+  "published": "2026-12-03T06:30:38Z",
+  "aliases": [
+    "CVE-2026-142914"
+  ],
+  "details": "In the Linux kernel, the following vulnerability has been resolved:\n\nbtrfs: fix dangling nodes in tree-mod-log after error in btrfs_tree_mod_log_insert_root()\n\nIf in btrfs_tree_mod_log_insert_root() there is an error in the call to\ntree_mod_log_insert() (the only possible error is -EEXIST, which means we\nhave a bug or some memory corruption maybe) we free all the nodes in the\n'tm_list' array but we don't remove them from the tree-mod-log rbtree,\nwhich can result in use-after-free bugs later.\n\nSo make sure we remove the nodes from the rbtree before freeing them after\nan error.",
+  "severity": [],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142914"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/057e3c350a9185df598c88b4081168ed047c9247"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/38b9f8ad50bd12d3c3cdd8ef78203eafabc4dab6"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/649887e68f913af415cd7a681f2c0c27073dea67"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/cbbee43ed8aec90bdd8967b893fe3f33c991a485"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/ece924917ba5d9b76fc27382d3cb958b7dcf24f3"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/f5111f6f16696983595fb25b3e62fce06f6feb02"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [],
+    "severity": null,
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-03T04:18:31Z"
+  }
+}

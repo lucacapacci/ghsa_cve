@@ -1,0 +1,60 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-28cc-xg23-pjvg",
+  "modified": "2026-12-03T03:31:31Z",
+  "published": "2026-12-03T03:31:31Z",
+  "aliases": [
+    "CVE-2026-142476"
+  ],
+  "details": "A vulnerability has been found in Webkul Bagisto up to 2.4.10. The impacted element is the function prepareForCart of the file packages/Webkul/Product/src/Type/Simple.php of the component Shop Cart. Such manipulation leads to unrestricted upload. The attack may be performed from remote. The exploit has been disclosed to the public and may be used. Upgrading to version 2.4.11 is sufficient to resolve this issue. It is advisable to upgrade the affected component.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:L/A:L"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:L/VA:L/SC:N/SI:N/SA:N/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142476"
+    },
+    {
+      "type": "WEB",
+      "url": "https://gist.github.com/k4z01/322c12b116eb348ad7631a8284290926"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/bagisto/bagisto/releases/tag/v2.4.11"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/cve/CVE-2026-142476"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/submit/1076937"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/vuln/447939"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/vuln/447939/cti"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-284"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-03T01:17:53Z"
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-3556-gcg7-rp26",
+  "modified": "2026-12-03T12:31:18Z",
+  "published": "2026-12-03T12:31:18Z",
+  "aliases": [
+    "CVE-2026-143809"
+  ],
+  "details": "A flaw has been found in amirsanni Mini-Inventory-and-Sales-Management-System up to 81bf0b55f5933f3b0dbb1583204a612e06605b95. This affects the function transSearch of the file application/controllers/Search.php. Executing a manipulation can lead to missing authorization. The attack can be launched remotely. The exploit has been published and may be used. This product does not use versioning. This is why information about affected and unaffected releases are unavailable. This patch is called 89dff0e8729c7ac23249a60482106b5639ee80e4. A patch should be applied to remediate this issue.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143809"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/amirsanni/Mini-Inventory-and-Sales-Management-System/pull/102"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/amirsanni/Mini-Inventory-and-Sales-Management-System/commit/89dff0e8729c7ac23249a60482106b5639ee80e4"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/amirsanni/Mini-Inventory-and-Sales-Management-System"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/amirsanni/Mini-Inventory-and-Sales-Management-System/blob/81bf0b55f5933f3b0dbb1583204a612e06605b95/application/controllers/Search.php#L19"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/cve/CVE-2026-143809"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/submit/1078386"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/vuln/448523"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/vuln/448523/cti"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-862"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-03T12:18:07Z"
+  }
+}

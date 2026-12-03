@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-5x49-4gf7-whx8",
+  "modified": "2026-12-03T12:31:18Z",
+  "published": "2026-12-03T12:31:18Z",
+  "aliases": [
+    "CVE-2026-137841"
+  ],
+  "details": "A stored cross-site scripting vulnerability in the Classic Web Client of Zimbra Collaboration Suite (ZCS) allows an ordinary mailbox user to execute JavaScript through a shared contact. Contact creation accepts caller-supplied imagepart and zimletImage fields, which Classic later inserts into an image src attribute without appropriate encoding. After the victim mounts a shared address book and opens it in Classic, automatic contact selection and rendering can execute the payload. The script runs in the signed-in victim's Zimbra origin and can read mailbox data or perform authenticated actions. ZCS 10.1.0 through 10.1.21 are affected.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:R/S:C/C:H/I:H/A:N"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137841"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/jburgess-r7/zimbra-vulnerability-tracker"
+    },
+    {
+      "type": "WEB",
+      "url": "https://rapid7.com/blog/post/ve-calendar-forgery-and-stored-xss-in-zimbra-part-2"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-79"
+    ],
+    "severity": "HIGH",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-03T12:18:06Z"
+  }
+}

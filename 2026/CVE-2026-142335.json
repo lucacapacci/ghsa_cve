@@ -1,0 +1,52 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-pr6x-335f-2cc2",
+  "modified": "2026-12-02T18:31:54Z",
+  "published": "2026-12-02T18:31:54Z",
+  "aliases": [
+    "CVE-2026-142335"
+  ],
+  "details": "Meilisearch through 1.59.0 contains an information disclosure vulnerability that allows authenticated API key holders to read task and batch counts for unauthorized indexes. Attackers can combine indexUids, statuses, types and date filters against the unfiltered total field to probe the task history of indexes they cannot access.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:N/A:N"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142335"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/meilisearch/meilisearch/blob/v1.59.0/crates/index-scheduler/src/queue/batches.rs#L580-L642"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/meilisearch/meilisearch/blob/v1.59.0/crates/index-scheduler/src/queue/tasks.rs#L576-L612"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/meilisearch/meilisearch/blob/v1.59.0/crates/meilisearch/src/routes/tasks.rs#L573-L595"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/meilisearch-through-1.59.0-information-disclosure-via-get-tasks-and-get-batches"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-863"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-02T17:18:05Z"
+  }
+}

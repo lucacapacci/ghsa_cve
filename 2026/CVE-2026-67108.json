@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-xw3x-3wmw-5cqv",
+  "modified": "2026-12-02T15:32:19Z",
+  "published": "2026-12-02T15:32:19Z",
+  "aliases": [
+    "CVE-2026-67108"
+  ],
+  "details": "HCL BigFix Service Management is affected by Weak Password Generation and Cleartext Transmission of Sensitive Information vulnerabilities during new account creation, which could allow an attacker to guess or brute-force short auto-generated passwords or intercept plain text emails via email server logs, forwarding, or network monitoring, enabling unauthorized access and account takeover.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:L/A:N"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-67108"
+    },
+    {
+      "type": "WEB",
+      "url": "https://support.hcl-software.com/csm?id=kb_article&sysparm_article=KB0135683"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-521"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-02T14:17:16Z"
+  }
+}

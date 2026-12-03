@@ -1,0 +1,60 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-m3jq-6gwj-22mx",
+  "modified": "2026-12-03T03:31:32Z",
+  "published": "2026-12-03T03:31:32Z",
+  "aliases": [
+    "CVE-2026-142699"
+  ],
+  "details": "ModStartCMS before 10.2.0 contains a stored cross-site scripting vulnerability that allows unauthenticated attackers to upload unsanitized SVG files through the member_data/ueditor_guest endpoint. Attackers can upload SVGs with script elements or event handlers, then lure administrators to the public URL to run script with their session.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:A/VC:N/VI:N/VA:N/SC:L/SI:L/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142699"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/mzkeep/ModStartCMS/commit/893d363488ac1e7af0558bf959ac7b0bb7ba37ce"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/mzkeep/ModStartCMS/blob/75f3d1b4583a81291a2411d96a1c0fdb1c0d7f74/module/Member/Web/Controller/MemberDataController.php#L16-L18"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/mzkeep/ModStartCMS/blob/75f3d1b4583a81291a2411d96a1c0fdb1c0d7f74/vendor/modstart/modstart/src/Data/DataManager.php#L307-L350"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/mzkeep/ModStartCMS/releases/tag/10.2.0"
+    },
+    {
+      "type": "WEB",
+      "url": "https://ms-cdn.modstart.com/doc/change-log.html"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/modstartcms-before-10.2.0-unauthenticated-stored-xss-via-member-data-ueditor-guest-svg-upload"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-79"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-03T01:17:55Z"
+  }
+}

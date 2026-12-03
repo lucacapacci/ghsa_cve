@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-52h2-94m5-2xvg",
-  "modified": "2026-11-25T21:30:39Z",
+  "modified": "2026-12-02T18:31:28Z",
   "published": "2026-11-25T21:30:39Z",
   "aliases": [
     "CVE-2026-137086"
@@ -22,6 +22,10 @@
     {
       "type": "ADVISORY",
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137086"
+    },
+    {
+      "type": "WEB",
+      "url": "https://damiri.fr/en/cve/CVE-2026-137086"
     },
     {
       "type": "WEB",

@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-j85q-9797-3ff5",
+  "modified": "2026-12-03T15:31:32Z",
+  "published": "2026-12-03T15:31:32Z",
+  "aliases": [
+    "CVE-2026-137856"
+  ],
+  "details": "An unauthenticated resource-exhaustion vulnerability in the GraphQL service of Zimbra Collaboration Suite (ZCS) allows a remote attacker to deny mailbox-service availability. The public endpoint does not enforce an operation or alias budget before executing a mutation. Thousands of aliased operations can therefore generate a separate full exception trace for each failure, causing substantial log amplification and disk exhaustion. Larger mutation batches can also exhaust the serial execution stack, and authentication mutations consume additional password-verification resources. The accountEndSession variant requires no account name or credentials. Repeated requests can deny webmail and other services sharing mailboxd resources. ZCS 10.1.0 through 10.1.21 are affected.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137856"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/jburgess-r7/zimbra-vulnerability-tracker"
+    },
+    {
+      "type": "WEB",
+      "url": "https://rapid7.com/blog/post/ve-calendar-forgery-and-stored-xss-in-zimbra-part-2"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-770"
+    ],
+    "severity": "HIGH",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-03T13:17:06Z"
+  }
+}

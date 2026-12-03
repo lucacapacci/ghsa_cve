@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-4jwq-w6g3-c5c9",
+  "modified": "2026-12-03T06:30:39Z",
+  "published": "2026-12-03T06:30:39Z",
+  "aliases": [
+    "CVE-2026-142938"
+  ],
+  "details": "In the Linux kernel, the following vulnerability has been resolved:\n\nvirtio-net: fix frag overflow in big packets receive\n\nIn big packets mode with guest GSO, add_recvbuf_big() posts a chain of\nMAX_SKB_FRAGS + 1 pages. page_to_skb() copies only ETH_HLEN of the\nfirst page into the linear area and adds the rest of that page as a\nfrag, then one frag per remaining page. A device that fills the entire\nbuffer therefore causes MAX_SKB_FRAGS + 1 frags, writing one\nskb_frag_t past the end of skb_shinfo(skb)->frags[].\n\nPost one page less. The buffer still fits a maximal GSO packet. A well\nbehaved device does not trigger this, as GSO packets are at most 64KB.\n\nAlso check the frag count in page_to_skb() before adding any frag as\ndefense in depth.",
+  "severity": [],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142938"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/5b5897c33d0f70a0bbba0390336a0b0b5ee34d5a"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/a358121e340b4dae2729f01cb7b7139b8765eee3"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/b0e4ea3a0cd42eccad9cc4153afcad555480b9e6"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/e612e5e046bb5941f532a13ed18b662820736acb"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/ec7785c8bb7d5f54eb7662c82c74092e0612487d"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [],
+    "severity": null,
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-03T04:18:35Z"
+  }
+}

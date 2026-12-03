@@ -1,0 +1,33 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-gwgw-f28c-p6c5",
+  "modified": "2026-12-03T12:31:14Z",
+  "published": "2026-12-03T12:31:14Z",
+  "aliases": [
+    "CVE-2026-143392"
+  ],
+  "details": "In the Linux kernel, the following vulnerability has been resolved:\n\nxfrm: fix hw offload state leak on xfrm_do_migrate_state() error path\n\nIn the error path, the cloned state is dropped without removing its\nhardware offload, leaking the offloaded SA entry.",
+  "severity": [],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143392"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/8081ad916bb7662c96728023614e4c522e40cb39"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/da94223774ea012188ef76f89e0bd642b39ba517"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [],
+    "severity": null,
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-03T10:18:32Z"
+  }
+}

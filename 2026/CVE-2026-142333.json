@@ -1,0 +1,52 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-96w4-j272-7q82",
+  "modified": "2026-12-02T18:31:54Z",
+  "published": "2026-12-02T18:31:54Z",
+  "aliases": [
+    "CVE-2026-142333"
+  ],
+  "details": "Palmr through 3.3.2-beta contains an authorization bypass vulnerability that allows authenticated low-privileged users to claim other users' storage objects by supplying an arbitrary objectName to the registerFile handler. Attackers who know another user's object key can register a file record for it, then delete that user's stored file via DELETE /files/:id or download reverse-share files lacking their own records.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:L/I:H/A:H"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:H/AT:P/PR:L/UI:N/VC:L/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142333"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/kyantech/Palmr/commit/6d785dc2b2d13ea41e74ffab6688571f34580b3c"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/kyantech/Palmr/blob/v3.3.2-beta/apps/server/src/modules/file/controller.ts#L201-L270"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/kyantech/Palmr/blob/v3.3.2-beta/apps/server/src/modules/file/controller.ts#L58-L125"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/palmr-through-3.3.2-beta-authorization-bypass-via-post-files-file-registration"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-639"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-02T17:18:04Z"
+  }
+}

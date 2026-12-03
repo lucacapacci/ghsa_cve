@@ -1,0 +1,37 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-pr8p-pv44-r68p",
+  "modified": "2026-12-03T06:30:34Z",
+  "published": "2026-12-03T06:30:34Z",
+  "aliases": [
+    "CVE-2026-142801"
+  ],
+  "details": "In the Linux kernel, the following vulnerability has been resolved:\n\ndrm/msm: Fix vm_bo use-after-free in with_vm_locks()\n\nThe unwind loop drops the vm_bo reference taken while locking before\nadvancing to the next entry.  drm_gpuvm_bo_put() may drop the last\nreference, removing and freeing the vm_bo, after which the plain list\niterator dereferences freed memory to advance.\n\nUse the safe iterator, which saves the next entry before the body runs.\n\nPatchwork: https://patchwork.freedesktop.org/patch/754331/",
+  "severity": [],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142801"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/3bcce6db59400fb643348179cd1f2a22a274b0e5"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/81878aa1a2f551f51a3d3aef2a9509503ec34d8b"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/a1fe31028ad6ddad4fa0ee086317fc1b00fbada1"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [],
+    "severity": null,
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-03T04:18:13Z"
+  }
+}

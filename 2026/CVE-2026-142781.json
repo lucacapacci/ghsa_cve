@@ -1,0 +1,60 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-pcp8-4p8w-85rw",
+  "modified": "2026-12-03T03:31:36Z",
+  "published": "2026-12-03T03:31:35Z",
+  "aliases": [
+    "CVE-2026-142781"
+  ],
+  "details": "GPAC through 26.07.0 contains an out-of-bounds read vulnerability in vobsub_get_subpic_duration() that allows attackers to read past heap buffers by supplying crafted VobSub files. Attackers can craft a .idx/.sub pair whose control sequence commands end exactly at the packet end without termination, causing a one-byte heap over-read that crashes the application.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:N/I:N/A:L"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:P/VC:N/VI:N/VA:L/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142781"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/gpac/gpac/issues/4097"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/gpac/gpac/pull/4101"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/gpac/gpac/commit/798d9d5c738c39e327b7144b48a97b82a3b9985d"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/gpac/gpac"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/gpac/gpac/blob/v26.07.0/src/media_tools/vobsub.c#L501-L536"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/gpac-through-26.07.0-out-of-bounds-read-in-vobsub-get-subpic-duration-command-loop"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-125"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-03T03:18:44Z"
+  }
+}

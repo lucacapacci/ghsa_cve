@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-j8r7-6jhr-hf43",
+  "modified": "2026-12-02T18:31:57Z",
+  "published": "2026-12-02T18:31:57Z",
+  "aliases": [
+    "CVE-2026-142503"
+  ],
+  "details": "libheif 1.22.0 before 1.23.6 contains a reachable assertion in ImageItem_Grid::decode_and_paste_tile_image() that allows attackers to crash applications by supplying grid images with oversized alpha planes. Attackers can craft a HEIF file containing a grid of uncompressed (unci) tiles with a 64-bit alpha component to terminate the decoding application or trigger an undefined shift.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:N/I:N/A:H"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:P/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "WEB",
+      "url": "https://github.com/strukturag/libheif/security/advisories/GHSA-3gwx-cjv4-jr74"
+    },
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142503"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/strukturag/libheif/commit/858398f9654113b5b049beb8f2855a8e291fde19"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/strukturag/libheif/blob/v1.23.5/libheif/image-items/grid.cc#L566-L570"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/strukturag/libheif/releases/tag/v1.23.6"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/libheif-1.22.0-before-1.23.6-reachable-assertion-dos-via-grid-image-alpha-plane"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-617"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-02T18:19:03Z"
+  }
+}

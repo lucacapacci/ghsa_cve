@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-c88g-5jxx-h8p8",
+  "modified": "2026-12-03T15:31:32Z",
+  "published": "2026-12-03T15:31:32Z",
+  "aliases": [
+    "CVE-2026-137855"
+  ],
+  "details": "A case-handling vulnerability in the email HTML sanitizers of Zimbra Collaboration Suite (ZCS) allows an unauthenticated sender to bypass the restriction on forms targeting the Zimbra host. The sanitizer compares a lowercased hostname with the request host, then attempts a case-sensitive replacement of that lowercase value in the original URL. An uppercase or mixed-case hostname can therefore remain unchanged even though the browser treats it as the same origin. A signed-in Classic recipient who submits the crafted form can send an authenticated request to the Zimbra host. This does not bypass the destination endpoint's own authorization or CSRF protections; a state-changing exploit requires a suitable endpoint. ZCS 10.1.0 through 10.1.21 are affected.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:P/AC:H/PR:H/UI:R/S:U/C:N/I:N/A:N"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137855"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/jburgess-r7/zimbra-vulnerability-tracker"
+    },
+    {
+      "type": "WEB",
+      "url": "https://rapid7.com/blog/post/ve-calendar-forgery-and-stored-xss-in-zimbra-part-2"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-178"
+    ],
+    "severity": "LOW",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-03T13:17:06Z"
+  }
+}

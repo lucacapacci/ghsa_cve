@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-88wc-6xff-q3rc",
+  "modified": "2026-12-02T15:32:16Z",
+  "published": "2026-12-02T15:32:16Z",
+  "aliases": [
+    "CVE-2026-109905"
+  ],
+  "details": "A integer-underflow triggering a heap buffer overflow in set_bli_loader_entries in SUSE patches for grub2 could be used by attackers with broken UEFI entries to cause an endless loop or a crash.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:P/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:L"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-109905"
+    },
+    {
+      "type": "WEB",
+      "url": "https://bugzilla.suse.com/show_bug.cgi?id=1284765"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-122"
+    ],
+    "severity": "LOW",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-02T13:17:10Z"
+  }
+}

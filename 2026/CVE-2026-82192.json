@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-gfpm-742h-3j75",
+  "modified": "2026-12-02T15:32:21Z",
+  "published": "2026-12-02T15:32:21Z",
+  "aliases": [
+    "CVE-2026-82192"
+  ],
+  "details": "Joomla Extension - rsjoomla.com - Unauthenticated access to uploaded files in RSForm!Pro extension < 3.5.0 - Files uploaded through forms are stored in a web-accessible directory using a predictable, time-based filename prefix, allowing unauthenticated attackers to access uploaded files. Version 3.5.0 adds a 'Disable Direct Downloads' option and a random filename prefix; on updated installations the option is disabled by default and previously uploaded files keep their predictable names.",
+  "severity": [
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-82192"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.rsjoomla.com/joomla-extensions/joomla-form.html"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.rsjoomla.com/support/documentation/rsform-pro/changelog/rsform-pro-changelog.html"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-552"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-02T15:17:29Z"
+  }
+}

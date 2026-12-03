@@ -1,0 +1,52 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-ffj7-h9rg-vgv2",
+  "modified": "2026-12-02T18:31:54Z",
+  "published": "2026-12-02T18:31:54Z",
+  "aliases": [
+    "CVE-2026-142332"
+  ],
+  "details": "Palmr through 3.3.2-beta contains an arbitrary file overwrite vulnerability that allows unauthenticated reverse-share link holders to obtain presigned PUT URLs for any object key by supplying an arbitrary objectName. Attackers can call the reverse-shares presigned-url endpoints with another user's object key, bypassing the reverse-share prefix, to overwrite that user's stored files with arbitrary content.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:H/A:L"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:N/VI:H/VA:L/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142332"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/kyantech/Palmr/commit/6d785dc2b2d13ea41e74ffab6688571f34580b3c"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/kyantech/Palmr/blob/v3.3.2-beta/apps/server/src/modules/reverse-share/dto.ts#L113-L115"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/kyantech/Palmr/blob/v3.3.2-beta/apps/server/src/modules/reverse-share/service.ts#L206-L246"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/palmr-through-3.3.2-beta-arbitrary-file-overwrite-via-reverse-share-presigned-url"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-639"
+    ],
+    "severity": "HIGH",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-02T17:18:04Z"
+  }
+}

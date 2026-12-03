@@ -1,0 +1,33 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-c657-5mrj-g625",
+  "modified": "2026-12-03T12:31:09Z",
+  "published": "2026-12-03T12:31:09Z",
+  "aliases": [
+    "CVE-2026-143250"
+  ],
+  "details": "In the Linux kernel, the following vulnerability has been resolved:\n\ndrm/xe/guc: Protect timeout handling from device unplug\n\nThe GuC scheduler timeout callback accesses device and GT state while\nhandling a timed-out job. Guard the callback with drm_dev_enter() and\ndrm_dev_exit() so device unplug waits for in-flight timeout handling.\nIf unplug has already started, mark the job with -ENODEV and return it\nto the scheduler for cleanup.\n\n(cherry picked from commit 3e9a95f3df5b0f9de163c5ee4e4e287750ef9655)",
+  "severity": [],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143250"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/78945c8c44bb2cfd6e5d2f762535efce0cefb086"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/ae46556995d2c14397927e05310f9cbecdbaf9bf"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [],
+    "severity": null,
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-03T10:18:04Z"
+  }
+}

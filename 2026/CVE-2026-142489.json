@@ -1,0 +1,60 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-j769-c89x-crhg",
+  "modified": "2026-12-02T18:31:55Z",
+  "published": "2026-12-02T18:31:55Z",
+  "aliases": [
+    "CVE-2026-142489"
+  ],
+  "details": "Weborf before 1.8 contains a CRLF injection vulnerability in auth_check_request() in auth.c that allows unauthenticated remote attackers to bypass the external authentication provider. Attackers can embed percent-encoded CRLF sequences in the request URI to forge the client IP, method, username and password fields, gaining WebDAV write access and potentially remote code execution.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142489"
+    },
+    {
+      "type": "WEB",
+      "url": "https://codeberg.org/ltworf/weborf/commit/16f846e63468c11299f50f852594d06fcb6fd415"
+    },
+    {
+      "type": "WEB",
+      "url": "https://codeberg.org/ltworf/weborf/commit/de943f29af565ba820340d14dd5c9d5d4815679d"
+    },
+    {
+      "type": "WEB",
+      "url": "https://codeberg.org/ltworf/weborf/releases/tag/1.8"
+    },
+    {
+      "type": "WEB",
+      "url": "https://codeberg.org/ltworf/weborf/src/tag/1.7/auth.c#L135"
+    },
+    {
+      "type": "WEB",
+      "url": "https://johnjean.io/advisories/weborf-unauthenticated-remote-code-execution"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/weborf-before-1.8-authentication-bypass-via-crlf-injection-in-auth-check-request"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-93"
+    ],
+    "severity": "CRITICAL",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-02T18:19:00Z"
+  }
+}

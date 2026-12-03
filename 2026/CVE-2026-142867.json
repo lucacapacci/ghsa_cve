@@ -1,0 +1,33 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-m5q2-92ww-xx9v",
+  "modified": "2026-12-03T06:30:36Z",
+  "published": "2026-12-03T06:30:36Z",
+  "aliases": [
+    "CVE-2026-142867"
+  ],
+  "details": "In the Linux kernel, the following vulnerability has been resolved:\n\nACPI: SBS: Fix NULL pointer dereference on allocation failure\n\nacpi_sbs_probe() jumps to the common error path when kzalloc_obj()\nfails, but platform_set_drvdata() is only called after the allocation\nsucceeds.\n\nThe error path calls acpi_sbs_remove(), which retrieves the unset\ndriver data and dereferences the resulting NULL pointer when locking\nsbs->lock, causing a NULL pointer dereference.\n\nReturn -ENOMEM directly when the allocation fails, since no resources\nhave been initialized at that point and there is nothing to clean up.\n\nThis issue was found by manual code inspection.",
+  "severity": [],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142867"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/2b30842e52d9a364428b598f5edd4b12fa772f5a"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/95eb501ca34540176b8cc9d1ddf7cea1d62b172e"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [],
+    "severity": null,
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-03T04:18:24Z"
+  }
+}

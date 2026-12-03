@@ -1,0 +1,60 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-pfw8-rmvf-ghq5",
+  "modified": "2026-12-03T09:31:13Z",
+  "published": "2026-12-03T09:31:13Z",
+  "aliases": [
+    "CVE-2026-140030"
+  ],
+  "details": "The Product Filter for WooCommerce by WBW plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'display_name' parameter in all versions up to, and including, 4.0.1 due to insufficient input sanitization and output escaping. This makes it possible for authenticated attackers, with subscriber-level access and above, to inject arbitrary web scripts in pages that will execute whenever a user accesses an injected page. This vulnerability only affects Author filters rendered by the classic/legacy frontend engine; filters using the engine 4 renderer correctly apply esc_attr() to the display_name output and are not affected.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:L/I:L/A:N"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140030"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/wpcodefactory/woo-product-filter"
+    },
+    {
+      "type": "WEB",
+      "url": "https://plugins.trac.wordpress.org/browser/woo-product-filter/tags/4.0.0/classes/class-woobewoo-pf-html.php#L127"
+    },
+    {
+      "type": "WEB",
+      "url": "https://plugins.trac.wordpress.org/browser/woo-product-filter/tags/4.0.0/modules/woofilters/js/frontend.woofilters.js#L1675"
+    },
+    {
+      "type": "WEB",
+      "url": "https://plugins.trac.wordpress.org/browser/woo-product-filter/tags/4.0.0/modules/woofilters/views/class-woobewoo-pf-woofilters-view.php#L2415"
+    },
+    {
+      "type": "WEB",
+      "url": "https://plugins.trac.wordpress.org/browser/woo-product-filter/tags/4.0.0/modules/woofilters/views/class-woobewoo-pf-woofilters-view.php#L3629"
+    },
+    {
+      "type": "WEB",
+      "url": "https://plugins.trac.wordpress.org/changeset/3839328/woo-product-filter/trunk/modules/woofilters/views/class-woobewoo-pf-woofilters-view.php"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.wordfence.com/threat-intel/vulnerabilities/id/fd57c527-1755-4a86-945e-4986f5ffce04?source=cve"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-79"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-03T07:17:24Z"
+  }
+}

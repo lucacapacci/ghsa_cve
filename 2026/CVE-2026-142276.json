@@ -1,0 +1,48 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-m38m-gh45-xv36",
+  "modified": "2026-12-02T18:31:50Z",
+  "published": "2026-12-02T18:31:50Z",
+  "aliases": [
+    "CVE-2026-142276"
+  ],
+  "details": "KitchenOwl through 0.9.1 contains an insecure direct object reference vulnerability in removePlannedRecipeById that allows authenticated users to read other households' private recipes without authorization checks. Attackers can send DELETE requests with their own household ID and sequential foreign recipe IDs to enumerate recipe names, descriptions, sources and photos.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:N/A:N"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142276"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/TomBursch/kitchenowl/blob/v0.9.1/backend/app/controller/planner/planner_controller.py#L114-L137"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/TomBursch/kitchenowl/blob/v0.9.1/backend/app/controller/recipe/recipe_controller.py#L65-L78"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/kitchenowl-through-0.9.1-idor-via-planner-recipe-removal-endpoint"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-639"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-02T17:17:55Z"
+  }
+}

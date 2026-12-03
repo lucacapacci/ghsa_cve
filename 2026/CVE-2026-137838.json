@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-4fqg-6335-vm29",
+  "modified": "2026-12-03T12:31:18Z",
+  "published": "2026-12-03T12:31:18Z",
+  "aliases": [
+    "CVE-2026-137838"
+  ],
+  "details": "A stored cross-site scripting vulnerability in the Standard HTML print renderer of Zimbra Collaboration Suite (ZCS) allows an ordinary mailbox user to execute JavaScript in another user's browser. The printconversations page inserts a stored message Subject into HTML without encoding it. An attacker can place a crafted message in a publicly shared folder and give a signed-in victim the resulting conversation-print URL. Opening that URL executes the stored payload in the Zimbra origin, allowing mailbox data access and authenticated actions as the victim. ZCS 10.1.0 through 10.1.21 are affected.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:R/S:C/C:H/I:H/A:N"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137838"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/jburgess-r7/zimbra-vulnerability-tracker"
+    },
+    {
+      "type": "WEB",
+      "url": "https://rapid7.com/blog/post/ve-calendar-forgery-and-stored-xss-in-zimbra-part-2"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-79"
+    ],
+    "severity": "HIGH",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-03T12:18:06Z"
+  }
+}

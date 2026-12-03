@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-pj69-2hx6-qxcv",
+  "modified": "2026-12-02T15:32:16Z",
+  "published": "2026-12-02T15:32:16Z",
+  "aliases": [
+    "CVE-2026-109907"
+  ],
+  "details": "Lack of returning errors in insert_dir in SUSE specific patches to grub2 before 2.12 could be used by physical close attackers to crash the bootloader, and potentially execute code.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:P/AC:H/PR:N/UI:N/S:U/C:N/I:L/A:L"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-109907"
+    },
+    {
+      "type": "WEB",
+      "url": "https://bugzilla.suse.com/show_bug.cgi?id=1284765"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-393"
+    ],
+    "severity": "LOW",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-02T13:17:10Z"
+  }
+}

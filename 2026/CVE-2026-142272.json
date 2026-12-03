@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-c2q5-7pqg-8h2w",
+  "modified": "2026-12-02T18:31:50Z",
+  "published": "2026-12-02T18:31:50Z",
+  "aliases": [
+    "CVE-2026-142272"
+  ],
+  "details": "Seafile Seahub before 13.0.31 and 14.0.0 through 14.0.11 contains a server-side request forgery vulnerability that allows unauthenticated attackers to plant OCM shares with an unvalidated seafileServiceURL via POST /api/v2.1/ocm/shares/. A low-privileged user addressing the share to their own account can browse it to make the server request loopback, private network, or cloud metadata addresses and read JSON responses.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:L/I:L/A:N"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:L/VI:L/VA:N/SC:L/SI:L/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142272"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/haiwen/seahub/pull/9776"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/haiwen/seahub/commit/01b79c77a645d59112a557dedb2310eb5723ba35"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/haiwen/seahub/blob/v14.0.11-server/seahub/api2/endpoints/ocm.py#L100-L216"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/haiwen/seahub/blob/v14.0.11-server/seahub/api2/endpoints/ocm_repos.py#L27-L65"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/seafile-seahub-before-13.0.31-and-14.0.0-through-14.0.11-ssrf-via-ocm-share-seafileserviceurl"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-918"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-02T17:17:54Z"
+  }
+}

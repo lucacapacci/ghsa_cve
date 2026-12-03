@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-w9g2-5vpv-wcc3",
+  "modified": "2026-12-03T15:31:32Z",
+  "published": "2026-12-03T15:31:32Z",
+  "aliases": [
+    "CVE-2026-138702"
+  ],
+  "details": "Telerik UI for Blazor versions 1.0.0 through 16.0.0 contain a memory leak in aggregate data operations, including Grid aggregates. If an application exposes these operations to untrusted users, repeated requests can exhaust server memory and make the application unavailable. The application controls whether authentication is required. A fix is planned for version 16.1.0.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138702"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.telerik.com/blazor-ui/documentation/knowledge-base/kb-security-datasource-memory-leak-vulnerability-cve-2026-138702"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-401"
+    ],
+    "severity": "HIGH",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-03T13:17:07Z"
+  }
+}

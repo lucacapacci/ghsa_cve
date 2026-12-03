@@ -1,0 +1,48 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-33vg-v9g6-99q6",
+  "modified": "2026-12-02T18:31:39Z",
+  "published": "2026-12-02T18:31:39Z",
+  "aliases": [
+    "CVE-2026-142085"
+  ],
+  "details": "Netatalk 4.0.0 before 4.6.1 contains an out-of-bounds write vulnerability in the pap client (bin/pap/pap.c), which uses the printer-supplied status length byte as a signed char in memcpy() into a 1024-byte stack buffer without validating it. A malicious or compromised PAP printer can return a status response with a length byte of 0x80 or higher, which converts to a huge copy length and overflows the stack when a user runs pap against that printer.",
+  "severity": [
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "WEB",
+      "url": "https://github.com/Netatalk/netatalk/security/advisories/GHSA-cwhm-fxjv-r685"
+    },
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142085"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/Netatalk/netatalk/commit/62821dd35ee77530bfe39615389d5ddbafc0e427"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/Netatalk/netatalk"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/Netatalk/netatalk/releases/tag/netatalk-4-6-1"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-787"
+    ],
+    "severity": "HIGH",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-02T16:17:53Z"
+  }
+}

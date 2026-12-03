@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-h9h2-vr9h-57x5",
+  "modified": "2026-12-03T15:31:32Z",
+  "published": "2026-12-03T15:31:32Z",
+  "aliases": [
+    "CVE-2026-137854"
+  ],
+  "details": "A local privilege escalation vulnerability in the core packaging of Zimbra Collaboration Suite (ZCS) allows the Unix zimbra account to install root-executed logrotate commands. During package configuration, the root post-installation script copies the service-writable /opt/zimbra/conf/zmlogrotate file into /etc/logrotate.d/zimbra without validating its contents. An attacker can stage a valid configuration containing an action block. After an administrator reconfigures the affected core package, a subsequent qualifying root logrotate run executes that action as root. ZCS 10.1.0 through 10.1.21 are affected.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:L/AC:L/PR:L/UI:R/S:U/C:H/I:H/A:H"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137854"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/jburgess-r7/zimbra-vulnerability-tracker"
+    },
+    {
+      "type": "WEB",
+      "url": "https://rapid7.com/blog/post/ve-calendar-forgery-and-stored-xss-in-zimbra-part-2"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-15"
+    ],
+    "severity": "HIGH",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-03T13:17:06Z"
+  }
+}
