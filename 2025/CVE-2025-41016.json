@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-hg8p-w94g-466w",
-  "modified": "2025-11-24T15:30:28Z",
+  "modified": "2026-12-04T15:31:34Z",
   "published": "2025-11-24T15:30:28Z",
   "aliases": [
     "CVE-2025-41016"

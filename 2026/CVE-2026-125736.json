@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-pjjr-wqfx-jv4q",
+  "modified": "2026-12-04T12:31:17Z",
+  "published": "2026-12-04T12:31:17Z",
+  "aliases": [
+    "CVE-2026-125736"
+  ],
+  "details": "ZohoCorp ManageEngine Applications Manager versions 182000 and below were affected by an denial-of-service vulnerability in the management shutdown socket, allowing user to shut down the server by exploiting a default account password used in the challenge-response authentication mechanism.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125736"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.manageengine.com/products/applications_manager/security-updates/security-updates-cve-2026-125736.html"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-521"
+    ],
+    "severity": "HIGH",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-04T12:18:32Z"
+  }
+}

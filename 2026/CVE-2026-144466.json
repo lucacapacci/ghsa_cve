@@ -1,0 +1,48 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-p797-cq34-ch62",
+  "modified": "2026-12-04T12:31:17Z",
+  "published": "2026-12-04T12:31:17Z",
+  "aliases": [
+    "CVE-2026-144466"
+  ],
+  "details": "Dolibarr ERP CRM 21.0.0 before 24.0.0 contains an incorrect authorization vulnerability in Form::selectForFormsList() in htdocs/core/class/html.form.class.php, which limits the rows returned to external users to their own third party only for objects that store fk_soc themselves. For line objects whose customer is stored on the parent record, such as commercial proposal lines, it joins the parent table without filtering on the parent's fk_soc. External users with read access to the parent module can query the selector, for example through htdocs/core/ajax/selectobject.php, and list line data belonging to other customers, including parent references, product labels and line descriptions.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:N/A:N"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144466"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/Dolibarr/dolibarr/commit/cc8cca3a04f0a76baa1ea00ca8d7396c1480c21f"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/Dolibarr/dolibarr"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/Dolibarr/dolibarr/releases/tag/24.0.0"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-863"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-04T11:17:18Z"
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-c9j8-59j5-c3wm",
+  "modified": "2026-12-04T15:31:43Z",
+  "published": "2026-12-04T15:31:43Z",
+  "aliases": [
+    "CVE-2026-144954"
+  ],
+  "details": "CommaFeed before 7.5.0 contains an HTML injection vulnerability in UserREST.buildEmailContent that allows unauthenticated attackers to inject markup by registering usernames containing HTML. Attackers can register using a victim's unverified email, then call POST /rest/user/passwordReset to send genuine recovery emails containing spoofed phishing content.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:N/I:L/A:N"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:N/VI:L/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "WEB",
+      "url": "https://github.com/Athou/commafeed/security/advisories/GHSA-h9hh-6jmc-mvr9"
+    },
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144954"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/Athou/commafeed/commit/ddff408afe45cf0eccc01d098f80aa56e20ad939"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/Athou/commafeed/blob/7.4.1/commafeed-server/src/main/java/com/commafeed/frontend/resource/UserREST.java#L415-L419"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/Athou/commafeed/releases/tag/7.5.0"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/commafeed-before-7.5.0-html-injection-via-username-in-password-recovery-email"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-79"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-04T15:17:34Z"
+  }
+}

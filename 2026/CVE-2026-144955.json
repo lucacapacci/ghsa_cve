@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-fmw4-frh9-x8pr",
+  "modified": "2026-12-04T15:31:43Z",
+  "published": "2026-12-04T15:31:43Z",
+  "aliases": [
+    "CVE-2026-144955"
+  ],
+  "details": "Style Dictionary 4.3.0 before 5.7.1 contains a prototype pollution vulnerability in convertTokenData that allows attackers to modify Object.prototype by supplying nested token keys. Attackers can submit a token key descending through an existing leaf token, such as a.__proto__.polluted, to pollute global prototypes, altering application logic or causing denial of service.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:L/A:L"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:N/VI:L/VA:L/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "WEB",
+      "url": "https://github.com/style-dictionary/style-dictionary/security/advisories/GHSA-m4pr-rgwp-x36r"
+    },
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144955"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/style-dictionary/style-dictionary/commit/c3c37e19547d275f390875d29e911c75385ea83c"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/style-dictionary/style-dictionary/blob/v5.7.0/lib/utils/convertTokenData.js#L32-L51"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/style-dictionary/style-dictionary/releases/tag/v5.7.1"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/style-dictionary-4.3.0-before-5.7.1-prototype-pollution-via-converttokendata"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-1321"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-04T15:17:34Z"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-47xf-9jfg-fqw3",
+  "modified": "2026-12-04T15:31:42Z",
+  "published": "2026-12-04T15:31:42Z",
+  "aliases": [
+    "CVE-2026-129965"
+  ],
+  "details": "The Velociraptor query() plugin allows a user to run a query in another org. In Vulnerable versions of Velociraptor, the plugin does not check that the user has a minimal permission in the target org of READ_RESULTS, but allows the query to proceed in the target org. A few plugins assume the user already has the minimal READ_RESULTS permission and do not check this permission - leading to some information leakage. Any VQL plugins which perform more critical work, do check the permissions and correctly deny the operation, so this issue only results in some information leakage such as client nonce and tools configuration.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:N/A:N"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-129965"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/Velocidex/velociraptor/commit/32624c7f675e7999bda35c3603bbfc05535d1b01"
+    },
+    {
+      "type": "WEB",
+      "url": "http://docs.velociraptor.app/announcements/advisories/cve-2026-129965"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-863"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-04T14:18:09Z"
+  }
+}

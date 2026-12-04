@@ -1,0 +1,25 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-4m3r-xfqv-f257",
+  "modified": "2026-12-04T12:31:17Z",
+  "published": "2026-12-04T12:31:17Z",
+  "aliases": [
+    "CVE-2026-141072"
+  ],
+  "details": "Rejected reason: Not a valid vulnerability.",
+  "severity": [],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141072"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [],
+    "severity": null,
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-04T11:17:18Z"
+  }
+}

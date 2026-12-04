@@ -1,0 +1,52 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-vjfv-5q3c-jv2r",
+  "modified": "2026-12-04T15:31:45Z",
+  "published": "2026-12-04T15:31:45Z",
+  "aliases": [
+    "CVE-2026-144970"
+  ],
+  "details": "APSW through 3.54.1.0 contains an sql injection vulnerability in the shell's _fmt_sql_identifier function that wraps double-quoted names in square brackets without escaping closing brackets. Attackers can supply a crafted database with a malicious table name that executes SQL when the victim runs .dump and again when the dump is restored.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:L/I:H/A:N"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:P/VC:L/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144970"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/rogerbinns/apsw/issues/647"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/rogerbinns/apsw/blob/3.54.1.0/apsw/shell.py#L1478-L1487"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/rogerbinns/apsw/blob/3.54.1.0/apsw/shell.py#L455-L468"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/apsw-through-3.54.1.0-sql-injection-via-shell-dump-identifier-quoting"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-89"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-04T15:17:37Z"
+  }
+}

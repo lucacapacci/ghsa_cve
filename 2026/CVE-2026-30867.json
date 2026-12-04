@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-r3fr-7m74-q7g2",
-  "modified": "2026-04-03T21:33:58Z",
+  "modified": "2026-12-04T17:10:59Z",
   "published": "2026-04-03T21:33:58Z",
   "aliases": [
     "CVE-2026-30867"
@@ -18,7 +18,7 @@
     {
       "package": {
         "ecosystem": "SwiftURL",
-        "name": "CocoaMQTT"
+        "name": "github.com/emqx/CocoaMQTT"
       },
       "ranges": [
         {

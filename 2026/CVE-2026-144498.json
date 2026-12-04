@@ -1,0 +1,48 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-vp5f-p5cf-rh7v",
+  "modified": "2026-12-04T12:31:17Z",
+  "published": "2026-12-04T12:31:17Z",
+  "aliases": [
+    "CVE-2026-144498"
+  ],
+  "details": "Dolibarr ERP CRM 11.0.0 before 24.0.0 contains a stored cross-site scripting vulnerability in showDirectPublicLink() in htdocs/core/lib/ticket.lib.php, which builds the ticket's public interface URL from the stored origin_email and track_id values and prints it unescaped inside double-quoted HTML attributes on the ticket card. Attackers who can set a ticket's origin email address to a value containing a double quote, such as senders of email that an email collector turns into tickets, can inject HTML attributes and execute JavaScript in the browser of a user who opens the ticket card while the public ticket interface is enabled.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:C/C:L/I:L/A:N"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:P/VC:N/VI:N/VA:N/SC:L/SI:L/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144498"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/Dolibarr/dolibarr/commit/2d765488acb3f61cc9ebf65969df4bb83df2da15"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/Dolibarr/dolibarr"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/Dolibarr/dolibarr/releases/tag/24.0.0"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-79"
+    ],
+    "severity": "LOW",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-04T11:17:18Z"
+  }
+}

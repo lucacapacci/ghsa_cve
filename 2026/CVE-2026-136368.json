@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-xv9h-rwwq-3hpj",
+  "modified": "2026-12-04T12:31:18Z",
+  "published": "2026-12-04T12:31:18Z",
+  "aliases": [
+    "CVE-2026-136368"
+  ],
+  "details": "Joomla Extension - joomboost.com - Unauthenticated IDOR in public invoice and quote view in JoomInvoice extension 1.0.0-6.5.2 - The public invoice and quote view did not verify that the requester is the client or holds the emailed link, allowing any visitor to access arbitrary invoices and quotes by changing the identifier.",
+  "severity": [
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136368"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.joomboost.com/components-changelogs/462-joominvoice-changelog.html/release-1027"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.joomboost.com/joomla-components/213-joominvoice.html"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-639"
+    ],
+    "severity": "HIGH",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-04T12:18:34Z"
+  }
+}

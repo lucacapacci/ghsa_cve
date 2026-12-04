@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-r2x5-984r-fjw9",
+  "modified": "2026-12-04T15:31:42Z",
+  "published": "2026-12-04T15:31:42Z",
+  "aliases": [
+    "CVE-2026-144906"
+  ],
+  "details": "A flaw was found in the UMA permission grant implementation of Keycloak, an identity and access management solution. The issue occurs when the server processes an ID token as a claim token but fails to properly verify the current status of the user account or the validity of the underlying session. This allows an attacker with valid client credentials to obtain new access tokens for a user even after that user has been disabled or their session has expired.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:L/A:N"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144906"
+    },
+    {
+      "type": "WEB",
+      "url": "https://access.redhat.com/security/cve/CVE-2026-144906"
+    },
+    {
+      "type": "WEB",
+      "url": "https://bugzilla.redhat.com/show_bug.cgi?id=2590872"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-287"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-04T13:17:17Z"
+  }
+}
