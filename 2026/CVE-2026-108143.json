@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-r5w7-2v8j-rpjr",
+  "modified": "2026-12-03T21:33:02Z",
+  "published": "2026-12-03T21:33:02Z",
+  "aliases": [
+    "CVE-2026-108143"
+  ],
+  "details": "A vulnerability in the identity service of Veeam Backup & Replication allows an attacker who controls a managed backup infrastructure host to obtain Backup Administrator access to the backup server. Authorization codes issued by the identity service are not bound to the client or redirect URI they were issued for and can be redeemed without client authentication. As a result, a code delivered to the compromised host when a Backup Administrator opens that host's update page can be exchanged for an access token that carries the administrator's privileges.",
+  "severity": [
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:P/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-108143"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.veeam.com/kb4948"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-283"
+    ],
+    "severity": "HIGH",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-03T19:17:15Z"
+  }
+}

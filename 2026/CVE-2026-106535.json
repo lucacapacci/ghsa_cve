@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-4pj7-p999-46h8",
-  "modified": "2026-11-16T18:30:38Z",
+  "modified": "2026-12-04T03:30:55Z",
   "published": "2026-11-16T18:30:38Z",
   "aliases": [
     "CVE-2026-106535"
@@ -18,6 +18,10 @@
     {
       "type": "ADVISORY",
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-106535"
+    },
+    {
+      "type": "WEB",
+      "url": "https://lists.debian.org/debian-lts-announce/2026/12/msg00005.html"
     },
     {
       "type": "WEB",

@@ -1,0 +1,60 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-f634-6rhm-8j48",
+  "modified": "2026-12-04T00:31:34Z",
+  "published": "2026-12-04T00:31:33Z",
+  "aliases": [
+    "CVE-2026-144452"
+  ],
+  "details": "greptimedb-mcp-server before 0.6.2 contains a read-only mode bypass vulnerability in security_gate that allows attackers to run write statements by hiding them behind comment markers inside SQL string literals. Attackers influencing model-generated SQL, such as through prompt injection, can stack INSERT, DELETE, or DROP statements via execute_sql to modify or destroy data.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:N/I:H/A:H"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:P/VC:N/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "WEB",
+      "url": "https://github.com/GreptimeTeam/greptimedb-mcp-server/security/advisories/GHSA-v2wh-92mj-qxq7"
+    },
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144452"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/GreptimeTeam/greptimedb-mcp-server/pull/57"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/GreptimeTeam/greptimedb-mcp-server/commit/80ffa31d571415eb5b506dee30d8d001c001dec1"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/GreptimeTeam/greptimedb-mcp-server/blob/v0.6.1/src/greptimedb_mcp_server/utils.py#L21-L75"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/GreptimeTeam/greptimedb-mcp-server/releases/tag/v0.6.2"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/greptimedb-mcp-server-before-0.6.2-read-only-bypass-via-comment-markers-in-strings"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-184"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-04T00:19:12Z"
+  }
+}

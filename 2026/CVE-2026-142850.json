@@ -1,13 +1,18 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-3p3g-6g4w-9fq9",
-  "modified": "2026-12-03T06:30:35Z",
+  "modified": "2026-12-04T06:31:05Z",
   "published": "2026-12-03T06:30:35Z",
   "aliases": [
     "CVE-2026-142850"
   ],
   "details": "In the Linux kernel, the following vulnerability has been resolved:\n\ncrypto: nx - validate 'ignore' before subtracting in decompress\n\nThe decompress() function subtracts the header-supplied `ignore` value\n(a u16 from the compressed stream) from `dlen` (the number of bytes\nproduced by the decompressor) without checking that ignore <= dlen.\n\nIf a caller decompresses a crafted buffer where `hdr->ignore` exceeds\nthe actual decompressed length, the subtraction wraps around to a\nnear-UINT_MAX value.  The subsequent memcpy() then copies gigabytes of\ndata past the destination buffer, causing an out-of-bounds kernel write.\n\nAdd a bounds check before the subtraction and return -EINVAL if the\nvalue is inconsistent.",
-  "severity": [],
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H"
+    }
+  ],
   "affected": [],
   "references": [
     {
@@ -49,7 +54,7 @@
   ],
   "database_specific": {
     "cwe_ids": [],
-    "severity": null,
+    "severity": "HIGH",
     "github_reviewed": false,
     "github_reviewed_at": null,
     "nvd_published_at": "2026-12-03T04:18:21Z"

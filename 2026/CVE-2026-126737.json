@@ -1,13 +1,18 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-5j6j-7xpf-6fxg",
-  "modified": "2026-11-26T03:30:25Z",
+  "modified": "2026-12-03T18:33:41Z",
   "published": "2026-11-26T03:30:25Z",
   "aliases": [
     "CVE-2026-126737"
   ],
   "details": "Incorrect Authorization vulnerability in Drupal Mollie for Drupal allows Forceful Browsing. This issue affects Mollie for Drupal versions: from 0.0.0 to 2.3.2.",
-  "severity": [],
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:L"
+    }
+  ],
   "affected": [],
   "references": [
     {
@@ -23,7 +28,7 @@
     "cwe_ids": [
       "CWE-863"
     ],
-    "severity": null,
+    "severity": "MODERATE",
     "github_reviewed": false,
     "github_reviewed_at": null,
     "nvd_published_at": "2026-11-26T01:17:08Z"

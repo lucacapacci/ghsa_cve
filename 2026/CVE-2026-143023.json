@@ -1,13 +1,18 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-5jvq-fhjq-98m5",
-  "modified": "2026-12-03T12:31:02Z",
+  "modified": "2026-12-04T06:31:07Z",
   "published": "2026-12-03T12:31:02Z",
   "aliases": [
     "CVE-2026-143023"
   ],
   "details": "In the Linux kernel, the following vulnerability has been resolved:\n\ndm persistent data: don't ignore writeback errors\n\nAn error returned by ie_cache_writeback could be silently overwritten by\nanother successful ie_cache_writeback. This commit fixes disk_ll_commit,\nso that it doesn't ignore the error and returns it immediatelly.",
-  "severity": [],
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H"
+    }
+  ],
   "affected": [],
   "references": [
     {
@@ -33,7 +38,7 @@
   ],
   "database_specific": {
     "cwe_ids": [],
-    "severity": null,
+    "severity": "HIGH",
     "github_reviewed": false,
     "github_reviewed_at": null,
     "nvd_published_at": "2026-12-03T10:17:29Z"

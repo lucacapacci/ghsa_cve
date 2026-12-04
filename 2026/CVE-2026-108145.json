@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-h4g2-q82p-8w3r",
+  "modified": "2026-12-03T21:33:02Z",
+  "published": "2026-12-03T21:33:02Z",
+  "aliases": [
+    "CVE-2026-108145"
+  ],
+  "details": "A vulnerability in Veeam Backup & Replication allows an authenticated user with the Backup Operator role to execute arbitrary commands on the backup server with the privileges of the Veeam Backup Service, which is SYSTEM on Windows-based servers. The job management interface of the backup service lets this role modify backup job options, including the pre-job script command, even though the role is not permitted to edit jobs. The user can then start the job to run the injected command.",
+  "severity": [
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-108145"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.veeam.com/kb4948"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-863"
+    ],
+    "severity": "CRITICAL",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-03T19:17:16Z"
+  }
+}

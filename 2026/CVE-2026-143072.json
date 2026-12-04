@@ -1,13 +1,18 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-94vx-pqfv-qm73",
-  "modified": "2026-12-03T12:31:04Z",
+  "modified": "2026-12-04T06:31:07Z",
   "published": "2026-12-03T12:31:04Z",
   "aliases": [
     "CVE-2026-143072"
   ],
   "details": "In the Linux kernel, the following vulnerability has been resolved:\n\nwifi: nxpwifi: validate scan response TLV sizes before indexed access\n\nThe scan response handler indexes into TSF and channel-band TLV arrays\nusing a loop counter derived from the number of BSS entries, but never\nchecks whether the TLV data is large enough. A firmware response with\nfewer TLV entries than BSS entries leads to reads past the TLV buffer.\n\nAdd bounds checks that verify each indexed access falls within the\nTLV's declared length before dereferencing.",
-  "severity": [],
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:H"
+    }
+  ],
   "affected": [],
   "references": [
     {
@@ -25,7 +30,7 @@
   ],
   "database_specific": {
     "cwe_ids": [],
-    "severity": null,
+    "severity": "HIGH",
     "github_reviewed": false,
     "github_reviewed_at": null,
     "nvd_published_at": "2026-12-03T10:17:37Z"

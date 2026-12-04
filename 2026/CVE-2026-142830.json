@@ -1,13 +1,18 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-69j4-vwfp-pcf4",
-  "modified": "2026-12-03T06:30:35Z",
+  "modified": "2026-12-04T06:31:04Z",
   "published": "2026-12-03T06:30:35Z",
   "aliases": [
     "CVE-2026-142830"
   ],
   "details": "In the Linux kernel, the following vulnerability has been resolved:\n\nntfs: do not use a stale runlist pointer when undoing $MFT extension\n\nWhen ntfs_mft_data_extend_allocation_nolock() fails after it has\nrebuilt the mapping pairs of the last $MFT data extent, undo_alloc\ntruncates the runlist and then rebuilds the old mapping pairs from rl2,\na pointer into the runlist taken before the truncation.\nntfs_rl_truncate_nolock() can reallocate the runlist, and KASAN then\nreports a use-after-free in ntfs_mapping_pairs_build().\n\nPass the start of the runlist instead, and hold the runlist lock for\nreading while the mapping pairs are built from it.\nntfs_mapping_pairs_build() skips to the element containing the first\nvcn by itself.",
-  "severity": [],
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H"
+    }
+  ],
   "affected": [],
   "references": [
     {
@@ -25,7 +30,7 @@
   ],
   "database_specific": {
     "cwe_ids": [],
-    "severity": null,
+    "severity": "HIGH",
     "github_reviewed": false,
     "github_reviewed_at": null,
     "nvd_published_at": "2026-12-03T04:18:18Z"

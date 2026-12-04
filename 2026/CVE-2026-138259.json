@@ -1,13 +1,18 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-pxwj-v6gj-rwq2",
-  "modified": "2026-11-30T00:30:27Z",
+  "modified": "2026-12-04T00:31:26Z",
   "published": "2026-11-30T00:30:27Z",
   "aliases": [
     "CVE-2026-138259"
   ],
   "details": "HTTP::Message::Signature versions from 0.1.0 before 0.1.1 for Perl decompress a downloaded signatures directory without a size limit.\n\nThe directory is fetched from the host named in the request's Signature-Agent header and decoded according to the response's Content-Encoding, with no limit on the decoded size.\n\nA remote client can name a server that returns a small compressed response which expands to exhaust the verifier's memory.",
-  "severity": [],
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
+    }
+  ],
   "affected": [],
   "references": [
     {
@@ -31,7 +36,7 @@
     "cwe_ids": [
       "CWE-409"
     ],
-    "severity": null,
+    "severity": "HIGH",
     "github_reviewed": false,
     "github_reviewed_at": null,
     "nvd_published_at": "2026-11-29T23:17:00Z"

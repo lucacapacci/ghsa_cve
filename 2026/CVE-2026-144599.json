@@ -1,0 +1,52 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-m3p2-cr5v-5gqm",
+  "modified": "2026-12-04T03:30:58Z",
+  "published": "2026-12-04T03:30:58Z",
+  "aliases": [
+    "CVE-2026-144599"
+  ],
+  "details": "Squidex through 7.24.0 contains an improper authorization vulnerability that allows authenticated users to capture contributor invitations by changing their profile email without verification. Attackers can set their email via POST /account/profile/update to a colleague's unregistered address, receiving that colleague's app or team contributor role and blocking their registration.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:H/PR:L/UI:R/S:U/C:H/I:H/A:N"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:H/AT:P/PR:L/UI:P/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144599"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/Squidex/squidex/blob/7.24.0/backend/src/Squidex.Domain.Apps.Entities/Invitation/InviteUserCommandMiddleware.cs#L64-L81"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/Squidex/squidex/blob/7.24.0/backend/src/Squidex.Domain.Users/DefaultUserService.cs#L240-L254"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/Squidex/squidex/blob/7.24.0/backend/src/Squidex/Areas/IdentityServer/Controllers/Profile/ProfileController.cs#L68-L74"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/squidex-through-7.24.0-contributor-invitation-hijack-via-unverified-profile-email-change"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-345"
+    ],
+    "severity": "HIGH",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-04T02:17:04Z"
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-v8f8-74q3-x93v",
+  "modified": "2026-12-04T00:31:34Z",
+  "published": "2026-12-04T00:31:34Z",
+  "aliases": [
+    "CVE-2026-144474"
+  ],
+  "details": "Knot Resolver 6.0.9 before 6.5.1 contains a loop with unreachable exit condition in validate_keyset() in lib/layer/validate.c, where the loop that classifies a failed DNSKEY validation for extended DNS errors iterates over the zone cut's DNSKEY RRset with an 8-bit counter although the record count is 16-bit. Remote attackers who control the authoritative server of a signed delegation and can cause the resolver to look up a name in it can return more than 255 DNSKEY records with a bogus signature, so that the counter wraps and the loop walks past the end of the RRset, crashing or hanging the kresd worker.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144474"
+    },
+    {
+      "type": "WEB",
+      "url": "https://gitlab.nic.cz/knot/knot-resolver"
+    },
+    {
+      "type": "WEB",
+      "url": "https://gitlab.nic.cz/knot/knot-resolver/-/commit/edf0468b2866376ebb1b847efe2c23d9edd313bc"
+    },
+    {
+      "type": "WEB",
+      "url": "https://gitlab.nic.cz/knot/knot-resolver/-/releases/v6.5.1"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.knot-resolver.cz/2026-10-22-knot-resolver-6.5.1.html"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-835"
+    ],
+    "severity": "HIGH",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-04T00:19:15Z"
+  }
+}

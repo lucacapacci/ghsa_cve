@@ -1,13 +1,18 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-28w8-25qw-w6m7",
-  "modified": "2026-12-03T12:31:09Z",
+  "modified": "2026-12-04T06:31:09Z",
   "published": "2026-12-03T12:31:09Z",
   "aliases": [
     "CVE-2026-143231"
   ],
   "details": "In the Linux kernel, the following vulnerability has been resolved:\n\nice: xsk: fix leaking Rx buffers in multi-buffer path\n\nice_clean_rx_irq_zc() consumes a descriptor without freeing its buffer\nwhen a frag has zero length or when xsk_buff_add_frag() fails, which\nhappens if the frags array is full or the fill ring has duplicates.\nSuch buffers are lost to user space until the socket is closed.\n\nFree the buffer in both cases. xp_free() skips a duplicate already\nfreed with the frame.",
-  "severity": [],
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
+    }
+  ],
   "affected": [],
   "references": [
     {
@@ -29,7 +34,7 @@
   ],
   "database_specific": {
     "cwe_ids": [],
-    "severity": null,
+    "severity": "HIGH",
     "github_reviewed": false,
     "github_reviewed_at": null,
     "nvd_published_at": "2026-12-03T10:18:02Z"

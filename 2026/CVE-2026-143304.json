@@ -1,13 +1,18 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-5fj9-63v6-hxp8",
-  "modified": "2026-12-03T12:31:11Z",
+  "modified": "2026-12-04T06:31:10Z",
   "published": "2026-12-03T12:31:11Z",
   "aliases": [
     "CVE-2026-143304"
   ],
   "details": "In the Linux kernel, the following vulnerability has been resolved:\n\nwifi: nxpwifi: bound the TLV lengths in the 11AX_CFG response\n\nnxpwifi_ret_11ax_cfg() walks the TLVs the firmware returns and copies an\nHE capability into fixed-size buffers without bounding any length. A\nresponse shorter than the fixed part wraps the u16 walk length, and\nheader->len is used as a memcpy length without being checked against the\ndestination.\n\nReject a response too short for the fixed part, reject a TLV longer than\nthe bytes left, and reject an HE capability that does not fit its\ndestination. Select the destination buffer first, by band, then validate\nand copy that one.\n\nThe lengths come from device firmware, so this is not a demonstrated\nout-of-bounds write. The driver has not appeared in a released kernel,\nso there is no stable tag.",
-  "severity": [],
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H"
+    }
+  ],
   "affected": [],
   "references": [
     {
@@ -25,7 +30,7 @@
   ],
   "database_specific": {
     "cwe_ids": [],
-    "severity": null,
+    "severity": "HIGH",
     "github_reviewed": false,
     "github_reviewed_at": null,
     "nvd_published_at": "2026-12-03T10:18:16Z"

@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-p74j-2q2j-25ww",
-  "modified": "2026-12-03T15:31:35Z",
+  "modified": "2026-12-03T21:33:01Z",
   "published": "2026-12-03T15:31:35Z",
   "aliases": [
     "CVE-2026-87887"
@@ -22,6 +22,10 @@
     {
       "type": "WEB",
       "url": "https://security-advisory.acronis.com/advisories/SEC-12645"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-87887"
     }
   ],
   "database_specific": {

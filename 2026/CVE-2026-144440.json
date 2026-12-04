@@ -1,0 +1,60 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-p2c6-m8q4-whq3",
+  "modified": "2026-12-03T21:33:08Z",
+  "published": "2026-12-03T21:33:08Z",
+  "aliases": [
+    "CVE-2026-144440"
+  ],
+  "details": "Medusa 2.0.0 before 2.22.5 contains a prototype pollution vulnerability in remoteQueryObjectFromString() in packages/core/utils/src/common/remote-query-object-from-string.ts that walks each dot-separated segment of a requested field with the ??= operator without rejecting __proto__, constructor or prototype, so a path such as constructor.prototype.constructor.prototype.polluted reaches Object.prototype and creates a shared fields array on it. Unauthenticated attackers can send a crafted fields query parameter to Store API routes such as /store/regions in releases before 2.21.0, and authenticated users can do the same through Admin API routes until 2.22.5, corrupting the relation field selections of all subsequent queries and degrading API responses until the server process restarts.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:L"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:L/VA:L/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144440"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/medusajs/medusa/pull/16702"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/medusajs/medusa/pull/17712"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/medusajs/medusa/commit/7dd3c28fba6b74aaab84612b696cab597e12c667"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/medusajs/medusa/commit/df8c278d615229436be5b299ebdc76a576695fc3"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/medusajs/medusa"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/medusajs/medusa/releases/tag/v2.22.5"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-1321"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-03T21:18:13Z"
+  }
+}

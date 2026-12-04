@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-4cgr-9q8v-9x3m",
-  "modified": "2026-07-24T15:33:01Z",
+  "modified": "2026-12-03T18:33:39Z",
   "published": "2026-07-24T15:33:01Z",
   "aliases": [
     "CVE-2026-9765"

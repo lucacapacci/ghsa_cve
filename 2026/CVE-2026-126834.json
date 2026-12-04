@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-hf8h-f6w3-7m33",
+  "modified": "2026-12-03T21:33:03Z",
+  "published": "2026-12-03T21:33:03Z",
+  "aliases": [
+    "CVE-2026-126834"
+  ],
+  "details": "Incorrect default permissions vulnerability in LIFENET Care app. LIFENET Care app for Android allows Accessing Functionality Not Properly Constrained by Access Control Lists.\n\nThis issue affects LIFENET Care app for Android version 1.8.1 or lower (published by Physio-Control, Inc., a Stryker company).",
+  "severity": [
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:N/VC:L/VI:L/VA:N/SC:L/SI:L/SA:N/E:U/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-126834"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.stryker.com/us/en/about/governance/cyber-security/product-security/lifenet-care-app-for-android-vulnerabilities.html"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-926"
+    ],
+    "severity": "LOW",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-03T19:17:18Z"
+  }
+}

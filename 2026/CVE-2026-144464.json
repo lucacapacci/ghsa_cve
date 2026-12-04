@@ -1,0 +1,64 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-395x-vcfv-5hmf",
+  "modified": "2026-12-04T00:31:34Z",
+  "published": "2026-12-04T00:31:34Z",
+  "aliases": [
+    "CVE-2026-144464"
+  ],
+  "details": "Appwrite 1.4.0 before 1.9.10 and 2.6.0 before 2.6.2 contains a path traversal vulnerability in the builds worker (src/Appwrite/Platform/Modules/Functions/Workers/Builds.php in current releases), which sanitizes the providerRootDirectory of a function or site only by stripping leading '.' and '/' characters with ltrim() and then appends it to the repository checkout path to choose the directory packaged into the deployment, so '..' segments survive. Authenticated users who can create or update functions or sites, for example with the functions.write or sites.write scope, can set providerRootDirectory on a Git-connected function or site to a value such as ../../../../../etc so that the builds worker packages a directory outside the checkout, then download the deployment to read files from the builds worker container, including other projects' deployments and builds on the storage volumes it mounts. In 2.6.0 and 2.6.1 only functions and sites connected through the Entire Git provider are affected.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:N"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144464"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/appwrite/appwrite/pull/14808"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/appwrite/appwrite/commit/1430fbddb240e0c3339dbb261752b2c9c7c0bc58"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/appwrite/appwrite/commit/5d3e0adadf61ec7ea54f53b6c6c6ab3bd93dab5c"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/appwrite/appwrite/commit/abd7df666e4143dd6fedab20457244ea7830cfe9"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/appwrite/appwrite"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/appwrite/appwrite/releases/tag/1.9.10"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/appwrite/appwrite/releases/tag/2.6.2"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-22"
+    ],
+    "severity": "HIGH",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-04T00:19:14Z"
+  }
+}

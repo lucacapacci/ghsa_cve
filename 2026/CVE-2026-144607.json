@@ -1,0 +1,64 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-h2fg-qxjq-5j2j",
+  "modified": "2026-12-04T03:30:59Z",
+  "published": "2026-12-04T03:30:59Z",
+  "aliases": [
+    "CVE-2026-144607"
+  ],
+  "details": "Tencent WeKnora 0.3.2 through 0.9.1 contains an incorrect authorization vulnerability that allows any self-registered tenant admin to replace the global DocumentReader address via the docreader reconnect endpoint. Attackers can point the shared parser at their own gRPC or HTTP server to steal all tenants' uploaded documents, inject forged parsed content, or break ingestion.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:L"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:L/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144607"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/Tencent/WeKnora/pull/6343"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/Tencent/WeKnora/commit/e4f6a4ce6bd25828607359e996d0328dfdbdc389"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/Tencent/WeKnora/blob/v0.9.1/internal/handler/system.go#L460-L490"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/Tencent/WeKnora/blob/v0.9.1/internal/infrastructure/docparser/grpc_parser.go#L85-L96"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/Tencent/WeKnora/blob/v0.9.1/internal/router/routes_auth_tenant.go#L282"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vul.yulun.ac.cn/20261107/weknora"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/tencent-weknora-0.3.2-through-0.9.1-incorrect-authorization-via-docreader-reconnect"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-863"
+    ],
+    "severity": "HIGH",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-04T02:17:06Z"
+  }
+}

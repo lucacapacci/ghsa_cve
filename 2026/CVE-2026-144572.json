@@ -1,0 +1,48 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-4pf6-gqp4-m8q5",
+  "modified": "2026-12-04T03:30:56Z",
+  "published": "2026-12-04T03:30:56Z",
+  "aliases": [
+    "CVE-2026-144572"
+  ],
+  "details": "@libp2p/kad-dht through 16.4.11 contains a record validation bypass in verifyRecord that allows unauthenticated remote peers to store unvalidated DHT records using constructor or toString key namespaces. Attackers can repeatedly send PUT_VALUE messages with keys like /constructor/<random> to DHT server nodes, filling the datastore until host disk is exhausted.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144572"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/libp2p/js-libp2p/blob/kad-dht-v16.4.11/packages/kad-dht/src/record/validators.ts#L14-L30"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/libp2p/js-libp2p/blob/kad-dht-v16.4.11/packages/kad-dht/src/rpc/handlers/put-value.ts#L46-L53"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/libp2p-kad-dht-through-16.4.11-record-validation-bypass-via-prototype-namespaces"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-770"
+    ],
+    "severity": "HIGH",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-04T02:16:59Z"
+  }
+}

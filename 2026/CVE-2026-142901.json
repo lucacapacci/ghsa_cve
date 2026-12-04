@@ -1,13 +1,18 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-3qqg-93wh-w99w",
-  "modified": "2026-12-03T06:30:37Z",
+  "modified": "2026-12-04T06:31:06Z",
   "published": "2026-12-03T06:30:37Z",
   "aliases": [
     "CVE-2026-142901"
   ],
   "details": "In the Linux kernel, the following vulnerability has been resolved:\n\nHID: logitech-hidpp: cancel reset_hi_res_work on probe failure\n\nThe probe error path cancels hidpp->work before freeing the HID++ device\ndata, but does not cancel reset_hi_res_work.\n\nreset_hi_res_work can be scheduled while probing the device. If probe\nsubsequently fails, the work can run after the driver data has been\nfreed.\n\nCancel reset_hi_res_work in the probe error path to prevent a potential\nuse-after-free.",
-  "severity": [],
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:A/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H"
+    }
+  ],
   "affected": [],
   "references": [
     {
@@ -33,7 +38,7 @@
   ],
   "database_specific": {
     "cwe_ids": [],
-    "severity": null,
+    "severity": "HIGH",
     "github_reviewed": false,
     "github_reviewed_at": null,
     "nvd_published_at": "2026-12-03T04:18:29Z"

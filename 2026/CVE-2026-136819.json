@@ -1,0 +1,31 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-m3q4-6m58-hvxr",
+  "modified": "2026-12-03T21:33:06Z",
+  "published": "2026-12-03T21:33:06Z",
+  "aliases": [
+    "CVE-2026-136819"
+  ],
+  "details": "Authorization Bypass Through User-Controlled Key in the payment method address service in Apache OFBiz 24.09 before 24.09.09 on all platforms allows a remote authenticated user, including an ecommerce customer, to attach an address of their choosing to another party's stored payment method via the paymentMethodId parameter of the postal address creation requests. Users are recommended to upgrade to version 24.09.09, which fixes this issue.",
+  "severity": [],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136819"
+    },
+    {
+      "type": "WEB",
+      "url": "https://lists.apache.org/thread.html/8s8jf9kgtncwdnoqdmyw4m2yhnrgog98"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-639"
+    ],
+    "severity": null,
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-03T20:17:39Z"
+  }
+}

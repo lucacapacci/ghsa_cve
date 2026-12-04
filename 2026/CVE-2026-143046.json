@@ -1,13 +1,18 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-g4jg-pc2m-86g4",
-  "modified": "2026-12-03T12:31:03Z",
+  "modified": "2026-12-04T06:31:07Z",
   "published": "2026-12-03T12:31:03Z",
   "aliases": [
     "CVE-2026-143046"
   ],
   "details": "In the Linux kernel, the following vulnerability has been resolved:\n\nsmb: client: compare owner and group SIDs using their encoded lengths\n\npopulate_new_aces() compares owner and group SIDs over sizeof(struct\nsmb_sid), including storage for all 15 possible subauthorities. Received\nSIDs contain only their encoded subauthorities. The comparison can read\npast the security descriptor, as shown by the supplied KASAN report for\na 44-byte descriptor during chmod.\n\nThe input SIDs have already been checked by sid_from_sd(). Require equal\nsubauthority counts, then compare only the fixed SID header and the\nencoded subauthorities with memcmp(). The count check ensures that both\nvalidated SIDs contain the number of bytes being compared.\n\nThese issues were discovered and fixed by Qihoo 360's Tulongfeng\nmulti-agent system.",
-  "severity": [],
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:N/A:H"
+    }
+  ],
   "affected": [],
   "references": [
     {
@@ -33,7 +38,7 @@
   ],
   "database_specific": {
     "cwe_ids": [],
-    "severity": null,
+    "severity": "HIGH",
     "github_reviewed": false,
     "github_reviewed_at": null,
     "nvd_published_at": "2026-12-03T10:17:33Z"

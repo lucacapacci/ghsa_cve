@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-wm63-h6hw-px6c",
+  "modified": "2026-12-03T18:33:57Z",
+  "published": "2026-12-03T18:33:57Z",
+  "aliases": [
+    "CVE-2026-106473"
+  ],
+  "details": "A user with query access to an Azure Data Explorer data source can override its cluster URL in a query or resource request, making the plugin send the request and the data source's Azure access token to a host they choose (server-side request forgery). This is fixed in Azure Data Explorer plugin 8.0.0.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:N/A:N"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-106473"
+    },
+    {
+      "type": "WEB",
+      "url": "https://grafana.com/security/security-advisories/cve-2026-106473"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-918"
+    ],
+    "severity": "HIGH",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-03T17:17:31Z"
+  }
+}

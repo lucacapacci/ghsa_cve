@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-q43c-fxjg-jhgx",
+  "modified": "2026-12-03T21:33:02Z",
+  "published": "2026-12-03T21:33:02Z",
+  "aliases": [
+    "CVE-2026-108138"
+  ],
+  "details": "A vulnerability in Veeam Backup & Replication allows an authenticated user with the Backup Administrator role to determine whether arbitrary files exist on the backup server and to disclose certificate metadata from files readable by the backup service. The certificate import operations of the backup service read a caller-supplied file path without restricting it to permitted locations and return distinguishable errors to the caller.",
+  "severity": [
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:L/VI:L/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-108138"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.veeam.com/kb4948"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-73"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-03T19:17:15Z"
+  }
+}

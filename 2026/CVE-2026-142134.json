@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-vwq6-4j3w-7rgx",
-  "modified": "2026-12-02T21:32:24Z",
+  "modified": "2026-12-03T21:32:56Z",
   "published": "2026-12-02T21:32:24Z",
   "aliases": [
     "CVE-2026-142134"
@@ -19,6 +19,10 @@
   ],
   "affected": [],
   "references": [
+    {
+      "type": "WEB",
+      "url": "https://github.com/awslabs/mcp/security/advisories/GHSA-4h8f-6284-fpxp"
+    },
     {
       "type": "ADVISORY",
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142134"

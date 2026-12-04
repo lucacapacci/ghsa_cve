@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-wm3v-92pg-7r3p",
+  "modified": "2026-12-03T18:33:58Z",
+  "published": "2026-12-03T18:33:58Z",
+  "aliases": [
+    "CVE-2026-108289"
+  ],
+  "details": "An Editor with write access to a folder synced through Git Sync can move a provisioned dashboard into a folder where they have no write permission, because the move only checked permissions on the source folder (incorrect authorization).",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:L/A:N"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-108289"
+    },
+    {
+      "type": "WEB",
+      "url": "https://grafana.com/security/security-advisories/cve-2026-108289"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-284"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-03T17:17:32Z"
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-827j-qvw5-9328",
+  "modified": "2026-12-04T03:30:59Z",
+  "published": "2026-12-04T03:30:59Z",
+  "aliases": [
+    "CVE-2026-144609"
+  ],
+  "details": "fuint through commit 567e2c8 contains an insecure direct object reference vulnerability that allows merchant-scoped administrators to read other merchants' members by omitting merchantId checks in BackendMemberController.info. Attackers with the member:index permission can enumerate sequential member ids to obtain names, national ID numbers, addresses, WeChat openIds, balances and vehicle plates.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:N/A:N"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144609"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/fushengqian/fuint/issues/75"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/fushengqian/fuint/blob/567e2c872fea81859d8a0bfcbc92342498ab6ff0/fuint-application/src/main/java/com/fuint/common/service/impl/MemberServiceImpl.java#L669-L670"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/fushengqian/fuint/blob/567e2c872fea81859d8a0bfcbc92342498ab6ff0/fuint-application/src/main/java/com/fuint/module/backendApi/controller/member/BackendMemberController.java#L250-L278"
+    },
+    {
+      "type": "WEB",
+      "url": "https://hackmd.io/@hieund/fuint-backend-cross-merchant-member-order-idor"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/fuint-through-commit-567e2c8-cross-merchant-idor-via-backendapi-member-info"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-639"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-04T02:17:07Z"
+  }
+}

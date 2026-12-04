@@ -1,0 +1,73 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-ww2c-pqp9-rvrq",
+  "modified": "2026-12-03T23:03:14Z",
+  "published": "2026-12-03T23:03:14Z",
+  "aliases": [
+    "CVE-2026-142622"
+  ],
+  "summary": "Laravel: Cross-Origin Auth Token Leakage Through Broadcasting JSONP Callback",
+  "details": "### Summary\n\nThe Pusher and Reverb broadcasters answered the `/broadcasting/auth` endpoint with a JSONP response when a `callback` parameter was present. The endpoint also accepts GET requests without CSRF protection. A malicious page could therefore load the endpoint as a script and read the channel auth token of a logged-in user.\n\nWith that token, an attacker could subscribe to the user's private and presence channels and receive their events. With the default `SameSite=Lax` session cookie, the attacker's page has to be on a subdomain of the same site. Applications using `SameSite=None` could be attacked from any domain.\n\n## Patch\n\n- Fixed in [#58971](https://github.com/laravel/framework/pull/58971). JSONP responses are now off by default and must be enabled with the `jsonp` broadcasting config option.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:L/I:N/A:N"
+    }
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "Packagist",
+        "name": "laravel/framework"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "12.53.0"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "type": "WEB",
+      "url": "https://github.com/laravel/framework/security/advisories/GHSA-ww2c-pqp9-rvrq"
+    },
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142622"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/laravel/framework/pull/58971"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/laravel/framework/commit/4a92d0d9fed2a1539291732d18c8578316069bfd"
+    },
+    {
+      "type": "PACKAGE",
+      "url": "https://github.com/laravel/framework"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/laravel/framework/releases/tag/v12.53.0"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-346"
+    ],
+    "severity": "LOW",
+    "github_reviewed": true,
+    "github_reviewed_at": "2026-12-03T23:03:14Z",
+    "nvd_published_at": "2026-12-02T23:18:41Z"
+  }
+}

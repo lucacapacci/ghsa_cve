@@ -1,0 +1,52 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-jx8m-c27x-3gpj",
+  "modified": "2026-12-04T00:31:34Z",
+  "published": "2026-12-04T00:31:34Z",
+  "aliases": [
+    "CVE-2026-144460"
+  ],
+  "details": "OPNsense 25.1 before 25.7.3 contains a cross-site request forgery vulnerability in HasyncStatusController::restartAllAction() (src/opnsense/mvc/app/controllers/OPNsense/Core/Api/HasyncStatusController.php), whose request method check was disabled by an unconditional 'true ||', so the state-changing /api/core/hasync_status/restart_all endpoint runs on GET requests, which the API's CSRF token check does not cover. Attackers can make an authenticated administrator's browser request the endpoint, for example through a link or redirect, which pushes a configuration sync to the high availability peer and restarts all of the peer's services.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:N/I:N/A:L"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:P/VC:N/VI:N/VA:L/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144460"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/opnsense/core/commit/12e9b1752a2c7aac032666e9d0c50d0c7b7e69dc"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/opnsense/core/commit/776ada6493330c65b3b740e9d0ebdd18695f05e8"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/opnsense/changelog/blob/master/community/25.7/25.7.3"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/opnsense/core"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-352"
+    ],
+    "severity": "LOW",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-04T00:19:14Z"
+  }
+}

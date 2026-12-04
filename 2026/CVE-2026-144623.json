@@ -1,0 +1,52 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-fh32-mvr2-65q6",
+  "modified": "2026-12-04T03:31:00Z",
+  "published": "2026-12-04T03:31:00Z",
+  "aliases": [
+    "CVE-2026-144623"
+  ],
+  "details": "Micronaut core HTTP client 4.10.24 through 4.10.37 and 5.0.1 through 5.3.0 contains a credential leak vulnerability that re-adds stripped authentication headers by re-running client filters on cross-origin redirects. Attackers controlling a called server or an open redirect can return a 3xx response to an attacker origin to capture Authorization tokens or API keys.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:N/A:N"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144623"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/micronaut-projects/micronaut-core/blob/v4.10.37/http-client/src/main/java/io/micronaut/http/client/netty/DefaultHttpClient.java#L1618-L1640"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/micronaut-projects/micronaut-core/blob/v5.3.0/http-client-core/src/main/java/io/micronaut/http/client/AbstractHttpClient.java#L896-L900"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/micronaut-projects/micronaut-core/blob/v5.3.0/http-client-core/src/main/java/io/micronaut/http/client/filter/DefaultHttpClientFilterResolver.java#L93-L118"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/micronaut-http-client-4.10.24-through-4.10.37-and-5.0.1-through-5.3.0-credential-leak-via-redirects"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-201"
+    ],
+    "severity": "HIGH",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-04T02:17:10Z"
+  }
+}

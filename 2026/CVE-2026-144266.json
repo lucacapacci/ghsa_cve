@@ -1,0 +1,60 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-g765-2g3q-hjpp",
+  "modified": "2026-12-03T18:33:59Z",
+  "published": "2026-12-03T18:33:59Z",
+  "aliases": [
+    "CVE-2026-144266"
+  ],
+  "details": "CookTrace before 1.5.0-dev01 contains a missing authorization vulnerability in the POST /api/shopping/from-recipe/:id endpoint that allows authenticated users to bypass recipe ownership and sharing checks. Attackers can iterate numeric recipe IDs to copy ingredient names, quantities and units from other users' private recipes into their own shopping list.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:N/A:N"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144266"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/TraceApps/cooktrace/issues/110"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/TraceApps/cooktrace/commit/138d43d5e5a8897a83eef4a3f0039bb486b4581b"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/TraceApps/cooktrace/commit/1455407b5a9ef934a6c61e0c168e0e6eeb05da16"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/TraceApps/cooktrace/blob/f2734f0c4547fa605a935b20bb8e1516a8c39ba9/server/routes/shopping.js#L344-L381"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/TraceApps/cooktrace/releases/tag/v1.5.0-dev01"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/cooktrace-before-1.5.0-dev01-missing-authorization-via-shopping-list-recipe-import"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-639"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-03T18:17:24Z"
+  }
+}

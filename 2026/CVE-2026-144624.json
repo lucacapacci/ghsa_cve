@@ -1,0 +1,48 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-vc67-vx95-v64x",
+  "modified": "2026-12-04T03:31:00Z",
+  "published": "2026-12-04T03:31:00Z",
+  "aliases": [
+    "CVE-2026-144624"
+  ],
+  "details": "Remarkable through 2.0.1 contains a quadratic-time denial of service vulnerability in the autolink inline rule that allows remote unauthenticated attackers to exhaust CPU by submitting crafted Markdown. Attackers can send megabyte-sized input with many unclosed '<' characters, forcing repeated slice and indexOf scans that block the Node.js event loop for tens of seconds.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:L"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:L/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144624"
+    },
+    {
+      "type": "WEB",
+      "url": "https://agrresore.space/post/?id=quadratic-time-on-denial-of-service-in-remarkable-via-unterminated-autol"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/jonschlinkert/remarkable/blob/v2.0.1/lib/rules_inline/autolink.js#L12-L19"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/remarkable-through-2.0.1-quadratic-time-denial-of-service-via-autolink-inline-rule"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-407"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-04T02:17:10Z"
+  }
+}

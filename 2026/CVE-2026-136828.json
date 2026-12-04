@@ -1,0 +1,31 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-ccww-c39j-9j53",
+  "modified": "2026-12-03T21:33:07Z",
+  "published": "2026-12-03T21:33:07Z",
+  "aliases": [
+    "CVE-2026-136828"
+  ],
+  "details": "Authorization Bypass Through User-Controlled Key in the work effort association services in Apache OFBiz 24.09 before 24.09.09 on all platforms allows a remote authenticated user with the work effort role permission to associate work efforts they do not own, and so expose other users' private tasks through a public iCalendar feed, via the workEffortIdFrom and workEffortIdTo parameters of the work effort association requests. Users are recommended to upgrade to version 24.09.09, which fixes this issue.",
+  "severity": [],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136828"
+    },
+    {
+      "type": "WEB",
+      "url": "https://lists.apache.org/thread.html/8s8jf9kgtncwdnoqdmyw4m2yhnrgog98"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-639"
+    ],
+    "severity": null,
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-03T20:17:39Z"
+  }
+}

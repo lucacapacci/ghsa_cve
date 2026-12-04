@@ -1,0 +1,76 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-28fq-c532-m94m",
+  "modified": "2026-12-04T00:31:34Z",
+  "published": "2026-12-04T00:31:34Z",
+  "aliases": [
+    "CVE-2026-144458"
+  ],
+  "details": "CERN ROOT before 6.40.00 contains a heap-based buffer overflow vulnerability in the loops that decompress multi-block payloads, including TBasket::ReadBasketBuffers(), TKey::ReadObj(), TKey::ReadObjWithBuffer(), TKey::ReadObjectAny(), TKey::Read(), TTreeCacheUnzip::UnzipBuffer(), TMessage::Uncompress() and RNTupleDecompressor::Unzip(), which pass the compressed and uncompressed sizes from each block header to R__unzip() without checking them against the bytes remaining in the input and output buffers. Attackers who supply a crafted ROOT file can make R__unzip() read past the input and write decompressed data past the end of the heap buffer, crashing the application or possibly executing code.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:P/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144458"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/root-project/root/issues/20750"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/root-project/root/pull/20751"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/root-project/root/commit/62d7fc5c1e3b0e3cb655e08ecc6e7b956c67b38c"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/root-project/root/commit/657616fed91e2bfe1ba3672032536949379a5ded"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/root-project/root/commit/a2afbd618ca69fd616c1d5397fc70f4d4c7db23e"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/root-project/root/commit/b7ce888f12c907b4d85fe1bc81fc58a58dd43de8"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/root-project/root/commit/f16116544a8e2cf39ef94b65ae486b6302199d22"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/root-project/root"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/root-project/root/releases/tag/v6-40-00"
+    },
+    {
+      "type": "WEB",
+      "url": "https://root.cern/doc/v640/release-notes.html"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-122"
+    ],
+    "severity": "HIGH",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-04T00:19:13Z"
+  }
+}

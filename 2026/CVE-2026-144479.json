@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-2xpj-2p2w-cx6p",
+  "modified": "2026-12-04T00:31:35Z",
+  "published": "2026-12-04T00:31:35Z",
+  "aliases": [
+    "CVE-2026-144479"
+  ],
+  "details": "VLC media player 3.0.0 before 3.0.22 contains an out-of-bounds read vulnerability in DecodePacket() in modules/codec/oggspots.c that only checks that the 32-bit image data offset in an OggSpots packet is at least 20 and never compares it with the packet length before subtracting it from the buffer size and advancing the buffer pointer. Attackers can supply a crafted Ogg file or stream containing an OggSpots packet whose offset exceeds the packet length, underflowing the size so that the PNG or JPEG decoder reads beyond the heap buffer and crashes VLC.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:N/I:N/A:H"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:P/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144479"
+    },
+    {
+      "type": "WEB",
+      "url": "https://code.videolan.org/videolan/vlc"
+    },
+    {
+      "type": "WEB",
+      "url": "https://code.videolan.org/videolan/vlc/-/commit/1f75ed8f520d134be4f0799eedc5baec2a0c4f0b"
+    },
+    {
+      "type": "WEB",
+      "url": "https://code.videolan.org/videolan/vlc/-/commit/f7745d071ba5b7164bb06c22322dcfd278e384da"
+    },
+    {
+      "type": "WEB",
+      "url": "https://code.videolan.org/videolan/vlc/-/issues/29319"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.videolan.org/security/sb-vlc3022.html"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-125"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-04T00:19:16Z"
+  }
+}

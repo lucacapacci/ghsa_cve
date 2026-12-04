@@ -1,13 +1,18 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-27vq-whwh-8m42",
-  "modified": "2026-12-03T12:31:11Z",
+  "modified": "2026-12-04T06:31:10Z",
   "published": "2026-12-03T12:31:11Z",
   "aliases": [
     "CVE-2026-143296"
   ],
   "details": "In the Linux kernel, the following vulnerability has been resolved:\n\nvirtio-blk: Fix zone append sector reporting in batched completion\n\nFor zone append, the block layer copies req->__sector back into the\nbio in blk_zone_append_update_request_bio(), so the driver must update\nreq->__sector with the sector reported by the device.\nvirtblk_request_done() does that, but the batched completion path used\nby virtblk_poll() only unmaps and cleans up the requests before calling\nblk_mq_end_request_batch().\n\nA zone append completed through polling therefore keeps the sector that\nwas assigned at submission time, and the file system or application sees\nthe wrong LBA for the written data.\n\nMove the sector update into a helper and call it from both completion\npaths.",
-  "severity": [],
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:L"
+    }
+  ],
   "affected": [],
   "references": [
     {
@@ -33,7 +38,7 @@
   ],
   "database_specific": {
     "cwe_ids": [],
-    "severity": null,
+    "severity": "HIGH",
     "github_reviewed": false,
     "github_reviewed_at": null,
     "nvd_published_at": "2026-12-03T10:18:15Z"

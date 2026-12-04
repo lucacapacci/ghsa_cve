@@ -1,0 +1,44 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-pp72-9vx9-f977",
+  "modified": "2026-12-03T18:33:57Z",
+  "published": "2026-12-03T18:33:57Z",
+  "aliases": [
+    "CVE-2026-144263"
+  ],
+  "details": "RabbitMQ 4.2.x before 4.2.10 and 4.3.x before 4.3.5 decodes the channel PID from direct reply-to addresses but discards the capability-key suffix without validating it, so distinct forged reply-to names resolve to the same channel. An authenticated AMQP user can place many forged names in one message's CC header, causing quadratic mailbox memory growth that exhausts broker node memory.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:N/I:N/A:H"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:H/AT:P/PR:L/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "WEB",
+      "url": "https://github.com/rabbitmq/rabbitmq-server/security/advisories/GHSA-6chv-gv3h-cvcj"
+    },
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144263"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/rabbitmq-before-4.2.10-quadratic-memory-dos-via-direct-reply-to"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-400"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-03T16:18:14Z"
+  }
+}

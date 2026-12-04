@@ -1,0 +1,60 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-gfff-589g-g4gx",
+  "modified": "2026-12-04T00:31:34Z",
+  "published": "2026-12-04T00:31:34Z",
+  "aliases": [
+    "CVE-2026-144457"
+  ],
+  "details": "CERN ROOT before 6.40.00 contains a stack-based buffer overflow vulnerability in TAuthenticate::SecureRecv() in net/auth/src/TAuthenticate.cxx, which reads a length string from the peer and receives that many bytes into a fixed 4096-byte stack buffer without checking the length against the buffer size. Attackers who control, or can intercept the connection to, a server that a ROOT client authenticates to with the legacy ROOT socket authentication, such as TSocket::CreateAuthSocket() or rootd:// connections using password (UsrPwd) authentication, can send an oversized length while the client receives the password salt, random tag or session token, overflowing the client's stack and crashing it or possibly executing code.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:H"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:P/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144457"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/root-project/root/issues/20948"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/root-project/root/pull/20949"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/root-project/root/commit/c031659626af57d1b9cdd7d9aebc1814d5ef365f"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/root-project/root"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/root-project/root/releases/tag/v6-40-00"
+    },
+    {
+      "type": "WEB",
+      "url": "https://root.cern/doc/v640/release-notes.html"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-121"
+    ],
+    "severity": "HIGH",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-04T00:19:13Z"
+  }
+}

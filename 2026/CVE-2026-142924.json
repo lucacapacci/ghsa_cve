@@ -1,13 +1,18 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-335r-qw45-3rx3",
-  "modified": "2026-12-03T06:30:38Z",
+  "modified": "2026-12-04T06:31:07Z",
   "published": "2026-12-03T06:30:38Z",
   "aliases": [
     "CVE-2026-142924"
   ],
   "details": "In the Linux kernel, the following vulnerability has been resolved:\n\nRDMA/siw: Fix qp use-after-free in siw_get_base_qp()\n\nThe reference taken by siw_qp_id2obj() is dropped before the address\nof the embedded ib_qp is taken from the QP.  If that reference was\nthe last one the QP is freed and the pointer returned to the iwarp\ncore is dangling; the core only pins the QP with iw_add_ref() after\nthe call has returned.\n\nCopy the pointer while the reference is still held.",
-  "severity": [],
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H"
+    }
+  ],
   "affected": [],
   "references": [
     {
@@ -49,7 +54,7 @@
   ],
   "database_specific": {
     "cwe_ids": [],
-    "severity": null,
+    "severity": "HIGH",
     "github_reviewed": false,
     "github_reviewed_at": null,
     "nvd_published_at": "2026-12-03T04:18:33Z"

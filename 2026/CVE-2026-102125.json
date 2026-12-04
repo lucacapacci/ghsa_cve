@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-fhrr-6c58-49wq",
-  "modified": "2026-09-30T21:32:11Z",
+  "modified": "2026-12-04T00:31:22Z",
   "published": "2026-09-30T21:32:11Z",
   "aliases": [
     "CVE-2026-102125"
@@ -22,6 +22,10 @@
     {
       "type": "ADVISORY",
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-102125"
+    },
+    {
+      "type": "WEB",
+      "url": "https://raw.githubusercontent.com/cisagov/CSAF/develop/csaf_files/IT/white/2026/va-26-274-01.json"
     },
     {
       "type": "WEB",

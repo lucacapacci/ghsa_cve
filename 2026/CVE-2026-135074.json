@@ -1,0 +1,31 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-mq7j-p73j-9263",
+  "modified": "2026-12-03T21:33:06Z",
+  "published": "2026-12-03T21:33:06Z",
+  "aliases": [
+    "CVE-2026-135074"
+  ],
+  "details": "Authorization Bypass Through User-Controlled Key in order checkout in Apache OFBiz 24.09 before 24.09.09 on all platforms allows a remote authenticated user, including an ecommerce customer, to have their own order authorized against another party's stored payment method, financial account or billing account via the checkout payment id parameter. Users are recommended to upgrade to version 24.09.09, which fixes this issue.",
+  "severity": [],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-135074"
+    },
+    {
+      "type": "WEB",
+      "url": "https://lists.apache.org/thread.html/8s8jf9kgtncwdnoqdmyw4m2yhnrgog98"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-639"
+    ],
+    "severity": null,
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-03T20:17:38Z"
+  }
+}

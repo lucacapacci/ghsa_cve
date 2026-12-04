@@ -1,0 +1,68 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-25f2-q83x-2236",
+  "modified": "2026-12-03T18:33:52Z",
+  "published": "2026-12-03T18:33:52Z",
+  "aliases": [
+    "CVE-2026-143826"
+  ],
+  "details": "A security flaw has been discovered in NocoBase up to 2.3.0-beta.29. This affects an unknown function of the file ws-server.ts of the component WebSocket Gateway. Performing a manipulation results in uncaught exception. It is possible to initiate the attack remotely. The exploit has been released to the public and may be used for attacks. The patch is named d80a2fb151a87fec54d5b5a14d31a950619d8bae. It is recommended to apply a patch to fix this issue.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:L"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:L/SC:N/SI:N/SA:N/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143826"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/nocobase/nocobase/pull/11714"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/nocobase/nocobase/commit/d80a2fb151a87fec54d5b5a14d31a950619d8bae"
+    },
+    {
+      "type": "WEB",
+      "url": "https://gist.github.com/DReazer/d3e3e5d8624de9cf49ec2db3d2390c10"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/nocobase/nocobase"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/cve/CVE-2026-143826"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/submit/1082030"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/vuln/448600"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/vuln/448600/cti"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-248"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-03T16:18:05Z"
+  }
+}

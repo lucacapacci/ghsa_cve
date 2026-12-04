@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-cf74-rwhw-v2v7",
-  "modified": "2026-12-03T12:31:19Z",
+  "modified": "2026-12-03T18:33:52Z",
   "published": "2026-12-03T12:31:19Z",
   "aliases": [
     "CVE-2026-97633"
@@ -17,6 +17,10 @@
     {
       "type": "WEB",
       "url": "https://lists.apache.org/thread/x377gjsfd156wscgn85txwcdcbzy0d2t"
+    },
+    {
+      "type": "WEB",
+      "url": "http://www.openwall.com/lists/oss-security/2026/12/03/11"
     }
   ],
   "database_specific": {
