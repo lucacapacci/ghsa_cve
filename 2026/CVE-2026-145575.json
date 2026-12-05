@@ -1,0 +1,60 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-c9mg-p65f-j9jv",
+  "modified": "2026-12-05T15:31:27Z",
+  "published": "2026-12-05T15:31:27Z",
+  "aliases": [
+    "CVE-2026-145575"
+  ],
+  "details": "HAXcms Node.js 25.0.0 before 26.11.0 contains a stored cross-site scripting vulnerability that allows authenticated users with media upload permission to bypass the files/ HTML download guard using percent-encoded paths. Attackers can upload an HTML file containing script and send victims links like /files/evil%2ehtml, which are served inline as text/html, executing script in the HAXcms origin with the victim's session context.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:R/S:C/C:L/I:L/A:N"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:P/VC:L/VI:L/VA:N/SC:L/SI:L/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "WEB",
+      "url": "https://github.com/haxtheweb/issues/security/advisories/GHSA-2v95-f3j5-3cpp"
+    },
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145575"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/haxtheweb/haxcms-nodejs/commit/15cb9613e0f24ed09b47ca4bd978a13e6c018684"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/haxtheweb/haxcms-nodejs/commit/24775b35d125f417d11c716d4bb023c091eda5e0"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/haxtheweb/haxcms-nodejs/blob/v26.8.1/src/app.js#L897-L902"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/haxtheweb/haxcms-nodejs/releases/tag/v26.11.0"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/haxcms-node-js-25.0.0-before-26.11.0-stored-xss-via-percent-encoded-files-paths"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-79"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-05T15:17:36Z"
+  }
+}

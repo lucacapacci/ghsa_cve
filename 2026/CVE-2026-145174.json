@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-4jwr-f367-fv62",
+  "modified": "2026-12-04T18:32:47Z",
+  "published": "2026-12-04T18:32:47Z",
+  "aliases": [
+    "CVE-2026-145174"
+  ],
+  "details": "OpenCATS before 0.13.0 contains an authorization bypass vulnerability in CareersUI.php onApplyToJobOrder() that allows unauthenticated attackers to modify existing candidate records by submitting a victim's email address. Attackers can apply to job orders with questionnaires to overwrite source, key skills, notes and status flags, deactivate candidates, and attach their own resume to victim records.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:N"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:L/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "WEB",
+      "url": "https://github.com/opencats/OpenCATS/security/advisories/GHSA-5743-xvf5-g3xj"
+    },
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145174"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/opencats/OpenCATS/commit/92f567097a25c02fd56377217d0fe792b596a9fc"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/opencats/OpenCATS/blob/a37909bea08b5249604e86742023a71638a6d7b5/modules/careers/CareersUI.php#L1684-L1739"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/opencats/OpenCATS/releases/tag/v0.13.0"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/opencats-before-0.13.0-authorization-bypass-via-career-portal-applicant-email"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-639"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-04T17:19:50Z"
+  }
+}

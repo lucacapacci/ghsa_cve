@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-5mc3-qghg-2ffq",
+  "modified": "2026-12-04T21:31:28Z",
+  "published": "2026-12-04T21:31:28Z",
+  "aliases": [
+    "CVE-2026-120764"
+  ],
+  "details": "Improper authorization in content save handling (workflow action firing through the REST API, the legacy content editor and related save paths) in dotCMS 25.01.09-01 through 26.10.28-03 and in the LTS lines, including 25.07, allows an authenticated user with Write permission on a contentlet and access to a workflow action that saves content to remove that contentlet's individual permissions without holding the Edit Permissions permission. The content then inherits the permissions of its folder or site, which can expose restricted content to wider audiences, including anonymous visitors. An ordinary save by such a user could also silently drop the content's individual permissions. Fixed in 26.10.29-01 and later: the permission change is now decided before any permission is removed, and a user without Edit Permissions is refused.",
+  "severity": [
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:L/VI:L/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120764"
+    },
+    {
+      "type": "WEB",
+      "url": "https://dev.dotcms.com/docs/manage/access-and-security/security-and-privacy/known-security-issues?issueNumber=SI-133"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-862"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-04T21:17:43Z"
+  }
+}

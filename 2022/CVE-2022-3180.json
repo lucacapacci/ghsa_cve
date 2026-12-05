@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-7xf9-6rpx-2c4r",
-  "modified": "2025-02-12T15:31:56Z",
+  "modified": "2026-12-04T18:32:06Z",
   "published": "2025-02-12T00:32:16Z",
   "aliases": [
     "CVE-2022-3180"
@@ -25,11 +25,16 @@
     },
     {
       "type": "WEB",
+      "url": "https://www.wordfence.com/threat-intel/vulnerabilities/id/0b75c681-ecd2-4603-8819-07b2e9b8d547?source=cve"
+    },
+    {
+      "type": "WEB",
       "url": "https://www.wordfence.com/threat-intel/vulnerabilities/wordpress-plugins/wpgateway/wpgateway-35-unauthenticated-privilege-escalation"
     }
   ],
   "database_specific": {
     "cwe_ids": [
+      "CWE-288",
       "CWE-290"
     ],
     "severity": "CRITICAL",

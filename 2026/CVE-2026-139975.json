@@ -1,0 +1,52 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-57p2-gq78-f659",
+  "modified": "2026-12-05T09:31:10Z",
+  "published": "2026-12-05T09:31:10Z",
+  "aliases": [
+    "CVE-2026-139975"
+  ],
+  "details": "The Compact WP Audio Player plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'fileurl' parameter in all versions up to, and including, 1.9.16 due to insufficient input sanitization and output escaping. This makes it possible for authenticated attackers, with contributor-level access and above, to inject arbitrary web scripts in pages that will execute whenever a user accesses an injected page. The injected payload executes specifically when a visitor clicks the audio player's Play button, as the fileurl value is concatenated into an inline onClick event handler attribute.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:L/I:L/A:N"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-139975"
+    },
+    {
+      "type": "WEB",
+      "url": "https://downloads.wordpress.org/plugin/compact-wp-audio-player.1.9.17.zip"
+    },
+    {
+      "type": "WEB",
+      "url": "https://plugins.trac.wordpress.org/browser/compact-wp-audio-player/tags/1.9.16/scap-utility-functions.php#L56"
+    },
+    {
+      "type": "WEB",
+      "url": "https://plugins.trac.wordpress.org/browser/compact-wp-audio-player/tags/1.9.16/shortcodes-functions.php#L20"
+    },
+    {
+      "type": "WEB",
+      "url": "https://plugins.trac.wordpress.org/browser/compact-wp-audio-player/tags/1.9.16/shortcodes-functions.php#L73"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.wordfence.com/threat-intel/vulnerabilities/id/09636a72-08fe-4149-a3a1-8f87885c70d9?source=cve"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-79"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-05T09:17:40Z"
+  }
+}

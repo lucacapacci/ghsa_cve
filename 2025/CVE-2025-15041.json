@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-pgvj-v9hv-3j6x",
-  "modified": "2026-02-19T18:31:50Z",
+  "modified": "2026-12-04T18:32:06Z",
   "published": "2026-02-19T18:31:50Z",
   "aliases": [
     "CVE-2025-15041"

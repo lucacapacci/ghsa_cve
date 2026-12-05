@@ -1,0 +1,64 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-3q5v-4267-ww23",
+  "modified": "2026-12-04T18:32:38Z",
+  "published": "2026-12-04T18:32:38Z",
+  "aliases": [
+    "CVE-2026-144769"
+  ],
+  "details": "A security vulnerability has been detected in vllm-project vLLM up to 0.31.0. This issue affects the function validate_transfer_block_ids of the file vllm/distributed/kv_transfer/kv_connector/v1/moriio/moriio_layout.py of the component MoRIIO Connector. Such manipulation leads to information disclosure. The attack may be performed from remote. The exploit has been disclosed publicly and may be used. The pull request to fix this issue awaits acceptance.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144769"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/vllm-project/vllm/issues/66627"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/vllm-project/vllm/pull/66712"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/vllm-project/vllm"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/cve/CVE-2026-144769"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/submit/1083110"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/vuln/449619"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/vuln/449619/cti"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-200"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-04T17:19:20Z"
+  }
+}

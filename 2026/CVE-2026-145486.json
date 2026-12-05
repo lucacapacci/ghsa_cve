@@ -1,0 +1,60 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-4pxv-q59x-9jh3",
+  "modified": "2026-12-05T03:30:27Z",
+  "published": "2026-12-05T03:30:27Z",
+  "aliases": [
+    "CVE-2026-145486"
+  ],
+  "details": "GPAC through 26.07.0 contains a NULL pointer dereference vulnerability in gf_vrml_node_clone() that allows attackers to crash the application by supplying a PROTO with a malformed interface. Attackers can craft an XMT-A scene whose PROTO instance field list is shorter than its interface, causing a crash and denial of service when processed with MP4Box -add.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:N/I:N/A:H"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:P/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145486"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/gpac/gpac/issues/4076"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/gpac/gpac/commit/94fa5dca3aefe34d0bfd42422eef823b9531bd28"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/gpac/gpac"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/gpac/gpac/blob/v26.07.0/src/scenegraph/vrml_proto.c#L435-L458"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/sigdevel/pocs/blob/main/res/gpac/MP4Box/229/229_gf_vrml_node_clone_scenegraph_vrml_proto_c_455.xmt"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/gpac-through-26.07.0-null-pointer-dereference-in-gf-vrml-node-clone"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-476"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-05T01:16:41Z"
+  }
+}

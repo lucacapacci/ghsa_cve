@@ -1,0 +1,57 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-2rfh-3whm-6wfv",
+  "modified": "2026-12-05T03:30:27Z",
+  "published": "2026-12-05T03:30:27Z",
+  "aliases": [
+    "CVE-2026-143405"
+  ],
+  "details": "In the Linux kernel, the following vulnerability has been resolved:\n\nspi: npcm-fiu: limit UMA data_size to the 16-byte staging buffer\n\nnpcm_fiu_uma_read() and npcm_fiu_uma_write() use a 16-byte on-stack\nstaging buffer (u32 data_reg[4]) and move data_size bytes to or from\nit. data_size comes straight from op->data.nbytes, which is supplied\nby the SPI MEM operation and is not bounded by the driver:\nnpcm_fiu_exec_op() only validates op->addr.nbytes, and no\nadjust_op_size callback truncates the transfer to the controller FIFO\nsize.\n\nA SPI MEM operation with addr.nbytes == 0 and data.nbytes > 16\ntherefore overflows data_reg[] on the kernel stack (write path) or\nreads past it (read path), corrupting the stack.\n\nReject data_size larger than the staging buffer in both UMA helpers\nby returning -EOPNOTSUPP, so spi_mem falls back to the generic SPI\nmessage path. The chunked path in npcm_fiu_manualwrite() always passes\nat most CHUNK_SIZE bytes, so it is unaffected.",
+  "severity": [],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143405"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/07b9c1c9c9cac5e80725e1822631091d2a31681f"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/2df0db1ab5e8b586f89920da72cfeffcac4d14ba"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/320a86166cf323a982255b6af5c86325f5be2f1c"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/4a8f333446c10d361782aa4dcb7833d30cf5c154"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/5475d9ec0ad89d69356a7084dad612c4d61480be"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/9e1599fbe20adf051cbed019b7827479a23da8b7"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/9eca0f33f7f6a35d1507cfde6b73a611fa6f2692"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/f0be928a41384ea93c876364f360779f70359249"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [],
+    "severity": null,
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-05T03:19:50Z"
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-3p7w-xxcv-mxrc",
+  "modified": "2026-12-05T15:31:25Z",
+  "published": "2026-12-05T15:31:25Z",
+  "aliases": [
+    "CVE-2026-144488"
+  ],
+  "details": "Teleport 14.3.8 through 14.4.0 and 15.1.5 before 18.8.3 contain a link following vulnerability in the moderated file transfer checks of the SFTP subsystem in tool/teleport/common/sftp.go (session/reexec/reexecsftp/sftp.go from 18.8.0), which compare the approved path with each SFTP request only as a cleaned path string and then open the requested path without rejecting symbolic links. Authenticated users in a moderated session, a Teleport Enterprise feature, who can create a symbolic link at the approved path can have a moderator approve the transfer of that path and then read or write the link's target instead, bypassing moderated file transfer approval within the permissions of their own login user.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:L/I:L/A:N"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:P/PR:L/UI:N/VC:L/VI:L/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144488"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/gravitational/teleport/pull/65674"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/gravitational/teleport/pull/66796"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/gravitational/teleport"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/gravitational/teleport/releases/tag/v18.8.3"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-59"
+    ],
+    "severity": "LOW",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-05T14:17:16Z"
+  }
+}

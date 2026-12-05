@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-3g76-j7fq-xr46",
+  "modified": "2026-12-04T21:31:28Z",
+  "published": "2026-12-04T21:31:28Z",
+  "aliases": [
+    "CVE-2026-121980"
+  ],
+  "details": "Missing authorization in the role check REST endpoint (GET /api/v1/roles/checkuserroles/userid/{userId}/roleids/{roleIds}, RoleResource#checkRoles) and the equivalent legacy DWR method UserAjax.hasUserRoles in dotCMS before 26.11.02-01, and in 25.07.10 LTS before v26, allows any authenticated backend user, including one with no portlets and no content permissions, to learn whether any other user holds a given role, such as CMS Administrator. This lets a low-privileged user identify the administrator accounts to target. Anonymous and front-end users cannot reach these methods.\n\nFixed in 26.11.02-01 and later, and in 25.07.10 LTS v26. A user can still check their own roles; checking another user's roles now requires the CMS Administrator role or access to both the Roles and Users portlets.",
+  "severity": [
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-121980"
+    },
+    {
+      "type": "WEB",
+      "url": "https://dev.dotcms.com/docs/manage/access-and-security/security-and-privacy/known-security-issues?issueNumber=SI-145"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-639"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-04T21:17:44Z"
+  }
+}

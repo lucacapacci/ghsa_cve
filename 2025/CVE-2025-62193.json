@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-4rx6-3q6g-vr7j",
-  "modified": "2026-01-15T21:31:46Z",
+  "modified": "2026-12-05T00:31:51Z",
   "published": "2026-01-15T18:31:32Z",
   "aliases": [
     "CVE-2025-62193"
@@ -46,6 +46,10 @@
     {
       "type": "WEB",
       "url": "https://raw.githubusercontent.com/cisagov/CSAF/develop/csaf_files/IT/white/2025/va-26-015-01.json"
+    },
+    {
+      "type": "WEB",
+      "url": "https://raw.githubusercontent.com/cisagov/CSAF/develop/csaf_files/IT/white/2026/va-26-015-01.json"
     },
     {
       "type": "WEB",

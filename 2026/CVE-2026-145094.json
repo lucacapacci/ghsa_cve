@@ -1,0 +1,44 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-32gq-rq7m-344m",
+  "modified": "2026-12-04T18:32:45Z",
+  "published": "2026-12-04T18:32:45Z",
+  "aliases": [
+    "CVE-2026-145094"
+  ],
+  "details": "WWBN AVideo from 14.3 before 29.9.0 contains an insecure direct object reference vulnerability in the AI plugin tabs/shorts.ajax.php that allows authenticated users to view other users' AI data due to a missing authorization check. Attackers with the AI Suggestions permission can request AI Shorts data for videos they cannot edit to read stored transcript excerpts and Shorts suggestions, including for private videos.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:N/A:N"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "WEB",
+      "url": "https://github.com/WWBN/AVideo/security/advisories/GHSA-26xw-gxxm-fc58"
+    },
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145094"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/wwbn-avideo-14.3-before-29.9.0-idor-via-ai-plugin-tabs-shorts-ajax-php"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-639"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-04T17:19:43Z"
+  }
+}
