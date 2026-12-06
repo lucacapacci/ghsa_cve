@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-r9m7-gppw-j6w3",
+  "modified": "2026-12-06T09:30:24Z",
+  "published": "2026-12-06T09:30:24Z",
+  "aliases": [
+    "CVE-2026-145754"
+  ],
+  "details": "less before 713 mishandles escape sequences. less -R is intended to filter escape sequences so that only safe or allow-listed ones reach the terminal. However, nesting an unsafe sequence inside an allowed one allows bypassing the filter, causing the unsafe sequence to reach the terminal and take effect. Whether the escape sequence is then honored depends on the terminal used. NOTE: this issue exists because of a CVE-2022-46663 regression.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:L/I:L/A:L"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145754"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/gwsw/less/commit/7590475ba0e060f6812dec1cef00233dcc9a5713"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-794"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-06T09:18:37Z"
+  }
+}
