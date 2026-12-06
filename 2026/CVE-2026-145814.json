@@ -1,0 +1,48 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-qx3f-4m5c-776r",
+  "modified": "2026-12-06T21:30:28Z",
+  "published": "2026-12-06T21:30:28Z",
+  "aliases": [
+    "CVE-2026-145814"
+  ],
+  "details": "MeterSphere 3.6.4-lts through 3.6.10-lts contains an authentication bypass vulnerability in ApiKeyHandler.getUser that allows unauthenticated attackers to log in using only a valid accessKey. Attackers can send a signature header lacking the '|' separator to skip secretKey, accessKey match, and timestamp checks, gaining the key owner's privileges, including administrator control.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145814"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/metersphere/metersphere/commit/aa51942bcc47af68d387f83a708c0c505c0bd2d8"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/metersphere/metersphere/blob/v3.6.10-lts/backend/services/system-setting/src/main/java/io/metersphere/system/security/ApiKeyHandler.java#L47-L56"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/metersphere-3.6.4-lts-through-3.6.10-lts-authentication-bypass-via-apikeyhandler-getuser"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-287"
+    ],
+    "severity": "CRITICAL",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-06T19:16:57Z"
+  }
+}

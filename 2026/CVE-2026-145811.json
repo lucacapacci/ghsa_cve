@@ -1,0 +1,60 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-rc48-jp3x-2rww",
+  "modified": "2026-12-06T21:30:29Z",
+  "published": "2026-12-06T21:30:28Z",
+  "aliases": [
+    "CVE-2026-145811"
+  ],
+  "details": "Mycodo before 8.18.0 contains a missing authentication vulnerability in the Pyro5 RPC server of mycodo_daemon.py, which listens on all interfaces on TCP port 9080. Unauthenticated remote attackers can connect with a Pyro5 proxy and call exposed methods like output_on, pid_set, and terminate_daemon to switch physical relays, alter control loops, and stop the root daemon.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:H/A:H"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145811"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/kizniche/Mycodo/pull/1600"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/kizniche/Mycodo/commit/1467e0020417de2b12499cbcf91cd1c9deef4502"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/kizniche/Mycodo/blob/v8.17.0/mycodo/mycodo_daemon.py#L1087-L1088"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/kizniche/Mycodo/blob/v8.17.0/mycodo/mycodo_daemon.py#L1300-L1310"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/kizniche/Mycodo/releases/tag/v8.18.0"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/mycodo-before-8.18.0-missing-authentication-on-pyro5-daemon-rpc-service"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-306"
+    ],
+    "severity": "HIGH",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-06T19:16:57Z"
+  }
+}

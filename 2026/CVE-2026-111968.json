@@ -1,13 +1,18 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-7wx3-7623-489c",
-  "modified": "2026-12-06T06:30:20Z",
+  "modified": "2026-12-06T18:30:26Z",
   "published": "2026-12-06T06:30:19Z",
   "aliases": [
     "CVE-2026-111968"
   ],
   "details": "The Mail Subscribe List WordPress plugin through 2.1.10 does not perform CSRF checks when updating its widget configuration or when importing subscribers, allowing attackers to make a logged-in administrator carry out those actions through a crafted request.",
-  "severity": [],
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:N/I:L/A:N"
+    }
+  ],
   "affected": [],
   "references": [
     {
@@ -20,8 +25,10 @@
     }
   ],
   "database_specific": {
-    "cwe_ids": [],
-    "severity": null,
+    "cwe_ids": [
+      "CWE-352"
+    ],
+    "severity": "MODERATE",
     "github_reviewed": false,
     "github_reviewed_at": null,
     "nvd_published_at": "2026-12-06T06:17:14Z"

@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-ffgp-mrqf-2fjf",
+  "modified": "2026-12-06T21:30:31Z",
+  "published": "2026-12-06T21:30:30Z",
+  "aliases": [
+    "CVE-2026-145825"
+  ],
+  "details": "Memphis through 1.4.4 contains a hardcoded default root password vulnerability that allows unauthenticated attackers to gain administrative access when ROOT_PASSWORD is unset. Attackers can log in as root via POST /api/usermgmt/login on the management API using the known password to control users, tenants, stations, and broker data.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145825"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/superstreamlabs/memphis/issues/335"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/memphisdev/memphis-docker"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/superstreamlabs/memphis/blob/v1.4.4/conf/config.go#L81-L83"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/superstreamlabs/memphis/blob/v1.4.4/server/memphis_cloud.go#L160-L168"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/memphis-through-1.4.4-default-root-password-authentication-bypass"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-1392"
+    ],
+    "severity": "CRITICAL",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-06T19:16:59Z"
+  }
+}

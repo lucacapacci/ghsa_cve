@@ -1,13 +1,18 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-3m96-53qg-vjvx",
-  "modified": "2026-12-05T06:30:23Z",
+  "modified": "2026-12-06T18:30:22Z",
   "published": "2026-12-05T06:30:23Z",
   "aliases": [
     "CVE-2026-89272"
   ],
   "details": "The WP-BusinessDirectory  WordPress plugin through 4.0.2 does not perform authorization or nonce checks on one of its request handlers and does not sanitise request input used in a SQL statement, allowing unauthenticated attackers to reassign ownership of business listings and to extract sensitive data from the database via SQL injection.",
-  "severity": [],
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:L/A:N"
+    }
+  ],
   "affected": [],
   "references": [
     {
@@ -20,8 +25,10 @@
     }
   ],
   "database_specific": {
-    "cwe_ids": [],
-    "severity": null,
+    "cwe_ids": [
+      "CWE-89"
+    ],
+    "severity": "CRITICAL",
     "github_reviewed": false,
     "github_reviewed_at": null,
     "nvd_published_at": "2026-12-05T06:16:43Z"

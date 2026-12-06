@@ -1,0 +1,52 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-cfr4-mrfp-44px",
+  "modified": "2026-12-06T21:30:33Z",
+  "published": "2026-12-06T21:30:32Z",
+  "aliases": [
+    "CVE-2026-145829"
+  ],
+  "details": "Edgeless Systems Contrast through 1.28.1 contains an attestation binding weakness in attested TLS that binds evidence to the TLS public key but not the handshake. Attackers who extract an enclave's TLS private key via side-channel or TEE flaws can reuse evidence to impersonate the attested workload to relying parties.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:N"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145829"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/CCC-Attestation/attested-tls-poc/pull/58"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/edgelesssys/contrast/blob/2e8d73ca82532ff2f9bf5ce812cb51d89a4a2501/internal/atls/reportdata/reportdata.go#L8-L10"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.researchgate.net/publication/417343302_EarlyAttestationTschuss_EAT"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/contrast-through-1.28.1-attestation-evidence-not-bound-to-tls-handshake"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-346"
+    ],
+    "severity": "CRITICAL",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-06T19:17:00Z"
+  }
+}

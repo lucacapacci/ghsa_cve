@@ -1,0 +1,52 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-xh5r-7wxj-v5wv",
+  "modified": "2026-12-06T21:30:29Z",
+  "published": "2026-12-06T21:30:28Z",
+  "aliases": [
+    "CVE-2026-145813"
+  ],
+  "details": "Aptos Go SDK through 1.14.0 and 2.0.0 through 2.3.0 contains an unbounded allocation vulnerability in MultiKey.UnmarshalBCS and MultiKeySignature.UnmarshalBCS that allows unauthenticated attackers to exhaust memory. Attackers can supply BCS bytes with a huge ULEB128 element count, such as FF FF FF FF 0F, in MultiKey transactions or authenticators to crash the process via out-of-memory.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145813"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/aptos-labs/aptos-go-sdk/commit/2aad229b99509cf12eb693c3e4c4892029af0490"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/aptos-labs/aptos-go-sdk/blob/v1.14.0/crypto/multiKey.go#L143-L152"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/aptos-labs/aptos-go-sdk/blob/v2.3.0/v2/internal/crypto/multi_key.go#L146-L154"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/aptos-go-sdk-through-1.14.0-and-2.3.0-multikey-bcs-deserialization-memory-exhaustion"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-789"
+    ],
+    "severity": "HIGH",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-06T19:16:57Z"
+  }
+}

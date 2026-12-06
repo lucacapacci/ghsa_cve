@@ -1,0 +1,52 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-gm74-8jf3-8wr3",
+  "modified": "2026-12-06T21:30:28Z",
+  "published": "2026-12-06T21:30:28Z",
+  "aliases": [
+    "CVE-2026-145809"
+  ],
+  "details": "Rocket.Chat through 9.0.1 contains an information disclosure vulnerability that allows unauthenticated livechat visitors to read arbitrary messages by supplying an existing message _id. Attackers can POST to /api/v1/livechat/message with a known message ID to retrieve private group, direct, and other omnichannel messages with sender and attachment metadata.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:L/I:N/A:N"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145809"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/RocketChat/Rocket.Chat/blob/9.0.1/apps/meteor/server/api/v1/omnichannel/message.ts#L52-L77"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/RocketChat/Rocket.Chat/blob/9.0.1/apps/meteor/server/lib/messages/sendMessage.ts#L279-L282"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/RocketChat/Rocket.Chat/blob/9.0.1/apps/meteor/server/lib/omnichannel/messages.ts#L136-L153"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/rocket-chat-through-9.0.1-message-disclosure-via-livechat-message-endpoint"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-639"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-06T19:16:56Z"
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-g53h-m4w9-j8qr",
+  "modified": "2026-12-06T15:31:31Z",
+  "published": "2026-12-06T15:31:31Z",
+  "aliases": [
+    "CVE-2026-145799"
+  ],
+  "details": "DjVuLibre through 3.5.30.1 contains an infinite loop vulnerability in DjVuMessageLite::InsertArg() that allows attackers to cause denial of service via crafted DjVu files. Attackers can embed an INCL chunk naming a missing component containing \"%0!\", causing ddjvuapi-based viewers and thumbnailers to hang at 100% CPU.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:N/I:N/A:H"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:P/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145799"
+    },
+    {
+      "type": "WEB",
+      "url": "https://sourceforge.net/p/djvu/bugs/373"
+    },
+    {
+      "type": "WEB",
+      "url": "https://sourceforge.net/p/djvu/djvulibre-git/ci/5099075399386c6878e29cc925003ca9c963d4ad"
+    },
+    {
+      "type": "WEB",
+      "url": "https://sourceforge.net/p/djvu/djvulibre-git/ci/release.3.5.30.1/tree/libdjvu/DjVuMessageLite.cpp"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/djvulibre-through-3.5.30.1-infinite-loop-via-djvumessagelite-insertarg"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-835"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-06T15:16:45Z"
+  }
+}
