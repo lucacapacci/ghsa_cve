@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-7w62-2m5q-4gjp",
-  "modified": "2026-12-03T12:31:05Z",
+  "modified": "2026-12-06T03:32:03Z",
   "published": "2026-12-03T12:31:05Z",
   "aliases": [
     "CVE-2026-143100"
@@ -13,6 +13,14 @@
     {
       "type": "ADVISORY",
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143100"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/0fe0e69f7aaa027d3af9cf4db6136719e71bf50f"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/19073ba3c801e659e7d8c671c484695d4ec8b75f"
     },
     {
       "type": "WEB",

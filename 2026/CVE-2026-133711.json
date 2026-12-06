@@ -1,13 +1,18 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-pxxh-jmp7-wvm8",
-  "modified": "2026-12-03T21:33:05Z",
+  "modified": "2026-12-06T00:30:29Z",
   "published": "2026-12-03T21:33:05Z",
   "aliases": [
     "CVE-2026-133711"
   ],
   "details": "Improper Neutralization of Directives in Dynamically Evaluated Code ('Eval Injection') in the Human Resources training approvals form in Apache OFBiz 24.09 before 24.09.09 on all platforms allows a low-privileged authenticated user with Human Resources view and create access to execute arbitrary code on the server via a training request whose approval status is evaluated as a Groovy condition when the training approvals list is displayed. Users are recommended to upgrade to version 24.09.09, which fixes this issue.",
-  "severity": [],
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H"
+    }
+  ],
   "affected": [],
   "references": [
     {
@@ -23,7 +28,7 @@
     "cwe_ids": [
       "CWE-95"
     ],
-    "severity": null,
+    "severity": "HIGH",
     "github_reviewed": false,
     "github_reviewed_at": null,
     "nvd_published_at": "2026-12-03T20:17:37Z"

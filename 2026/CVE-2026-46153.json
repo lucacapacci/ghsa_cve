@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-h2vh-mr24-cxmc",
-  "modified": "2026-06-09T21:32:19Z",
+  "modified": "2026-12-06T03:30:25Z",
   "published": "2026-05-28T12:30:30Z",
   "aliases": [
     "CVE-2026-46153"
@@ -26,6 +26,10 @@
     {
       "type": "WEB",
       "url": "https://git.kernel.org/stable/c/a52e122c9e4d56ad9a03b32c915a199276d989c3"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/a7b2798ad0f6bdbcdcc99d70bd3c931a62e2022b"
     }
   ],
   "database_specific": {

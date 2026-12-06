@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-c26j-r98f-9j66",
-  "modified": "2026-11-23T09:30:33Z",
+  "modified": "2026-12-06T03:30:35Z",
   "published": "2026-10-06T09:31:35Z",
   "aliases": [
     "CVE-2026-98353"
@@ -29,6 +29,10 @@
     {
       "type": "WEB",
       "url": "https://git.kernel.org/stable/c/74d4085221a7ec5440996af199ccadfa75b9eb0e"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/8f1619c8c4c8a0b527d214be094321f0e4864f83"
     },
     {
       "type": "WEB",

@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-2p6h-vhj9-3rx7",
-  "modified": "2026-11-30T15:32:21Z",
+  "modified": "2026-12-06T03:30:56Z",
   "published": "2026-11-30T15:32:21Z",
   "aliases": [
     "CVE-2026-139211"
@@ -13,6 +13,10 @@
     {
       "type": "ADVISORY",
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-139211"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/56ce00adc5e5108713444568e249435b43e8253c"
     },
     {
       "type": "WEB",

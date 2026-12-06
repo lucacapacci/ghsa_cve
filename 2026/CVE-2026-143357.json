@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-386j-xwpc-j97r",
-  "modified": "2026-12-03T12:31:13Z",
+  "modified": "2026-12-06T03:32:59Z",
   "published": "2026-12-03T12:31:13Z",
   "aliases": [
     "CVE-2026-143357"
@@ -13,6 +13,14 @@
     {
       "type": "ADVISORY",
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143357"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/086f5e724ee0f43cbdf09777cfcb400f79695cf0"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/0895d29abb17a74235e736acf23cea4b70bc0964"
     },
     {
       "type": "WEB",

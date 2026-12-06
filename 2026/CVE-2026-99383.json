@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-hjf5-2wmc-pmmg",
-  "modified": "2026-11-30T12:30:27Z",
+  "modified": "2026-12-06T03:30:38Z",
   "published": "2026-11-19T15:31:22Z",
   "aliases": [
     "CVE-2026-99383"
@@ -21,6 +21,10 @@
     },
     {
       "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/7860255af9cb6b0747acfd6ed9a8f32e48b89ca8"
+    },
+    {
+      "type": "WEB",
       "url": "https://git.kernel.org/stable/c/78f73985846465a25a7bd1d89904053661f3ca92"
     },
     {
@@ -30,6 +34,10 @@
     {
       "type": "WEB",
       "url": "https://git.kernel.org/stable/c/9b3473e7bc5ec104c37faa7f7c9092914d97f076"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/aa22c13ac2ccca0f91ea34bd2178c4dd3b89d526"
     },
     {
       "type": "WEB",

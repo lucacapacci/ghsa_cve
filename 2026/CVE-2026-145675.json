@@ -1,0 +1,44 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-37hf-9346-vc4x",
+  "modified": "2026-12-06T03:33:31Z",
+  "published": "2026-12-06T03:33:30Z",
+  "aliases": [
+    "CVE-2026-145675"
+  ],
+  "details": "BerriAI LiteLLM before 1.106.12, 1.108.x before 1.108.13, 1.109.x before 1.109.3, and 1.110.x before 1.110.2 contains an authorization flaw in the /key/info endpoint that lets non-admin virtual keys not assigned to a user read the stored records of other userless keys. Attackers holding a service-account or userless key can query keys belonging to other teams to expose their aliases, teams, allowed models, budgets, spend, and metadata.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:N/A:N"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "WEB",
+      "url": "https://github.com/BerriAI/litellm/security/advisories/GHSA-4xm2-x5g5-wc8q"
+    },
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145675"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/berriai-litellm-before-1.106.12-information-disclosure-via-key-info"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-639"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-06T01:18:31Z"
+  }
+}

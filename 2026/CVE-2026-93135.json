@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-6hpp-rhfj-hgrp",
-  "modified": "2026-09-17T18:32:11Z",
+  "modified": "2026-12-06T03:30:33Z",
   "published": "2026-09-17T18:32:11Z",
   "aliases": [
     "CVE-2026-93135"
@@ -17,6 +17,14 @@
     {
       "type": "WEB",
       "url": "https://git.kernel.org/stable/c/21c6445366795fa3a89954e1d318e7c8afdef843"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/2bc71210f6350fed57774d5df2f698a10f323943"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/80ba4e88d4f1d1b360ef419ed67e4003e39e115a"
     },
     {
       "type": "WEB",

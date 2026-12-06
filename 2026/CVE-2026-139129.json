@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-35j4-5g44-2jrc",
-  "modified": "2026-11-30T15:32:18Z",
+  "modified": "2026-12-06T03:30:48Z",
   "published": "2026-11-30T15:32:18Z",
   "aliases": [
     "CVE-2026-139129"
@@ -33,6 +33,10 @@
     {
       "type": "WEB",
       "url": "https://git.kernel.org/stable/c/a0d86d8e7297fb51b924642fe256b4a8d70ff7c7"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/a5c709e090a1c3b74754c9cff5142523575fd765"
     }
   ],
   "database_specific": {

@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-wm87-x2vw-r6ch",
-  "modified": "2024-08-27T15:32:43Z",
+  "modified": "2026-12-06T03:30:22Z",
   "published": "2024-08-26T12:31:19Z",
   "aliases": [
     "CVE-2024-43888"
@@ -26,6 +26,10 @@
     {
       "type": "WEB",
       "url": "https://git.kernel.org/stable/c/5161b48712dcd08ec427c450399d4d1483e21dea"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/bbaa666421652d8b04ebbcda5d2f53a88b52c152"
     }
   ],
   "database_specific": {

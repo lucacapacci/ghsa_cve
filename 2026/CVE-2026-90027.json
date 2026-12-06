@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-fm22-hcrq-m39w",
-  "modified": "2026-09-16T15:31:07Z",
+  "modified": "2026-12-06T03:30:30Z",
   "published": "2026-09-16T12:30:45Z",
   "aliases": [
     "CVE-2026-90027"
@@ -34,6 +34,10 @@
     {
       "type": "WEB",
       "url": "https://git.kernel.org/stable/c/c614d7c44ca7fb78867ba46b233acdb59287e8c8"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/dbdcb2e6cb5f48ffa369a62925acb86f94ffd030"
     }
   ],
   "database_specific": {

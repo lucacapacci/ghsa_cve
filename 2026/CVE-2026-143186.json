@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-73pg-wg4c-8j6g",
-  "modified": "2026-12-03T12:31:07Z",
+  "modified": "2026-12-06T03:32:29Z",
   "published": "2026-12-03T12:31:07Z",
   "aliases": [
     "CVE-2026-143186"
@@ -13,6 +13,10 @@
     {
       "type": "ADVISORY",
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143186"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/11efd5b53c1a546e77d910cae4f6c041f6ad2aea"
     },
     {
       "type": "WEB",

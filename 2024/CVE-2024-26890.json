@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-9pfj-cx2g-pfp8",
-  "modified": "2024-11-05T18:31:58Z",
+  "modified": "2026-12-06T03:30:22Z",
   "published": "2024-04-17T12:32:05Z",
   "aliases": [
     "CVE-2024-26890"
@@ -26,6 +26,10 @@
     {
       "type": "WEB",
       "url": "https://git.kernel.org/stable/c/2f232bc389a4f5943c40733582f9edf77b89e499"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/8b56fa3e86dfa6ed5d11da60006ae4845a6965b5"
     },
     {
       "type": "WEB",

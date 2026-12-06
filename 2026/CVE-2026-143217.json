@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-345w-wp6x-mmc7",
-  "modified": "2026-12-03T12:31:08Z",
+  "modified": "2026-12-06T03:32:40Z",
   "published": "2026-12-03T12:31:08Z",
   "aliases": [
     "CVE-2026-143217"
@@ -20,11 +20,19 @@
     },
     {
       "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/458472719f388a4424e2b7cc46604fddeec5076f"
+    },
+    {
+      "type": "WEB",
       "url": "https://git.kernel.org/stable/c/53abd5697ec283cfb108ccbbdc9cbea4cdef004b"
     },
     {
       "type": "WEB",
       "url": "https://git.kernel.org/stable/c/a45dbf182137275f44ad7c8bc8acd23f7af6b2cf"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/b042ddb3c158a15aa144061e036a3b3750800a91"
     },
     {
       "type": "WEB",

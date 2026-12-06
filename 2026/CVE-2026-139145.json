@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-5jmf-v2f6-cm8f",
-  "modified": "2026-12-01T06:31:19Z",
+  "modified": "2026-12-06T03:30:49Z",
   "published": "2026-11-30T15:32:18Z",
   "aliases": [
     "CVE-2026-139145"
@@ -18,6 +18,10 @@
     {
       "type": "ADVISORY",
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-139145"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/38082e36f05ae6ae79ab1800b2db087a2fa3d51d"
     },
     {
       "type": "WEB",
