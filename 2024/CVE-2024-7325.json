@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-hw68-mw93-xgrg",
-  "modified": "2024-07-31T21:32:38Z",
+  "modified": "2026-12-07T12:30:28Z",
   "published": "2024-07-31T21:32:37Z",
   "aliases": [
     "CVE-2024-7325"
@@ -34,10 +34,31 @@
     {
       "type": "WEB",
       "url": "https://vuldb.com/?submit.378139"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/cve/CVE-2024-7325"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/submit/378139"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/vuln/273248"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/vuln/273248/cti"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.iobit.com/downloadcenter.php?product=db-dl"
     }
   ],
   "database_specific": {
     "cwe_ids": [
+      "CWE-426",
       "CWE-427"
     ],
     "severity": "HIGH",

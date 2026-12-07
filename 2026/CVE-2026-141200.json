@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-xqh7-293c-g4w4",
+  "modified": "2026-12-07T09:30:28Z",
+  "published": "2026-12-07T09:30:27Z",
+  "aliases": [
+    "CVE-2026-141200"
+  ],
+  "details": "Joomla Extension - mrvinoth.com - IDOR in frontend video edit in All Video Share < 4.5.1 - The frontend video form only checked component-level edit permissions and did not verify record ownership, allowing users with edit-own permission to modify, unpublish, feature or change the access level of videos owned by other users.",
+  "severity": [
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:N/VI:L/VA:L/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141200"
+    },
+    {
+      "type": "WEB",
+      "url": "https://allvideoshare.mrvinoth.com"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-639"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-07T09:18:44Z"
+  }
+}

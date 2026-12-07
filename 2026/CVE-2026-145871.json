@@ -1,0 +1,64 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-m273-rqgf-x273",
+  "modified": "2026-12-07T09:30:35Z",
+  "published": "2026-12-07T09:30:34Z",
+  "aliases": [
+    "CVE-2026-145871"
+  ],
+  "details": "A vulnerability was identified in xuey490 FssAdmin up to f0378993d64408c4ecbf97a262060340df6b18c0. This vulnerability affects the function buildFilePaths of the file server/app/Services/ToolGenerateService.php of the component Code Generator Module. The manipulation of the argument package_name leads to path traversal. The attack may be initiated remotely. This product uses a rolling release model to deliver continuous updates. As a result, specific version information for affected or updated releases is not available. The identifier of the patch is 2071c523799185ee5d7854bfffd4244222a2a4e5. Applying a patch is the recommended action to fix this issue.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:C/C:L/I:L/A:L"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:L/VI:L/VA:L/SC:L/SI:L/SA:L/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145871"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/xuey490/FssAdmin_php/issues/12"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/xuey490/FssAdmin_php/pull/16"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/xuey490/FssAdmin_php/commit/2071c523799185ee5d7854bfffd4244222a2a4e5"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/cve/CVE-2026-145871"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/submit/1094196"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/vuln/450894"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/vuln/450894/cti"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-22"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-07T09:18:50Z"
+  }
+}

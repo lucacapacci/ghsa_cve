@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-9g52-22pq-r5cg",
-  "modified": "2026-08-31T12:30:24Z",
+  "modified": "2026-12-07T12:30:28Z",
   "published": "2026-08-31T12:30:24Z",
   "aliases": [
     "CVE-2026-82670"
@@ -38,6 +38,10 @@
     {
       "type": "WEB",
       "url": "https://vuldb.com/vuln/397169/cti"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.iobit.com/en/advanceduninstaller.php"
     }
   ],
   "database_specific": {

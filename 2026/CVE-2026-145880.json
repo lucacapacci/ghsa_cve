@@ -1,0 +1,60 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-222w-w36h-v6jp",
+  "modified": "2026-12-07T12:30:39Z",
+  "published": "2026-12-07T12:30:38Z",
+  "aliases": [
+    "CVE-2026-145880"
+  ],
+  "details": "A vulnerability was identified in SourceCodester CET-Tally System 1.0. Affected by this issue is the function add_team of the file index.php of the component Team Management. Such manipulation of the argument Color leads to cross site scripting. The attack can be launched remotely. The exploit is publicly available and might be used.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:R/S:U/C:N/I:L/A:N"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:P/VC:N/VI:L/VA:N/SC:N/SI:N/SA:N/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145880"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/qwer1230011107/vuldb-reports/blob/main/cet-tally/01-%E5%AD%98%E5%82%A8XSS-color.md"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/cve/CVE-2026-145880"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/submit/1094316"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/vuln/450903"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/vuln/450903/cti"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.sourcecodester.com"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-79"
+    ],
+    "severity": "LOW",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-07T10:17:25Z"
+  }
+}
