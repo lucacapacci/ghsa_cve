@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-8875-67jr-v696",
+  "modified": "2026-12-07T03:31:42Z",
+  "published": "2026-12-07T03:31:42Z",
+  "aliases": [
+    "CVE-2026-143779"
+  ],
+  "details": "In the Linux kernel, the following vulnerability has been resolved:\n\nBluetooth: hci_sync: Lock the lookup in hci_disable_ext_adv_instance_sync()\n\nhci_disable_ext_adv_instance_sync() calls hci_find_adv_instance() and\ndereferences the instance without hdev->lock, racing with the removal of\nthe instance. Look the instance up under the lock and only use the values\ncopied while it is held.",
+  "severity": [],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143779"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/015ccd4dc8f620c23619e172f661a5e9591c88c3"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/8984b72f9508b2d03c58a82d73881b5e1e5f5bc4"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/95dbeca6e96d7492ee670d57d91fd6bdedff1f6b"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/b28c752b3493cf05cb2b6e455cd4794fb6120710"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/ef473d98b1c067ba805f86cf48ed2997ef12b10b"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [],
+    "severity": null,
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-07T02:18:51Z"
+  }
+}

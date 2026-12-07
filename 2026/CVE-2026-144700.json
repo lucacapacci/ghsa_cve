@@ -1,0 +1,34 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-2fwf-52j4-7c6w",
+  "modified": "2026-12-07T00:31:25Z",
+  "published": "2026-12-07T00:31:25Z",
+  "aliases": [
+    "CVE-2026-144700"
+  ],
+  "details": "In affected versions of Octopus Server, insufficient validation of login usernames when Active Directory authentication is enabled would allow an unauthenticated user to control which server Octopus Server contacted during login. This could result in internal network reconnaissance and exposure of the Octopus Server service account's credentials.",
+  "severity": [
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:L/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144700"
+    },
+    {
+      "type": "WEB",
+      "url": "https://advisories.octopus.com/post/2026/sa2026-31"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [],
+    "severity": "HIGH",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-07T00:18:33Z"
+  }
+}

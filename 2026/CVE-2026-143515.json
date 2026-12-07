@@ -1,0 +1,37 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-4j87-56jp-cggw",
+  "modified": "2026-12-07T03:30:40Z",
+  "published": "2026-12-07T03:30:40Z",
+  "aliases": [
+    "CVE-2026-143515"
+  ],
+  "details": "In the Linux kernel, the following vulnerability has been resolved:\n\nnvmet-fcloop: free the LS request when delivery fails\n\nfcloop_h2t_ls_req() allocates a fcloop_lsreq from lsreq_cache and hands\nit to nvmet_fc_rcv_ls_req().  That function only takes ownership on\nsuccess and returns an error without invoking any completion callback\nwhen the target port is shutting down, the LS payload is too large, or\nthe target has no free LS request slot.  The error is returned as-is, so\nthe fcloop_lsreq is leaked; every failed LS during a target port\nteardown or an LS slot exhaustion loses one slab object.\n\nThe target-to-host direction already frees the request when\nnvme_fc_rcv_ls_req() fails.  Do the same here.",
+  "severity": [],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143515"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/33362ab247c497a049cd3e9375681cfa2f77b8c5"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/8c1f99419b6cc51892e259497c8e10a5d079621a"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/b01c139d9f8244904f39b3d34fad80d56f7caa4b"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [],
+    "severity": null,
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-07T02:18:20Z"
+  }
+}

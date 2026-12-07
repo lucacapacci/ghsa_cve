@@ -1,0 +1,31 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-5pvc-4vrg-v9fc",
+  "modified": "2026-12-07T03:32:08Z",
+  "published": "2026-12-07T03:32:07Z",
+  "aliases": [
+    "CVE-2026-68666"
+  ],
+  "details": "In gnss service, there is a possible escalation of privilege due to improper input validation. This could lead to local escalation of privilege if a malicious actor has already obtained the System privilege. User interaction is not needed for exploitation. Patch ID: ALPS11243361; Issue ID: MSV-9127.",
+  "severity": [],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-68666"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.mediatek.com/product-security-bulletin/December-2026"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-35"
+    ],
+    "severity": null,
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-07T03:18:28Z"
+  }
+}

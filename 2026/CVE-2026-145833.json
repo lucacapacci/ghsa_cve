@@ -1,0 +1,60 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-7jhh-pp99-r685",
+  "modified": "2026-12-07T03:31:45Z",
+  "published": "2026-12-07T03:31:45Z",
+  "aliases": [
+    "CVE-2026-145833"
+  ],
+  "details": "A vulnerability was determined in the-open-agent OpenAgent up to 2.39.4/2.90.0/2.95.1. Affected by this issue is the function resolveDatabase of the file object/adapter.go of the component Database Adapter. This manipulation causes handling of exceptional conditions. The attack is possible to be carried out remotely. The complexity of an attack is rather high. The exploitation is known to be difficult. The exploit has been publicly disclosed and may be utilized. The pull request to fix this issue awaits acceptance.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:L/I:L/A:L"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:H/AT:N/PR:N/UI:N/VC:L/VI:L/VA:L/SC:N/SI:N/SA:N/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145833"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/the-open-agent/openagent/pull/2496"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/the-open-agent/openagent"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/cve/CVE-2026-145833"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/submit/1092206"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/vuln/450848"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/vuln/450848/cti"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-755"
+    ],
+    "severity": "LOW",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-07T02:18:53Z"
+  }
+}

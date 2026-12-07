@@ -1,0 +1,37 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-66xr-p3p3-p24r",
+  "modified": "2026-12-07T03:31:23Z",
+  "published": "2026-12-07T03:31:22Z",
+  "aliases": [
+    "CVE-2026-143699"
+  ],
+  "details": "In the Linux kernel, the following vulnerability has been resolved:\n\nbpf: Do not trust the neighbour of tp_btf/neigh_create\n\n___neigh_create() calls the tracepoint before it tests the result of\nneigh_alloc(). It is NULL when the table is full. The verifier takes it\nfor a trusted pointer, and a load through it oopses:\n\n  BUG: kernel NULL pointer dereference, address: 000000000000013c\n  RIP: 0010:bpf_prog_56e3384dcafb1b5b_on_create+0x61/0xc4\n\nMark it untrusted, loads through it are probed then. PTR_MAYBE_NULL\nwould refuse programs like bpftune, which pass &n->parms to\nbpf_probe_read_kernel() without a check. The pointer cannot be passed\nas memory or as a trusted argument any more.",
+  "severity": [],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143699"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/2261f8a7f8af5f00ad846f25f9e88d326b8f728b"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/2c517088d2ef5f9b17fcb2e44a296e36c5a91843"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/b9ed0b69ed847d948991e97e426a763f800fb9b4"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [],
+    "severity": null,
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-07T02:18:42Z"
+  }
+}

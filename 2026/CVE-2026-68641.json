@@ -1,0 +1,31 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-85f5-285m-5w8j",
+  "modified": "2026-12-07T03:32:01Z",
+  "published": "2026-12-07T03:32:00Z",
+  "aliases": [
+    "CVE-2026-68641"
+  ],
+  "details": "In cameraisp, there is a possible out of bounds write due to a missing bounds check. This could lead to local escalation of privilege if a malicious actor has already obtained the System privilege. User interaction is not needed for exploitation. Patch ID: ALPS11506573; Issue ID: MSV-10282.",
+  "severity": [],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-68641"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.mediatek.com/product-security-bulletin/December-2026"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-787"
+    ],
+    "severity": null,
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-07T02:19:04Z"
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-fwv6-mxh6-r5jp",
+  "modified": "2026-12-07T03:31:45Z",
+  "published": "2026-12-07T03:31:44Z",
+  "aliases": [
+    "CVE-2026-145834"
+  ],
+  "details": "A vulnerability was identified in Tenda AC5 03.03.14.11. This affects an unknown part. Such manipulation leads to cross-site request forgery. The attack may be performed from remote.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:N/I:L/A:N"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:N/VI:L/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145834"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/cve/CVE-2026-145834"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/submit/1093680"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/vuln/450849"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/vuln/450849/cti"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.tenda.com.cn"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-352"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-07T02:18:54Z"
+  }
+}

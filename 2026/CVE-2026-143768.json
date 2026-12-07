@@ -1,0 +1,41 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-297j-2fr4-rc54",
+  "modified": "2026-12-07T03:31:39Z",
+  "published": "2026-12-07T03:31:38Z",
+  "aliases": [
+    "CVE-2026-143768"
+  ],
+  "details": "In the Linux kernel, the following vulnerability has been resolved:\n\nBluetooth: MGMT: Fix use-after-free in mgmt_powering_down()\n\nmgmt_powering_down() looked up the Set Powered command and read its\nparameters after mgmt_pending_find() dropped mgmt_pending_lock, so the\ncommand could be unlinked and freed in between. Do the lookup and read the\nparameters while holding the lock.",
+  "severity": [],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143768"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/1c3edca0f860b00c22cc030fee6a88926f76fbb8"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/7c8dcf322b0d978c80001632c1206d5fe1ee9ba7"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/7d86b2955334051af06761c7bf00675016b639b9"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/845ab50b2197c37b7a21c1190eb00a6f5c16e2f1"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [],
+    "severity": null,
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-07T02:18:50Z"
+  }
+}

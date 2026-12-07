@@ -1,0 +1,49 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-f5cr-gcqw-89fv",
+  "modified": "2026-12-07T03:30:49Z",
+  "published": "2026-12-07T03:30:48Z",
+  "aliases": [
+    "CVE-2026-143543"
+  ],
+  "details": "In the Linux kernel, the following vulnerability has been resolved:\n\ns390/dcssblk: Initialize device semaphore before sysfs registration\n\ndevice_create_file() makes the add and remove attributes writable before\nthe device list semaphore is initialized. A sysfs write racing module\ninitialization can therefore acquire an uninitialized rwsem.\n\nInitialize the semaphore before registering the root device and its\nattributes.\n\n[hca@linux.ibm.com: Use DECLARE_RWSEM() instead of moving init_rwsem()]",
+  "severity": [],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143543"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/18f8d3f2745bf1cf6260eaebf5662485879efa19"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/40c3fff049d835f4f25c368b467031aed0ffe525"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/60ec88dca07e9ea21d74c66190a89fe344651aaa"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/64ee7f863655e67f26947420516daba4e232675d"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/73df3b6c11815b196c091a3abc4c4cedfb4963d2"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/b45cf0b40ebebcf635c1f0313d2bf3e62b0aa7c3"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [],
+    "severity": null,
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-07T02:18:24Z"
+  }
+}

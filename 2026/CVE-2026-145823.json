@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-7hf8-773m-jw32",
-  "modified": "2026-12-06T21:30:28Z",
+  "modified": "2026-12-07T03:30:27Z",
   "published": "2026-12-06T21:30:28Z",
   "aliases": [
     "CVE-2026-145823"
@@ -22,6 +22,10 @@
     {
       "type": "ADVISORY",
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145823"
+    },
+    {
+      "type": "WEB",
+      "url": "https://d7e.ad/p/redstar-os.html"
     },
     {
       "type": "WEB",

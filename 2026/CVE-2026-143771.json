@@ -1,0 +1,49 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-6p88-3fcf-7c94",
+  "modified": "2026-12-07T03:31:40Z",
+  "published": "2026-12-07T03:31:39Z",
+  "aliases": [
+    "CVE-2026-143771"
+  ],
+  "details": "In the Linux kernel, the following vulnerability has been resolved:\n\nBluetooth: mgmt: Reject zero multi advertising rotation duration\n\nA zero def_multi_adv_rotation_duration makes\nhci_schedule_adv_instance_sync() requeue itself with no delay, spinning\nthe request workqueue. Reject it in Set Default System Configuration.",
+  "severity": [],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143771"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/091c64e0766e0aea89d05bfe6d7f4c119a540902"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/4bf3df9a346b757ccf2a68a2265110e1317037e9"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/4e0dc0523bd98adbd45ce1c66dd1a96d4f6a3ec9"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/75d9905bb7ff030575d11833f0ea572e3fa12c3f"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/8353980d4f9254eccb644eea5d48d42dca38a782"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/9a63dbec0ac22ba1ec00f9f757c7eb643ba477a9"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [],
+    "severity": null,
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-07T02:18:50Z"
+  }
+}

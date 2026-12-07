@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-wx98-99rr-664q",
-  "modified": "2026-03-20T00:31:28Z",
+  "modified": "2026-12-07T00:31:23Z",
   "published": "2026-03-20T00:31:28Z",
   "aliases": [
     "CVE-2026-32985"
@@ -25,7 +25,31 @@
     },
     {
       "type": "WEB",
+      "url": "https://github.com/thexerteproject/xerteonlinetoolkits/commit/67e9ace0a74a0be22372cf993176458e447c1977"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/thexerteproject/xerteonlinetoolkits/commit/830f5ac39e77a1ffb72bac755605e65eda1103c5"
+    },
+    {
+      "type": "WEB",
+      "url": "https://blog.haicen.me/posts/xerte-online-toolkits"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/multi/http/xerte_unauthenticated_template_import_rce.rb"
+    },
+    {
+      "type": "WEB",
       "url": "https://packetstorm.news/files/id/216288"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/xerte-online-toolkits-unauthenticated-template-import-arbitrary-file-upload-leading-to-remote-code-execution"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.xerte.org.uk/index.php/en/news/blog/80-news/357-xerte-3-13-en-3-14-important-security-update-now-available"
     },
     {
       "type": "WEB",

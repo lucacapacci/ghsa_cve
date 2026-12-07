@@ -1,0 +1,37 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-fjqw-8rq4-mg4q",
+  "modified": "2026-12-07T03:31:20Z",
+  "published": "2026-12-07T03:31:19Z",
+  "aliases": [
+    "CVE-2026-143689"
+  ],
+  "details": "In the Linux kernel, the following vulnerability has been resolved:\n\nbpf: Require CAP_PERFMON to read pinned maps with special fields\n\nA read of a pinned map prints values as they are in memory. bpf_timer,\nbpf_wq, bpf_list_head and bpf_rb_root are arrays of u64 for BTF and have\naddresses. Refuse open() of the file. BPF_OBJ_GET works as before.",
+  "severity": [],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143689"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/398557b30b9cd673a762d284c714b5c6b2769fbe"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/b278a427a5423aee008a4f9d8316d9f2ef78541d"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/d58a00b7f34eca48a9b7fbc986fb230a1aa9075f"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [],
+    "severity": null,
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-07T02:18:41Z"
+  }
+}
