@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-7m8p-5gxv-4xg9",
+  "modified": "2026-12-08T12:30:39Z",
+  "published": "2026-12-08T12:30:39Z",
+  "aliases": [
+    "CVE-2026-147005"
+  ],
+  "details": "MISP's processing of module results data failed to validate that object identifiers supplied by the client or an enrichment module referred to an undeleted object belonging to the target event. An authenticated user with permission to submit module results could supply an object ID from a different event, causing attributes and object references from the module results to be attached to objects outside the intended event boundary.\n\nThe vulnerable behavior affected three code paths within the module results processing logic:\n\n- An attribute's object_id field could reference an object in another event\n- The initialObject identifier could name an object belonging to a different event\n- Objects matched by their attributes could resolve to a foreign object ID\n\nThis constitutes an authorization bypass through user-controlled keys, allowing cross-event data contamination. The impact includes unauthorized modification of objects in other events and potential leakage of object structure across event boundaries.\n\nAffected versions: MISP prior to 2.5.54.",
+  "severity": [
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:L/VI:L/VA:N/SC:L/SI:L/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147005"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/MISP/MISP/commit/85edaa1a073009b64235f91e3830d9be111a44c8"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-639"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-08T10:17:06Z"
+  }
+}

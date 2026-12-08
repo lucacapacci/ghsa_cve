@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-7ffp-xx26-2pr9",
+  "modified": "2026-12-08T09:30:33Z",
+  "published": "2026-12-08T09:30:32Z",
+  "aliases": [
+    "CVE-2026-110386"
+  ],
+  "details": "Heap-based Buffer Overflow Vulnerability in JP1/SNMP System Observer - Agent for Process.\n\nThis issue affects JP1/SNMP System Observer - Agent for Process: from 11-00 before 12-00-03.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-110386"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.hitachi.com/products/it/software/security/info/vuls/hitachi-sec-2026-199/index.html"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-122"
+    ],
+    "severity": "CRITICAL",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-08T07:17:37Z"
+  }
+}

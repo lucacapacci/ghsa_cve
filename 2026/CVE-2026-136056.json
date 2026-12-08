@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-rpq9-wq22-3qwj",
+  "modified": "2026-12-08T12:30:51Z",
+  "published": "2026-12-08T12:30:50Z",
+  "aliases": [
+    "CVE-2026-136056"
+  ],
+  "details": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Qode Interactive Qi Addons For Elementor qi-addons-for-elementor allows Stored XSS.This issue affects Qi Addons For Elementor: from n/a before 1.11.5.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:R/S:C/C:L/I:L/A:L"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136056"
+    },
+    {
+      "type": "WEB",
+      "url": "https://patchstack.com/database/wordpress/plugin/qi-addons-for-elementor/vulnerability/wordpress-qi-addons-for-elementor-plugin-1-11-5-cross-site-scripting-xss-vulnerability-2?_s_id=cve"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-79"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-08T12:18:54Z"
+  }
+}

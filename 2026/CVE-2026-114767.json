@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-4gp3-w2x3-crv2",
+  "modified": "2026-12-08T09:30:40Z",
+  "published": "2026-12-08T09:30:39Z",
+  "aliases": [
+    "CVE-2026-114767"
+  ],
+  "details": "Out-of-bounds Read Vulnerability in Hitachi Advanced Database and Hitachi Advanced Data Binder.\n\nThis issue affects Hitachi Advanced Database: from 06-00 before 06-03-/A; Hitachi Advanced Data Binder: from 04-01 before 05-10-/F.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-114767"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.hitachi.com/products/it/software/security/info/vuls/hitachi-sec-2026-190/index.html"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-125"
+    ],
+    "severity": "HIGH",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-08T09:18:00Z"
+  }
+}

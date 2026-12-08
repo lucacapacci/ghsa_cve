@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-ppx7-hc5h-5993",
+  "modified": "2026-12-08T09:30:40Z",
+  "published": "2026-12-08T09:30:40Z",
+  "aliases": [
+    "CVE-2026-114773"
+  ],
+  "details": "Improper Authentication Information Validation Vulnerability in Hitachi Advanced Database.\n\nThis issue affects Hitachi Advanced Database: from 06-00 before 06-03-/A.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-114773"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.hitachi.com/products/it/software/security/info/vuls/hitachi-sec-2026-188/index.html"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-303"
+    ],
+    "severity": "HIGH",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-08T09:18:01Z"
+  }
+}

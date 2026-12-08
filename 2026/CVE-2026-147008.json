@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-v4vp-gm6f-25hg",
+  "modified": "2026-12-08T12:30:40Z",
+  "published": "2026-12-08T12:30:39Z",
+  "aliases": [
+    "CVE-2026-147008"
+  ],
+  "details": "MISP contains a stored cross-site scripting vulnerability in the galaxy cluster fork form. When a user forks a galaxy cluster, the fork preview page renders array-valued metadata fields belonging to the source cluster.\n\nThe preview logic escaped the values of those fields but not their keys. Because a cluster's metadata (for example, an authors field) can be stored as a JSON object whose keys are chosen by the cluster's creator, an attacker able to create or modify a galaxy cluster could place arbitrary markup into a JSON object key. That markup was emitted unescaped into the fork preview page and executed in the browser of any user who viewed the fork form.\n\nPreconditions:\n- The attacker must be able to create or edit a galaxy cluster containing a crafted JSON-object key in an array-valued metadata field.\n- A victim user must view the fork form for the affected cluster.\n\nSecurity impact:\n- Successful exploitation allows execution of arbitrary HTML/script in the context of the victim's browser session, potentially leading to session hijacking, credential theft, or unauthorized actions performed on behalf of the viewing user.\n\nAffected versions: MISP prior to 2.5.54.",
+  "severity": [
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:P/VC:L/VI:L/VA:N/SC:L/SI:L/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147008"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/MISP/MISP/commit/bddaf6f67a05f784ada3dbb9f0645ad19e983a7b"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-79"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-08T10:17:07Z"
+  }
+}

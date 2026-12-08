@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-cvg2-vg6r-w232",
+  "modified": "2026-12-08T12:30:39Z",
+  "published": "2026-12-08T12:30:39Z",
+  "aliases": [
+    "CVE-2026-147006"
+  ],
+  "details": "The servers/cspReport endpoint in MISP accepts Content Security Policy violation reports from unauthenticated clients. The endpoint decoded and pretty-printed the submitted JSON body before applying a 1 kB truncation to the logged output.\n\nA remote unauthenticated attacker could submit a deeply nested JSON structure that, when pretty-printed by the server, expanded approximately a thousandfold in memory before the truncation was applied. This memory amplification could be exploited to exhaust server memory and cause a denial of service.\n\nPreconditions:\n- The target MISP instance must have the servers/cspReport endpoint accessible (the endpoint is explicitly configured to work without authentication)\n- The attacker must be able to send HTTP POST requests to the endpoint\n\nAffected versions: MISP prior to 2.5.54",
+  "severity": [
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:N/VA:L/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147006"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/MISP/MISP/commit/89b03ae61eb1f0fa0fefdf72622426d9a0a230bf"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-400"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-08T10:17:06Z"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-gc9r-c9xf-9jjj",
+  "modified": "2026-12-08T12:30:43Z",
+  "published": "2026-12-08T12:30:43Z",
+  "aliases": [
+    "CVE-2026-147015"
+  ],
+  "details": "MISP's bulk galaxy element deletion functionality improperly enforces authorization when processing user-supplied selections. When a bulk deletion request contains a nested list of element identifiers, the application authorizes the request based on the first identifier but then deletes every identifier contained in the submitted structure.\n\nPreconditions:\n- The attacker holds an authenticated MISP account with galaxy editor permissions.\n- The attacker can supply element identifiers belonging to other organisations.\n\nImpact:\n- An authenticated galaxy editor can delete galaxy elements owned by other organisations, resulting in unauthorised data deletion and cross-organisation integrity loss.\n\nAffected version: MISP prior to 2.5.54.",
+  "severity": [
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:N/VI:L/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147015"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/MISP/MISP/commit/4f81ef7d65c2577d0b3ac4b416a393f661619084"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-639"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-08T10:17:08Z"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-3rrm-fqqp-xqhc",
+  "modified": "2026-12-08T12:30:39Z",
+  "published": "2026-12-08T12:30:39Z",
+  "aliases": [
+    "CVE-2026-146998"
+  ],
+  "details": "MISP delegates JSON encoding to the simdjson_plus PHP extension (version 1.0.0) when it is installed. That extension's encoder contains a buffer overflow: it writes past its allocated buffer when encoding certain double-precision floating-point values.\n\nRequest-supplied input reaches the encoding path without requiring authentication, allowing an unauthenticated remote attacker to trigger the overflow by submitting crafted input containing specific double values.\n\nThe vulnerability affects MISP versions prior to 2.5.54.",
+  "severity": [
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146998"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/MISP/MISP/commit/37b9716ae8ed75e84ec7a89f6b7cddfa8f44ec25"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-787"
+    ],
+    "severity": "CRITICAL",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-08T10:17:05Z"
+  }
+}

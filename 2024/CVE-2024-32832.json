@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-7w37-3fmj-m88q",
-  "modified": "2026-04-01T18:36:01Z",
+  "modified": "2026-12-08T06:30:29Z",
   "published": "2025-08-31T06:30:32Z",
   "aliases": [
     "CVE-2024-32832"

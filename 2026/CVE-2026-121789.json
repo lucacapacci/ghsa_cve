@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-4q6w-52vv-4gfr",
+  "modified": "2026-12-08T09:30:35Z",
+  "published": "2026-12-08T09:30:35Z",
+  "aliases": [
+    "CVE-2026-121789"
+  ],
+  "details": "Missing Authorization Vulnerability in JP1/Integrated Management 3 - Manager, JP1/Integrated Management 2 - Manager and JP1/Integrated Management - Manager.\n\nThis issue affects JP1/Integrated Management 3 - Manager: from 13-00 before 13-50-21; JP1/Integrated Management 2 - Manager: from 12-00 before 12-50-71; JP1/Integrated Management - Manager: from 11-00 before 11-50-51.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:L/A:L"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-121789"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.hitachi.com/products/it/software/security/info/vuls/hitachi-sec-2026-197/index.html"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-862"
+    ],
+    "severity": "HIGH",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-08T07:17:39Z"
+  }
+}

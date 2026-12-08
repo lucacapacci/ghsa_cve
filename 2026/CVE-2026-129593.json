@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-27ch-gxv5-wjph",
+  "modified": "2026-12-08T06:30:56Z",
+  "published": "2026-12-08T06:30:55Z",
+  "aliases": [
+    "CVE-2026-129593"
+  ],
+  "details": "Race Condition Vulnerability in JP1/IT Desktop Management 2.\n\n\nThis issue affects JP1/IT Desktop Management 2 - Manager: from 12-00 before 13-50-07; JP1/IT Desktop Management 2 - Operations Director: from 12-00 before 13-50-07.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-129593"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.hitachi.com/products/it/software/security/info/vuls/hitachi-sec-2026-1140/index.html"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-362"
+    ],
+    "severity": "HIGH",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-08T05:18:49Z"
+  }
+}

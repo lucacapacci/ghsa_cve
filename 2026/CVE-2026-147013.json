@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-38f7-fc6m-4jh9",
+  "modified": "2026-12-08T12:30:40Z",
+  "published": "2026-12-08T12:30:40Z",
+  "aliases": [
+    "CVE-2026-147013"
+  ],
+  "details": "MISP contains an authorization flaw in the object grouping workflow that allows an authenticated user with permission to modify one event to read attribute data belonging to other organizations or events on the same instance.\n\nWhen converting selected attributes into an object, the application looked up object references for every attribute ID supplied in the request without verifying that the requesting user was authorized to view those attributes. The referenced attribute's category, type, and value were then rendered into the response form.\n\nPreconditions:\n- The attacker must be an authenticated user with permission to modify at least one event\n- The attacker must know or guess attribute IDs belonging to other organizations or events\n\nSecurity impact:\n- Confidentiality loss of attribute values, categories, and types across organizational boundaries\n- A low-privileged user can enumerate attribute data from other organizations by manipulating the attribute ID list in the request\n\nAffected version: MISP versions prior to 2.5.54.",
+  "severity": [
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:L/VI:N/VA:N/SC:L/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147013"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/MISP/MISP/commit/f86e62dfac80fc246f097c6795e854b2801d9b94"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-639"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-08T10:17:08Z"
+  }
+}

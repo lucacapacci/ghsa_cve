@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-256x-j3xv-834x",
+  "modified": "2026-12-08T12:30:37Z",
+  "published": "2026-12-08T12:30:36Z",
+  "aliases": [
+    "CVE-2026-144486"
+  ],
+  "details": "Vendure before 3.6.5 contains an improper authorization vulnerability in the update() methods of PaymentMethodService, FacetService, FacetValueService, CollectionService, ProductOptionGroupService and ProductOptionService, which pass the caller-supplied entity id to TranslatableSaver.update() without first loading the entity in the caller's active channel; the final channel-scoped lookup returns nothing without throwing, so the transaction commits before the request fails. Authenticated administrators with the right to update payment methods, facets, collections or products (for example UpdatePaymentMethod, UpdateFacet, UpdateCollection, UpdateProduct or UpdateCatalog) in one channel can supply the id of an entity that belongs to another channel to disable its payment methods or alter its facets, collections and product options, breaking channel isolation in multi-channel deployments.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:C/C:N/I:L/A:L"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:N/VI:L/VA:L/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "WEB",
+      "url": "https://github.com/vendurehq/vendure/security/advisories/GHSA-7g8c-5hg8-348m"
+    },
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144486"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/vendurehq/vendure/pull/4821"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/vendurehq/vendure/commit/38c8569fc61f82db8e95b26302c0a5b421c6a2cd"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/vendurehq/vendure"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/vendurehq/vendure/releases/tag/v3.6.5"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-639"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-08T10:17:04Z"
+  }
+}

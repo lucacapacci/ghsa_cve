@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-8gx7-v62w-2q2h",
+  "modified": "2026-12-08T12:30:43Z",
+  "published": "2026-12-08T12:30:43Z",
+  "aliases": [
+    "CVE-2026-147019"
+  ],
+  "details": "MISP's galaxy cluster and galaxy edit endpoints authorized the record identified in the request URL but then saved the record named by the UUID supplied in the request body. The body UUID was resolved by the underlying model without any visibility or authorization check, so the record that was actually modified could differ from the record that was authorized.\n\nAn authenticated user holding sync or galaxy-editor privileges could therefore target an arbitrary galaxy cluster or galaxy by supplying its UUID in the request body. This allowed a sync account to rewrite, re-share, or empty any locked galaxy cluster, including clusters that were not visible to it, and to make equivalent unauthorized changes to galaxies.\n\nAffected versions: MISP prior to 2.5.54.",
+  "severity": [
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:L/VI:L/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147019"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/MISP/MISP/commit/870528d092973cc61b9a6ed7f34c0158411569b1"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-639"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-08T10:17:09Z"
+  }
+}

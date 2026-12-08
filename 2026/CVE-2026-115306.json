@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-vv64-jcxv-h995",
+  "modified": "2026-12-08T09:30:43Z",
+  "published": "2026-12-08T09:30:43Z",
+  "aliases": [
+    "CVE-2026-115306"
+  ],
+  "details": "External Control of File Path Vulnerability in JP1 Products.\n\nThis issue affects JP1/Integrated Management 3 - Manager: from 13-00 before 13-50-32; JP1/Automatic Job Management System 3 - Manager: from 13-00 before 13-50-32; JP1/Automatic Job Management System 3 - Agent: from 13-00 before 13-50-32; JP1/Automatic Job Management System 3 - Agent Minimal Edition: from 13-00 before 13-50-32; JP1/Base: from 11-00 before 12-50-71.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:L"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-115306"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.hitachi.com/products/it/software/security/info/vuls/hitachi-sec-2026-181/index.html"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-73"
+    ],
+    "severity": "CRITICAL",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-08T09:18:02Z"
+  }
+}

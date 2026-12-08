@@ -1,0 +1,48 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-4mvq-4f84-4jmw",
+  "modified": "2026-12-08T12:30:36Z",
+  "published": "2026-12-08T12:30:36Z",
+  "aliases": [
+    "CVE-2026-144484"
+  ],
+  "details": "NocoDB 0.252.0 before 2026.10.1 contains a missing authorization vulnerability in SourcesService.baseCreate() in packages/nocodb/src/services/sources.service.ts, which accepts a caller-supplied fk_integration_id and checks only that the integration exists and is a database integration, not whether it is another user's private integration. Authenticated users with the Creator or Owner role on a base can create a data source bound to another workspace member's private database integration, overriding the database name, to browse and modify databases reachable with the victim's stored credentials through NocoDB's data APIs.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:L/A:N"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:H/VI:L/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144484"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/nocodb/nocodb/commit/8548882b7b561cfbb15719871f2c64b04c5630d2"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/nocodb/nocodb"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/nocodb/nocodb/releases/tag/2026.10.1"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-862"
+    ],
+    "severity": "HIGH",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-08T10:17:03Z"
+  }
+}

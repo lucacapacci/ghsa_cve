@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-c7hc-xg4c-3cc8",
+  "modified": "2026-12-08T12:30:38Z",
+  "published": "2026-12-08T12:30:38Z",
+  "aliases": [
+    "CVE-2026-146995"
+  ],
+  "details": "Missing authorization in ChatController.CreateChat and SearchController in CervantesSec Cervantes  version v1.3-beta could allow an authenticated non-member user to read other projects' client PII, finding PoCs and vault entry names, and leak them to the configured LLM provider, via a Project-type AI chat with an arbitrary ProjectId or the search function.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:N/A:N"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146995"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.grayback.es/advisories"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.grayback.es/en/advisories"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-1262"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-08T10:17:04Z"
+  }
+}
