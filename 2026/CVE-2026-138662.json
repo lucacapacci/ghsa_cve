@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-4xgm-6hmf-4v6r",
+  "modified": "2026-12-07T21:31:23Z",
+  "published": "2026-12-07T21:31:23Z",
+  "aliases": [
+    "CVE-2026-138662"
+  ],
+  "details": "Joomla Extension - joomboost.com - Unauthenticated access to cron URL in JoomHelpdesk extension 1.0.0-6.5.37 - The cron URL did not require a secret key, allowing unauthenticated users to trigger scheduled helpdesk tasks.",
+  "severity": [
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:L/VA:L/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138662"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.joomboost.com/components-changelogs/463-joomhelpdesk-changelog.html/release-1034"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.joomboost.com/joomla-components/165-joomhelpdesk.html"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-306"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-07T20:18:01Z"
+  }
+}

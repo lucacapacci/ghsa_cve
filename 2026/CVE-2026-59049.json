@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-7q69-pqm2-mffx",
+  "modified": "2026-12-07T21:31:16Z",
+  "published": "2026-12-07T21:31:16Z",
+  "aliases": [
+    "CVE-2026-59049"
+  ],
+  "details": "In multiple functions of gsi_service.cpp, there is a possible way to trigger a persistent denial of service due to a confused deputy. This could lead to physical denial of service with no additional execution privileges needed. User interaction is not needed for exploitation.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:P/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-59049"
+    },
+    {
+      "type": "WEB",
+      "url": "https://source.android.com/docs/security/bulletin/2026/2026-12-01"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-441"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-07T19:17:43Z"
+  }
+}

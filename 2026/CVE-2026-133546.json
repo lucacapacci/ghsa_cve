@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-f39v-mmff-ggmj",
+  "modified": "2026-12-07T15:31:49Z",
+  "published": "2026-12-07T15:31:49Z",
+  "aliases": [
+    "CVE-2026-133546"
+  ],
+  "details": "Mogh Tech's Komodo v2.3.4 and earlier versions do not apply the enabled-user check to the account-management API (CWE-863). A user whose account is disabled, or not yet enabled, but who holds a valid login token can still create API keys, change their password and username, and enroll in two-factor authentication. An API key created while the account is disabled stays in place if an administrator later re-enables the account. The main data APIs remain blocked while the account is disabled.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:L/A:N"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133546"
+    },
+    {
+      "type": "WEB",
+      "url": "https://takeonme.org/gcves/GCVE-1337-2026-11111000001111111111111110000011111111100000000000000011111111011011111110000000000000001111111111000001111111111110100000000011101"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-863"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-07T15:22:10Z"
+  }
+}

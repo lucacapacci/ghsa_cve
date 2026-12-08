@@ -1,13 +1,18 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-64f4-74g5-334x",
-  "modified": "2026-12-05T00:31:59Z",
+  "modified": "2026-12-07T18:31:15Z",
   "published": "2026-12-05T00:31:59Z",
   "aliases": [
     "CVE-2026-142406"
   ],
   "details": "Cross-Site Request Forgery (CSRF) vulnerability in Drupal CKEditor 5 Premium Features allows Cross Site Request Forgery. This issue affects CKEditor 5 Premium Features versions: from 0.0.0 to 1.8.8.",
-  "severity": [],
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:L/I:L/A:N"
+    }
+  ],
   "affected": [],
   "references": [
     {
@@ -23,7 +28,7 @@
     "cwe_ids": [
       "CWE-352"
     ],
-    "severity": null,
+    "severity": "MODERATE",
     "github_reviewed": false,
     "github_reviewed_at": null,
     "nvd_published_at": "2026-12-04T23:16:52Z"

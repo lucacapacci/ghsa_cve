@@ -1,0 +1,60 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-r2v3-5vpm-mr55",
+  "modified": "2026-12-08T03:31:46Z",
+  "published": "2026-12-08T03:31:45Z",
+  "aliases": [
+    "CVE-2026-146729"
+  ],
+  "details": "A weakness has been identified in D-Link DCS931L and DCS932L 1.12.03/1.12.02. Affected is the function setSystemWireless of the component Wireless Configuration. Executing a manipulation of the argument APKey1 can lead to os command injection. The attack can be executed remotely. The exploit has been made available to the public and could be used for attacks. This vulnerability only affects products that are no longer supported by the maintainer.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146729"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/wudipjq/my_vuln/blob/main/D-Link9/vuln_177/177.md"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/cve/CVE-2026-146729"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/submit/1096650"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/vuln/451517"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/vuln/451517/cti"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.dlink.com"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-77"
+    ],
+    "severity": "HIGH",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-08T02:18:42Z"
+  }
+}

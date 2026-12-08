@@ -1,0 +1,64 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-77gw-m5hh-qm6f",
+  "modified": "2026-12-07T15:32:02Z",
+  "published": "2026-12-07T15:32:01Z",
+  "aliases": [
+    "CVE-2026-146634"
+  ],
+  "details": "supertokens-node before 22.1.2, 23.1.1, and 24.0.4 contains an open redirect vulnerability in appleRedirectHandlerPOST that allows unauthenticated attackers to steal OAuth credentials via an unsigned state parameter. Attackers can send a crafted Apple sign-in link whose state frontendRedirectURI points to their host, capturing the victim's authorization code and id_token to obtain a session via /auth/signinup.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:N"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "WEB",
+      "url": "https://github.com/supertokens/supertokens-node/security/advisories/GHSA-j9qp-rxcc-p53p"
+    },
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146634"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/supertokens/supertokens-node/commit/e1907c925bfda240efbf7a80a64681b207c69cd9"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/supertokens/supertokens-node/commit/e35bb3abfa8fcedc5d604eb1ca574934d9e7b79a"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/supertokens/supertokens-node/commit/f1c5c63eb8d787961a38e330511b7dba36ea0195"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/supertokens/supertokens-node/blob/v24.0.3/lib/ts/recipe/thirdparty/api/implementation.ts"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/supertokens/supertokens-node/releases/tag/v24.0.4"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/supertokens-node-before-22.1.2-23.1.1-and-24.0.4-account-takeover-via-apple-callback-open-redirect"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-601"
+    ],
+    "severity": "HIGH",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-07T15:22:52Z"
+  }
+}

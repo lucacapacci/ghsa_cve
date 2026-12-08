@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-9xc3-m4r3-v8qc",
-  "modified": "2026-10-11T15:31:04Z",
+  "modified": "2026-12-07T15:30:42Z",
   "published": "2026-10-11T15:31:04Z",
   "aliases": [
     "CVE-2026-108731"
@@ -34,6 +34,10 @@
     {
       "type": "WEB",
       "url": "https://github.com/The-Commit-Company/raven/blob/a732e10f9c8b2ab3446038396e3eea763da617e7/raven/permissions.py#L74-L90"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/The-Commit-Company/raven/blob/v3.2.0/raven/api/workspaces.py#L65-L74"
     },
     {
       "type": "WEB",

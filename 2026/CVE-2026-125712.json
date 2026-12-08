@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-33rv-cmmp-jr52",
-  "modified": "2026-12-07T06:32:13Z",
+  "modified": "2026-12-07T18:30:40Z",
   "published": "2026-11-10T12:31:49Z",
   "aliases": [
     "CVE-2026-125712"
@@ -34,6 +34,10 @@
     {
       "type": "WEB",
       "url": "https://access.redhat.com/errata/RHSA-2026:109218"
+    },
+    {
+      "type": "WEB",
+      "url": "https://access.redhat.com/errata/RHSA-2026:109339"
     },
     {
       "type": "WEB",

@@ -1,13 +1,18 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-862g-gwf4-m4qg",
-  "modified": "2026-12-07T03:30:39Z",
+  "modified": "2026-12-07T15:31:11Z",
   "published": "2026-12-07T03:30:39Z",
   "aliases": [
     "CVE-2026-143510"
   ],
   "details": "In the Linux kernel, the following vulnerability has been resolved:\n\nnvmet: zero the entire Get Log Page transfer buffer\n\nSeveral fixed-size Get Log Page handlers copy only the log structure\nand leave the rest of the host buffer untouched.  The transport buffers\nare not zeroed, so a host requesting more bytes than the structure\nreceives stale kernel memory.\n\nZero the entire transfer length before filling the buffer in the\nSupported Log Pages, Commands Supported and Effects, Supported\nFeatures, Endurance Group, Rotational Media Information and Reservation\nhandlers.  For the Error log, also clamp the ring walk to the requested\nlength and propagate copy failures instead of completing with success.\n\nThe Rotational Media Information handler now accepts a buffer larger\nthan its fixed structure.",
-  "severity": [],
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N"
+    }
+  ],
   "affected": [],
   "references": [
     {
@@ -29,7 +34,7 @@
   ],
   "database_specific": {
     "cwe_ids": [],
-    "severity": null,
+    "severity": "HIGH",
     "github_reviewed": false,
     "github_reviewed_at": null,
     "nvd_published_at": "2026-12-07T02:18:19Z"

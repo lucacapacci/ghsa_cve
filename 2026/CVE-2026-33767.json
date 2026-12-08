@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-fj74-qxj7-r3vc",
-  "modified": "2026-03-27T21:40:35Z",
+  "modified": "2026-12-07T18:37:48Z",
   "published": "2026-03-26T18:12:33Z",
   "aliases": [
     "CVE-2026-33767"
@@ -28,7 +28,7 @@
               "introduced": "0"
             },
             {
-              "fixed": "26.0"
+              "fixed": "29.0"
             }
           ]
         }

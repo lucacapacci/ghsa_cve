@@ -1,0 +1,44 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-26p9-wvmx-m3wx",
+  "modified": "2026-12-08T00:30:59Z",
+  "published": "2026-12-08T00:30:59Z",
+  "aliases": [
+    "CVE-2026-43954"
+  ],
+  "details": "A flaw was found in cracklib's Mangle() function. When a password-quality check processes a user or GECOS string longer than approximately 500 bytes, the duplicate and reflect constructor rules can expand the string beyond the size of the destination buffer in GTry(), resulting in a stack-based buffer overflow. This flaw allows a local, authenticated attacker who can influence the account metadata passed into the password-quality check to crash the process performing that check, causing a denial of service.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-43954"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/cracklib/cracklib/commit/f369d8eb7c39eee3fec79d3ce0469c291e629182"
+    },
+    {
+      "type": "WEB",
+      "url": "https://access.redhat.com/security/cve/CVE-2026-43954"
+    },
+    {
+      "type": "WEB",
+      "url": "https://bugzilla.redhat.com/show_bug.cgi?id=2460956"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-121"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-07T23:17:48Z"
+  }
+}

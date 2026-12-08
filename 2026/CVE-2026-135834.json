@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-46qv-h95r-m735",
+  "modified": "2026-12-08T03:31:42Z",
+  "published": "2026-12-08T03:31:42Z",
+  "aliases": [
+    "CVE-2026-135834"
+  ],
+  "details": "SAP Cloud Connector allows a delegated administrative user to invoke certain high-availability functionality that is not adequately restricted by the authorization model. Exploitation is only possible under certain conditions, including a specific operational mode and configuration state of the instance. Successful exploitation could allow the attacker to escalate privileges to a full administrative role on the affected instance, impacting additional components beyond the vulnerable service. This results in a high impact on confidentiality, a low impact on integrity and availability.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:A/AC:H/PR:H/UI:N/S:C/C:H/I:L/A:L"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-135834"
+    },
+    {
+      "type": "WEB",
+      "url": "https://me.sap.com/notes/3810436"
+    },
+    {
+      "type": "WEB",
+      "url": "https://url.sap/sapsecuritypatchday"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-642"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-08T02:18:40Z"
+  }
+}

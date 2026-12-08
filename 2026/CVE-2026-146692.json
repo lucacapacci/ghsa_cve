@@ -1,0 +1,72 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-j6m5-c9p8-g8mc",
+  "modified": "2026-12-08T00:31:01Z",
+  "published": "2026-12-08T00:31:00Z",
+  "aliases": [
+    "CVE-2026-146692"
+  ],
+  "details": "A vulnerability was determined in eosphoros-ai DB-GPT up to 0.8.2. This impacts the function list_tasks of the file packages/dbgpt-serve/src/dbgpt_serve/scheduled_task/api/endpoints.py of the component Scheduled Task Serve API. Executing a manipulation can lead to missing authentication. The attack may be launched remotely. The exploit has been publicly disclosed and may be utilized. Upgrading to version 0.8.3 will fix this issue. This patch is called 61a0460e363552e2e9722905605c86622a216d40. It is suggested to upgrade the affected component.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:L/A:L"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:L/VA:L/SC:N/SI:N/SA:N/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146692"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/eosphoros-ai/DB-GPT/issues/3399"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/eosphoros-ai/DB-GPT/pull/3278"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/eosphoros-ai/DB-GPT/commit/61a0460e363552e2e9722905605c86622a216d40"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/eosphoros-ai/DB-GPT"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/eosphoros-ai/DB-GPT/releases/tag/v0.8.3"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/cve/CVE-2026-146692"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/submit/1095302"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/vuln/451505"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/vuln/451505/cti"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-287"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-08T00:18:29Z"
+  }
+}

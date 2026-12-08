@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-rmpf-mqh5-87g3",
+  "modified": "2026-12-07T21:31:25Z",
+  "published": "2026-12-07T21:31:25Z",
+  "aliases": [
+    "CVE-2026-141209"
+  ],
+  "details": "Joomla Extension - joomboost.com - Owner email address disclosure in project list in JoomProject extension 1.0.0-6.3.0 - The project list used by search boxes returned the owner's name and email address, allowing visitors who can see a project to read the owner's email address.",
+  "severity": [
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141209"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.joomboost.com/components-changelogs/103-joomproject-changelog.html/release-1043"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.joomboost.com/joomla-components/138-joomproject.html"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-359"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-07T20:18:02Z"
+  }
+}

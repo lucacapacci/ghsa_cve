@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-mpvx-mhqr-54f4",
-  "modified": "2026-11-20T09:31:30Z",
+  "modified": "2026-12-08T03:31:27Z",
   "published": "2026-11-20T09:31:30Z",
   "aliases": [
     "CVE-2026-133577"
@@ -18,6 +18,10 @@
     {
       "type": "ADVISORY",
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133577"
+    },
+    {
+      "type": "WEB",
+      "url": "https://access.redhat.com/errata/RHSA-2026:109592"
     },
     {
       "type": "WEB",

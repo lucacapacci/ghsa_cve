@@ -1,13 +1,18 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-25gp-33fp-c654",
-  "modified": "2026-12-05T00:32:00Z",
+  "modified": "2026-12-07T18:31:14Z",
   "published": "2026-12-05T00:32:00Z",
   "aliases": [
     "CVE-2026-142415"
   ],
   "details": "Incorrect Authorization vulnerability in Drupal Entity Access by Role Field allows Forceful Browsing. This issue affects Entity Access by Role Field versions: from 0.0.0 to 2.0.7.",
-  "severity": [],
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:L/I:L/A:N"
+    }
+  ],
   "affected": [],
   "references": [
     {
@@ -23,7 +28,7 @@
     "cwe_ids": [
       "CWE-863"
     ],
-    "severity": null,
+    "severity": "MODERATE",
     "github_reviewed": false,
     "github_reviewed_at": null,
     "nvd_published_at": "2026-12-04T23:16:53Z"

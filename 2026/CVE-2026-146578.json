@@ -1,0 +1,52 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-53hv-7m34-jv9j",
+  "modified": "2026-12-07T15:31:53Z",
+  "published": "2026-12-07T15:31:52Z",
+  "aliases": [
+    "CVE-2026-146578"
+  ],
+  "details": "Buggregator Trap before 1.26.0 contains a cross-site WebSocket hijacking vulnerability that allows remote attackers to access the trap --ui WebSocket server because it accepts handshakes from any origin without a token. Malicious websites visited by a developer can call the get:api/events, delete:api/events and pin RPC methods to read, subscribe to and delete captured events including cookies, API keys, emails and Xdebug sessions.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:L/A:N"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:H/VI:L/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "WEB",
+      "url": "https://github.com/buggregator/trap/security/advisories/GHSA-8jcc-xfmx-f6xx"
+    },
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146578"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/buggregator/trap/pull/411"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/buggregator/trap/commit/2d3f67790b7f1cb88136074a826c20f8f8b6d778"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/buggregator-trap-before-1.26.0-cross-site-websocket-hijacking-via-web-ui"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-1385"
+    ],
+    "severity": "HIGH",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-07T15:22:45Z"
+  }
+}

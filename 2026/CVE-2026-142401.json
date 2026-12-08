@@ -1,13 +1,18 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-4q99-v3gq-r2wp",
-  "modified": "2026-12-05T00:31:59Z",
+  "modified": "2026-12-07T18:31:13Z",
   "published": "2026-12-05T00:31:59Z",
   "aliases": [
     "CVE-2026-142401"
   ],
   "details": "Improper Handling of Case Sensitivity vulnerability in Drupal SAML Authentication allows Privilege Escalation. This issue affects SAML Authentication versions: from 0.0.0 to 3.16.0.",
-  "severity": [],
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:L/I:L/A:N"
+    }
+  ],
   "affected": [],
   "references": [
     {
@@ -23,7 +28,7 @@
     "cwe_ids": [
       "CWE-178"
     ],
-    "severity": null,
+    "severity": "MODERATE",
     "github_reviewed": false,
     "github_reviewed_at": null,
     "nvd_published_at": "2026-12-04T23:16:51Z"

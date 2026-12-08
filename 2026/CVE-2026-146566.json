@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-r3w9-98vm-v2c6",
+  "modified": "2026-12-07T15:31:51Z",
+  "published": "2026-12-07T15:31:51Z",
+  "aliases": [
+    "CVE-2026-146566"
+  ],
+  "details": "A flaw was found in sssd's Pluggable Authentication Modules (PAM) responder. A local, unprivileged user can exploit this issue by sending a request with a zero-length password authentication token. This causes the service to read memory beyond the request buffer, leading to an application crash and a denial of service.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146566"
+    },
+    {
+      "type": "WEB",
+      "url": "https://access.redhat.com/security/cve/CVE-2026-146566"
+    },
+    {
+      "type": "WEB",
+      "url": "https://bugzilla.redhat.com/show_bug.cgi?id=2592375"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-125"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-07T15:22:44Z"
+  }
+}

@@ -1,13 +1,18 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-f23w-fr7x-9jwc",
-  "modified": "2026-12-07T03:30:33Z",
+  "modified": "2026-12-07T15:31:10Z",
   "published": "2026-12-07T03:30:33Z",
   "aliases": [
     "CVE-2026-143480"
   ],
   "details": "In the Linux kernel, the following vulnerability has been resolved:\n\nKEYS: Fix userspace buffer overflow in keyctl_pkey_e_d_s()\n\nCommit cb481e59ea6c (\"KEYS: fix overflow in keyctl_pkey_params_get_2()\")\nchanged keyctl_pkey_params_get_2() to set params->out_len to the maximum\noutput size of the operation instead of uparams.out_len, so that the\nkernel buffer allocated in keyctl_pkey_e_d_s() is large enough.\n\nBecause uparams.out_len is no longer kept, keyctl_pkey_e_d_s() copies\nret bytes to _out without checking whether the result fits in the\ncaller's buffer. If a smaller out_len was passed, copy_to_user() writes\npast the end of _out instead of failing with -EOVERFLOW.\n\nuparams.out_len cannot simply be required to be at least the maximum\noutput size in keyctl_pkey_params_get_2(), since KEYCTL_PKEY_DECRYPT\nwith enc=pkcs1 can return a plaintext shorter than max_dec_size into a\nmatching smaller buffer.\n\nPass uparams.out_len back to keyctl_pkey_e_d_s() and return -EOVERFLOW\nbefore copy_to_user() if ret exceeds it.",
-  "severity": [],
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H"
+    }
+  ],
   "affected": [],
   "references": [
     {
@@ -41,7 +46,7 @@
   ],
   "database_specific": {
     "cwe_ids": [],
-    "severity": null,
+    "severity": "HIGH",
     "github_reviewed": false,
     "github_reviewed_at": null,
     "nvd_published_at": "2026-12-07T02:18:15Z"

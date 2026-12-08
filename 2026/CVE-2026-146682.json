@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-2vqm-jvp3-vw7m",
+  "modified": "2026-12-07T18:32:01Z",
+  "published": "2026-12-07T18:32:01Z",
+  "aliases": [
+    "CVE-2026-146682"
+  ],
+  "details": "In JetBrains Marketplace before Marketplace ZIP Signer 0.1.45, improper signature verification allowed modified archives to appear signed by the original publisher",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:L/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:L"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146682"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.jetbrains.com/privacy-security/issues-fixed"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-347"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-07T16:18:21Z"
+  }
+}

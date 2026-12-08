@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-5r8q-h585-cc8r",
-  "modified": "2025-04-20T03:44:09Z",
+  "modified": "2026-12-07T15:30:41Z",
   "published": "2022-05-13T01:31:06Z",
   "aliases": [
     "CVE-2016-6800"
@@ -26,6 +26,10 @@
     {
       "type": "WEB",
       "url": "https://lists.apache.org/thread.html/28987cffe0237fa67eca9de8bbbc04a917ac8785342ad9e5a196c978@%3Cuser.ofbiz.apache.org%3E"
+    },
+    {
+      "type": "WEB",
+      "url": "https://lists.apache.org/thread/p3l301g8c36vb5svnk61o8w9s5ckjhbd"
     },
     {
       "type": "WEB",

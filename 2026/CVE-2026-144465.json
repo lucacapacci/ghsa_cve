@@ -1,0 +1,64 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-ffmq-6xwg-fjwr",
+  "modified": "2026-12-08T03:31:34Z",
+  "published": "2026-12-08T03:31:33Z",
+  "aliases": [
+    "CVE-2026-144465"
+  ],
+  "details": "Payload 3.0.0 before 3.89.0 and 4.0.0-canary.0 before 4.0.0-canary.29 contains a missing authorization vulnerability in the internal payload-jobs collection built by getDefaultJobsCollection() in packages/payload/src/queues/config/collection.ts, which defined no access rules and so inherited Payload's default access, letting any logged-in user create, read, update and delete job documents through the REST and GraphQL APIs. Authenticated users of an application that uses Payload Jobs can read and tamper with queued jobs and their input, for example by setting the userID and userCollection inputs of @payloadcms/plugin-import-export import or export jobs to another user such as an administrator, so that the job writes to or exports collections the attacker cannot access.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:L"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:L/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "WEB",
+      "url": "https://github.com/payloadcms/payload/security/advisories/GHSA-2qw6-cm49-277x"
+    },
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144465"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/payloadcms/payload/pull/17768"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/payloadcms/payload/pull/17867"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/payloadcms/payload/commit/4379bf044b4f5fee37172b4067db48b70d500b6a"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/payloadcms/payload/commit/a872aad1a3112a78b97a28d8d449d5daf38a11bf"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/payloadcms/payload"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/payloadcms/payload/releases/tag/v3.89.0"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-862"
+    ],
+    "severity": "HIGH",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-08T01:17:32Z"
+  }
+}

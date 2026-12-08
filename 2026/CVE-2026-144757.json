@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-qc4c-f4c7-xfh3",
+  "modified": "2026-12-08T03:31:44Z",
+  "published": "2026-12-08T03:31:44Z",
+  "aliases": [
+    "CVE-2026-144757"
+  ],
+  "details": "SAP Cloud Connector does not perform sufficient authorization checks for certain functions. A privileged user with support-level access could invoke operations that would otherwise be restricted. The affected management interface is only accessible from within an adjacent network. Successful exploitation could allow the attacker to execute unauthorized actions, resulting in a high impact on confidentiality, integrity and availability.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:A/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144757"
+    },
+    {
+      "type": "WEB",
+      "url": "https://me.sap.com/notes/3810436"
+    },
+    {
+      "type": "WEB",
+      "url": "https://url.sap/sapsecuritypatchday"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-78"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-08T02:18:41Z"
+  }
+}

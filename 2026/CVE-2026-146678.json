@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-j6r6-8x5f-2p7m",
+  "modified": "2026-12-07T18:32:00Z",
+  "published": "2026-12-07T18:32:00Z",
+  "aliases": [
+    "CVE-2026-146678"
+  ],
+  "details": "In JetBrains YouTrack before 2026.3.21046, a restricted permanent token allowed creating permanent tokens for more privileged users",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:L/I:L/A:N"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146678"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.jetbrains.com/privacy-security/issues-fixed"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-863"
+    ],
+    "severity": "LOW",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-07T16:18:20Z"
+  }
+}

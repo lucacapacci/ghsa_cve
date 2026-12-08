@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-67fh-h52h-vc6x",
+  "modified": "2026-12-07T15:32:07Z",
+  "published": "2026-12-07T15:32:06Z",
+  "aliases": [
+    "CVE-2026-95650"
+  ],
+  "details": "In Eclipse Mojarra versions 2.3.3.102 through 4.0.25, 4.1.0 through 4.1.16 and 5.0.0-M1 through 5.0.0-M8, the Flash-scope tracking cookie `csfcfc` is encrypted with AES/CTR/NoPadding and carries no integrity check. Because CTR is a stream cipher, an attacker who holds one legitimately issued cookie can flip bits in the ciphertext to change the decrypted Flash sequence number without knowing the key. That sequence number is the only gate on an application-scoped map shared by all users, so a forged cookie binds the attacker's request to another user's Flash-scope map. This allows the attacker to read or overwrite that user's FacesMessages and any data the application placed in `#{flash}` across a POST-REDIRECT-GET.",
+  "severity": [
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:H/AT:N/PR:N/UI:N/VC:L/VI:L/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-95650"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/eclipse-ee4j/mojarra/pull/6018"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/eclipse-ee4j/mojarra/commit/5b74a8a9b87981c72af48bff261331fd093724a2"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/eclipse-ee4j/mojarra/commit/684707c2a8146676b7e11719ecfdd05f4555eb2c"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/eclipse-ee4j/mojarra/commit/f67cf3d788fbc6d7423afe5bc20c99a3a836cee9"
+    },
+    {
+      "type": "WEB",
+      "url": "https://gitlab.eclipse.org/security/cve-assignment/-/work_items/317"
+    },
+    {
+      "type": "WEB",
+      "url": "https://gitlab.eclipse.org/security/vulnerability-reports/-/work_items/1147"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-353"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-07T15:23:04Z"
+  }
+}

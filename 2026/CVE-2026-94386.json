@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-m6q9-jx43-w2vp",
-  "modified": "2026-10-26T15:34:49Z",
+  "modified": "2026-12-08T03:31:20Z",
   "published": "2026-10-26T15:34:49Z",
   "aliases": [
     "CVE-2026-94386"

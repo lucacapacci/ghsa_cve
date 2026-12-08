@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-8pw8-366j-7w4p",
+  "modified": "2026-12-07T21:31:19Z",
+  "published": "2026-12-07T21:31:19Z",
+  "aliases": [
+    "CVE-2026-72635"
+  ],
+  "details": "Insufficiently Protected Credentials (CWE-522) in Elastic Cloud on Kubernetes (ECK) can lead to information disclosure via Retrieve Embedded Sensitive Data (CAPEC-37). A Logstash API basic authentication credential sourced from a Kubernetes Secret was resolved during operator reconciliation and written to a Kubernetes object that is not subject to Secret access controls. A principal holding read permissions on that object, but no read permission on the Secret, could recover the credential in cleartext.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:N"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-72635"
+    },
+    {
+      "type": "WEB",
+      "url": "https://discuss.elastic.co/t/392330"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-522"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-07T19:17:45Z"
+  }
+}

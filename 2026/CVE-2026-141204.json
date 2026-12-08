@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-37h7-r8pj-rm8q",
+  "modified": "2026-12-07T21:31:25Z",
+  "published": "2026-12-07T21:31:24Z",
+  "aliases": [
+    "CVE-2026-141204"
+  ],
+  "details": "Joomla Extension - joomboost.com - Ownership bypass in frontend edit forms in JoomMedia extension 1.0.0-6.1.6 - Frontend edit forms for media, albums, groups, playlists, channels and categories trusted the owner value submitted in the form, allowing users to edit items owned by other users.",
+  "severity": [
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:N/VI:L/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141204"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.joomboost.com/components-changelogs/144-joommedia-changelog.html/release-1042"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.joomboost.com/joomla-components/142-joommedia.html"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-639"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-07T20:18:01Z"
+  }
+}

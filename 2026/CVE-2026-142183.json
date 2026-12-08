@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-x98h-6g6q-7pp7",
-  "modified": "2026-12-02T18:31:43Z",
+  "modified": "2026-12-08T03:31:31Z",
   "published": "2026-12-02T18:31:43Z",
   "aliases": [
     "CVE-2026-142183"
@@ -25,11 +25,23 @@
     },
     {
       "type": "WEB",
+      "url": "https://github.com/101arrowz/fflate/issues/320"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/101arrowz/fflate/commit/245cee4e9e9b0efcdb90eba19cf0062a685d840d"
+    },
+    {
+      "type": "WEB",
       "url": "https://github.com/101arrowz/fflate/blob/v0.8.3/src/index.ts#L3762-L3776"
     },
     {
       "type": "WEB",
       "url": "https://github.com/101arrowz/fflate/blob/v0.8.3/src/index.ts#L3826-L3840"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/101arrowz/fflate/releases/tag/v0.8.4"
     },
     {
       "type": "WEB",

@@ -1,13 +1,18 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-9ggr-hf42-8p8p",
-  "modified": "2026-12-07T03:30:44Z",
+  "modified": "2026-12-07T15:31:12Z",
   "published": "2026-12-07T03:30:44Z",
   "aliases": [
     "CVE-2026-143527"
   ],
   "details": "In the Linux kernel, the following vulnerability has been resolved:\n\nxfs: break layouts before swapping extents\n\nXFS_IOC_SWAPEXT does not break pNFS layouts. A client can keep writing\nto blocks that the swap moved to the temporary file. xfs_fsr frees\nthose blocks when it closes that file. The writes then land in whatever\nreuses them.\n\nLock with xfs_ilock2_io_mmap(), as the exchange-range ioctls do.",
-  "severity": [],
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H"
+    }
+  ],
   "affected": [],
   "references": [
     {
@@ -41,7 +46,7 @@
   ],
   "database_specific": {
     "cwe_ids": [],
-    "severity": null,
+    "severity": "HIGH",
     "github_reviewed": false,
     "github_reviewed_at": null,
     "nvd_published_at": "2026-12-07T02:18:22Z"

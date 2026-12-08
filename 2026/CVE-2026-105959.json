@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-m5f2-676c-jfj7",
-  "modified": "2026-10-16T12:31:22Z",
+  "modified": "2026-12-07T15:30:44Z",
   "published": "2026-10-16T12:31:22Z",
   "aliases": [
     "CVE-2026-105959"
@@ -18,6 +18,10 @@
     {
       "type": "ADVISORY",
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-105959"
+    },
+    {
+      "type": "WEB",
+      "url": "https://access.redhat.com/errata/RHSA-2026:109354"
     },
     {
       "type": "WEB",

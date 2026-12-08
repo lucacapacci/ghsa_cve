@@ -1,0 +1,44 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-45wj-c32p-xmw7",
+  "modified": "2026-12-07T18:32:05Z",
+  "published": "2026-12-07T18:32:04Z",
+  "aliases": [
+    "CVE-2026-124055"
+  ],
+  "details": "In Progress WhatsUp Gold versions prior to 26.1.0, an authorization vulnerability exists in the web API. An authenticated user can access or modify resources belonging to other users.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:A/AC:L/PR:L/UI:R/S:U/C:L/I:H/A:H"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-124055"
+    },
+    {
+      "type": "WEB",
+      "url": "https://community.progress.com/s/article/WhatsUp-Gold-Security-Bulletin-December-2026"
+    },
+    {
+      "type": "WEB",
+      "url": "https://docs.progress.com/bundle/whatsupgold-release-notes-26-1/page/WhatsUp-Gold-2026.1-Release-Notes.html"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.progress.com/network-monitoring"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-639"
+    ],
+    "severity": "HIGH",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-07T17:17:40Z"
+  }
+}

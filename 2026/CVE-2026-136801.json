@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-pp87-2hqj-6wq2",
+  "modified": "2026-12-07T21:31:22Z",
+  "published": "2026-12-07T21:31:21Z",
+  "aliases": [
+    "CVE-2026-136801"
+  ],
+  "details": "Joomla Extension - joomboost.com - HTML injection in notification emails in Easy Services Booking extension 1.0.0-6.2.3 - Customer-supplied booking values were inserted into notification emails without escaping, allowing HTML injection into emails sent by the site.",
+  "severity": [
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:N/VI:N/VA:N/SC:N/SI:L/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136801"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.joomboost.com/components-changelogs/281-easy-services-booking-changelog.html/release-1038"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.joomboost.com/joomla-components/187-easy-services-booking.html"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-116"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-07T20:17:55Z"
+  }
+}

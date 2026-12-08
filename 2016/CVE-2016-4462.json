@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-894g-mc9g-xgxq",
-  "modified": "2022-05-17T01:07:54Z",
+  "modified": "2026-12-07T15:30:41Z",
   "published": "2022-05-17T01:07:54Z",
   "aliases": [
     "CVE-2016-4462"
@@ -21,11 +21,16 @@
     },
     {
       "type": "WEB",
+      "url": "https://lists.apache.org/thread/fkd4t81fbhjgpy5lggkor3ktg2wbk7t0"
+    },
+    {
+      "type": "WEB",
       "url": "http://git.net/ml/dev.ofbiz.apache.org/2016-11/msg00180.html"
     }
   ],
   "database_specific": {
     "cwe_ids": [
+      "CWE-1336",
       "CWE-20"
     ],
     "severity": "HIGH",

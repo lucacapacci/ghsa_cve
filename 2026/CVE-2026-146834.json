@@ -1,0 +1,52 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-6mvw-772w-hc54",
+  "modified": "2026-12-08T03:31:37Z",
+  "published": "2026-12-08T03:31:36Z",
+  "aliases": [
+    "CVE-2026-146834"
+  ],
+  "details": "lhasa 0.5.0 through 0.6.0 contains an integer overflow in lha_decoder_monitor() in lib/lha_decoder.c that wraps the progress block size to zero, causing an infinite loop. Attackers can supply a small crafted LZH archive whose 0x42 extended header declares a huge uncompressed length, hanging the lha tool or calling applications at 100% CPU.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:N/I:N/A:H"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:P/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146834"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/fragglet/lhasa/pull/73"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/fragglet/lhasa"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/fragglet/lhasa/blob/v0.6.0/lib/lha_decoder.c#L189"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/lhasa-0.5.0-through-0.6.0-infinite-loop-dos-via-lha-decoder-monitor"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-835"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-08T01:17:34Z"
+  }
+}
