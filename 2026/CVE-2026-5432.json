@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-v84m-p6h9-3mpp",
-  "modified": "2026-12-02T21:32:23Z",
+  "modified": "2026-12-08T21:31:47Z",
   "published": "2026-12-02T21:32:23Z",
   "aliases": [
     "CVE-2026-5432"
@@ -25,7 +25,9 @@
     }
   ],
   "database_specific": {
-    "cwe_ids": [],
+    "cwe_ids": [
+      "CWE-125"
+    ],
     "severity": "HIGH",
     "github_reviewed": false,
     "github_reviewed_at": null,

@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-7q3m-x568-mpcp",
-  "modified": "2026-08-27T15:31:29Z",
+  "modified": "2026-12-08T15:30:54Z",
   "published": "2026-08-05T09:31:17Z",
   "aliases": [
     "CVE-2026-64581"
@@ -18,6 +18,10 @@
     {
       "type": "ADVISORY",
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-64581"
+    },
+    {
+      "type": "WEB",
+      "url": "https://cert-portal.siemens.com/productcert/html/ssa-457936.html"
     },
     {
       "type": "WEB",

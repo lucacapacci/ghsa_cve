@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-q5xr-wg86-q49h",
+  "modified": "2026-12-08T21:35:15Z",
+  "published": "2026-12-08T21:35:15Z",
+  "aliases": [
+    "CVE-2026-141631"
+  ],
+  "details": "A flaw in the ICU collation code included in MongoDB Server can cause bytes from adjacent heap memory to be stored in collated index keys. This occurs only for certain strings and depends on the heap layout of the server process. An authenticated user who can read a collection with a collated index may be able to recover a process heap address from the index keys. The same flaw can also cause queries that use a collated index to omit matching documents after a server restart.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:L/I:L/A:N"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:P/PR:L/UI:N/VC:L/VI:L/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141631"
+    },
+    {
+      "type": "WEB",
+      "url": "https://jira.mongodb.org/browse/SERVER-132620"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-125"
+    ],
+    "severity": "LOW",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-08T21:21:40Z"
+  }
+}

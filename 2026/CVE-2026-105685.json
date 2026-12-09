@@ -1,0 +1,48 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-f67v-86jr-5qfp",
+  "modified": "2026-12-08T21:34:58Z",
+  "published": "2026-12-08T21:34:58Z",
+  "aliases": [
+    "CVE-2026-105685"
+  ],
+  "details": "Penpot is an open-source design and prototyping platform. Prior to 2.18.0, the Tokens import feature places attacker-controlled token paths and token type values into the detail field of notification_pill, whose detail branch uses dangerouslySetInnerHTML without honoring the is-html flag. A crafted Tokens Studio or DTCG file in JSON or ZIP format can therefore execute event-handler JavaScript in the Penpot origin when a victim imports it, allowing access to data and actions available to the victim's session. The currently unreachable StyleDictionary reference-error branch is excluded from the affected scope. This issue is fixed in version 2.18.0.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "WEB",
+      "url": "https://github.com/penpot/penpot/security/advisories/GHSA-cjm5-wh82-hwr2"
+    },
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-105685"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/penpot/penpot/pull/11275"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/penpot/penpot/commit/c200a4d777c04f3f9a745728d8fc02a7219de274"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/penpot/penpot/releases/tag/2.18.0"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-79"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-08T20:17:42Z"
+  }
+}

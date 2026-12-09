@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-3mf3-c5hx-g6jm",
-  "modified": "2026-09-16T18:32:03Z",
+  "modified": "2026-12-08T18:30:33Z",
   "published": "2026-09-16T18:32:03Z",
   "aliases": [
     "CVE-2026-70416"
@@ -22,6 +22,10 @@
     {
       "type": "WEB",
       "url": "https://www.dell.com/support/kbdoc/en-in/000505935/dsa-2026-393-security-update-for-dell-objectscale-multiple-vulnerabilities"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.dell.com/support/kbdoc/en-us/000521049/dsa-2026-460-security-update-for-dell-objectscale-multiple-third-party-component-vulnerabilities"
     }
   ],
   "database_specific": {

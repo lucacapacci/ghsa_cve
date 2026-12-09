@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-9x57-56r2-6794",
-  "modified": "2026-09-03T15:32:15Z",
+  "modified": "2026-12-08T15:31:08Z",
   "published": "2026-09-03T15:32:15Z",
   "aliases": [
     "CVE-2026-80744"
@@ -13,6 +13,10 @@
     {
       "type": "ADVISORY",
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-80744"
+    },
+    {
+      "type": "WEB",
+      "url": "https://cert-portal.siemens.com/productcert/html/ssa-457936.html"
     },
     {
       "type": "WEB",

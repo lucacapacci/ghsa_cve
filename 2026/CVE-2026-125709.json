@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-grvf-fp92-82c6",
-  "modified": "2026-11-14T09:31:17Z",
+  "modified": "2026-12-08T15:31:22Z",
   "published": "2026-11-10T12:31:49Z",
   "aliases": [
     "CVE-2026-125709"
@@ -30,6 +30,10 @@
     {
       "type": "WEB",
       "url": "https://bugzilla.redhat.com/show_bug.cgi?id=2569390"
+    },
+    {
+      "type": "WEB",
+      "url": "https://cert-portal.siemens.com/productcert/html/ssa-457936.html"
     }
   ],
   "database_specific": {

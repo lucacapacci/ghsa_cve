@@ -1,0 +1,60 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-7cx3-x76f-4v9x",
+  "modified": "2026-12-08T18:33:15Z",
+  "published": "2026-12-08T18:33:14Z",
+  "aliases": [
+    "CVE-2026-147509"
+  ],
+  "details": "Cloudpods through 4.1.0-rc.4 contains an insecure direct object reference vulnerability in SGuest.PerformAttachnetwork that allows authenticated project users to attach other tenants' private networks to their servers. Attackers can pass another tenant's network id to the attach-network action, obtaining an address in the victim's subnet and gaining layer-2 adjacency to victim hosts.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:C/C:L/I:L/A:N"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:H/AT:P/PR:L/UI:N/VC:L/VI:L/VA:N/SC:L/SI:L/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147509"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/yunionio/cloudpods/issues/25959"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/yunionio/cloudpods/blob/v4.1.0-rc.3/pkg/compute/models/guest_actions.go#L3427-L3477"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/yunionio/cloudpods/blob/v4.1.0-rc.3/pkg/compute/models/networks.go#L1094-L1160"
+    },
+    {
+      "type": "WEB",
+      "url": "https://hackmd.io/@hieuPenguinnn/cloudpods-guest-attachnetwork-cross-project-network-idor"
+    },
+    {
+      "type": "WEB",
+      "url": "https://hackmd.io/@hieuPenguinnn/cve-2026-147509-cloudpods-guest-attachnetwork-cross-project-network-idor"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/cloudpods-through-4.1.0-rc.4-cross-project-network-idor-via-performattachnetwork"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-639"
+    ],
+    "severity": "LOW",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-08T17:17:38Z"
+  }
+}

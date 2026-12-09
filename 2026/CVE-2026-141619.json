@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-cg3c-p5vr-xwcg",
+  "modified": "2026-12-08T21:35:12Z",
+  "published": "2026-12-08T21:35:12Z",
+  "aliases": [
+    "CVE-2026-141619"
+  ],
+  "details": "A configured log-redaction setting is not applied to one portion of the records written by the server's slow-operation reporting for search-related operations, so content returned to the server by the search backend is recorded in cleartext while neighbouring fields on the same record are masked. A user with basic database read privileges can cause such a record to be written, and a party authorized to read server logs or profiling data may then observe unredacted content. This may result in unintended access to information that the redaction setting is expected to mask.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:L/I:N/A:N"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:P/PR:H/UI:N/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141619"
+    },
+    {
+      "type": "WEB",
+      "url": "https://jira.mongodb.org/browse/SERVER-136691"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-532"
+    ],
+    "severity": "LOW",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-08T21:21:38Z"
+  }
+}

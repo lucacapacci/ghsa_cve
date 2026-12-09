@@ -1,0 +1,33 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-3xf8-v8jx-vvxf",
+  "modified": "2026-12-08T15:32:38Z",
+  "published": "2026-12-08T15:32:38Z",
+  "aliases": [
+    "CVE-2026-147105"
+  ],
+  "details": "Same-origin policy bypass in the Reader Mode component in Firefox for Android. This vulnerability was fixed in Firefox 162.",
+  "severity": [],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147105"
+    },
+    {
+      "type": "WEB",
+      "url": "https://bugzilla.mozilla.org/show_bug.cgi?id=2088346"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.mozilla.org/security/advisories/mfsa2026-136"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [],
+    "severity": null,
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-08T14:19:07Z"
+  }
+}

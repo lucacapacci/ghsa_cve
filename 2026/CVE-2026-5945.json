@@ -1,0 +1,29 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-fmfg-jf49-86qv",
+  "modified": "2026-12-08T18:33:16Z",
+  "published": "2026-12-08T18:33:15Z",
+  "aliases": [
+    "CVE-2026-5945"
+  ],
+  "details": "On Arm C1-Pro, unprivileged software may infer data belonging to a higher privilege level within the same translation regime.",
+  "severity": [],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-5945"
+    },
+    {
+      "type": "WEB",
+      "url": "https://support.arm.com/documentation/112826"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [],
+    "severity": null,
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-08T17:17:41Z"
+  }
+}

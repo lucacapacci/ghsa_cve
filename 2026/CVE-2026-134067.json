@@ -1,13 +1,18 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-3r5q-jgg4-4grr",
-  "modified": "2026-12-03T12:31:17Z",
+  "modified": "2026-12-09T00:30:31Z",
   "published": "2026-12-03T12:31:17Z",
   "aliases": [
     "CVE-2026-134067"
   ],
   "details": "Unprotected alternate channel, Incorrect Authorization vulnerability in Apache TinkerPop: gremlin-server.\n\n\n\nThis issue affects Apache TinkerPop: gremlin-server: from 3.5.0 before 3.7.8, from 3.8.0 before 3.8.3, and allows an unauthenticated HTTP request to bypass configured authorization in the server. This vulnerability only applies to gremlin-server configurations which utilize AllowAllAuthenticator, or a custom Authorizer implementation which evaluates based on the contents of the gremlin traversal. All other configurations are unaffected. The websocket path is unaffected.\n\n\n\nUsers are recommended to upgrade to version 3.7.8 or 3.8.3, which fixes the issue.",
-  "severity": [],
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N"
+    }
+  ],
   "affected": [],
   "references": [
     {
@@ -27,7 +32,7 @@
     "cwe_ids": [
       "CWE-420"
     ],
-    "severity": null,
+    "severity": "HIGH",
     "github_reviewed": false,
     "github_reviewed_at": null,
     "nvd_published_at": "2026-12-03T12:18:05Z"

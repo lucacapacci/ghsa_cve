@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-7w26-6f9g-crmw",
+  "modified": "2026-12-08T18:35:01Z",
+  "published": "2026-12-08T18:35:00Z",
+  "aliases": [
+    "CVE-2026-125473"
+  ],
+  "details": "Untrusted pointer dereference in Microsoft Windows Search Component allows an authorized attacker to elevate privileges locally.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125473"
+    },
+    {
+      "type": "WEB",
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-125473"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-822"
+    ],
+    "severity": "HIGH",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-08T18:20:23Z"
+  }
+}

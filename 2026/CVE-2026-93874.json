@@ -1,13 +1,18 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-v9rq-qh8h-3rrw",
-  "modified": "2026-12-03T18:33:51Z",
+  "modified": "2026-12-09T00:30:34Z",
   "published": "2026-12-03T12:31:19Z",
   "aliases": [
     "CVE-2026-93874"
   ],
   "details": "Missing authorization in the Apache Knox KnoxToken service's getUserTokens endpoint allows any authenticated user to view token metadata belonging to other users. This issue affects Apache Knox from 1.6.0 through 2.1.0. Users are recommended to upgrade to version 2.1.1 or 3.0.0, which fix the issue.",
-  "severity": [],
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:N/A:N"
+    }
+  ],
   "affected": [],
   "references": [
     {
@@ -27,7 +32,7 @@
     "cwe_ids": [
       "CWE-862"
     ],
-    "severity": null,
+    "severity": "MODERATE",
     "github_reviewed": false,
     "github_reviewed_at": null,
     "nvd_published_at": "2026-12-03T12:18:09Z"

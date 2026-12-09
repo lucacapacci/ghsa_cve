@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-fpgh-hvp5-cqc2",
-  "modified": "2022-12-26T03:30:21Z",
+  "modified": "2026-12-08T15:30:27Z",
   "published": "2022-05-24T17:07:11Z",
   "aliases": [
     "CVE-2019-18222"

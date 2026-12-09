@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-xw9w-7fhj-36qq",
+  "modified": "2026-12-08T21:35:00Z",
+  "published": "2026-12-08T21:35:00Z",
+  "aliases": [
+    "CVE-2026-141505"
+  ],
+  "details": "Adobe Commerce is affected by a Cross-Site Request Forgery (CSRF) vulnerability that could result in a security feature bypass. An attacker could leverage this vulnerability to gain unauthorized read and limited write access and cause a limited disruption to availability. Exploit depends on conditions beyond the attacker's control. Exploitation of this issue requires user interaction in that a victim must visit a maliciously crafted URL or interact with a compromised web page.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:H/I:L/A:L"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141505"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.adobe.com/trust/security/products/commerce/apsb26-237.html"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-352"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-08T20:18:06Z"
+  }
+}

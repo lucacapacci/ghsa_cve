@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-44vp-m4pj-j54c",
+  "modified": "2026-12-08T21:34:54Z",
+  "published": "2026-12-08T21:34:53Z",
+  "aliases": [
+    "CVE-2026-147591"
+  ],
+  "details": "Bit Connect WordPress plugin before 1.2.1 contains a missing authorization vulnerability in CommentController::update that allows authenticated members to permanently delete other users' attachments. Attackers can add another user's attachment ID to their own comment, then edit it to remove that ID, triggering wp_delete_attachment with force delete to remove the media entry and file.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:L/A:L"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:N/VI:L/VA:L/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147591"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/Bit-Apps-Pro/bit-connect/pull/55"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/Bit-Apps-Pro/bit-connect/commit/2d00dc5b0456769cca595c6353383e61a4b15f2f"
+    },
+    {
+      "type": "WEB",
+      "url": "https://plugins.trac.wordpress.org/changeset/3850007/bit-connect"
+    },
+    {
+      "type": "WEB",
+      "url": "https://wordpress.org/plugins/bit-connect"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/bit-connect-wordpress-plugin-before-1.2.1-missing-authorization-via-commentcontroller-update"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-862"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-08T19:18:51Z"
+  }
+}

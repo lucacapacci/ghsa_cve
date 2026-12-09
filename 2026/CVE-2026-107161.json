@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-4jhc-cc62-fwcm",
-  "modified": "2026-10-30T21:31:48Z",
+  "modified": "2026-12-08T15:31:12Z",
   "published": "2026-10-07T21:33:29Z",
   "aliases": [
     "CVE-2026-107161"
@@ -26,6 +26,10 @@
     {
       "type": "WEB",
       "url": "https://bugzilla.redhat.com/show_bug.cgi?id=2460420"
+    },
+    {
+      "type": "WEB",
+      "url": "https://cert-portal.siemens.com/productcert/html/ssa-457936.html"
     },
     {
       "type": "WEB",

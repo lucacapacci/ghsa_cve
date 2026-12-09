@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-h858-mf2m-8jf4",
-  "modified": "2026-02-18T06:30:18Z",
+  "modified": "2026-12-08T15:30:45Z",
   "published": "2026-02-18T06:30:18Z",
   "aliases": [
     "CVE-2026-27171"
@@ -30,6 +30,10 @@
     {
       "type": "WEB",
       "url": "https://7asecurity.com/reports/pentest-report-zlib-RC1.1.pdf"
+    },
+    {
+      "type": "WEB",
+      "url": "https://cert-portal.siemens.com/productcert/html/ssa-457936.html"
     },
     {
       "type": "WEB",

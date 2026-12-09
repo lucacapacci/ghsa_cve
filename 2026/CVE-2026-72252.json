@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-wp7x-h4hq-8jpw",
-  "modified": "2026-08-23T15:33:01Z",
+  "modified": "2026-12-08T15:30:55Z",
   "published": "2026-08-15T06:32:17Z",
   "aliases": [
     "CVE-2026-72252"
@@ -18,6 +18,10 @@
     {
       "type": "ADVISORY",
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-72252"
+    },
+    {
+      "type": "WEB",
+      "url": "https://cert-portal.siemens.com/productcert/html/ssa-457936.html"
     },
     {
       "type": "WEB",

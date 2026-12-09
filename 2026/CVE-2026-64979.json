@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-9rhj-q4v4-9v3r",
+  "modified": "2026-12-08T15:32:14Z",
+  "published": "2026-12-08T15:32:13Z",
+  "aliases": [
+    "CVE-2026-64979"
+  ],
+  "details": "The web server of the affected devices does not properly process incoming HTTP GET or HEAD requests that contain a Content-Length header and an associated request body. When persistent connections (Keep-Alive) are utilized, unread body bytes from the initial request can be misinterpreted as the start of a subsequent HTTP request. This could allow a remote attacker to cause request desynchronization or conduct HTTP request smuggling attacks if the affected device is operated behind an intermediate HTTP proxy.\nDeployments where the web server is accessed directly without an intermediate proxy are not affected.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:L/A:N"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:L/VI:L/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-64979"
+    },
+    {
+      "type": "WEB",
+      "url": "https://cert-portal.siemens.com/productcert/html/ssa-339744.html"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-444"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-08T13:20:44Z"
+  }
+}

@@ -1,13 +1,18 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-2cq4-5j88-cjgv",
-  "modified": "2026-12-03T21:33:06Z",
+  "modified": "2026-12-08T18:31:33Z",
   "published": "2026-12-03T21:33:05Z",
   "aliases": [
     "CVE-2026-135072"
   ],
   "details": "Authorization Bypass Through User-Controlled Key in the ecommerce forum and blog content views in Apache OFBiz 24.09 before 24.09.09 on all platforms allows an unauthenticated remote attacker to read any content record, including unpublished content, via the content id parameter of the ViewForumMessage, ViewBlogArticle and ViewResponse requests. Users are recommended to upgrade to version 24.09.09, which fixes this issue.",
-  "severity": [],
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N"
+    }
+  ],
   "affected": [],
   "references": [
     {
@@ -23,7 +28,7 @@
     "cwe_ids": [
       "CWE-639"
     ],
-    "severity": null,
+    "severity": "HIGH",
     "github_reviewed": false,
     "github_reviewed_at": null,
     "nvd_published_at": "2026-12-03T20:17:37Z"

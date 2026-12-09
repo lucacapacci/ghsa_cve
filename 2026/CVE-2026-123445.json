@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-jfv6-436h-34g7",
+  "modified": "2026-12-09T00:32:01Z",
+  "published": "2026-12-09T00:32:01Z",
+  "aliases": [
+    "CVE-2026-123445"
+  ],
+  "details": "An HTML injection vulnerability exists in Fortra DCS for Windows. Untrusted inbound metadata is written to diagnostic HTML logs without proper encoding. When diagnostic and extended logging are enabled and a user opens a generated log, attacker-supplied HTML may be rendered by the viewer.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123445"
+    },
+    {
+      "type": "WEB",
+      "url": "https://fortra.com/security/advisories/product-security/fi-2026-031"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-79"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-08T22:18:29Z"
+  }
+}

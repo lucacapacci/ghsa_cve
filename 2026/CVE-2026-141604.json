@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-m7j9-xc42-7hh2",
+  "modified": "2026-12-08T21:35:11Z",
+  "published": "2026-12-08T21:35:10Z",
+  "aliases": [
+    "CVE-2026-141604"
+  ],
+  "details": "A flaw in MongoDB's aggregation framework allows an authenticated user to cause unbounded server-side memory growth by sending a crafted aggregation pipeline. Specifically, certain array-processing expressions eagerly build in-memory lookup structures during query optimization when operating on large constant arrays, without enforcing memory limits. This can exhaust mongod process memory, leading to an out-of-memory condition and server termination, resulting in denial of service.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141604"
+    },
+    {
+      "type": "WEB",
+      "url": "https://jira.mongodb.org/browse/SERVER-130939"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-770"
+    ],
+    "severity": "HIGH",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-08T21:21:36Z"
+  }
+}

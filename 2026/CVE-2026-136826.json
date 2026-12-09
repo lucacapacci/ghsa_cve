@@ -1,13 +1,18 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-8fw9-qc67-4gxv",
-  "modified": "2026-12-03T21:33:06Z",
+  "modified": "2026-12-08T18:31:35Z",
   "published": "2026-12-03T21:33:06Z",
   "aliases": [
     "CVE-2026-136826"
   ],
   "details": "Direct Request ('Forced Browsing') in the order requirement services in Apache OFBiz 24.09 before 24.09.09 on all platforms allows a remote user with only order manager view access to update, approve or delete any requirement via direct requests to updateRequirement, approveRequirement and deleteRequirementAndRelated. Users are recommended to upgrade to version 24.09.09, which fixes this issue.",
-  "severity": [],
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:H/A:H"
+    }
+  ],
   "affected": [],
   "references": [
     {
@@ -23,7 +28,7 @@
     "cwe_ids": [
       "CWE-425"
     ],
-    "severity": null,
+    "severity": "HIGH",
     "github_reviewed": false,
     "github_reviewed_at": null,
     "nvd_published_at": "2026-12-03T20:17:39Z"

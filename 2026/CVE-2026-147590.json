@@ -1,0 +1,48 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-2r43-3f75-4hr2",
+  "modified": "2026-12-08T21:34:54Z",
+  "published": "2026-12-08T21:34:53Z",
+  "aliases": [
+    "CVE-2026-147590"
+  ],
+  "details": "D-Link DIR-816L firmware through 2.06b09_beta contains an OS command injection vulnerability in the SharePort WebAccess GetDirectServer handler of fileaccess.cgi. Authenticated WebAccess users can append shell metacharacters to the Cookie header, which is passed into an upnpc command executed via system(), to run commands as root.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147590"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/V0idTr4ce/iot-security-advisories/blob/4ab2cc9cbf9997ea6af37a83bd7caf153b71fdbe/github_public_refs/d-link/dir-816l/2026.12.08-d-link-dir-816l-shareport-getdirectserver-command-injection.md"
+    },
+    {
+      "type": "WEB",
+      "url": "https://legacyfiles.us.dlink.com/DIR-816L/REVB"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/d-link-dir-816l-through-2-06b09-beta-os-command-injection-via-getdirectserver-cookie"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-78"
+    ],
+    "severity": "HIGH",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-08T19:18:51Z"
+  }
+}

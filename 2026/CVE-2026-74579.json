@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-h46j-5f2w-jjq4",
-  "modified": "2026-08-25T06:31:17Z",
+  "modified": "2026-12-08T15:31:00Z",
   "published": "2026-08-17T06:33:56Z",
   "aliases": [
     "CVE-2026-74579"
@@ -18,6 +18,10 @@
     {
       "type": "ADVISORY",
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-74579"
+    },
+    {
+      "type": "WEB",
+      "url": "https://cert-portal.siemens.com/productcert/html/ssa-457936.html"
     },
     {
       "type": "WEB",

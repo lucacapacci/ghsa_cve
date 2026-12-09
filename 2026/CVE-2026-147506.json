@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-76vf-f288-4cjg",
+  "modified": "2026-12-08T18:33:14Z",
+  "published": "2026-12-08T18:33:13Z",
+  "aliases": [
+    "CVE-2026-147506"
+  ],
+  "details": "Yunion Cloudpods through 4.1.0-rc.4 contains an insecure direct object reference vulnerability that allows authenticated project users to bind forwards to other projects' SSH proxy endpoints by supplying a foreign proxy_endpoint id. Attackers knowing the target endpoint id can create or update cloudproxy forwards that open tunnels through the victim tenant's server into its internal network or expose remote listeners.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:C/C:L/I:L/A:N"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:H/AT:P/PR:L/UI:N/VC:L/VI:L/VA:N/SC:L/SI:L/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147506"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/yunionio/cloudpods/issues/25958"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/yunionio/cloudpods/blob/v4.0.5-rc.5/pkg/cloudcommon/db/fetch.go#L76-L153"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/yunionio/cloudpods/blob/v4.0.5-rc.5/pkg/cloudproxy/models/forwards.go#L275-L311"
+    },
+    {
+      "type": "WEB",
+      "url": "https://hackmd.io/@hieuPenguinnn/cloudpods-cloudproxy-forward-cross-project-endpoint-idor"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/yunion-cloudpods-through-4.1.0-rc.4-idor-via-cloudproxy-forward-proxy-endpoint"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-639"
+    ],
+    "severity": "LOW",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-08T17:17:37Z"
+  }
+}

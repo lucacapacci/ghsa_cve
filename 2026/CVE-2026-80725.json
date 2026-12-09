@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-gvcm-7jx2-fwf2",
-  "modified": "2026-09-04T06:31:19Z",
+  "modified": "2026-12-08T15:31:06Z",
   "published": "2026-08-29T09:30:30Z",
   "aliases": [
     "CVE-2026-80725"
@@ -18,6 +18,10 @@
     {
       "type": "ADVISORY",
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-80725"
+    },
+    {
+      "type": "WEB",
+      "url": "https://cert-portal.siemens.com/productcert/html/ssa-457936.html"
     },
     {
       "type": "WEB",

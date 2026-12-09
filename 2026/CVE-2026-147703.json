@@ -1,0 +1,37 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-3hqh-735w-ph7w",
+  "modified": "2026-12-08T21:35:03Z",
+  "published": "2026-12-08T21:35:02Z",
+  "aliases": [
+    "CVE-2026-147703"
+  ],
+  "details": "Thunderbird treated a bare carriage return (CR) inside an email header as a line break. A sender could use this to hide a second From header inside another header. Thunderbird displayed that From in the message list and the message header, and used it for message filters, instead of the From that the mail server checked with SPF, DKIM and DMARC. This could make a message appear to come from a sender of the attacker's choosing. This vulnerability was fixed in Thunderbird 162 and Thunderbird 153.9.",
+  "severity": [],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147703"
+    },
+    {
+      "type": "WEB",
+      "url": "https://bugzilla.mozilla.org/show_bug.cgi?id=2097612"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.mozilla.org/security/advisories/mfsa2026-140"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.mozilla.org/security/advisories/mfsa2026-141"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [],
+    "severity": null,
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-08T20:18:34Z"
+  }
+}

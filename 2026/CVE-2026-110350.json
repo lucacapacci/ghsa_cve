@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-6g48-cmqq-crf2",
+  "modified": "2026-12-08T15:32:16Z",
+  "published": "2026-12-08T15:32:15Z",
+  "aliases": [
+    "CVE-2026-110350"
+  ],
+  "details": "NVIDIA NemoClaw for Linux contains a vulnerability where an attacker may cause a missing authentication for critical functionality issue. A successful exploit of this vulnerability might lead to information disclosure and denial of service.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:H"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-110350"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/NVIDIA/product-security/tree/main/2026/5933"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.cve.org/CVERecord?id=CVE-2026-110350"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-306"
+    ],
+    "severity": "HIGH",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-08T14:18:54Z"
+  }
+}

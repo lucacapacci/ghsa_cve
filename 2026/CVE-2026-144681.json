@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-q87c-cv36-r3v6",
-  "modified": "2026-12-04T03:31:01Z",
+  "modified": "2026-12-08T21:32:05Z",
   "published": "2026-12-04T03:31:01Z",
   "aliases": [
     "CVE-2026-144681"
@@ -25,11 +25,19 @@
     },
     {
       "type": "WEB",
+      "url": "https://github.com/pydio/cells/pull/1045"
+    },
+    {
+      "type": "WEB",
       "url": "https://github.com/pydio/cells/commit/bc9ef2fd33f6dc1755c17a14ca017d3cd99ff5d5"
     },
     {
       "type": "WEB",
       "url": "https://github.com/pydio/cells/blob/v5.1.1/common/auth/basic.go#L59-L64"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/pydio/cells/releases/tag/v5.1.2"
     },
     {
       "type": "WEB",

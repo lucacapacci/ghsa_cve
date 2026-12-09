@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-c6xr-x2jw-73rp",
-  "modified": "2026-08-27T12:30:26Z",
+  "modified": "2026-12-08T15:31:05Z",
   "published": "2026-08-27T12:30:26Z",
   "aliases": [
     "CVE-2026-81572"
@@ -22,6 +22,10 @@
     {
       "type": "WEB",
       "url": "https://cdn.wibu.com/fileadmin/wibu_downloads/security_advisories/AdvisoryWIBU-103081.pdf"
+    },
+    {
+      "type": "WEB",
+      "url": "https://cert-portal.siemens.com/productcert/html/ssa-909171.html"
     },
     {
       "type": "WEB",

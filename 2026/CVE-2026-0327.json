@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-m59f-r446-64wq",
-  "modified": "2026-11-11T21:33:00Z",
+  "modified": "2026-12-08T15:31:24Z",
   "published": "2026-11-11T21:33:00Z",
   "aliases": [
     "CVE-2026-0327"
@@ -18,6 +18,10 @@
     {
       "type": "ADVISORY",
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-0327"
+    },
+    {
+      "type": "WEB",
+      "url": "https://cert-portal.siemens.com/productcert/html/ssa-104023.html"
     },
     {
       "type": "WEB",

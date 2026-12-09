@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-9m25-r6c9-x4vv",
+  "modified": "2026-12-09T00:32:02Z",
+  "published": "2026-12-09T00:32:01Z",
+  "aliases": [
+    "CVE-2026-123451"
+  ],
+  "details": "Fortra DCS for Windows allows a local user to influence AutoDiscovery endpoint configuration and cause a LocalSystem service to authenticate to an attacker-controlled endpoint. This may result in exposure or relay of machine-account authentication.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:C/C:H/I:L/A:N"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123451"
+    },
+    {
+      "type": "WEB",
+      "url": "https://fortra.com/security/advisories/product-security/fi-2026-032"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-266"
+    ],
+    "severity": "HIGH",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-08T22:18:29Z"
+  }
+}

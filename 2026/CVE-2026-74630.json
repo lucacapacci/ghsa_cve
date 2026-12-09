@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-6g8v-5hwp-cmr2",
-  "modified": "2026-08-25T06:31:24Z",
+  "modified": "2026-12-08T15:31:00Z",
   "published": "2026-08-22T18:30:27Z",
   "aliases": [
     "CVE-2026-74630"
@@ -18,6 +18,10 @@
     {
       "type": "ADVISORY",
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-74630"
+    },
+    {
+      "type": "WEB",
+      "url": "https://cert-portal.siemens.com/productcert/html/ssa-457936.html"
     },
     {
       "type": "WEB",

@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-6g47-hqw2-hv2r",
-  "modified": "2026-08-27T15:31:29Z",
+  "modified": "2026-12-08T15:30:59Z",
   "published": "2026-08-21T18:34:58Z",
   "aliases": [
     "CVE-2026-74582"
@@ -18,6 +18,10 @@
     {
       "type": "ADVISORY",
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-74582"
+    },
+    {
+      "type": "WEB",
+      "url": "https://cert-portal.siemens.com/productcert/html/ssa-457936.html"
     },
     {
       "type": "WEB",

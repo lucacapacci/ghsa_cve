@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-97f8-4hr5-fxp9",
+  "modified": "2026-12-09T00:32:14Z",
+  "published": "2026-12-09T00:32:14Z",
+  "aliases": [
+    "CVE-2026-123456"
+  ],
+  "details": "Fortra DCS for Windows contains an insecure password-delivery mechanism in password-protected attachment workflows. When configured to use header-based password storage, attachment passwords are serialized into outgoing email header material. Depending on configuration, passwords may be stored in plaintext or protected using a configured encryption key. Mail intermediaries, logging systems, forwarding infrastructure, or other parties with access to message header data may obtain attachment passwords and access protected content.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123456"
+    },
+    {
+      "type": "WEB",
+      "url": "https://fortra.com/security/advisories/product-security/fi-2026-036"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-201"
+    ],
+    "severity": "HIGH",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-08T23:17:56Z"
+  }
+}

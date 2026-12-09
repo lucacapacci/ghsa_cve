@@ -1,0 +1,37 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-rw9j-cx88-w5rm",
+  "modified": "2026-12-08T21:35:03Z",
+  "published": "2026-12-08T21:35:02Z",
+  "aliases": [
+    "CVE-2026-147707"
+  ],
+  "details": "A calendar invitation could use a quoted VALUE parameter to inject iCalendar content lines, which were written into the event when the user added it to a calendar. An event that showed no organizer or attendees could be saved with an organizer and attendees the sender chose. On CalDAV servers that do scheduling themselves, the server could then send meeting invitations in the user's name to those attendees. This vulnerability was fixed in Thunderbird 162 and Thunderbird 153.9.",
+  "severity": [],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147707"
+    },
+    {
+      "type": "WEB",
+      "url": "https://bugzilla.mozilla.org/show_bug.cgi?id=2094730"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.mozilla.org/security/advisories/mfsa2026-140"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.mozilla.org/security/advisories/mfsa2026-141"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [],
+    "severity": null,
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-08T20:18:34Z"
+  }
+}

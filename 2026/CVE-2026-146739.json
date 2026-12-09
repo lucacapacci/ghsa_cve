@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-qrw6-hqqc-mqg8",
-  "modified": "2026-12-08T00:30:59Z",
+  "modified": "2026-12-08T21:32:10Z",
   "published": "2026-12-08T00:30:58Z",
   "aliases": [
     "CVE-2026-146739"
@@ -26,6 +26,10 @@
     {
       "type": "WEB",
       "url": "https://bugs.webkit.org/show_bug.cgi?id=323163"
+    },
+    {
+      "type": "WEB",
+      "url": "https://bugs.webkit.org/show_bug.cgi?id=332955"
     },
     {
       "type": "WEB",

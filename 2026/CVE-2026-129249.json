@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-9wv9-3342-9pmf",
+  "modified": "2026-12-08T18:33:02Z",
+  "published": "2026-12-08T18:33:01Z",
+  "aliases": [
+    "CVE-2026-129249"
+  ],
+  "details": "An improper certificate validation vulnerability in the Fireware OS IKE daemon (iked) allows a remote attacker with a certificate issued by a certificate authority that the Firebox trusts to impersonate a configured VPN peer and establish a VPN tunnel by presenting a certificate whose identity only partially matches the expected peer identity.",
+  "severity": [
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:L/VI:L/VA:N/SC:H/SI:H/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-129249"
+    },
+    {
+      "type": "WEB",
+      "url": "https://psirt.watchguard.com/CVE-2026-129249"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-295"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-08T17:17:23Z"
+  }
+}

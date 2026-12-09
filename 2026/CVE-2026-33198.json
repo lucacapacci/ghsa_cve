@@ -1,0 +1,34 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-4rwr-7gcq-frm9",
+  "modified": "2026-12-08T18:32:53Z",
+  "published": "2026-12-08T18:32:53Z",
+  "aliases": [
+    "CVE-2026-33198"
+  ],
+  "details": "AMI APTIOV contains a vulnerability in BIOS\nwhere a user may cause the “Out-of-bounds Read” by adjacent access. Successful\nexploitation of this vulnerability may lead to Denial of Service, Memory Leakage,\nwhich could potentially impact Confidentiality and Availability.",
+  "severity": [
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:A/AC:L/AT:N/PR:L/UI:N/VC:L/VI:N/VA:L/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-33198"
+    },
+    {
+      "type": "WEB",
+      "url": "https://go.ami.com/hubfs/Security%20Advisories/2026/AMI-SA-2026004.pdf"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-08T16:18:09Z"
+  }
+}

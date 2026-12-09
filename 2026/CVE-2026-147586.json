@@ -1,0 +1,60 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-jjxv-57j2-rchm",
+  "modified": "2026-12-08T21:34:55Z",
+  "published": "2026-12-08T21:34:54Z",
+  "aliases": [
+    "CVE-2026-147586"
+  ],
+  "details": "JaVers javers-persistence-mongo 3.2.0 before 7.13.2 contains an authorization bypass vulnerability in MongoRepository.applyQueryParams() that discards the existing query scope when commit id filters are applied. Attackers who can supply commit ids to queries scoped with byInstanceId() can retrieve audited snapshots of other objects, including property values, author and commit properties.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:N/A:N"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "WEB",
+      "url": "https://github.com/javers/javers/security/advisories/GHSA-pqg6-rwfq-j83p"
+    },
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147586"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/javers/javers/pull/1519"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/javers/javers/commit/fe1499c6e0c5d0eb1523b80a9bdf3ef71b265d77"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/javers/javers/blob/v7.13.1/javers-persistence-mongo/src/main/java/org/javers/repository/mongo/MongoRepository.java#L451-L453"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/javers/javers/releases/tag/v7.13.2"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/javers-javers-persistence-mongo-3.2.0-before-7.13.2-authorization-bypass-via-withcommitids"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-639"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-08T19:18:50Z"
+  }
+}

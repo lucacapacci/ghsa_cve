@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-6xrq-v3x4-xfc7",
-  "modified": "2026-12-01T21:30:26Z",
+  "modified": "2026-12-08T15:30:55Z",
   "published": "2026-08-10T15:33:37Z",
   "aliases": [
     "CVE-2026-68132"
@@ -18,6 +18,10 @@
     {
       "type": "ADVISORY",
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-68132"
+    },
+    {
+      "type": "WEB",
+      "url": "https://cert-portal.siemens.com/productcert/html/ssa-457936.html"
     },
     {
       "type": "WEB",

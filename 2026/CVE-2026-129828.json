@@ -1,13 +1,18 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-6g6v-jpjv-qc4p",
-  "modified": "2026-12-03T21:33:05Z",
+  "modified": "2026-12-08T18:31:33Z",
   "published": "2026-12-03T21:33:05Z",
   "aliases": [
     "CVE-2026-129828"
   ],
   "details": "Incorrect Privilege Assignment in the Order Manager return services in Apache OFBiz 24.09 before 24.09.09 on all platforms allows an authenticated back-office user with only view access to the Order Manager to modify the amounts of return adjustments via the updateReturnItems request. Users are recommended to upgrade to version 24.09.09, which fixes this issue.",
-  "severity": [],
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:H/A:N"
+    }
+  ],
   "affected": [],
   "references": [
     {
@@ -23,7 +28,7 @@
     "cwe_ids": [
       "CWE-266"
     ],
-    "severity": null,
+    "severity": "MODERATE",
     "github_reviewed": false,
     "github_reviewed_at": null,
     "nvd_published_at": "2026-12-03T20:17:35Z"

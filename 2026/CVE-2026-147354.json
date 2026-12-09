@@ -1,0 +1,64 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-935j-fqvx-rfv9",
+  "modified": "2026-12-08T21:35:02Z",
+  "published": "2026-12-08T21:35:01Z",
+  "aliases": [
+    "CVE-2026-147354"
+  ],
+  "details": "A vulnerability was determined in eosphoros-ai DB-GPT up to 0.8.3. Affected by this vulnerability is the function get_user_from_headers of the file packages/dbgpt-serve/src/dbgpt_serve/utils/auth.py of the component Agent API. This manipulation of the argument user-id causes improper authentication. It is possible to initiate the attack remotely. The exploit has been publicly disclosed and may be utilized. The pull request to fix this issue awaits acceptance.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:L/A:L"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:L/VA:L/SC:N/SI:N/SA:N/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147354"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/eosphoros-ai/DB-GPT/issues/3395"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/eosphoros-ai/DB-GPT/pull/3401"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/eosphoros-ai/DB-GPT"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/cve/CVE-2026-147354"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/submit/1095293"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/vuln/452090"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/vuln/452090/cti"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-287"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-08T20:18:33Z"
+  }
+}
