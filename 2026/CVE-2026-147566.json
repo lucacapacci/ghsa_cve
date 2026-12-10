@@ -1,0 +1,54 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-p2x5-6hgq-x8cx",
+  "modified": "2026-12-10T15:32:02Z",
+  "published": "2026-12-10T15:32:01Z",
+  "aliases": [
+    "CVE-2026-147566"
+  ],
+  "details": "A security flaw has been discovered in Tenda AC5 03.03.14.11. This impacts an unknown function of the component Web Session Management. The manipulation of the argument ecos_pw results in insufficiently random values. The attack can be executed remotely. This attack is characterized by high complexity. The exploitability is said to be difficult.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:L/I:N/A:N"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:H/AT:N/PR:L/UI:N/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147566"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/cve/CVE-2026-147566"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/submit/1099388"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/vuln/452407"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/vuln/452407/cti"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.tenda.com.cn"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [],
+    "severity": "LOW",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-09T07:22:24Z"
+  }
+}

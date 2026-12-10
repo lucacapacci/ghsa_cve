@@ -1,0 +1,44 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-fch8-cxrx-9gjq",
+  "modified": "2026-12-10T15:32:07Z",
+  "published": "2026-12-10T15:32:06Z",
+  "aliases": [
+    "CVE-2026-148139"
+  ],
+  "details": "Kahf Browser for Android through 3.3.0 contains an address bar spoofing vulnerability that hides the real address bar in fullscreen mode without any persistent notification or trusted origin indicator. Attackers hosting a malicious page can trigger fullscreen after a single tap and draw a counterfeit address bar showing a trusted domain to phish user credentials.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:N/I:L/A:N"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:N/VI:L/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-148139"
+    },
+    {
+      "type": "WEB",
+      "url": "https://play.google.com/store/apps/details?id=io.kahf.browser"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/kahf-browser-for-android-through-3.3.0-address-bar-spoofing-via-fullscreen-api"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-451"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-09T07:23:40Z"
+  }
+}

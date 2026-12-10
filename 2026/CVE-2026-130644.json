@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-qvg5-6mh8-jpg9",
-  "modified": "2026-11-18T06:30:36Z",
+  "modified": "2026-12-10T09:32:18Z",
   "published": "2026-11-18T06:30:36Z",
   "aliases": [
     "CVE-2026-130644"
@@ -18,6 +18,10 @@
     {
       "type": "ADVISORY",
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-130644"
+    },
+    {
+      "type": "WEB",
+      "url": "https://access.redhat.com/errata/RHSA-2026:111512"
     },
     {
       "type": "WEB",

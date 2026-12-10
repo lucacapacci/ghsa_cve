@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-fc2c-c7cj-qwpr",
-  "modified": "2026-11-20T15:31:35Z",
+  "modified": "2026-12-10T18:31:16Z",
   "published": "2026-11-20T15:31:35Z",
   "aliases": [
     "CVE-2026-101340"
@@ -18,6 +18,10 @@
     {
       "type": "ADVISORY",
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-101340"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.net-dns.org/download/CVE-2026-101340.txt"
     },
     {
       "type": "WEB",

@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-4x4p-p8wv-q5j7",
+  "modified": "2026-12-10T18:31:48Z",
+  "published": "2026-12-10T18:31:47Z",
+  "aliases": [
+    "CVE-2026-146723"
+  ],
+  "details": "A flaw was found in rsyslog's kernel logging module (imklog). A local user can exploit this vulnerability by submitting log entries containing secondary Priority (PRI) tokens, which define log classification metadata. The module improperly re-parses these embedded tokens within the log message text, enabling an attacker to forge log severity levels or cause kernel log lines to be silently dropped, thereby compromising log integrity.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:L/A:N"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146723"
+    },
+    {
+      "type": "WEB",
+      "url": "https://access.redhat.com/security/cve/CVE-2026-146723"
+    },
+    {
+      "type": "WEB",
+      "url": "https://bugzilla.redhat.com/show_bug.cgi?id=2594165"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-117"
+    ],
+    "severity": "LOW",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-10T16:17:37Z"
+  }
+}

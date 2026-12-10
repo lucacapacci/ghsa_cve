@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-9g3x-c2r8-vvj5",
+  "modified": "2026-12-10T12:30:56Z",
+  "published": "2026-12-10T12:30:56Z",
+  "aliases": [
+    "CVE-2026-147584"
+  ],
+  "details": "A flaw was found in jboss-vfs. An improper path permission validation mechanism in the VirtualFilePermission class allows an attacker to bypass access controls. Because path evaluations check directory segment structures rather than actual path strings, granting access permission to one path inadvertently grants unauthorized access to unrelated restricted paths, leading to unauthorized access to sensitive files.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:L/A:L"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147584"
+    },
+    {
+      "type": "WEB",
+      "url": "https://access.redhat.com/security/cve/CVE-2026-147584"
+    },
+    {
+      "type": "WEB",
+      "url": "https://bugzilla.redhat.com/show_bug.cgi?id=2593354"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-1025"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-10T10:17:32Z"
+  }
+}

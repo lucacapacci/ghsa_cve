@@ -1,0 +1,52 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-cxj7-7r7w-cp98",
+  "modified": "2026-12-10T15:33:12Z",
+  "published": "2026-12-10T15:33:11Z",
+  "aliases": [
+    "CVE-2026-149402"
+  ],
+  "details": "NotrinosERP through 1.1.0 contains an SQL injection vulnerability that allows authenticated users to execute crafted SQL by supplying an unquoted supplier_id value to the completed purchase order search. Attackers with SA_SUPPTRANSVIEW permission can send quote-free boolean, time-based or error-based payloads to read database contents including user password hashes.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:N"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "WEB",
+      "url": "https://github.com/notrinos/NotrinosERP/security/advisories/GHSA-vvrx-2wv7-8h8m"
+    },
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149402"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/notrinos/NotrinosERP/commit/f54ab0891c1654af422a71edf4b8ee360621f3fd"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/notrinos/NotrinosERP/blob/1.1.0/purchasing/includes/db/po_db.inc#L313-L314"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/notrinoserp-through-1.1.0-sql-injection-via-po-search-completed-php-supplier-id"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-89"
+    ],
+    "severity": "HIGH",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-10T15:18:25Z"
+  }
+}

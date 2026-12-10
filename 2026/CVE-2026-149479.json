@@ -1,0 +1,52 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-69p2-j9p2-v895",
+  "modified": "2026-12-10T15:33:31Z",
+  "published": "2026-12-10T15:33:30Z",
+  "aliases": [
+    "CVE-2026-149479"
+  ],
+  "details": "October CMS from 4.0.0 before 4.4.12 contains a server-side request forgery vulnerability in ResizeImageItem::parseFileName that passes image sources to file_exists() before scheme validation. Authenticated backend users can set an ftp:// image source rendered through the Twig resize filter or list image columns to probe internal hosts and ports.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:N/A:N"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149479"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/octobercms/october/commit/68a17a6776948a1ecdc901d73191f6e2237e4026"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/octobercms/october/blob/v4.4.11/modules/system/classes/ResizeImageItem.php#L288-L293"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/octobercms/october/releases/tag/v4.4.12"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/october-cms-from-4.0.0-before-4.4.12-ssrf-via-resizeimageitem-parsefilename"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-918"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-10T15:18:42Z"
+  }
+}

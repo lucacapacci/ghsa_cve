@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-6fvp-r6p7-7j7x",
+  "modified": "2026-12-10T09:32:25Z",
+  "published": "2026-12-10T09:32:25Z",
+  "aliases": [
+    "CVE-2026-147155"
+  ],
+  "details": "A flaw was found in the Keycloak Operator, which is used to manage Keycloak deployments on Kubernetes and OpenShift. When the Operator is configured with proxy settings containing credentials stored in a Secret, it incorrectly copies those credentials as plain text into the environment variables of the generated Keycloak StatefulSet. This allows any user with permission to view the StatefulSet to recover the proxy username and password, even if they do not have access to the original Secret.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:N"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147155"
+    },
+    {
+      "type": "WEB",
+      "url": "https://access.redhat.com/security/cve/CVE-2026-147155"
+    },
+    {
+      "type": "WEB",
+      "url": "https://bugzilla.redhat.com/show_bug.cgi?id=2592922"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-312"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-10T07:18:04Z"
+  }
+}

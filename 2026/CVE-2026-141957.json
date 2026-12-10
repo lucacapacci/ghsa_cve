@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-h5cx-wjch-rxrj",
+  "modified": "2026-12-10T12:30:53Z",
+  "published": "2026-12-10T12:30:52Z",
+  "aliases": [
+    "CVE-2026-141957"
+  ],
+  "details": "Joomla Extension - extensionsforjoomla.com - Unauthenticated unrestricted file upload in custom fields in VikAppointments extension 1.0.0-1.7.11 - The file upload custom field in the booking form and the order fields update task did not block dangerous file extensions, allowing unauthenticated users to upload executable files when the allowed extensions are configured permissively.",
+  "severity": [
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141957"
+    },
+    {
+      "type": "WEB",
+      "url": "https://extensionsforjoomla.com/components-modules/vik-appointments"
+    },
+    {
+      "type": "WEB",
+      "url": "https://extensionsforjoomla.com/vikapi/changelog/vap/1.7.12"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-434"
+    ],
+    "severity": "CRITICAL",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-10T10:17:30Z"
+  }
+}

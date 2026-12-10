@@ -1,0 +1,34 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-8wc2-g474-65w7",
+  "modified": "2026-12-10T15:32:54Z",
+  "published": "2026-12-10T15:32:54Z",
+  "aliases": [
+    "CVE-2026-148590"
+  ],
+  "details": "The fix for CVE-2026-131165 published in 2026.9.3 is incomplete: One can expand an export from \"some events\" to \"all events\" implicitly by sending no event filter at all. This was not checked correctly by the newly introduced permission check. In a future version, we will change the API to make sending an event filter required.",
+  "severity": [
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:P/PR:H/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N/E:U/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-148590"
+    },
+    {
+      "type": "WEB",
+      "url": "https://pretix.eu/about/en/blog/20261210-release-2026-10-1"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [],
+    "severity": "LOW",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-10T14:18:24Z"
+  }
+}

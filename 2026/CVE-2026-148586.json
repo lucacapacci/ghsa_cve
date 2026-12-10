@@ -1,0 +1,34 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-r72j-9xww-gpqf",
+  "modified": "2026-12-10T15:32:54Z",
+  "published": "2026-12-10T15:32:53Z",
+  "aliases": [
+    "CVE-2026-148586"
+  ],
+  "details": "A feature in the backend allows to bulk-revert many selected check-ins. Before the action is completed, a preview is shown with the number of records that will be changed. The system did not correctly check permissions for this preview page, meaning a user with access to the event but without access to order data could gain access to the number of check-ins. Also through applying filters, this worked as an oracle to figure out whether e.g. a given name or email address matches any orders on the check-in list.",
+  "severity": [
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N/E:U/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-148586"
+    },
+    {
+      "type": "WEB",
+      "url": "https://pretix.eu/about/en/blog/20261210-release-2026-10-1"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [],
+    "severity": "LOW",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-10T14:18:23Z"
+  }
+}

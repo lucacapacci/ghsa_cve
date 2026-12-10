@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-j93m-w454-3hx5",
+  "modified": "2026-12-10T09:32:31Z",
+  "published": "2026-12-10T09:32:30Z",
+  "aliases": [
+    "CVE-2026-141195"
+  ],
+  "details": "The viewer inserts the file name from server file-transfer packets into a\nlocal path without any check. A hostile or compromised TightGate server writes files to arbitrary paths on the workstation, for example .bashrc, which leads to command execution as the user.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:H"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141195"
+    },
+    {
+      "type": "WEB",
+      "url": "https://turingpoint.de/en/advisories/tp-2026-174"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-22"
+    ],
+    "severity": "HIGH",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-10T09:17:35Z"
+  }
+}

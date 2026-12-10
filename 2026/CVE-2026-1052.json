@@ -1,0 +1,48 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-gwh2-fvx4-9pq7",
+  "modified": "2026-12-10T12:31:16Z",
+  "published": "2026-12-10T12:31:15Z",
+  "aliases": [
+    "CVE-2026-1052"
+  ],
+  "details": "The Ultimate Appointment Booking & Scheduling plugin for WordPress is vulnerable to Missing Authorization in versions up to, and including, 2.2.12 This is due to missing authorization checks on the appointment submission handler when processing the ewd_uasp_appointment_id parameter. This makes it possible for unauthenticated attackers to modify arbitrary appointments by manipulating the appointment ID parameter.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:N"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-1052"
+    },
+    {
+      "type": "WEB",
+      "url": "https://plugins.trac.wordpress.org/browser/ultimate-appointment-scheduling/tags/2.2.10/includes/Appointment.class.php#L193"
+    },
+    {
+      "type": "WEB",
+      "url": "https://plugins.trac.wordpress.org/browser/ultimate-appointment-scheduling/trunk/includes/Appointment.class.php#L193"
+    },
+    {
+      "type": "WEB",
+      "url": "https://plugins.trac.wordpress.org/changeset/3807900/ultimate-appointment-scheduling/trunk/includes/Appointment.class.php"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.wordfence.com/threat-intel/vulnerabilities/id/6946cfce-e962-4c10-a0e5-51ce2ce9cae3?source=cve"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-639"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-10T12:18:33Z"
+  }
+}

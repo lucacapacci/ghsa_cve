@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-4w9p-m4hf-hx2x",
+  "modified": "2026-12-10T18:31:48Z",
+  "published": "2026-12-10T18:31:48Z",
+  "aliases": [
+    "CVE-2026-147325"
+  ],
+  "details": "A **path traversal** vulnerability has been found in the validate_url function in repository.py of the file import handling in the **Pulpcore** package. The check compares the resolved path with the start of each configured directory. A directory whose name continues the allowed path is accepted. A path outside that prefix is rejected. A low-privileged network attacker or user who can add repository content, or sync a file remote, can name a sibling of a directory in the import allowlist. Pulp reads that path. When the content type stores the download, Pulp can serve those bytes back as repository content. This discloses the contents of those files.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:N/A:N"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147325"
+    },
+    {
+      "type": "WEB",
+      "url": "https://access.redhat.com/security/cve/CVE-2026-147325"
+    },
+    {
+      "type": "WEB",
+      "url": "https://bugzilla.redhat.com/show_bug.cgi?id=2593015"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-22"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-10T16:17:37Z"
+  }
+}

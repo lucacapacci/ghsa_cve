@@ -1,0 +1,29 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-pqv2-vjv6-268p",
+  "modified": "2026-12-10T12:30:59Z",
+  "published": "2026-12-10T12:30:59Z",
+  "aliases": [
+    "CVE-2026-104208"
+  ],
+  "details": "In rma_challenge.rs, there is a possible replay of a Return Merchandise Authorization unlock code due to a logic error that fails to invalidate authentication state after use. This could lead to local escalation of privilege with System execution privileges needed. User interaction is needed for exploitation.",
+  "severity": [],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-104208"
+    },
+    {
+      "type": "WEB",
+      "url": "https://source.android.com/docs/security/bulletin/googlebook/2026/2026-12-01"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [],
+    "severity": null,
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-10T11:17:47Z"
+  }
+}

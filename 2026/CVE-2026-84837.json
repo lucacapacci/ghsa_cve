@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-7m7j-6vw6-f549",
-  "modified": "2026-12-08T12:30:32Z",
+  "modified": "2026-12-10T09:32:14Z",
   "published": "2026-09-02T18:32:25Z",
   "aliases": [
     "CVE-2026-84837"
@@ -22,14 +22,6 @@
     {
       "type": "WEB",
       "url": "https://access.redhat.com/errata/RHSA-2026:100637"
-    },
-    {
-      "type": "WEB",
-      "url": "https://access.redhat.com/errata/RHSA-2026:109637"
-    },
-    {
-      "type": "WEB",
-      "url": "https://access.redhat.com/errata/RHSA-2026:109641"
     },
     {
       "type": "WEB",
@@ -62,6 +54,22 @@
     {
       "type": "WEB",
       "url": "https://access.redhat.com/errata/RHSA-2026:110511"
+    },
+    {
+      "type": "WEB",
+      "url": "https://access.redhat.com/errata/RHSA-2026:111660"
+    },
+    {
+      "type": "WEB",
+      "url": "https://access.redhat.com/errata/RHSA-2026:111679"
+    },
+    {
+      "type": "WEB",
+      "url": "https://access.redhat.com/errata/RHSA-2026:111737"
+    },
+    {
+      "type": "WEB",
+      "url": "https://access.redhat.com/errata/RHSA-2026:111862"
     },
     {
       "type": "WEB",
@@ -146,6 +154,14 @@
     {
       "type": "WEB",
       "url": "https://access.redhat.com/errata/RHSA-2026:109631"
+    },
+    {
+      "type": "WEB",
+      "url": "https://access.redhat.com/errata/RHSA-2026:109637"
+    },
+    {
+      "type": "WEB",
+      "url": "https://access.redhat.com/errata/RHSA-2026:109641"
     }
   ],
   "database_specific": {

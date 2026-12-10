@@ -1,0 +1,52 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-2gfx-6vvm-pqhm",
+  "modified": "2026-12-10T12:31:07Z",
+  "published": "2026-12-10T12:31:06Z",
+  "aliases": [
+    "CVE-2026-116560"
+  ],
+  "details": "The LuckyWP Table of Contents plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'display_name' parameter in all versions up to, and including, 2.1.14 due to insufficient input sanitization and output escaping. This makes it possible for authenticated attackers, with subscriber-level access and above, to inject arbitrary web scripts in pages that will execute whenever a user accesses an injected page. Exploitation requires three non-default conditions to be met simultaneously: the site administrator must have set the plugin's Hash Format to asheadingwotransliterate, the target page must combine the [lwptoc] shortcode with the WordPress core Comments block, and the Discussion setting requiring a previously approved comment must be enabled with at least one prior approved comment from the attacker.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:L/I:L/A:N"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-116560"
+    },
+    {
+      "type": "WEB",
+      "url": "https://plugins.trac.wordpress.org/browser/luckywp-table-of-contents/tags/2.1.14/front/views/items.php#L15"
+    },
+    {
+      "type": "WEB",
+      "url": "https://plugins.trac.wordpress.org/browser/luckywp-table-of-contents/tags/2.1.14/plugin/contentHandling/ContentHandling.php#L120"
+    },
+    {
+      "type": "WEB",
+      "url": "https://plugins.trac.wordpress.org/browser/luckywp-table-of-contents/tags/2.1.14/plugin/contentHandling/ContentHandling.php#L96"
+    },
+    {
+      "type": "WEB",
+      "url": "https://plugins.trac.wordpress.org/changeset/3829544/luckywp-table-of-contents/trunk/front/views/items.php"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.wordfence.com/threat-intel/vulnerabilities/id/923696aa-0b5e-4f73-a960-4a241af1eb98?source=cve"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-79"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-10T12:18:25Z"
+  }
+}

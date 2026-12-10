@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-cp7g-r78m-cc2g",
-  "modified": "2026-12-01T03:31:05Z",
+  "modified": "2026-12-10T09:32:12Z",
   "published": "2026-07-17T21:31:44Z",
   "aliases": [
     "CVE-2026-16118"
@@ -189,7 +189,7 @@
     },
     {
       "type": "WEB",
-      "url": "https://access.redhat.com/errata/RHSA-2026:73909"
+      "url": "https://access.redhat.com/errata/RHSA-2026:74674"
     },
     {
       "type": "WEB",
@@ -257,6 +257,10 @@
     },
     {
       "type": "WEB",
+      "url": "https://access.redhat.com/errata/RHSA-2026:111862"
+    },
+    {
+      "type": "WEB",
       "url": "https://access.redhat.com/errata/RHSA-2026:104803"
     },
     {
@@ -270,10 +274,6 @@
     {
       "type": "WEB",
       "url": "https://access.redhat.com/errata/RHSA-2026:100504"
-    },
-    {
-      "type": "WEB",
-      "url": "https://access.redhat.com/errata/RHSA-2026:74674"
     },
     {
       "type": "WEB",
@@ -354,6 +354,10 @@
     {
       "type": "WEB",
       "url": "https://access.redhat.com/errata/RHSA-2026:73929"
+    },
+    {
+      "type": "WEB",
+      "url": "https://access.redhat.com/errata/RHSA-2026:73909"
     }
   ],
   "database_specific": {

@@ -1,0 +1,68 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-98jj-3524-6w2m",
+  "modified": "2026-12-10T18:31:21Z",
+  "published": "2026-12-10T18:31:20Z",
+  "aliases": [
+    "CVE-2026-147481"
+  ],
+  "details": "A weakness has been identified in adhikasp mcp-git-ingest 0.1.0. This impacts the function git_read_important_files of the file src/mcp_git_ingest/main.py. Executing a manipulation of the argument file_paths can lead to path traversal. The attack is restricted to local execution. The exploit has been made available to the public and could be used for attacks. Upgrading to version 0.1.1 will fix this issue. This patch is called f57343ff29f7166ac296887d56aa8f837a54025e. It is advisable to upgrade the affected component.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:L/I:N/A:N"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:L/AC:L/AT:N/PR:L/UI:N/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147481"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/adhikasp/mcp-git-ingest/issues/19"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/adhikasp/mcp-git-ingest/commit/f57343ff29f7166ac296887d56aa8f837a54025e"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/adhikasp/mcp-git-ingest"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/adhikasp/mcp-git-ingest/releases/tag/v0.1.1"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/cve/CVE-2026-147481"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/submit/1097773"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/vuln/452363"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/vuln/452363/cti"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-22"
+    ],
+    "severity": "LOW",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-09T07:22:20Z"
+  }
+}

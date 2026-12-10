@@ -1,0 +1,44 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-2hv6-hp89-xhhx",
+  "modified": "2026-12-10T09:32:29Z",
+  "published": "2026-12-10T09:32:29Z",
+  "aliases": [
+    "CVE-2026-149254"
+  ],
+  "details": "DSpace before 8.5, 9.4, and 10.1 allows a submitter to trigger directory traversal (for write operations) via traversal sequences in a bitstream name.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:R/S:C/C:N/I:L/A:H"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "WEB",
+      "url": "https://github.com/DSpace/DSpace/security/advisories/GHSA-5xvx-grf4-4p7w"
+    },
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149254"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/DSpace/DSpace/pull/13095"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/dark-argus/dark-argus.github.io/blob/main/docs/CVE-2026-149254.md"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-22"
+    ],
+    "severity": "HIGH",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-10T07:18:08Z"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-q67f-88r9-6gr7",
+  "modified": "2026-12-10T12:31:05Z",
+  "published": "2026-12-10T12:31:04Z",
+  "aliases": [
+    "CVE-2026-149246"
+  ],
+  "details": "zip4j keeps a decoded string for every entry name and comment, with no limit on individual or total length. Names made of non-ASCII bytes take about 2.3 times their on-disk size in memory, so a large archive of long names (about 128 MB) can exhaust a 256 MB Java heap. The amplification is small, and the attack needs an archive nearly as large as the memory it consumes. This issue affects versions prior to 2.12.0.",
+  "severity": [],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149246"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/srikanth-lingala/zip4j/commit/f74c57ab7a612707732f2be6498337c3f54f6e0d"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-400"
+    ],
+    "severity": null,
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-10T11:17:58Z"
+  }
+}

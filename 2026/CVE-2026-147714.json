@@ -1,0 +1,64 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-6q86-p56f-h2q2",
+  "modified": "2026-12-10T06:31:10Z",
+  "published": "2026-12-10T06:31:09Z",
+  "aliases": [
+    "CVE-2026-147714"
+  ],
+  "details": "The My Tickets – Accessible Event Ticketing plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'mt_gateway' parameter in all versions up to, and including, 2.3.2 due to insufficient input sanitization and output escaping. This makes it possible for unauthenticated attackers to inject arbitrary web scripts in pages that will execute whenever a user accesses an injected page. The exploit requires only a publicly available cart nonce (printed on the front-end purchase page) and no authentication, as no capability check or gateway allow-list validation is performed before the crafted value is stored in post meta.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:L/I:L/A:N"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147714"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/joedolson/my-tickets/commit/0ca4c9330570f65e92d8debced8654a765795869"
+    },
+    {
+      "type": "WEB",
+      "url": "https://plugins.trac.wordpress.org/browser/my-tickets/tags/2.3.2/mt-cart-handler.php#L129"
+    },
+    {
+      "type": "WEB",
+      "url": "https://plugins.trac.wordpress.org/browser/my-tickets/tags/2.3.2/mt-cart-handler.php#L145"
+    },
+    {
+      "type": "WEB",
+      "url": "https://plugins.trac.wordpress.org/browser/my-tickets/tags/2.3.2/mt-cart-handler.php#L16"
+    },
+    {
+      "type": "WEB",
+      "url": "https://plugins.trac.wordpress.org/browser/my-tickets/tags/2.3.2/mt-cpt.php#L315"
+    },
+    {
+      "type": "WEB",
+      "url": "https://plugins.trac.wordpress.org/browser/my-tickets/tags/2.3.2/mt-cpt.php#L369"
+    },
+    {
+      "type": "WEB",
+      "url": "https://plugins.trac.wordpress.org/changeset/3853901/my-tickets/trunk/mt-cpt.php"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.wordfence.com/threat-intel/vulnerabilities/id/b581b0ec-899f-4935-8377-e669dee90ee5?source=cve"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-79"
+    ],
+    "severity": "HIGH",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-10T05:19:52Z"
+  }
+}

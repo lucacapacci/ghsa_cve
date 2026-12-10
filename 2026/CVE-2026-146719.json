@@ -1,0 +1,44 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-qq5m-c22v-5h42",
+  "modified": "2026-12-10T18:31:48Z",
+  "published": "2026-12-10T18:31:48Z",
+  "aliases": [
+    "CVE-2026-146719"
+  ],
+  "details": "A flaw was found in the imuxsock plugin of rsyslog. A local attacker can cause a Denial of Service (DoS) by sending file descriptors over the local logging socket. Because the application fails to properly close these file descriptors, an attacker can exhaust the available file descriptor limit and disrupt system logging operations.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "WEB",
+      "url": "https://github.com/rsyslog/rsyslog/security/advisories/GHSA-rj3v-jjhc-8vpf"
+    },
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146719"
+    },
+    {
+      "type": "WEB",
+      "url": "https://access.redhat.com/security/cve/CVE-2026-146719"
+    },
+    {
+      "type": "WEB",
+      "url": "https://bugzilla.redhat.com/show_bug.cgi?id=2593263"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-772"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-10T16:17:36Z"
+  }
+}

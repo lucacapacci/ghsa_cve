@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-55cc-mvrc-567q",
-  "modified": "2026-12-08T12:30:30Z",
+  "modified": "2026-12-10T06:30:32Z",
   "published": "2026-11-09T21:31:46Z",
   "aliases": [
     "CVE-2026-112317"
@@ -46,6 +46,10 @@
     {
       "type": "WEB",
       "url": "https://access.redhat.com/errata/RHSA-2026:97811"
+    },
+    {
+      "type": "WEB",
+      "url": "https://access.redhat.com/errata/RHSA-2026:111862"
     },
     {
       "type": "WEB",

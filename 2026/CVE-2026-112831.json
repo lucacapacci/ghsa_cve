@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-cp42-97hm-38p7",
+  "modified": "2026-12-10T15:32:42Z",
+  "published": "2026-12-10T15:32:42Z",
+  "aliases": [
+    "CVE-2026-112831"
+  ],
+  "details": "Authentication Bypass by Primary Weakness vulnerability in WebFactory Ltd. Login Lockdown login-lockdown allows Authentication Abuse.This issue affects Login Lockdown: from n/a before 2.21.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:N"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-112831"
+    },
+    {
+      "type": "WEB",
+      "url": "https://patchstack.com/database/wordpress/plugin/login-lockdown/vulnerability/wordpress-login-lockdown-plugin-2-21-broken-authentication-vulnerability?_s_id=cve"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-305"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-10T13:17:42Z"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-2f99-pcx4-hcpr",
+  "modified": "2026-12-10T15:33:29Z",
+  "published": "2026-12-10T15:33:29Z",
+  "aliases": [
+    "CVE-2026-149478"
+  ],
+  "details": "Admidio before 5.0.19 contains an authorization bypass vulnerability in RSS feeds that allows authenticated users to read other organizations' login-only content because the gate checks only the global sign-in flag. Members of one organization can request rss/forum.php or other feeds with another organization's shortname to read its unrestricted private topics and announcements.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:L/I:N/A:N"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:L/VI:N/VA:N/SC:L/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "WEB",
+      "url": "https://github.com/Admidio/admidio/security/advisories/GHSA-wmp2-xwh6-2hvq"
+    },
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149478"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/admidio-before-5.0.19-cross-organization-information-disclosure-via-rss-feeds"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-863"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-10T15:18:42Z"
+  }
+}

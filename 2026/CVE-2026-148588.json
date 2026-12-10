@@ -1,0 +1,34 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-665x-v6hv-xwrp",
+  "modified": "2026-12-10T15:32:54Z",
+  "published": "2026-12-10T15:32:53Z",
+  "aliases": [
+    "CVE-2026-148588"
+  ],
+  "details": "When authorizing an OAuth app, users can select which organizers the app should have access to. This restriction was not properly respected in two places:\n\n\n\n  *  OAuth apps were able to use events from other organizers as a template for creating new events.\n\n  *  OAuth apps were able to see data from other organizers through shared gift cards and the owner_ticket relation.",
+  "severity": [
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:P/PR:H/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-148588"
+    },
+    {
+      "type": "WEB",
+      "url": "https://pretix.eu/about/en/blog/20261210-release-2026-10-1"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-10T14:18:23Z"
+  }
+}

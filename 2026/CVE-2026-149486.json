@@ -1,0 +1,44 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-229c-wvjv-w6pw",
+  "modified": "2026-12-10T15:33:31Z",
+  "published": "2026-12-10T15:33:31Z",
+  "aliases": [
+    "CVE-2026-149486"
+  ],
+  "details": "Admidio before 5.0.19 contains an authorization bypass vulnerability that allows organization administrators to delete memberships in other organizations by submitting foreign membership UUIDs. Attackers can send a remove_former_membership request in profile_function.php with another organization's member_uuid to delete active role memberships, revoking the affected users' permissions.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:N/I:L/A:L"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:N/VI:L/VA:L/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "WEB",
+      "url": "https://github.com/Admidio/admidio/security/advisories/GHSA-7w5f-x873-8385"
+    },
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149486"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/admidio-before-5.0.19-cross-organization-membership-deletion-via-remove-former-membership"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-639"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-10T15:18:44Z"
+  }
+}

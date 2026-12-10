@@ -1,0 +1,64 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-wx7f-4gr5-2245",
+  "modified": "2026-12-10T18:31:57Z",
+  "published": "2026-12-10T18:31:56Z",
+  "aliases": [
+    "CVE-2026-149692"
+  ],
+  "details": "Memray before 1.21.0 contains a cross-site scripting vulnerability that allows attackers to inject scripts by embedding unescaped thread names in flamegraph and table HTML reports. Attackers controlling a profiled thread name or supplying a crafted capture file can execute JavaScript via the innerHTML tooltip or tid column when users open reports.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:P/VC:L/VI:L/VA:N/SC:L/SI:L/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149692"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/bloomberg/memray/pull/1068"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/bloomberg/memray/commit/47c92a7d6634f03097a2b9496797637b7e2f3845"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/bloomberg/memray/blob/v1.20.0/src/memray/reporters/assets/common.js#L206-L219"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/bloomberg/memray/blob/v1.20.0/src/memray/reporters/flamegraph.py#L264-L284"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/bloomberg/memray/blob/v1.20.0/src/memray/reporters/table.py#L54-L69"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/bloomberg/memray/releases/tag/v1.21.0"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/memray-before-1.21.0-xss-via-thread-names-in-html-reports"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-79"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-10T16:17:52Z"
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-ppxh-cphv-72wx",
+  "modified": "2026-12-10T18:31:53Z",
+  "published": "2026-12-10T18:31:52Z",
+  "aliases": [
+    "CVE-2026-149672"
+  ],
+  "details": "Dolibarr ERP CRM before 24.0.4 contains a missing authorization vulnerability in htdocs/user/group/ldap.php that allows authenticated users without rights to access any user group by id. Attackers can view LDAP server hosts, ports, and group DN, and trigger action=dolibarr2ldap to create or overwrite group entries in the LDAP directory.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:L/A:N"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:L/VI:L/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149672"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/Dolibarr/dolibarr/commit/f6ad153b05b589865515cafa2843d21808290fd1"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/Dolibarr/dolibarr/blob/24.0.3/htdocs/user/group/ldap.php#L138-L147"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/Dolibarr/dolibarr/blob/24.0.3/htdocs/user/group/ldap.php#L53-L95"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/Dolibarr/dolibarr/releases/tag/24.0.4"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/dolibarr-erp-crm-before-24.0.4-missing-authorization-via-user-group-ldap-php"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-862"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-10T16:17:49Z"
+  }
+}

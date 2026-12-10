@@ -1,11 +1,12 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-9fgc-pq3h-6vf8",
-  "modified": "2026-11-29T18:31:31Z",
+  "modified": "2026-12-10T17:09:28Z",
   "published": "2026-11-29T18:31:31Z",
   "aliases": [
     "CVE-2026-138383"
   ],
+  "summary": "Gokapi file request MaxSize limit bypass via apiChunkUploadRequestComplete",
   "details": "Gokapi 2.2.4 contains an incomplete fix for CVE-2026-30961 that allows guests holding file request links to bypass the per-file MaxSize limit through apiChunkUploadRequestComplete. Attackers can upload chunks through a link with a larger limit and complete via a smaller-limit link, storing oversized files and consuming server storage.",
   "severity": [
     {
@@ -14,10 +15,20 @@
     },
     {
       "type": "CVSS_V4",
-      "score": "CVSS:4.0/AV:N/AC:L/AT:P/PR:L/UI:N/VC:N/VI:N/VA:L/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+      "score": "CVSS:4.0/AV:N/AC:L/AT:P/PR:L/UI:N/VC:N/VI:N/VA:L/SC:N/SI:N/SA:N"
     }
   ],
-  "affected": [],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "Go",
+        "name": "github.com/forceu/gokapi"
+      },
+      "versions": [
+        "2.2.4"
+      ]
+    }
+  ],
   "references": [
     {
       "type": "ADVISORY",
@@ -28,7 +39,7 @@
       "url": "https://github.com/Forceu/Gokapi/commit/88827deda9637ea1bc0706bf18f8d22343814fce"
     },
     {
-      "type": "WEB",
+      "type": "PACKAGE",
       "url": "https://github.com/Forceu/Gokapi"
     },
     {
@@ -45,8 +56,8 @@
       "CWE-770"
     ],
     "severity": "LOW",
-    "github_reviewed": false,
-    "github_reviewed_at": null,
+    "github_reviewed": true,
+    "github_reviewed_at": "2026-12-10T17:09:28Z",
     "nvd_published_at": "2026-11-29T16:17:55Z"
   }
 }

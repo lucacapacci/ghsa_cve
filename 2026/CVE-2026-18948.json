@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-gg2p-37pv-v7fq",
-  "modified": "2026-11-03T16:23:45Z",
+  "modified": "2026-12-10T06:30:25Z",
   "published": "2026-08-10T21:32:07Z",
   "aliases": [
     "CVE-2026-18948"
@@ -51,6 +51,10 @@
     {
       "type": "WEB",
       "url": "https://github.com/feast-dev/feast/commit/e0ef16ea1ed149ecd5dc9d4d0aa0fdbfa547f861"
+    },
+    {
+      "type": "WEB",
+      "url": "https://access.redhat.com/errata/RHSA-2026:111323"
     },
     {
       "type": "WEB",

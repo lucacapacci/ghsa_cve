@@ -1,0 +1,52 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-5c8f-4m6v-jj9w",
+  "modified": "2026-12-10T15:33:08Z",
+  "published": "2026-12-10T15:33:08Z",
+  "aliases": [
+    "CVE-2026-149396"
+  ],
+  "details": "NotrinosERP through 1.1.0 contains an sql injection vulnerability in reporting/rep710.php that allows authenticated users to inject SQL via the unquoted PARAM_2 system type value. Attackers with SA_GLANALYTIC permission can submit crafted quote-free PARAM_2 payloads through reporting/prn_redirect.php to read database contents including user password hashes.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:N"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "WEB",
+      "url": "https://github.com/notrinos/NotrinosERP/security/advisories/GHSA-r8c5-9c3m-j6f5"
+    },
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149396"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/notrinos/NotrinosERP/commit/d5d9f6b679bb4892a0e2caf727f0d6806ccb6829"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/notrinos/NotrinosERP/blob/1.1.0/reporting/rep710.php#L25-L46"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/notrinoserp-through-1.1.0-sql-injection-via-gl-audit-trail-report-param-2"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-89"
+    ],
+    "severity": "HIGH",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-10T15:18:23Z"
+  }
+}

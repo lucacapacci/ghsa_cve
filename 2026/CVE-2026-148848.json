@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-7g3p-674r-6288",
+  "modified": "2026-12-10T09:32:35Z",
+  "published": "2026-12-10T09:32:34Z",
+  "aliases": [
+    "CVE-2026-148848"
+  ],
+  "details": "A flaw was found in the Keycloak identity and access management server. The Minimum ACR Value setting, which is intended to enforce a specific level of authentication (such as multi-factor authentication) for a client, is not correctly checked when a login completes. If a user without a configured second factor logs in through a flow that skips the multi-factor step, Keycloak incorrectly allows the login to succeed at a lower security level. This could allow an attacker with a user's password to access applications that were intended to be protected by a higher level of security.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:L/I:L/A:N"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-148848"
+    },
+    {
+      "type": "WEB",
+      "url": "https://access.redhat.com/security/cve/CVE-2026-148848"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-287"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-10T09:17:38Z"
+  }
+}

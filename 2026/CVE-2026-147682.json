@@ -1,0 +1,44 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-7vcr-v7f3-4f7w",
+  "modified": "2026-12-10T15:32:05Z",
+  "published": "2026-12-10T15:32:04Z",
+  "aliases": [
+    "CVE-2026-147682"
+  ],
+  "details": "LiteLLM after 1.83.14 and before 1.84.4, 1.85.0 before 1.85.3, and 1.86.0 before 1.86.3 stores full virtual keys in LiteLLM_SpendLogs, LiteLLM_ErrorLogs, and failure callbacks when a request fails authorization checks, because key hashing skipped values carrying the \"Bearer \" prefix. Attackers who can read these logs, the database, backups, or connected observability backends can recover keys and make requests as their owners.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:L/I:L/A:N"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:L/VI:L/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "WEB",
+      "url": "https://github.com/BerriAI/litellm/security/advisories/GHSA-mpqq-3cc5-fgh2"
+    },
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147682"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/litellm-1.83.14-before-1.84.4-virtual-key-exposure-in-spend-logs"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-532"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-09T07:22:44Z"
+  }
+}

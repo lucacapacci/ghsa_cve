@@ -1,0 +1,48 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-hg66-c9gx-973j",
+  "modified": "2026-12-10T12:31:08Z",
+  "published": "2026-12-10T12:31:07Z",
+  "aliases": [
+    "CVE-2026-116611"
+  ],
+  "details": "A flaw was found in the VMnc video decoder (vmncdec) in GStreamer's gst-plugins-bad package. When a specially crafted VMnc media stream changes its pixel format after a cursor has been displayed, the decoder fails to reinitialize the cursor image buffers to match the new format. This causes the renderer to read beyond the allocated cursor buffer during subsequent frame rendering. An attacker who convinces a user to open a crafted VMnc media file or stream can cause adjacent heap memory contents to appear in the decoded video output (information disclosure) or crash the decoding application (denial of service).",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:L/I:N/A:L"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-116611"
+    },
+    {
+      "type": "WEB",
+      "url": "https://access.redhat.com/security/cve/CVE-2026-116611"
+    },
+    {
+      "type": "WEB",
+      "url": "https://bugzilla.redhat.com/show_bug.cgi?id=2560924"
+    },
+    {
+      "type": "WEB",
+      "url": "https://gitlab.freedesktop.org/gstreamer/gstreamer-security/-/merge_requests/134"
+    },
+    {
+      "type": "WEB",
+      "url": "https://gitlab.freedesktop.org/gstreamer/gstreamer/-/work_items/5308"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-125"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-10T12:18:25Z"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-8w97-7gcr-hfhm",
+  "modified": "2026-12-10T18:31:47Z",
+  "published": "2026-12-10T18:31:47Z",
+  "aliases": [
+    "CVE-2026-146715"
+  ],
+  "details": "A flaw was found in librelp. When using the OpenSSL driver with Transport Layer Security (TLS) enabled and no Certificate Authority (CA) file configured, the library improperly accepts any certificate from the system's default trust store. A remote attacker could exploit this vulnerability through a man-in-the-middle attack to intercept sensitive log communications or inject spoofed log records.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:H/A:N"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146715"
+    },
+    {
+      "type": "WEB",
+      "url": "https://access.redhat.com/security/cve/CVE-2026-146715"
+    },
+    {
+      "type": "WEB",
+      "url": "https://bugzilla.redhat.com/show_bug.cgi?id=2592645"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-295"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-10T16:17:36Z"
+  }
+}

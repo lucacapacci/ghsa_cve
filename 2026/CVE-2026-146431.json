@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-9q88-gf34-vpp5",
-  "modified": "2026-12-09T21:33:22Z",
+  "modified": "2026-12-10T09:32:20Z",
   "published": "2026-12-09T21:33:21Z",
   "aliases": [
     "CVE-2026-146431"
@@ -18,6 +18,10 @@
     {
       "type": "ADVISORY",
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146431"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/openwrt/openwrt/pull/27374"
     },
     {
       "type": "WEB",

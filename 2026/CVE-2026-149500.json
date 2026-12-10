@@ -1,0 +1,44 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-gpr3-fjmg-ff5f",
+  "modified": "2026-12-10T15:33:35Z",
+  "published": "2026-12-10T15:33:34Z",
+  "aliases": [
+    "CVE-2026-149500"
+  ],
+  "details": "SvelteKit (@sveltejs/kit) before 3.4.1 contains a cross-site request forgery vulnerability that allows attackers to bypass the Origin header check using browser-generated requests with uncovered content types. Attackers can lure users to a page triggering hyperlink auditing (a ping) requests to perform state-changing actions on cookie-authenticated +server endpoints that ignore the request body.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:N/I:L/A:N"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:P/VC:N/VI:L/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "WEB",
+      "url": "https://github.com/sveltejs/kit/security/advisories/GHSA-mqj6-p822-rq2j"
+    },
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149500"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/sveltekit-before-3.4.1-csrf-protection-bypass-via-server-endpoints"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-352"
+    ],
+    "severity": "LOW",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-10T15:18:47Z"
+  }
+}

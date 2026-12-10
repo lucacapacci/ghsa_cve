@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-2h46-w87r-qvhx",
+  "modified": "2026-12-10T12:31:01Z",
+  "published": "2026-12-10T12:31:01Z",
+  "aliases": [
+    "CVE-2026-141958"
+  ],
+  "details": "Joomla Extension - extensionsforjoomla.com - XSS in custom field popup link in VikAppointments extension 1.0.0-1.7.11 - The popup link of checkbox custom fields was output without escaping, leading to cross-site scripting.",
+  "severity": [
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:P/VC:L/VI:L/VA:L/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141958"
+    },
+    {
+      "type": "WEB",
+      "url": "https://extensionsforjoomla.com/components-modules/vik-appointments"
+    },
+    {
+      "type": "WEB",
+      "url": "https://extensionsforjoomla.com/vikapi/changelog/vap/1.7.12"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-79"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-10T11:17:55Z"
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-fh73-pc92-59xp",
+  "modified": "2026-12-10T12:31:17Z",
+  "published": "2026-12-10T12:31:16Z",
+  "aliases": [
+    "CVE-2026-92250"
+  ],
+  "details": "The WPtouch – Make your WordPress Website Mobile-Friendly plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'post_content' parameter in all versions up to, and including, 4.3.62 due to insufficient input sanitization and output escaping. This makes it possible for unauthenticated attackers to inject arbitrary web scripts in pages that will execute whenever a user accesses an injected page. The 'Process desktop shortcodes' plugin setting must be enabled for the stored payload to be rendered on front-end pages; this setting defaults to disabled, which limits prevalence, but it is a standard product option and not a security boundary.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:L/I:L/A:N"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-92250"
+    },
+    {
+      "type": "WEB",
+      "url": "https://plugins.trac.wordpress.org/browser/wptouch/tags/4.3.62/core/class-wptouch-pro.php#L2378"
+    },
+    {
+      "type": "WEB",
+      "url": "https://plugins.trac.wordpress.org/browser/wptouch/tags/4.3.62/core/class-wptouch-pro.php#L431"
+    },
+    {
+      "type": "WEB",
+      "url": "https://plugins.trac.wordpress.org/browser/wptouch/tags/4.3.62/core/class-wptouch-pro.php#L527"
+    },
+    {
+      "type": "WEB",
+      "url": "https://plugins.trac.wordpress.org/browser/wptouch/tags/4.3.62/core/class-wptouch-pro.php#L565"
+    },
+    {
+      "type": "WEB",
+      "url": "https://plugins.trac.wordpress.org/changeset?reponame=&new=3817877%40wptouch%2Ftags%2F4.3.63&old=3410679%40wptouch%2Ftags%2F4.3.62"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.wordfence.com/threat-intel/vulnerabilities/id/c838c967-5e10-4e67-8ce6-a7954a6b8817?source=cve"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-79"
+    ],
+    "severity": "HIGH",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-10T12:18:33Z"
+  }
+}

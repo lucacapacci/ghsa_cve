@@ -1,0 +1,64 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-c4gm-pw3v-94cp",
+  "modified": "2026-12-10T18:31:52Z",
+  "published": "2026-12-10T18:31:51Z",
+  "aliases": [
+    "CVE-2026-149666"
+  ],
+  "details": "Erugo before 0.3.2 contains a missing authorization vulnerability in the share read endpoints that allows unauthenticated attackers to bypass share password checks by requesting share metadata directly. Attackers who know a password-protected share link can query SharesController::read() or AppSharesController::read() to retrieve share names, descriptions, sender names, and file names, paths, sizes, and MIME types.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:L/I:N/A:N"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "WEB",
+      "url": "https://github.com/ErugoOSS/Erugo/security/advisories/GHSA-gx8v-g36q-3pvc"
+    },
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149666"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/ErugoOSS/Erugo/commit/f46de7bba674672c19f23a67e389fed8134d2b8c"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/ErugoOSS/Erugo/commit/f490b265252c137eec5ec6f6d0f14a0379962b0e"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/ErugoOSS/Erugo/blob/v0.3.0/app/Http/Controllers/SharesController.php#L41-L88"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/ErugoOSS/Erugo/blob/v0.3.1/app/Http/Controllers/Api/App/AppSharesController.php#L139-L181"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/ErugoOSS/Erugo/releases/tag/v0.3.2"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/erugo-before-0.3.2-missing-authorization-via-password-protected-share-read-api"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-862"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-10T16:17:47Z"
+  }
+}

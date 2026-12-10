@@ -1,0 +1,60 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-qcmh-3753-m653",
+  "modified": "2026-12-10T18:31:52Z",
+  "published": "2026-12-10T18:31:51Z",
+  "aliases": [
+    "CVE-2026-149667"
+  ],
+  "details": "An Otter Wiki 2.2.0 before 2.27.0 contains an improper link resolution vulnerability in Wiki.upload_attachments that allows attackers with upload permission to write files into the repository's .git directory. Attackers can push a symlink pointing at .git via git smart HTTP, then upload an attachment named config to overwrite .git/config and execute commands on the server.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149667"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/redimp/otterwiki/commit/08046c1d814a233589286ac4da84a9988c9ec610"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/redimp/otterwiki/blob/v2.26.3/otterwiki/remote.py#L12-L28"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/redimp/otterwiki/blob/v2.26.3/otterwiki/wiki.py#L1460-L1481"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/redimp/otterwiki/blob/v2.26.3/otterwiki/wiki.py#L1661-L1690"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/redimp/otterwiki/releases/tag/v2.27.0"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/an-otter-wiki-2.2.0-before-2.27.0-link-following-via-attachment-upload"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-59"
+    ],
+    "severity": "CRITICAL",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-10T16:17:47Z"
+  }
+}

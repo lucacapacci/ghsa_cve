@@ -1,0 +1,44 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-c5mc-243f-8x4q",
+  "modified": "2026-12-10T15:33:37Z",
+  "published": "2026-12-10T15:33:36Z",
+  "aliases": [
+    "CVE-2026-149508"
+  ],
+  "details": "Astral uv 0.1.29 before 0.13.10 extracts ZIP members that use data descriptors to the end of their compressed data, ignoring smaller compressed sizes in the central directory, unlike Python's zipfile. An attacker who gets a user to install a crafted package with CRC32-matching prefixes can make pip see an empty or benign file while uv installs hidden Python code that runs on import or source-distribution build.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:A/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "WEB",
+      "url": "https://github.com/astral-sh/uv/security/advisories/GHSA-vjvj-3m3f-fgmm"
+    },
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149508"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/astral-uv-0.1.29-through-0.13.9-zip-payload-obfuscation-via-conflicting-compressed-sizes"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-20"
+    ],
+    "severity": "HIGH",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-10T15:18:49Z"
+  }
+}

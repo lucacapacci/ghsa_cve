@@ -1,0 +1,44 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-pvq3-9vcj-gf92",
+  "modified": "2026-12-10T15:33:01Z",
+  "published": "2026-12-10T15:33:01Z",
+  "aliases": [
+    "CVE-2026-142348"
+  ],
+  "details": "InHand Networks IR302 prior to 3.5.120 and IR305 and IR315 prior to 1.0.130 contain an OS command injection vulnerability in the DHCP domain configuration function that allows authenticated attackers with configuration privileges to execute arbitrary commands as root. Attackers can embed a newline in the DHCP domain name, which is written directly as the domain= line of dnsmasq.conf, to inject a conf-script directive that dnsmasq executes as root when the DHCP service restarts.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142348"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.inhand.com/wp-content/uploads/2026/12/InHand-PSA-2026-12A_EN.pdf"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/inhand-networks-ir302-ir305-ir315-authenticated-command-injection-via-dhcp-domain-name"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-78"
+    ],
+    "severity": "HIGH",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-10T15:17:54Z"
+  }
+}

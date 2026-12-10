@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-9g72-vrh2-4xqw",
-  "modified": "2025-01-05T18:30:35Z",
+  "modified": "2026-12-10T12:30:45Z",
   "published": "2025-01-05T18:30:35Z",
   "aliases": [
     "CVE-2025-0222"
@@ -38,6 +38,30 @@
     {
       "type": "WEB",
       "url": "https://vuldb.com/?submit.466956"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/cve/CVE-2025-0222"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/submit/466956"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/submit/466962"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/vuln/290201"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/vuln/290201/cti"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.iobit.com/en/password-protected-folder.php"
     }
   ],
   "database_specific": {

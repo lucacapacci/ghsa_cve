@@ -1,0 +1,52 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-q25f-xchp-rp83",
+  "modified": "2026-12-10T09:32:21Z",
+  "published": "2026-12-10T09:32:20Z",
+  "aliases": [
+    "CVE-2026-100165"
+  ],
+  "details": "The WPCargo Track & Trace plugin for WordPress is vulnerable to Insecure Direct Object Reference in all versions up to, and including, 8.0.5 via the 'shipmentID' parameter due to missing validation on a user controlled key. This makes it possible for unauthenticated attackers to enumerate internal WordPress post IDs and disclose sensitive shipment records belonging to arbitrary customers, including tracking numbers, shipment status, shipper and receiver names, phone numbers, addresses, emails, package details, and shipment history.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-100165"
+    },
+    {
+      "type": "WEB",
+      "url": "https://plugins.trac.wordpress.org/browser/wpcargo/tags/8.0.5/admin/includes/ajax-handler.php#L31"
+    },
+    {
+      "type": "WEB",
+      "url": "https://plugins.trac.wordpress.org/browser/wpcargo/tags/8.0.5/admin/includes/ajax-handler.php#L5"
+    },
+    {
+      "type": "WEB",
+      "url": "https://plugins.trac.wordpress.org/browser/wpcargo/tags/8.0.5/admin/includes/ajax-handler.php#L6"
+    },
+    {
+      "type": "WEB",
+      "url": "https://plugins.trac.wordpress.org/changeset/3781057/wpcargo/trunk/admin/includes/ajax-handler.php"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.wordfence.com/threat-intel/vulnerabilities/id/70592e14-235e-4db3-83e7-bfdedaca7bbb?source=cve"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-639"
+    ],
+    "severity": "HIGH",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-10T07:17:56Z"
+  }
+}

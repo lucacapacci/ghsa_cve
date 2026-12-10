@@ -1,0 +1,31 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-q58p-9hqq-6rmv",
+  "modified": "2026-12-10T15:32:53Z",
+  "published": "2026-12-10T15:32:53Z",
+  "aliases": [
+    "CVE-2026-58577"
+  ],
+  "details": "Incomplete cleanup in mod_http2 in Apache HTTP Server 2.4.58 through 2.4.71 leaves a stale reference to an HTTP/2 stream reset by the client before request processing starts.\n\n\n\nThis issue affects Apache HTTP Server: from 2.4.58 through 2.4.71. GitHub releases of mod_http2 from  v2.0.25 through v2.0.42 are affected.",
+  "severity": [],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-58577"
+    },
+    {
+      "type": "WEB",
+      "url": "https://httpd.apache.org/security/vulnerabilities_24.html"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-459"
+    ],
+    "severity": null,
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-10T13:17:56Z"
+  }
+}
