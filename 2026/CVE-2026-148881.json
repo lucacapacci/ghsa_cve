@@ -1,0 +1,52 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-8j9q-4f8f-c294",
+  "modified": "2026-12-09T21:33:32Z",
+  "published": "2026-12-09T21:33:32Z",
+  "aliases": [
+    "CVE-2026-148881"
+  ],
+  "details": "OpenEMR before 8.6.0 contains an insecure direct object reference in portal/lib/doc_lib.php whose audit_delete branch deletes portal documents and marks portal activity rows deleted using user-supplied delete_id and update_id values without ownership or ACL checks. Authenticated portal patients, via a PHP operator-precedence bug (handler=download&audit_delete=download), and any authenticated staff user can permanently delete or tamper with other patients' records.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:H/A:H"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:N/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "WEB",
+      "url": "https://github.com/openemr/openemr/security/advisories/GHSA-7wm8-wp6x-fm3v"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/openemr/openemr/security/advisories/GHSA-ghmx-67c8-pwp9"
+    },
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-148881"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/openemr/openemr/releases/tag/v8_6_0"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/openemr-before-8.6.0-cross-patient-document-deletion-via-doc-lib-php-idor"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-639"
+    ],
+    "severity": "HIGH",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-09T20:24:36Z"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-qj4v-6qxm-hvhf",
+  "modified": "2026-12-10T00:32:01Z",
+  "published": "2026-12-10T00:32:01Z",
+  "aliases": [
+    "CVE-2026-121586"
+  ],
+  "details": "Improper access control in the vault entry save path in Devolutions Remote Desktop Manager 2026.3.18.0 and earlier and 2026.2.24.0 and earlier allows other members of a shared vault to read a user's private vault entries, including passwords, via a save of those entries from the Action Center or other views that mix user and shared vaults.",
+  "severity": [],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-121586"
+    },
+    {
+      "type": "WEB",
+      "url": "https://devolutions.net/security/advisories/DEVO-2026-0050"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-668"
+    ],
+    "severity": null,
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-09T21:41:19Z"
+  }
+}

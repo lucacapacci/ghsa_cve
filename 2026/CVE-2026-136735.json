@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-hxpx-8c7p-p7h6",
+  "modified": "2026-12-09T21:32:36Z",
+  "published": "2026-12-09T21:32:36Z",
+  "aliases": [
+    "CVE-2026-136735"
+  ],
+  "details": "The Page Builder: Pagelayer  WordPress plugin before 2.2.3 does not check that the user may read the specific page or post requested through several of its Abilities API read abilities, allowing users with a role as low as Contributor to list and read the titles and content of private, draft, pending and trashed pages and private posts belonging to other users.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:L/I:N/A:N"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136735"
+    },
+    {
+      "type": "WEB",
+      "url": "https://wpscan.com/vulnerability/8113d2e3-8e7b-431d-b15b-c06cebcc62ce"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-200"
+    ],
+    "severity": "LOW",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-09T07:20:38Z"
+  }
+}

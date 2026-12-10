@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-44q7-x54m-6933",
+  "modified": "2026-12-09T21:33:18Z",
+  "published": "2026-12-09T21:33:17Z",
+  "aliases": [
+    "CVE-2026-111192"
+  ],
+  "details": "When an administrator reviews and trusts certain scripts via the find-analysis-scripts command, the script displayed for review can differ from the script actually covered by the resulting trust hash. An attacker may use a specially crafted analysis document to exploit this to show a benign script during review while the trust hash is computed over a different, malicious script.",
+  "severity": [
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:A/VC:N/VI:L/VA:N/SC:H/SI:H/SA:H/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-111192"
+    },
+    {
+      "type": "WEB",
+      "url": "https://community.spotfire.com/articles/spotfire/spotfire-security-advisory-november-12-2026-spotfire-cve-2026-111192-r3682"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-354"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-09T20:21:35Z"
+  }
+}

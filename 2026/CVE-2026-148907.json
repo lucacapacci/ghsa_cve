@@ -1,0 +1,48 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-9xpf-73j3-33g8",
+  "modified": "2026-12-09T21:33:41Z",
+  "published": "2026-12-09T21:33:40Z",
+  "aliases": [
+    "CVE-2026-148907"
+  ],
+  "details": "OpenEMR before 8.6.0 contains IDOR and missing authorization flaws in the Comlink Telehealth module, whose TeleconferenceRoomController trusts a user-supplied eid and whose moduleConfig.php lacks an ACL check. Authenticated low-privilege users can enumerate eid to read or tamper with other providers' sessions and patient PHI, read provider API tokens via a portal authUser parameter, or overwrite configuration URLs to leak Comlink credentials via SSRF.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:L/A:N"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:L/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "WEB",
+      "url": "https://github.com/openemr/openemr/security/advisories/GHSA-h3gj-f6qg-hmmg"
+    },
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-148907"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/openemr/openemr/releases/tag/v8_6_0"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/openemr-before-8.6.0-comlink-telehealth-idor-missing-acl-and-ssrf"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-639"
+    ],
+    "severity": "HIGH",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-09T20:24:41Z"
+  }
+}

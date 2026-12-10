@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-m5w7-c4v4-pmv5",
+  "modified": "2026-12-09T21:33:57Z",
+  "published": "2026-12-09T21:33:56Z",
+  "aliases": [
+    "CVE-2026-149077"
+  ],
+  "details": "NASA JPL ION-DTN before 4.2.1-a.1 contains a heap-based buffer overflow in the bputa CFDP receive adapter that copies bundle data without checking length. Remote unauthenticated DTN peers can deliver a bundle ADU larger than 65535 bytes to the CFDP endpoint, corrupting allocator state and crashing the adapter.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "WEB",
+      "url": "https://github.com/nasa-jpl/ION-DTN/security/advisories/GHSA-fj72-4276-r26x"
+    },
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149077"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/nasa-jpl/ION-DTN/commit/ff83469e7857dfa4cdb3fad74f8cde45723b9306"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/nasa-jpl/ION-DTN/blob/ion-open-source-4.2.0/cfdp/bp/bputa.c#L35-L92"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/nasa-jpl/ION-DTN/releases/tag/ion-open-source-4.2.1-a.1"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/ion-dtn-before-4.2.1-a.1-heap-buffer-overflow-via-oversized-cfdp-adu-in-bputa"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-122"
+    ],
+    "severity": "HIGH",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-09T20:24:57Z"
+  }
+}

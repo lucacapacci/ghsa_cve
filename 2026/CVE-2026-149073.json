@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-3fwm-r7fp-gcxr",
+  "modified": "2026-12-09T21:33:57Z",
+  "published": "2026-12-09T21:33:56Z",
+  "aliases": [
+    "CVE-2026-149073"
+  ],
+  "details": "Shairport Sync before 5.8 with AirPlay 2 support contains a use-after-free vulnerability in handle_setup_2() in rtsp.c that allows unauthenticated attackers to orphan receiver threads. Attackers can send the streams SETUP twice, close the connection, then send a datagram to the first data port, causing reads from freed memory and CPU exhaustion.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "WEB",
+      "url": "https://github.com/mikebrady/shairport-sync/security/advisories/GHSA-fmv5-wwh8-9jhj"
+    },
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149073"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/mikebrady/shairport-sync/commit/73359e85a2754a116498eb8a83cdaea7f7cbddc5"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/mikebrady/shairport-sync/blob/5.6.3/rtsp.c#L2819-L2910"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/mikebrady/shairport-sync/releases/tag/5.8"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/shairport-sync-before-5.8-use-after-free-via-repeated-airplay-2-stream-setup"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-416"
+    ],
+    "severity": "CRITICAL",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-09T20:24:56Z"
+  }
+}

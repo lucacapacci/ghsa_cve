@@ -1,0 +1,64 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-vx3f-8qq9-r6mh",
+  "modified": "2026-12-10T00:31:52Z",
+  "published": "2026-12-10T00:31:51Z",
+  "aliases": [
+    "CVE-2026-147808"
+  ],
+  "details": "RAGFlow 0.19.1 before 0.25.3 and 0.26.0 before 1.0.0 contains an authorization bypass through user-controlled key vulnerability in the search app listing API that allows authenticated users of any tenant to read other tenants' private search app configurations by supplying a victim tenant ID in the owner_ids parameter of GET /api/v1/searches. The owner_ids values are passed to SearchService.get_by_tenant_ids without verifying that the caller belongs to those tenants, exposing search app names, descriptions, and search_config settings. A fix released in 0.25.3 was reverted before 0.26.0.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:N/A:N"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147808"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/infiniflow/ragflow/issues/14768"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/infiniflow/ragflow/pull/14775"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/infiniflow/ragflow/commit/214ee319f804f88d6c317a86f066ae2df75d839e"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/infiniflow/ragflow/commit/5a5e766386f27489a0d499007358ed0dab6f5062"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/infiniflow/ragflow/commit/670e688726d7a2969306aec079575767605a8821"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/infiniflow/ragflow/releases/tag/v1.0.0"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/ragflow-before-1.0.0-cross-tenant-search-app-disclosure-via-owner-ids-parameter"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-639"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-09T15:56:19Z"
+  }
+}

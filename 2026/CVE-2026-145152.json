@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-jrr4-m4mx-7g4j",
+  "modified": "2026-12-09T21:33:01Z",
+  "published": "2026-12-09T21:33:00Z",
+  "aliases": [
+    "CVE-2026-145152"
+  ],
+  "details": "The PDF for WPForms + Drag and Drop Template Builder plugin for WordPress is vulnerable to Stored DOM-Based Cross-Site Scripting via the 'data_email' parameter in all versions up to, and including, 7.2.1 due to insufficient input sanitization and output escaping. This makes it possible for authenticated attackers, with contributor-level access and above, to inject arbitrary web scripts in pages that will execute whenever a user accesses an injected page. The server-side esc_textarea() output escaping does not prevent exploitation because jQuery's .val() returns the HTML-decoded value, restoring the raw payload before it reaches the DOM sink in json_to_builder().",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:L/I:L/A:N"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145152"
+    },
+    {
+      "type": "WEB",
+      "url": "https://downloads.wordpress.org/plugin/pdf-for-wpforms.7.2.2.zip"
+    },
+    {
+      "type": "WEB",
+      "url": "https://plugins.trac.wordpress.org/browser/pdf-for-wpforms/tags/7.2.1/backend/index.php#L379"
+    },
+    {
+      "type": "WEB",
+      "url": "https://plugins.trac.wordpress.org/browser/pdf-for-wpforms/tags/7.2.1/backend/index.php#L655"
+    },
+    {
+      "type": "WEB",
+      "url": "https://plugins.trac.wordpress.org/browser/pdf-for-wpforms/tags/7.2.1/backend/index.php#L666"
+    },
+    {
+      "type": "WEB",
+      "url": "https://plugins.trac.wordpress.org/browser/pdf-for-wpforms/tags/7.2.1/backend/src/script.js#L30"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.wordfence.com/threat-intel/vulnerabilities/id/fc8955fc-6dda-43cd-a78b-bc799d924329?source=cve"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-79"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-09T12:17:22Z"
+  }
+}

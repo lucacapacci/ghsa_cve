@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-hc97-4298-qv2q",
+  "modified": "2026-12-09T21:34:00Z",
+  "published": "2026-12-09T21:33:59Z",
+  "aliases": [
+    "CVE-2026-149084"
+  ],
+  "details": "Poznote before 7.2.0 contains an incorrect authorization vulnerability that allows authenticated users to bypass settings-password step-up authentication on REST backup endpoints in BackupController. Attackers with an ordinary session can POST crafted archives to /api/v1/backups/upload and trigger restore to replace the account database, note files, and clear attachments.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:L/A:L"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:N/VI:L/VA:L/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "WEB",
+      "url": "https://github.com/timothepoznanski/Poznote/security/advisories/GHSA-wgwc-mvq9-rmfh"
+    },
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149084"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/timothepoznanski/Poznote/commit/95fec1ca6ca0a66e2a4fbc26dc7194f80856ad55"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/timothepoznanski/Poznote/blob/7.1.0/src/api/v1/controllers/BackupController.php#L22-L42"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/timothepoznanski/Poznote/releases/tag/7.2.0"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/poznote-before-7.2.0-incorrect-authorization-via-rest-backup-upload-and-restore"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-863"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-09T20:24:58Z"
+  }
+}

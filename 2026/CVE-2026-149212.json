@@ -1,0 +1,64 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-38jw-r66m-xc8m",
+  "modified": "2026-12-10T03:31:17Z",
+  "published": "2026-12-10T03:31:16Z",
+  "aliases": [
+    "CVE-2026-149212"
+  ],
+  "details": "Taskview Community before 1.57.0 contains a permissive CORS vulnerability in api/src/middlewares/cors.ts that accepts the 'null' origin with credentials, allowing attackers to read refresh token responses cross-origin. Attackers can host a page with a sandboxed iframe sending credentialed requests to POST /module/auth/refresh/token, stealing a visiting victim's access and refresh tokens to take over the account.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:N"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "WEB",
+      "url": "https://github.com/Gimanh/taskview-community/security/advisories/GHSA-p7h5-m7pj-2vq3"
+    },
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149212"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/Gimanh/taskview-community/commit/85ebea4d2440f50158fd0d51a4c33a9900c80439"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/Gimanh/taskview-community/blob/v1.56.0/api/src/middlewares/cors.ts#L14-L21"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/Gimanh/taskview-community/blob/v1.56.0/api/src/tv-modules/auth/AuthController.ts#L316-L321"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/Gimanh/taskview-community/blob/v1.56.0/api/src/tv-modules/auth/AuthController.ts#L654-L690"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/Gimanh/taskview-community/releases/tag/v1.57.0"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/taskview-community-before-1.57.0-account-takeover-via-permissive-cors-null-origin"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-942"
+    ],
+    "severity": "HIGH",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-10T02:17:34Z"
+  }
+}

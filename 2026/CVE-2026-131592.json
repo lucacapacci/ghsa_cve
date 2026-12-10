@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-3vw8-pc4r-v6pc",
+  "modified": "2026-12-09T21:32:56Z",
+  "published": "2026-12-09T21:32:55Z",
+  "aliases": [
+    "CVE-2026-131592"
+  ],
+  "details": "The Age Verification for your checkout page. Verify your customer’s identity plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'billing_first_name (and billing_last_name, billing_address_1, billing_postcode, billing_city, billing_country, billing_state; shipping_* equivalents when customer_info is 'shipping')' parameter in all versions up to, and including, 1.20.9 due to insufficient input sanitization and output escaping. This makes it possible for unauthenticated attackers to inject arbitrary web scripts in pages that will execute whenever a user accesses an injected page. This vulnerability is only exploitable when the administrator has enabled the plugin's opt-in 'After Payment' workflow (workflow_type == 'after_payment'); the default 'Before Payment' workflow does not reach the vulnerable sink.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:L/I:L/A:N"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-131592"
+    },
+    {
+      "type": "WEB",
+      "url": "https://plugins.trac.wordpress.org/browser/agecheckernet/tags/1.20.8/class-wc-integration-agechecker-integration.php#L1954"
+    },
+    {
+      "type": "WEB",
+      "url": "https://plugins.trac.wordpress.org/browser/agecheckernet/tags/1.20.8/class-wc-integration-agechecker-integration.php#L2011"
+    },
+    {
+      "type": "WEB",
+      "url": "https://plugins.trac.wordpress.org/browser/agecheckernet/tags/1.20.8/class-wc-integration-agechecker-integration.php#L2037"
+    },
+    {
+      "type": "WEB",
+      "url": "https://plugins.trac.wordpress.org/changeset/3850654"
+    },
+    {
+      "type": "WEB",
+      "url": "https://plugins.trac.wordpress.org/changeset/3850654/agecheckernet/trunk/class-wc-integration-agechecker-integration.php"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.wordfence.com/threat-intel/vulnerabilities/id/ee8ba112-3b68-4b80-9c68-2be027c79e65?source=cve"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-79"
+    ],
+    "severity": "HIGH",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-09T12:17:07Z"
+  }
+}

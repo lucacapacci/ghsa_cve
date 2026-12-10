@@ -1,0 +1,31 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-2v32-x2f4-52p5",
+  "modified": "2026-12-10T00:32:03Z",
+  "published": "2026-12-10T00:32:03Z",
+  "aliases": [
+    "CVE-2026-144433"
+  ],
+  "details": "Incorrect authorization in session validation in Devolutions Server 2026.3.16.0 and earlier and 2026.2.26.0 and earlier allows an authenticated user who must change their password to modify data via PUT requests and paths containing api/password.",
+  "severity": [],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144433"
+    },
+    {
+      "type": "WEB",
+      "url": "https://devolutions.net/security/advisories/DEVO-2026-0049"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-863"
+    ],
+    "severity": null,
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-09T21:41:32Z"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-5wmw-qr8x-c2r9",
+  "modified": "2026-12-09T21:33:08Z",
+  "published": "2026-12-09T21:33:08Z",
+  "aliases": [
+    "CVE-2026-148504"
+  ],
+  "details": "A missing permission check in Jenkins MCP Server Plugin 0.196.vf1b_3e3eb_005a_ and earlier allows attackers with Overall/Read permission, but lacking Item/Read permission, to obtain details of queue items for jobs they do not have permission to view.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:N/A:N"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-148504"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.jenkins.io/security/advisory/2026-12-09/#SECURITY-3906"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-862"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-09T15:18:57Z"
+  }
+}

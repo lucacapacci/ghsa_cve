@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-827q-63q9-q954",
+  "modified": "2026-12-09T21:33:18Z",
+  "published": "2026-12-09T21:33:17Z",
+  "aliases": [
+    "CVE-2026-89048"
+  ],
+  "details": "A user with Viewer permissions can use a path traversal in the Jaeger data source plugin to send arbitrary GET requests to the configured Jaeger backend, with the data source's credentials attached, and read back limited responses. This can reach backend endpoints that are not intended to be exposed through Grafana, including administrative and debug surfaces an operator would expect to be reachable only from inside their network.\n\nData sources are only affected when the jaegerEnableGrpcEndpoint feature toggle is disabled, which is the default.\n\nGrafana 13.2 and later load the Jaeger data source as a plugin, and no fixed plugin release is available yet, so those versions remain affected until one is published.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:L/I:N/A:N"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-89048"
+    },
+    {
+      "type": "WEB",
+      "url": "https://grafana.com/security/security-advisories/cve-2026-89048"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-22"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-09T15:56:24Z"
+  }
+}

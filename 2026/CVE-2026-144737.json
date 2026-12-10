@@ -1,13 +1,18 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-j4cq-p2pj-9q92",
-  "modified": "2026-12-04T12:31:18Z",
+  "modified": "2026-12-09T21:31:36Z",
   "published": "2026-12-04T12:31:18Z",
   "aliases": [
     "CVE-2026-144737"
   ],
   "details": "Multiple malformed-packet handling and input validation vulnerabilities exist in a number of Nokia Linux control-plane protocols and functions (BGP, DHCP Relay, FTP, GTPv2, LSP Ping/Trace, TWAMP, STAMP, PCEP, PFCP, PIM, PTP, TFTP, Ethernet CFM, ZTP, CLI prompt environment). Successful exploitation can result in a CPM card reset or arbitrary code execution",
-  "severity": [],
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+    }
+  ],
   "affected": [],
   "references": [
     {
@@ -20,8 +25,10 @@
     }
   ],
   "database_specific": {
-    "cwe_ids": [],
-    "severity": null,
+    "cwe_ids": [
+      "CWE-20"
+    ],
+    "severity": "CRITICAL",
     "github_reviewed": false,
     "github_reviewed_at": null,
     "nvd_published_at": "2026-12-04T12:18:35Z"

@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-4rgw-gqmm-7r3w",
+  "modified": "2026-12-09T21:33:07Z",
+  "published": "2026-12-09T21:33:07Z",
+  "aliases": [
+    "CVE-2026-148501"
+  ],
+  "details": "Jenkins Config File Provider Plugin 1015.v4567853b_8df9 and earlier does not mask (i.e., replace with asterisks) credentials specified in configuration files when they're written to the build log in some cases, allowing attackers with Item/Read permission to obtain these credentials from the build log.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:N/A:N"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-148501"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.jenkins.io/security/advisory/2026-12-09/#SECURITY-3809"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-532"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-09T15:18:56Z"
+  }
+}

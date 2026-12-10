@@ -1,0 +1,52 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-93pq-8rm5-mhvm",
+  "modified": "2026-12-10T03:31:11Z",
+  "published": "2026-12-10T03:31:11Z",
+  "aliases": [
+    "CVE-2026-147812"
+  ],
+  "details": "OpenJPEG through 2.5.4 contains an infinite loop vulnerability in the OpenJPIP server's receive_stream() function in src/lib/openjpip/sock_manager.c that allows remote attackers to cause a denial of service by half-closing a TCP connection before expected data arrives. Attackers can establish a JPIP channel using the auxiliary TCP transport, connect to the auxiliary port, pass channel identification, and half-close the socket before sending the acknowledgement read by recv_ack(), causing the detached aux_streaming() worker thread to spin indefinitely and consume CPU and worker thread resources.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147812"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/uclouvain/openjpeg#unmaintained-repository"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/uclouvain/openjpeg/blob/8314119b067c0fc77834731168daaebd379fdb12/src/lib/openjpip/sock_manager.c#L120-L141"
+    },
+    {
+      "type": "WEB",
+      "url": "https://medium.com/@harshrajsinghania/three-vulnerabilities-i-found-while-auditing-openjpegs-openjpip-implementation-8b15ee66946e"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/openjpeg-openjpip-through-2.5.4-infinite-loop-via-receive-stream-on-peer-eof"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-835"
+    ],
+    "severity": "HIGH",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-10T02:17:30Z"
+  }
+}

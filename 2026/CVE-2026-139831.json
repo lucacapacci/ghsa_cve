@@ -1,0 +1,31 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-fw8f-x357-r5m2",
+  "modified": "2026-12-10T00:32:02Z",
+  "published": "2026-12-10T00:32:01Z",
+  "aliases": [
+    "CVE-2026-139831"
+  ],
+  "details": "Missing critical step in authentication in login in Devolutions Server 2026.3.16.0 and earlier and 2026.2.26.0 and earlier allows an attacker who knows a user's password to obtain a full session without completing required MFA enrollment via the partialMode=false login parameter.",
+  "severity": [],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-139831"
+    },
+    {
+      "type": "WEB",
+      "url": "https://devolutions.net/security/advisories/DEVO-2026-0049"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-304"
+    ],
+    "severity": null,
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-09T21:41:28Z"
+  }
+}

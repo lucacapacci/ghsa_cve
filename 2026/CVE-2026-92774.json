@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-69p6-97m5-6vpp",
-  "modified": "2026-09-16T21:32:54Z",
+  "modified": "2026-12-10T00:31:06Z",
   "published": "2026-09-16T21:32:54Z",
   "aliases": [
     "CVE-2026-92774"
@@ -38,6 +38,10 @@
     {
       "type": "WEB",
       "url": "https://github.com/requarks/wiki/blob/v2.5.314/server/graph/resolvers/page.js#L58-L62"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/requarks/wiki/blob/v2.5.315/server/graph/resolvers/page.js#L17-L47"
     },
     {
       "type": "WEB",

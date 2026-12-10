@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-55cp-xv2h-c6ph",
+  "modified": "2026-12-10T00:32:06Z",
+  "published": "2026-12-10T00:32:06Z",
+  "aliases": [
+    "CVE-2026-133991"
+  ],
+  "details": "LM Studio JSON Schema Validation Error Message Information Disclosure Vulnerability. This vulnerability allows remote attackers to disclose sensitive information on affected installations of LM Studio. Authentication is not required to exploit this vulnerability.\n\nThe specific flaw exists within the handling of errors in JSON schema validation. The issue results from the exposure of sensitive information in error messages returned to the client. An attacker can leverage this in conjunction with other vulnerabilities to disclose information in the context of the service account. Was ZDI-CAN-31434.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.0/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:N/A:N"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133991"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.zerodayinitiative.com/advisories/ZDI-26-1118"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-209"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-09T22:17:44Z"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-8jp2-xr28-rxf6",
+  "modified": "2026-12-09T21:33:07Z",
+  "published": "2026-12-09T21:33:07Z",
+  "aliases": [
+    "CVE-2026-148500"
+  ],
+  "details": "Jenkins GitHub Branch Source Plugin 1988.v87ea_66346560 and earlier treats pull requests from forks owned by the same user or organization as the origin repository as trusted, allowing attackers able to submit pull requests from such forks to change the Jenkinsfile used for their builds.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:L/A:L"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-148500"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.jenkins.io/security/advisory/2026-12-09/#SECURITY-3876"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-281"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-09T15:18:56Z"
+  }
+}

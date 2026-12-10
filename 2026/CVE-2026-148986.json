@@ -1,0 +1,31 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-j69c-jwqp-9gvc",
+  "modified": "2026-12-10T00:32:31Z",
+  "published": "2026-12-10T00:32:31Z",
+  "aliases": [
+    "CVE-2026-148986"
+  ],
+  "details": "User Interface (UI) Misrepresentation of Critical Information vulnerability in Drupal Webform allows Content Spoofing. This issue affects Webform versions: from 0.0.0 to 6.2.13, from 6.3.0 to 6.3.2.",
+  "severity": [],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-148986"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.drupal.org/sa-contrib-2026-0413"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-451"
+    ],
+    "severity": null,
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-10T00:18:53Z"
+  }
+}

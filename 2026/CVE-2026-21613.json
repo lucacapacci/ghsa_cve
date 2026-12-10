@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-gfwj-2fv4-gw7x",
+  "modified": "2026-12-09T21:34:08Z",
+  "published": "2026-12-09T21:34:08Z",
+  "aliases": [
+    "CVE-2026-21613"
+  ],
+  "details": "This High severity OS Command Injection vulnerability was introduced in version 4.9.0 of Crucible Server.\n\nThis OS Command Injection vulnerability, with a CVSS Score of 7.5 and a CVSS Vector of\n{code:java}\nCVSS:4.0/AV:N/AC:L/AT:P/PR:H/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N{code}\nallows an authenticated attacker to expose assets in your environment susceptible to exploitation, which has high impact to confidentiality, high impact to integrity, high impact to availability, and requires no user interaction.\n\n \n\nAtlassian recommends that Crucible Server customers upgrade to latest version, if you are unable to do so, upgrade your instance to one of the specified supported fixed versions:\n Crucible Server 4.9: Upgrade to a release greater than or equal to 4.9.17\n\nSee the release notes ([https://confluence.atlassian.com/crucible/crucible-releases-298977378.html]) and You can download the latest version of Crucible Server from the download center\n([https://www.atlassian.com/software/crucible/download-archives]).",
+  "severity": [
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:P/PR:H/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21613"
+    },
+    {
+      "type": "WEB",
+      "url": "https://confluence.atlassian.com/pages/viewpage.action?pageId=1904017739"
+    },
+    {
+      "type": "WEB",
+      "url": "https://jira.atlassian.com/browse/CRUC-8801"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-77"
+    ],
+    "severity": "HIGH",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-09T20:25:07Z"
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-m2p2-rqh6-2xpx",
+  "modified": "2026-12-09T21:33:55Z",
+  "published": "2026-12-09T21:33:54Z",
+  "aliases": [
+    "CVE-2026-149066"
+  ],
+  "details": "mcp-atlassian before 0.24.9 contains a path injection vulnerability that allows MCP clients to redirect authenticated Confluence REST requests by supplying unencoded page, content, space or attachment ids. Attackers can embed slashes, query strings and a trailing fragment in ids to reach unintended /rest/api/content/ or /api/v2/ sub-resources, including POST requests in READ_ONLY_MODE.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:L/I:L/A:N"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:H/AT:P/PR:L/UI:N/VC:L/VI:L/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "WEB",
+      "url": "https://github.com/sooperset/mcp-atlassian/security/advisories/GHSA-v86x-v63q-987r"
+    },
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149066"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/sooperset/mcp-atlassian/commit/eb092ae58c243e8617bc62204b9c633550d109e9"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/sooperset/mcp-atlassian/blob/v0.24.8/src/mcp_atlassian/confluence/permissions.py#L62-L75"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/sooperset/mcp-atlassian/releases/tag/v0.24.9"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/mcp-atlassian-before-0.24.9-path-injection-via-unencoded-confluence-content-ids"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-22"
+    ],
+    "severity": "LOW",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-09T20:24:54Z"
+  }
+}

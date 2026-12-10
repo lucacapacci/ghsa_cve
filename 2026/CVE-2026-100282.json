@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-v5cj-f9rm-qxj2",
-  "modified": "2026-12-08T00:30:55Z",
+  "modified": "2026-12-10T00:31:27Z",
   "published": "2026-12-08T00:30:54Z",
   "aliases": [
     "CVE-2026-100282"
@@ -30,6 +30,10 @@
     {
       "type": "WEB",
       "url": "https://support-en.wd.com/app/answers/detailweb/a_id/29495"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.westerndigital.com/support/product-security/wdc-26003-wd-drive-utilities-and-wd-security-for-windows"
     },
     {
       "type": "WEB",

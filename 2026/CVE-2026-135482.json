@@ -1,0 +1,44 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-2jj7-6mvg-vqxw",
+  "modified": "2026-12-09T21:33:20Z",
+  "published": "2026-12-09T21:33:20Z",
+  "aliases": [
+    "CVE-2026-135482"
+  ],
+  "details": "Teco Tecomat TC700 and Foxtrot CP-1xxx PLCs running firmware before 10.0 contain an information disclosure vulnerability in the Modbus TCP server that allows unauthenticated remote attackers to read fragments of Modbus responses sent to other clients by exploiting an uninitialized response length in the exception handling path that exposes contents of a shared transmit buffer. Attackers who can reach TCP port 502 can send unsupported function codes, such as 0x2B/0x0E Read Device Identification, and repeat the request to sample register values being polled by a SCADA or HMI system, leading to disclosure of sensitive process data.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-135482"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.tecomat.cz"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/teco-tecomat-tc700-foxtrot-cp-1xxx-modbus-tcp-information-disclosure"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-908"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-09T20:23:46Z"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-6gqp-8v35-4jqw",
+  "modified": "2026-12-09T21:34:26Z",
+  "published": "2026-12-09T21:34:26Z",
+  "aliases": [
+    "CVE-2026-92979"
+  ],
+  "details": "Rejected reason: Automated static analysis finding rejected during triage due to a low true-positive rate.",
+  "severity": [],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-92979"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [],
+    "severity": null,
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-09T20:32:14Z"
+  }
+}

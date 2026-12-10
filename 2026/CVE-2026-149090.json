@@ -1,0 +1,60 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-h827-49c5-hj8w",
+  "modified": "2026-12-09T21:34:02Z",
+  "published": "2026-12-09T21:34:01Z",
+  "aliases": [
+    "CVE-2026-149090"
+  ],
+  "details": "Bitcart before 0.11.2.0 contains a blind server-side request forgery vulnerability that allows unauthenticated attackers to trigger internal HTTP requests by setting an unvalidated invoice notification_url. Attackers can anonymously POST /invoices with a known store id and a loopback, private, or cloud metadata notification_url, causing IPN callbacks to POST to internal services upon status change or expiry.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:N"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:L/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149090"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/bitcart/bitcart/pull/686"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/bitcart/bitcart/commit/01538aeaca5b32918d50e59d85e15e2e1d71d2ed"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/bitcart/bitcart/blob/0.11.1.0/api/services/ipn_sender.py#L24"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/bitcart/bitcart/blob/0.11.1.0/api/utils/common.py#L110-L114"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/bitcart/bitcart/releases/tag/0.11.2.0"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/bitcart-before-0.11.2.0-unauthenticated-blind-ssrf-via-invoice-notification-url"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-918"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-09T20:24:59Z"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-8x8r-7h79-74cw",
+  "modified": "2026-12-10T00:32:19Z",
+  "published": "2026-12-10T00:32:18Z",
+  "aliases": [
+    "CVE-2026-139868"
+  ],
+  "details": "GitLab has remediated an issue in GitLab EE affecting all versions from 19.6 before 19.6.3 that under certain conditions could have allowed an authenticated user with access to a GitLab Duo automation's service account to start GitLab Duo sessions beyond the automation's intended scope due to improper privilege management.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:N/I:L/A:N"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-139868"
+    },
+    {
+      "type": "WEB",
+      "url": "https://docs.gitlab.com/releases/patches/patch-release-gitlab-19-6-3-released"
+    },
+    {
+      "type": "WEB",
+      "url": "https://gitlab.com/gitlab-org/gitlab/-/work_items/643562"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-732"
+    ],
+    "severity": "LOW",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-09T23:17:11Z"
+  }
+}

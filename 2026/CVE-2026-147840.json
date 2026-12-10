@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-9r92-fffh-3fgr",
+  "modified": "2026-12-09T21:32:47Z",
+  "published": "2026-12-09T21:32:47Z",
+  "aliases": [
+    "CVE-2026-147840"
+  ],
+  "details": "StarCitizenWiki EmbedVideo 3.2.8 before 4.3.0 contains a permissive regular expression in SharePoint::getUrlRegex() that allows non-SharePoint hosts to pass validation due to unescaped dots. Users able to edit wiki pages can embed iframes from attacker-controlled origins that are presented to visitors as legitimate SharePoint embeds.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:R/S:C/C:N/I:L/A:N"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:P/VC:N/VI:L/VA:N/SC:N/SI:L/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "WEB",
+      "url": "https://github.com/StarCitizenWiki/mediawiki-extensions-EmbedVideo/security/advisories/GHSA-3pp4-9pv9-9c2q"
+    },
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147840"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/StarCitizenWiki/mediawiki-extensions-EmbedVideo/commit/24b2e49289fbd4d4f95e1de57ba9036954d70f88"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/StarCitizenWiki/mediawiki-extensions-EmbedVideo/blob/v4.2.0/includes/EmbedService/SharePoint.php#L25-L29"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/StarCitizenWiki/mediawiki-extensions-EmbedVideo/releases/tag/v4.3.0"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/starcitizenwiki-embedvideo-3.2.8-before-4.3.0-permissive-regex-in-sharepoint-service"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-625"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-09T07:22:46Z"
+  }
+}

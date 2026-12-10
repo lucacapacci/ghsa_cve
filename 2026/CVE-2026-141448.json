@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-qvhg-wp54-99p8",
+  "modified": "2026-12-10T00:31:49Z",
+  "published": "2026-12-10T00:31:49Z",
+  "aliases": [
+    "CVE-2026-141448"
+  ],
+  "details": "The WP Data Access – App Builder for Tables, Forms, Dashboards, Charts & Maps plugin for WordPress is vulnerable to Incorrect Authorization in versions up to, and including, 5.5.94 This is due to the plugin's `app_lookup()` REST handler (route `wpda/v1/app/lookup`, registered with `permission_callback => '__return_true'`) pinning the lookup database and table to the owner-saved configuration but using the request-supplied `colv` parameter unchanged as the value column passed to `WPDA_Table::lookup()`, where it is inlined into the SELECT clause. This makes it possible for unauthenticated attackers to read arbitrary columns from the owner-configured lookup table — including columns the owner never selected for publication, such as `user_pass` on `wp_users` — whenever an App Builder app is published with REST authorization set to the default `anonymous` and its container has a lookup pointing at a sensitive table, exposing WordPress password hashes suitable for offline cracking.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:N/A:N"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141448"
+    },
+    {
+      "type": "WEB",
+      "url": "https://plugins.trac.wordpress.org/browser/wp-data-access/tags/5.5.94/WPDataAccess/API/WPDA_Apps.php#L1317"
+    },
+    {
+      "type": "WEB",
+      "url": "https://plugins.trac.wordpress.org/browser/wp-data-access/tags/5.5.94/WPDataAccess/API/WPDA_Apps.php#L1391"
+    },
+    {
+      "type": "WEB",
+      "url": "https://plugins.trac.wordpress.org/browser/wp-data-access/tags/5.5.94/WPDataAccess/API/WPDA_Apps.php#L437"
+    },
+    {
+      "type": "WEB",
+      "url": "https://plugins.trac.wordpress.org/browser/wp-data-access/tags/5.5.94/WPDataAccess/API/WPDA_Table.php#L475"
+    },
+    {
+      "type": "WEB",
+      "url": "https://plugins.trac.wordpress.org/browser/wp-data-access/tags/5.5.95"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.wordfence.com/threat-intel/vulnerabilities/id/2b5b5e50-caee-4c83-a8e1-1ea77666daba?source=cve"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-863"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-09T12:17:16Z"
+  }
+}

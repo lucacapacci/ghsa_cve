@@ -1,0 +1,31 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-8wf2-5g9j-8j72",
+  "modified": "2026-12-10T00:32:03Z",
+  "published": "2026-12-10T00:32:03Z",
+  "aliases": [
+    "CVE-2026-144434"
+  ],
+  "details": "Information disclosure in the PAM account endpoint in Devolutions Server 2026.3.16.0 and earlier and 2026.2.26.0 and earlier allows a low-privilege user with View permission to obtain SSH private key material via the single-account API.",
+  "severity": [],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144434"
+    },
+    {
+      "type": "WEB",
+      "url": "https://devolutions.net/security/advisories/DEVO-2026-0049"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-200"
+    ],
+    "severity": null,
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-09T21:41:32Z"
+  }
+}

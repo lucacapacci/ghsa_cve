@@ -1,0 +1,44 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-3pjg-q64f-683p",
+  "modified": "2026-12-09T21:32:46Z",
+  "published": "2026-12-09T21:32:45Z",
+  "aliases": [
+    "CVE-2026-147670"
+  ],
+  "details": "Kerberos.io Agent before 3.14.4 contains a missing authentication vulnerability that allows unauthenticated attackers to access live camera streams and recordings because /ws and /file/*filepath routes lack JWT middleware. Attackers can send stream-hd or stream-sd WebSocket messages to receive live video via WebRTC or image frames, and request /file paths to download MP4 recordings.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "WEB",
+      "url": "https://github.com/kerberos-io/agent/security/advisories/GHSA-2q35-p3px-6grh"
+    },
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147670"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/kerberos-io-agent-before-3.14.4-missing-authentication-on-ws-and-file-routes"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-306"
+    ],
+    "severity": "HIGH",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-09T07:22:41Z"
+  }
+}

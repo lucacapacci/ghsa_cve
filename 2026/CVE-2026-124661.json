@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-69w6-w32j-h8c2",
+  "modified": "2026-12-09T21:32:26Z",
+  "published": "2026-12-09T21:32:26Z",
+  "aliases": [
+    "CVE-2026-124661"
+  ],
+  "details": "The Greenpay Payment Gateway WordPress plugin before 4.0.10, GreenPay Payment Service WordPress plugin before 1.0.8 do not ensure that their checkout handler only ever creates a new order, allowing unauthenticated attackers to overwrite existing orders belonging to other customers (contact and delivery details, items, total, status and payment state) and, on stores using legacy post storage, to unpublish arbitrary posts and pages.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:H/A:N"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-124661"
+    },
+    {
+      "type": "WEB",
+      "url": "https://wpscan.com/vulnerability/d429a1ba-9a48-46a4-88d5-e7afd6a562cf"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-639"
+    ],
+    "severity": "HIGH",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-09T07:20:23Z"
+  }
+}

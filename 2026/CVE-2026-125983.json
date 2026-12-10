@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-hqcf-72jg-jq32",
+  "modified": "2026-12-09T21:32:28Z",
+  "published": "2026-12-09T21:32:28Z",
+  "aliases": [
+    "CVE-2026-125983"
+  ],
+  "details": "The WP SVG Images WordPress plugin before 4.6 does not sanitize an uploaded SVG when content sniffing fails to detect it as SVG, while still accepting and serving it as an SVG based on its extension, allowing users in a role granted sanitized SVG upload, such as Author, to store SVG files containing arbitrary JavaScript.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:H/UI:R/S:U/C:H/I:H/A:H"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125983"
+    },
+    {
+      "type": "WEB",
+      "url": "https://wpscan.com/vulnerability/137826f0-d961-4f31-a9a1-3c94a9a0fbbd"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-79"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-09T07:20:25Z"
+  }
+}

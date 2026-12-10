@@ -1,0 +1,25 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-2f9g-hc72-vmvx",
+  "modified": "2026-12-09T21:34:19Z",
+  "published": "2026-12-09T21:34:19Z",
+  "aliases": [
+    "CVE-2026-83552"
+  ],
+  "details": "Rejected reason: Automated static analysis finding rejected during triage due to a low true-positive rate.",
+  "severity": [],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-83552"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [],
+    "severity": null,
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-09T20:29:38Z"
+  }
+}

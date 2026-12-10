@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-78xc-cpq4-3grj",
+  "modified": "2026-12-10T03:31:09Z",
+  "published": "2026-12-10T03:31:09Z",
+  "aliases": [
+    "CVE-2026-138612"
+  ],
+  "details": "A path traversal vulnerability in the IMS/SCORM package processing of openEQUELLA before 2026.1.1 allows authenticated users with content contribution privileges to read arbitrary well-formed XML files from the server filesystem, including item metadata from other institutions on the same server, via a crafted package manifest whose referenced file paths escape the package directory. The contents are included in a combined manifest stored with the contributed item.",
+  "severity": [
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "WEB",
+      "url": "https://github.com/openequella/openEQUELLA/security/advisories/GHSA-rx56-h3fh-xx88"
+    },
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138612"
+    },
+    {
+      "type": "WEB",
+      "url": "https://openequella.github.io/guides"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-22"
+    ],
+    "severity": "HIGH",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-10T01:17:36Z"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-j34v-8hcj-cxhh",
+  "modified": "2026-12-09T21:34:07Z",
+  "published": "2026-12-09T21:34:06Z",
+  "aliases": [
+    "CVE-2026-149108"
+  ],
+  "details": "GS Youtube Gallery before 3.0.7 contains a missing authorization vulnerability that allows authenticated users to retrieve plugin settings by calling the gsyt_get_shortcode_pref AJAX action without capability or nonce checks. Subscriber-level attackers can POST to admin-ajax.php to obtain the gs_yt_shortcode_prefs option, including the administrator-configured YouTube Data API key, channel IDs, and playlist IDs.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:N/A:N"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149108"
+    },
+    {
+      "type": "WEB",
+      "url": "https://wordpress.org/plugins/gs-youtube-gallery/#developers"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/gs-youtube-gallery-before-3.0.7-api-key-disclosure-via-gsyt-get-shortcode-pref"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-862"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-09T20:25:05Z"
+  }
+}

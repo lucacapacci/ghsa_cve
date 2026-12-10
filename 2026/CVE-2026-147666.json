@@ -1,0 +1,44 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-6mjg-qj3v-5pvw",
+  "modified": "2026-12-09T21:32:45Z",
+  "published": "2026-12-09T21:32:45Z",
+  "aliases": [
+    "CVE-2026-147666"
+  ],
+  "details": "imgproxy before 4.0.24 contains a server-side request forgery vulnerability that allows remote attackers to bypass IMGPROXY_ALLOWED_SOURCES wildcard patterns by inserting ? or # characters into the source URL host. Attackers can supply source URLs placing an arbitrary host before ? or # and the allowed domain after it, causing imgproxy to fetch from attacker-controlled hosts when URL signing is disabled.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "WEB",
+      "url": "https://github.com/imgproxy/imgproxy/security/advisories/GHSA-xf5v-w4mf-4c7g"
+    },
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147666"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/imgproxy-before-4.0.24-ssrf-via-imgproxy-allowed-sources-wildcard-bypass"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-918"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-09T07:22:40Z"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-qpj7-mpwc-gh4p",
+  "modified": "2026-12-10T00:32:16Z",
+  "published": "2026-12-10T00:32:15Z",
+  "aliases": [
+    "CVE-2026-104903"
+  ],
+  "details": "GitLab has remediated an issue in GitLab CE/EE affecting all versions from 10.7 before 19.4.12, 19.5 before 19.5.10, and 19.6 before 19.6.3 that under certain conditions could have allowed an unauthenticated user to view limited information from private group milestones in public projects after subgroups were transferred, due to missing authorization checks.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:L/I:N/A:N"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-104903"
+    },
+    {
+      "type": "WEB",
+      "url": "https://hackerone.com/reports/3889786"
+    },
+    {
+      "type": "WEB",
+      "url": "https://docs.gitlab.com/releases/patches/patch-release-gitlab-19-6-3-released"
+    },
+    {
+      "type": "WEB",
+      "url": "https://gitlab.com/gitlab-org/gitlab/-/work_items/631907"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-862"
+    ],
+    "severity": "LOW",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-09T23:17:08Z"
+  }
+}

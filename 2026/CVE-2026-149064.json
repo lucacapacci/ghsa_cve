@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-93g4-rh94-vm2h",
+  "modified": "2026-12-09T21:33:57Z",
+  "published": "2026-12-09T21:33:55Z",
+  "aliases": [
+    "CVE-2026-149064"
+  ],
+  "details": "Trudesk through 1.2.11 contains a privilege escalation vulnerability that allows authenticated users with the accounts:update permission to assign any role to any account. Support users can send PUT requests to /api/v1/users/:username or /api/v2/accounts/:username setting their role to Admin, gaining full administrator access and changing administrator passwords.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149064"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/polonel/trudesk/issues/766"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/polonel/trudesk/blob/v1.2.11/src/controllers/api/v1/routes.js#L139"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/polonel/trudesk/blob/v1.2.11/src/controllers/api/v1/users.js#L514-L582"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/polonel/trudesk/blob/v1.2.11/src/controllers/api/v2/accounts.js#L290"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/trudesk-through-1.2.11-privilege-escalation-via-account-update-api-role-assignment"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-269"
+    ],
+    "severity": "HIGH",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-09T20:24:54Z"
+  }
+}

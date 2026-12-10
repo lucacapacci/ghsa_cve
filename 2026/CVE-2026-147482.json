@@ -1,0 +1,60 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-v896-m97x-wm95",
+  "modified": "2026-12-10T00:31:39Z",
+  "published": "2026-12-10T00:31:38Z",
+  "aliases": [
+    "CVE-2026-147482"
+  ],
+  "details": "A security vulnerability has been detected in ABUS Secvest up to 3.01.31. Affected is an unknown function of the component Integrated Web Server. The manipulation leads to stack-based buffer overflow. The attack may be initiated remotely. The exploit has been disclosed publicly and may be used. Upgrading to version 3.01.32 is able to address this issue. You should upgrade the affected component.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147482"
+    },
+    {
+      "type": "WEB",
+      "url": "https://turingpoint.de/en/advisories/tp-2026-129"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/cve/CVE-2026-147482"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/submit/1097904"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/vuln/452364"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/vuln/452364/cti"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.abus.com/int/News/Safety-notice-Secvest-alarm-control-panel"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-119"
+    ],
+    "severity": "CRITICAL",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-09T07:22:20Z"
+  }
+}

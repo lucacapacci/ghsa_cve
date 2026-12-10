@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-4vq8-466v-x4mq",
+  "modified": "2026-12-09T21:34:07Z",
+  "published": "2026-12-09T21:34:06Z",
+  "aliases": [
+    "CVE-2026-149099"
+  ],
+  "details": "EduSoho before 25.4.2 contains an insecure direct object reference vulnerability in AnswerRecord::get that allows authenticated users to read other users' answer records by supplying arbitrary record ids. Attackers can enumerate sequential ids at GET /api/answer_records/{id} to obtain other students' exam answers, per-question results, scores, and nicknames.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:N/A:N"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149099"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/edusoho/edusoho/issues/232"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/edusoho/edusoho/commit/4e2eb711766de9e9af408e8bdf559e5fce66a11a"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/edusoho/edusoho/blob/v24.2.4/src/ApiBundle/Api/Resource/AnswerRecord/AnswerRecord.php#L19"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/edusoho/edusoho/releases/tag/v25.4.2"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/edusoho-before-25.4.2-idor-via-answer-records-api"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-639"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-09T20:25:02Z"
+  }
+}

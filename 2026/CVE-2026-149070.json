@@ -1,0 +1,52 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-fwj7-7q34-mpxw",
+  "modified": "2026-12-09T21:33:56Z",
+  "published": "2026-12-09T21:33:56Z",
+  "aliases": [
+    "CVE-2026-149070"
+  ],
+  "details": "ONLYOFFICE Community Server through 12.9.1 contains an incorrect authorization vulnerability that allows non-administrator project managers to delete projects created by other users because the DeleteProject handler calls DemandEdit instead of DemandDelete. Attackers assigned as project manager can send DELETE requests to api/2.0/project/{id} to remove the project's files, messages, milestones, tasks and time-tracking records.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:L/A:L"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:N/VI:L/VA:L/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149070"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/ONLYOFFICE/CommunityServer/issues/560"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/ONLYOFFICE/CommunityServer/blob/v12.9.1/module/ASC.Api/ASC.Api.Projects/ProjectApi.Projects.cs#L546-L555"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/ONLYOFFICE/CommunityServer/blob/v12.9.1/web/studio/ASC.Web.Studio/Products/Projects/Core/Engine/ProjectEngine.cs#L340-L349"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/onlyoffice-community-server-through-12.9.1-incorrect-authorization-via-project-delete-api"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-863"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-09T20:24:55Z"
+  }
+}

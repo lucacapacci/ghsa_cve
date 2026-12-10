@@ -1,0 +1,68 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-7299-prf4-w2jq",
+  "modified": "2026-12-09T21:32:55Z",
+  "published": "2026-12-09T21:32:53Z",
+  "aliases": [
+    "CVE-2026-126006"
+  ],
+  "details": "The Autoptimize plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'user-submitted-content (USP form) / post_content (any wp_kses_post channel)' parameter in all versions up to, and including, 3.1.17 due to insufficient input sanitization and output escaping. This makes it possible for authenticated attackers, with Contributor-level access and above, to inject arbitrary web scripts in pages that will execute whenever a user accesses an injected page. Exploitation requires the 'Lazy-load images?' option to be enabled in Autoptimize's Images settings; unauthenticated exploitation additionally requires a companion plugin that accepts and stores visitor-submitted HTML through the wp_kses_post() allow-list, such as User Submitted Posts. Exploitation by unauthenticated attackers requires that a plugin that accepts visitor-submitted content and sanitises it with wp_kses_allowed_html('post') is installed and active (the researcher demonstrates with User Submitted Posts, 10,000+ installs); 'Lazy-load images?' must also be on. On a default installation, where that is not configured, the vulnerability requires attackers with contributor-level access and above.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:L/I:L/A:N"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-126006"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/futtta/autoptimize/commit/12456b4e3e8283966e1d96242faea9348b63406b"
+    },
+    {
+      "type": "WEB",
+      "url": "https://plugins.trac.wordpress.org/browser/autoptimize/tags/3.1.17/classes/autoptimizeImages.php#L1045"
+    },
+    {
+      "type": "WEB",
+      "url": "https://plugins.trac.wordpress.org/browser/autoptimize/tags/3.1.17/classes/autoptimizeImages.php#L153"
+    },
+    {
+      "type": "WEB",
+      "url": "https://plugins.trac.wordpress.org/browser/autoptimize/tags/3.1.17/classes/autoptimizeImages.php#L210"
+    },
+    {
+      "type": "WEB",
+      "url": "https://plugins.trac.wordpress.org/browser/autoptimize/tags/3.1.17/classes/autoptimizeImages.php#L872"
+    },
+    {
+      "type": "WEB",
+      "url": "https://plugins.trac.wordpress.org/browser/autoptimize/tags/3.1.17/classes/autoptimizeImages.php#L974"
+    },
+    {
+      "type": "WEB",
+      "url": "https://plugins.trac.wordpress.org/browser/autoptimize/tags/3.1.17/classes/external/js/lazysizes.min.js#L3"
+    },
+    {
+      "type": "WEB",
+      "url": "https://plugins.trac.wordpress.org/changeset/3848454/autoptimize/trunk/classes/external/js/lazysizes.min.js"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.wordfence.com/threat-intel/vulnerabilities/id/2d2a7b2b-f66d-42e7-97b5-a8eeb1645bfe?source=cve"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-79"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-09T12:17:05Z"
+  }
+}

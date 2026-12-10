@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-jj59-cpj6-g58x",
+  "modified": "2026-12-10T00:31:48Z",
+  "published": "2026-12-10T00:31:47Z",
+  "aliases": [
+    "CVE-2026-148488"
+  ],
+  "details": "In OpenStack Ironic before 39.0.0, an unprivileged local Linux user on a conductor host may be able to access quadlet definition files, potentially containing host credentials, when a graphical console session has been enabled.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-148488"
+    },
+    {
+      "type": "WEB",
+      "url": "https://bugs.launchpad.net/ironic/+bug/2173159"
+    },
+    {
+      "type": "WEB",
+      "url": "https://launchpadlibrarian.net/883729339/F-135-repro.sh"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-522"
+    ],
+    "severity": "HIGH",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-09T09:18:18Z"
+  }
+}

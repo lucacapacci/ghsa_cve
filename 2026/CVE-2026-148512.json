@@ -1,0 +1,68 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-7rgv-857j-g34j",
+  "modified": "2026-12-09T21:33:11Z",
+  "published": "2026-12-09T21:33:10Z",
+  "aliases": [
+    "CVE-2026-148512"
+  ],
+  "details": "A weakness has been identified in aaronjmars web3-research-mcp up to 1.0.5. Affected by this issue is the function fetchContent of the file src/utils/searchUtils.ts. This manipulation of the argument url causes server-side request forgery. The attack may be initiated remotely. Patch name: 786e79114232c9bce6bb33d150aebdb26b529002. It is suggested to install a patch to address this issue.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-148512"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/aaronjmars/web3-research-mcp/issues/75"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/aaronjmars/web3-research-mcp/pull/76"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/aaronjmars/web3-research-mcp/commit/786e79114232c9bce6bb33d150aebdb26b529002"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/aaronjmars/web3-research-mcp"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/cve/CVE-2026-148512"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/submit/1099447"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/vuln/454874"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/vuln/454874/cti"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-918"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-09T15:18:58Z"
+  }
+}

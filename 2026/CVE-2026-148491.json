@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-c866-4rjh-x2mc",
+  "modified": "2026-12-09T21:33:06Z",
+  "published": "2026-12-09T21:33:05Z",
+  "aliases": [
+    "CVE-2026-148491"
+  ],
+  "details": "Jenkins Git client Plugin 6.7.1 and earlier provides the credentials configured for a Git repository to any server requesting them while pulling Git LFS objects, allowing attackers able to control the contents of a Git repository to capture the credentials configured for that repository.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:N/A:N"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-148491"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.jenkins.io/security/advisory/2026-12-09/#SECURITY-3807"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-522"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-09T15:18:55Z"
+  }
+}

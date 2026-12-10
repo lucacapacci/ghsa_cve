@@ -1,0 +1,25 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-hqv7-wrpg-m6vc",
+  "modified": "2026-12-09T21:34:16Z",
+  "published": "2026-12-09T21:34:16Z",
+  "aliases": [
+    "CVE-2026-66796"
+  ],
+  "details": "Rejected reason: Duplicate of CVE-2026-17107.",
+  "severity": [],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-66796"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [],
+    "severity": null,
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-09T20:26:11Z"
+  }
+}

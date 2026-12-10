@@ -1,0 +1,44 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-5wg9-4v35-7974",
+  "modified": "2026-12-09T21:32:47Z",
+  "published": "2026-12-09T21:32:46Z",
+  "aliases": [
+    "CVE-2026-147687"
+  ],
+  "details": "Luzifer OTS before 1.21.5 contains an input validation vulnerability in the /api/create endpoint that allows unauthenticated users to bypass secret retention policies by supplying negative expire values. Attackers can send POST requests with expire=-1 so the memory storage backend treats secrets as non-expiring, keeping them stored longer than configured.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "WEB",
+      "url": "https://github.com/Luzifer/ots/security/advisories/GHSA-h5fq-653g-gxrm"
+    },
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147687"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/luzifer-ots-before-1.21.5-retention-policy-bypass-via-negative-expire"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-20"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-09T07:22:45Z"
+  }
+}
