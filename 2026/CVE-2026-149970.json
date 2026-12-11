@@ -1,0 +1,68 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-8vp8-jxm8-3w7j",
+  "modified": "2026-12-11T00:33:22Z",
+  "published": "2026-12-11T00:33:21Z",
+  "aliases": [
+    "CVE-2026-149970"
+  ],
+  "details": "asciinema-server 20250509 before 20261206 contains a path traversal vulnerability that allows recording uploaders to write files outside the upload directory via unsanitized env header values in UPLOAD_PATH_TPL. Attackers, including unregistered CLI clients under default settings, can set an env value to .. sequences to write recording files to any server-writable location.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:N"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:L/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "WEB",
+      "url": "https://github.com/asciinema/asciinema-server/security/advisories/GHSA-w9qw-fj8g-23f5"
+    },
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149970"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/asciinema/asciinema-server/commit/101be38512107ddecdb5ba7ea53c99f882d23036"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/asciinema/asciinema-server/commit/c4a3c73e19bca2987cbf9302361911ad28d49321"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/asciinema/asciinema-server/blob/v20260626/lib/asciinema/file_store/local.ex#L17-L35"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/asciinema/asciinema-server/blob/v20260626/lib/asciinema/recordings.ex#L774-L790"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/asciinema/asciinema-server/blob/v20260626/lib/asciinema/recordings/paths.ex#L25-L55"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/asciinema/asciinema-server/releases/tag/v20261206"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/asciinema-server-20250509-before-20261206-path-traversal-via-upload-path-tpl-env-placeholder"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-22"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-11T00:17:17Z"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-2vp3-pp86-9qww",
+  "modified": "2026-12-11T00:32:19Z",
+  "published": "2026-12-11T00:32:19Z",
+  "aliases": [
+    "CVE-2026-144275"
+  ],
+  "details": "An incomplete fix for CVE-2026-123871 in Node.js proxy support lets proxy credentials reach error messages when the proxy URL cannot be parsed. The fallback in redactProxyUrl() only removed credentials found between a literal // and an @ with no / in between, so an unencoded /, \\, ? or # or a line break in the credentials, an http:/ or http:\\\\ separator, or a missing scheme left the username and password, in full or in part, in ERR_PROXY_INVALID_CONFIG messages, and ProxyConfig.href was not always redacted in ERR_PROXY_TUNNEL messages. With NODE_USE_ENV_PROXY, a proxy URL that only the fetch dispatcher rejects also printed the raw value on stderr before user code runs. The proxy URL comes from the environment or the application, but these messages reach a much wider audience, such as stderr, container logs and log aggregation services. This vulnerability affects Node.js 26.x, 24.x, and 22.x.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.0/AV:L/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144275"
+    },
+    {
+      "type": "WEB",
+      "url": "https://cna.openjsf.org/security-advisories.html"
+    },
+    {
+      "type": "WEB",
+      "url": "https://nodejs.org/en/blog/vulnerability/december-2026-security-releases"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-209"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-09T11:17:09Z"
+  }
+}

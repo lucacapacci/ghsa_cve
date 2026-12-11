@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-2jpf-2fm5-p992",
-  "modified": "2026-12-10T18:31:16Z",
+  "modified": "2026-12-10T21:31:12Z",
   "published": "2026-12-03T00:32:08Z",
   "aliases": [
     "CVE-2026-136858"
@@ -18,6 +18,10 @@
     {
       "type": "ADVISORY",
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136858"
+    },
+    {
+      "type": "WEB",
+      "url": "https://watchtowr.com/intelligence/jetbrains-teamcity-authentication-bypass-cve-2026-136858"
     },
     {
       "type": "WEB",

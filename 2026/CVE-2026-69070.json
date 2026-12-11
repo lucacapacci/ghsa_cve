@@ -1,13 +1,18 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-rc36-g27c-4rgg",
-  "modified": "2026-12-07T09:30:42Z",
+  "modified": "2026-12-10T21:31:16Z",
   "published": "2026-12-07T09:30:42Z",
   "aliases": [
     "CVE-2026-69070"
   ],
   "details": "NULL pointer dereference in GPU driver task scheduling due to improper context validation, leading to denial of service",
-  "severity": [],
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
+    }
+  ],
   "affected": [],
   "references": [
     {
@@ -23,7 +28,7 @@
     "cwe_ids": [
       "CWE-476"
     ],
-    "severity": null,
+    "severity": "HIGH",
     "github_reviewed": false,
     "github_reviewed_at": null,
     "nvd_published_at": "2026-12-07T09:18:55Z"

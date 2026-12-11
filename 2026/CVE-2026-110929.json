@@ -1,0 +1,25 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-phxr-88q5-4224",
+  "modified": "2026-12-11T06:30:34Z",
+  "published": "2026-12-11T06:30:33Z",
+  "aliases": [
+    "CVE-2026-110929"
+  ],
+  "details": "Rejected reason: This CVE ID is a duplicate of CVE-2026-106589. Use CVE-2026-106589.",
+  "severity": [],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-110929"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [],
+    "severity": null,
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-11T06:18:11Z"
+  }
+}

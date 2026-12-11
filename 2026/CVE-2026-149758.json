@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-m66m-75j5-p467",
+  "modified": "2026-12-11T03:30:30Z",
+  "published": "2026-12-11T03:30:29Z",
+  "aliases": [
+    "CVE-2026-149758"
+  ],
+  "details": "An unbounded memory growth flaw was found in sssd. A local user can trigger permanent allocation of enumeration-context hash-table entries in the sssd_nss responder by repeatedly querying distinct, nonexistent netgroup names, leading to denial of service via memory exhaustion.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:L"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149758"
+    },
+    {
+      "type": "WEB",
+      "url": "https://access.redhat.com/security/cve/CVE-2026-149758"
+    },
+    {
+      "type": "WEB",
+      "url": "https://bugzilla.redhat.com/show_bug.cgi?id=2596123"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-401"
+    ],
+    "severity": "LOW",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-11T03:20:23Z"
+  }
+}

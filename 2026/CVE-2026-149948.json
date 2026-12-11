@@ -1,0 +1,64 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-4ppj-3mm8-wq9c",
+  "modified": "2026-12-11T00:33:14Z",
+  "published": "2026-12-11T00:33:13Z",
+  "aliases": [
+    "CVE-2026-149948"
+  ],
+  "details": "WWBN AVideo before 29.13.0 contains an incorrect authorization vulnerability that allows restricted administrators to bypass disableAdvancedConfigurations by renaming plugin rows via pluginSwitch.json.php. Attackers can rename a plugin so getDangerousConfigKeys() returns no locked keys, then save attacker-chosen streaming URLs, SSH credentials, TLS key paths, and encoder parameters.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:L/I:H/A:L"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:L/VI:H/VA:L/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "WEB",
+      "url": "https://github.com/WWBN/AVideo/security/advisories/GHSA-9r87-63qx-hmv2"
+    },
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149948"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/WWBN/AVideo/commit/e29a6c52bcf8b9e39d4a75c2abab4082555855e6"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/WWBN/AVideo/blob/v29.12.8/objects/dangerousConfigurations.php#L47-L55"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/WWBN/AVideo/blob/v29.12.8/objects/pluginAddDataObject.json.php#L22-L28"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/WWBN/AVideo/blob/v29.12.8/objects/pluginSwitch.json.php#L9-L25"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/WWBN/AVideo/releases/tag/v29.13.0"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/wwbn-avideo-before-29.13.0-incorrect-authorization-via-pluginswitch-json-php-plugin-rename"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-863"
+    ],
+    "severity": "HIGH",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-11T00:17:13Z"
+  }
+}

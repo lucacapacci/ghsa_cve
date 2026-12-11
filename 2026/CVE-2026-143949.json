@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-rgf9-prhm-37v7",
+  "modified": "2026-12-11T00:32:20Z",
+  "published": "2026-12-11T00:32:20Z",
+  "aliases": [
+    "CVE-2026-143949"
+  ],
+  "details": "An authorization bypass in Node.js net lets clients from blocked addresses reach a TCP server whose blockList stops being enforced after the server is transferred to a Worker. A net.Server created with the blockList option rejects listed peers in onconnection() before a socket is created or the connection event is emitted, but when a listening server is transferred with worker.postMessage(..., [server]), Server.prototype[kTransfer] copies the other construction-time options without the block list, and the server rebuilt in the receiving Worker has none. Every connection is then accepted, including from addresses the application explicitly blocked, and reaches the application's connection handler without any error or warning. An application that relies on blockList to restrict which network peers can connect therefore silently fails open once it moves its listening server to a Worker. This vulnerability affects Node.js 26.x and 24.x.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.0/AV:N/AC:H/PR:N/UI:N/S:U/C:L/I:L/A:N"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143949"
+    },
+    {
+      "type": "WEB",
+      "url": "https://cna.openjsf.org/security-advisories.html"
+    },
+    {
+      "type": "WEB",
+      "url": "https://nodejs.org/en/blog/vulnerability/december-2026-security-releases"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-284"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-09T12:17:20Z"
+  }
+}

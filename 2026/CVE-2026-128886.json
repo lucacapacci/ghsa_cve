@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-9v3j-p9g2-48j8",
-  "modified": "2026-11-14T00:31:44Z",
+  "modified": "2026-12-11T03:30:28Z",
   "published": "2026-11-14T00:31:44Z",
   "aliases": [
     "CVE-2026-128886"
@@ -26,6 +26,10 @@
     {
       "type": "WEB",
       "url": "https://bugzilla.redhat.com/show_bug.cgi?id=2472930"
+    },
+    {
+      "type": "WEB",
+      "url": "https://gitlab.freedesktop.org/dbus/dbus/-/work_items/586"
     }
   ],
   "database_specific": {

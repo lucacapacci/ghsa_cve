@@ -1,0 +1,64 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-5mvv-rr9q-3hhf",
+  "modified": "2026-12-10T21:34:36Z",
+  "published": "2026-12-10T21:34:35Z",
+  "aliases": [
+    "CVE-2026-149832"
+  ],
+  "details": "RouteE-Powertrain 1.2.0 before 2.1.0 contains an unsafe deserialization vulnerability in NGBoostEstimator.from_bytes() that passes model estimator binaries to the pickle-based joblib.load(). Attackers can supply a crafted model archive whose metadata.json selects the NGBoost estimator and omits or recomputes digests to execute code with the loading user's privileges.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:P/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149832"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/NatLabRockies/routee-powertrain/issues/75"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/NatLabRockies/routee-powertrain/commit/1adf044145739205a50452655ec3e2b04ecba8a8"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/NatLabRockies/routee-powertrain/blob/v2.0.2/routee/powertrain/core/model.py#L83-L95"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/NatLabRockies/routee-powertrain/blob/v2.0.2/routee/powertrain/estimators/ngboost_estimator.py#L46-L56"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/NatLabRockies/routee-powertrain/blob/v2.0.2/routee/powertrain/io/archive.py#L242-L261"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/NatLabRockies/routee-powertrain/releases/tag/v2.1.0"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/routee-powertrain-1.2.0-before-2.1.0-unsafe-deserialization-via-ngboostestimator-model-files"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-502"
+    ],
+    "severity": "HIGH",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-10T20:21:24Z"
+  }
+}

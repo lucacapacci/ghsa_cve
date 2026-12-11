@@ -1,0 +1,52 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-jfw9-8mcc-2c2v",
+  "modified": "2026-12-10T21:34:42Z",
+  "published": "2026-12-10T21:34:42Z",
+  "aliases": [
+    "CVE-2026-137352"
+  ],
+  "details": "LimeSurvey Community Edition versions 7.12.1 through 7.13.1 contain a stored cross-site scripting vulnerability in Map questions. An unauthenticated participant can save a crafted map answer that is later rendered without HTML attribute encoding when a saved response is resumed. A victim who opens the crafted resume link executes script in the LimeSurvey origin; when the victim is an authenticated administrator, the script can perform actions allowed by that administration session, including creating a privileged account.",
+  "severity": [
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:A/VC:H/VI:H/VA:N/SC:L/SI:L/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137352"
+    },
+    {
+      "type": "WEB",
+      "url": "https://fluidattacks.com/advisories/zombie"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/LimeSurvey/LimeSurvey"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/LimeSurvey/LimeSurvey/tree/0afa71f6c95449972e9348c89d9f86c45bddc324"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/LimeSurvey/LimeSurvey/tree/3131e6e45c439d82c0b8315f5f43620e64dfb129"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/LimeSurvey/LimeSurvey/tree/d6f65177d776eef351725f558dce2a4d52c8076f"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-79"
+    ],
+    "severity": "HIGH",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-10T21:17:28Z"
+  }
+}

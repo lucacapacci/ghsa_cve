@@ -1,0 +1,60 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-h6j4-jv96-gpch",
+  "modified": "2026-12-11T00:33:18Z",
+  "published": "2026-12-11T00:33:17Z",
+  "aliases": [
+    "CVE-2026-149964"
+  ],
+  "details": "GPT-Load 2.0.0-beta.1 before 2.0.0-rc.64 contains an authorization bypass vulnerability in its OpenAI Responses gateway that skips response ownership checks on /v1/responses/{id} resource paths. Attackers holding a valid AccessKey sharing an upstream credential can send GET, DELETE, or cancel requests with another key's response ID to read or remove private model output.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:H/I:L/A:N"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:H/AT:P/PR:L/UI:N/VC:H/VI:L/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "WEB",
+      "url": "https://github.com/tbphp/gpt-load/security/advisories/GHSA-84j4-fh2r-qjwh"
+    },
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149964"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/tbphp/gpt-load/commit/3825df85d2538138f05fbfc595df9d1eae381bb2"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/tbphp/gpt-load/blob/v2.0.0-rc.63/internal/dialect/openai_responses.go#L36-L83"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/tbphp/gpt-load/blob/v2.0.0-rc.63/internal/gateway/handler.go#L665-L671"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/tbphp/gpt-load/releases/tag/v2.0.0-rc.64"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/gpt-load-2.0.0-beta.1-before-2.0.0-rc.64-authorization-bypass-via-openai-responses-resource-id"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-639"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-11T00:17:16Z"
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-25hp-hjx9-gxxm",
+  "modified": "2026-12-11T00:33:23Z",
+  "published": "2026-12-11T00:33:22Z",
+  "aliases": [
+    "CVE-2026-149983"
+  ],
+  "details": "Worklenz before 3.4.1 contains an authorization bypass vulnerability in the GET /api/v1/task-comments/download endpoint that lacks task access middleware and project access checks. Authenticated team members or guests who know an attachment UUID can obtain presigned download URLs to read task comment attachments from private projects.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:N/A:N"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "WEB",
+      "url": "https://github.com/Worklenz/worklenz/security/advisories/GHSA-g77x-f8x6-8vjw"
+    },
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149983"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/Worklenz/worklenz/commit/802853b6bc29f8c4511b2dbd539df04cc8b3d157"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/Worklenz/worklenz/blob/v3.3.1/worklenz-backend/src/controllers/task-comments-controller.ts#L791-L822"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/Worklenz/worklenz/blob/v3.3.1/worklenz-backend/src/routes/apis/task-comments-api-router.ts#L14"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/Worklenz/worklenz/releases/tag/v3.4.1"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/worklenz-before-3.4.1-authorization-bypass-via-task-comment-attachment-download"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-639"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-11T00:17:20Z"
+  }
+}

@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-x8ww-qjvr-29h7",
-  "modified": "2026-12-10T18:31:29Z",
+  "modified": "2026-12-10T21:33:16Z",
   "published": "2026-12-10T00:32:11Z",
   "aliases": [
     "CVE-2026-147577"
@@ -22,6 +22,10 @@
     {
       "type": "WEB",
       "url": "https://fortiguard.fortinet.com/psirt/#9222"
+    },
+    {
+      "type": "WEB",
+      "url": "https://fortiguard.fortinet.com/psirt/FG-IR-26-290"
     },
     {
       "type": "WEB",

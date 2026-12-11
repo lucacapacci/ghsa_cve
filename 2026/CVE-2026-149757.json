@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-5xc2-88qq-53q8",
+  "modified": "2026-12-11T03:30:30Z",
+  "published": "2026-12-11T03:30:30Z",
+  "aliases": [
+    "CVE-2026-149757"
+  ],
+  "details": "An out-of-bounds read flaw was found in sssd. A local user can send a PAM request containing a zero-length string item to the PAM responder, triggering an unbounded memory scan past the request buffer that can crash the sssd_pam process, resulting in a denial of service.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149757"
+    },
+    {
+      "type": "WEB",
+      "url": "https://access.redhat.com/security/cve/CVE-2026-149757"
+    },
+    {
+      "type": "WEB",
+      "url": "https://bugzilla.redhat.com/show_bug.cgi?id=2596126"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-125"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-11T03:20:23Z"
+  }
+}

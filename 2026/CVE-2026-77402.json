@@ -1,0 +1,140 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-c84m-p8px-4wpx",
+  "modified": "2026-12-11T00:27:42Z",
+  "published": "2026-12-11T00:27:41Z",
+  "aliases": [
+    "CVE-2026-77402"
+  ],
+  "summary": "Spiral Framework: Session id path traversal in spiral/session leading to arbitrary file write",
+  "details": "## Impact\n\nThe HTTP session component takes the session id straight from the client-supplied `sid` cookie. The id validator `Session::validID()` was inert because it compared the result of `preg_match()` with `!== false`: `preg_match()` returns `1` on match, `0` on no match and `false` only on an engine error, so the allowlist accepted **every** string, including one containing path separators and `..` segments.\n\nThe default file-based session handler (`FileHandler`) then built the on-disk path by concatenating that attacker-controlled id onto the session directory with no containment (`getFilename()` used neither `basename()` nor `realpath()`). An unauthenticated request carrying `Cookie: sid=../../some/path` therefore caused the serialized session to be written — and any missing parent directories to be created — at an arbitrary location outside the configured `runtime/session` directory.\n\nThis arbitrary file write is guaranteed by the framework and requires no cooperation from the application. Because the written bytes are the serialized `$_SESSION`, an application that stores an attacker-influenced value in the session (a repopulated form field, a search term, a flash message, a username) lets the attacker control part of the file content; writing a `.php` file into a served directory, or into any file later included as PHP, escalates the write to remote code execution.\n\nThe same defect also enables session fixation, since the attacker fully chooses the session id.\n\n## Affected component\n\n- `Spiral\\Session\\Session::validID()` — the inert comparison (root cause).\n- `Spiral\\Session\\Handler\\FileHandler::getFilename()` — the path built without containment (sink).\n- Reachable in the default HTTP stack: the `sid` cookie is returned verbatim by the session middleware and is excluded from cookie encryption by default.\n\n## Patches\n\nFixed in https://github.com/spiral/framework/pull/1291:\n\n- `Session::validID()` now compares with `=== 1`, so a non-matching id is rejected as intended. This alone blocks the traversal.\n- `FileHandler::getFilename()` now wraps the id in `basename()` as defense in depth, so a crafted id can never leave the configured directory even if some other caller reaches the handler with an unvalidated id.\n\n## Workarounds\n\nIf you cannot upgrade immediately, set `session.use_strict_mode=1` in PHP so the runtime refuses to adopt an externally supplied session id.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+    }
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "Packagist",
+        "name": "spiral/framework"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "3.13.1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "Packagist",
+        "name": "spiral/framework"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "3.14.0"
+            },
+            {
+              "fixed": "3.17.1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "Packagist",
+        "name": "spiral/session"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "3.13.1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "Packagist",
+        "name": "spiral/session"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "3.14.0"
+            },
+            {
+              "fixed": "3.17.1"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "type": "WEB",
+      "url": "https://github.com/spiral/framework/security/advisories/GHSA-c84m-p8px-4wpx"
+    },
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-77402"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/spiral/framework/pull/1291"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/spiral/framework/commit/9dafc402bbe0dc2363c503965d7db4a2b19363ea"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/spiral/framework/commit/a38d2c64f26a1204a0320958b08d616b06cb04e6"
+    },
+    {
+      "type": "PACKAGE",
+      "url": "https://github.com/spiral/framework"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/spiral/framework/releases/tag/3.13.1"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/spiral/framework/releases/tag/3.17.1"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-22",
+      "CWE-697",
+      "CWE-73"
+    ],
+    "severity": "CRITICAL",
+    "github_reviewed": true,
+    "github_reviewed_at": "2026-12-11T00:27:41Z",
+    "nvd_published_at": "2026-12-09T21:41:50Z"
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-f9r9-74qh-hwxw",
+  "modified": "2026-12-11T00:33:22Z",
+  "published": "2026-12-11T00:33:21Z",
+  "aliases": [
+    "CVE-2026-149975"
+  ],
+  "details": "PgBackWeb through 0.5.2 contains an improper restriction of excessive authentication attempts vulnerability in the RateLimit middleware protecting POST /auth/login. Unauthenticated attackers can rotate the X-Forwarded-For header value, trusted by c.RealIP() without an IPExtractor, to reset attempt counters and brute-force account passwords.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "WEB",
+      "url": "https://github.com/eduardolat/pgbackweb/security/advisories/GHSA-3f22-5fv6-96h7"
+    },
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149975"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/eduardolat/pgbackweb/blob/v0.5.2/cmd/app/main.go#L49-L52"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/eduardolat/pgbackweb/blob/v0.5.2/internal/view/middleware/rate_limit.go#L34-L47"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/eduardolat/pgbackweb/blob/v0.5.2/internal/view/web/auth/router.go#L29-L33"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/pgbackweb-through-0.5.2-login-rate-limit-bypass-via-x-forwarded-for"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-307"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-11T00:17:18Z"
+  }
+}

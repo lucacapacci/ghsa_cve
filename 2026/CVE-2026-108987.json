@@ -1,13 +1,18 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-qhf6-57p2-9wr9",
-  "modified": "2026-12-07T09:30:26Z",
+  "modified": "2026-12-10T21:31:12Z",
   "published": "2026-12-07T09:30:26Z",
   "aliases": [
     "CVE-2026-108987"
   ],
   "details": "A heap buffer overflow vulnerability in the IMS SDP parser due to insufficient bounds checking when processing session attributes, where only limited values can be overwritten.",
-  "severity": [],
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+    }
+  ],
   "affected": [],
   "references": [
     {
@@ -23,7 +28,7 @@
     "cwe_ids": [
       "CWE-787"
     ],
-    "severity": null,
+    "severity": "CRITICAL",
     "github_reviewed": false,
     "github_reviewed_at": null,
     "nvd_published_at": "2026-12-07T09:18:39Z"

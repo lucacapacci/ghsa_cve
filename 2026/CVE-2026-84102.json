@@ -1,0 +1,31 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-79fx-fg29-3rch",
+  "modified": "2026-12-11T06:30:34Z",
+  "published": "2026-12-11T06:30:33Z",
+  "aliases": [
+    "CVE-2026-84102"
+  ],
+  "details": "Software installed and run as a non-privileged user may conduct improper GPU system calls to cause GPU page table memory to be released before the GPU has stopped using it. This can lead to a write use-after-free of physical memory through the GPU, which may allow kernel memory to be read or corrupted.\n\n\n\nThe code vulnerability is a race condition in which memory is freed after a timeout while a hardware cache may still hold references to it, allowing the freed memory to be reused and accessed after it has been released.",
+  "severity": [],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-84102"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.imaginationtech.com/gpu-driver-vulnerabilities"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-416"
+    ],
+    "severity": null,
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-11T04:17:46Z"
+  }
+}

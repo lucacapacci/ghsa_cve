@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-f3m2-xmcf-x82c",
+  "modified": "2026-12-11T00:32:12Z",
+  "published": "2026-12-11T00:32:11Z",
+  "aliases": [
+    "CVE-2026-123457"
+  ],
+  "details": "Fortra DCS for Windows opens Office attachments through COM automation when applying attachment password protection. The automation workflow does not explicitly disable Office macros before opening untrusted documents. A specially crafted macro-enabled Office attachment may execute active content during password-protection processing when Office security policy permits macro execution. Successful exploitation may result in code execution in the security context of the user performing the operation.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123457"
+    },
+    {
+      "type": "WEB",
+      "url": "https://fortra.com/security/advisories/product-security/fi-2026-037"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-829"
+    ],
+    "severity": "HIGH",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-09T07:20:21Z"
+  }
+}

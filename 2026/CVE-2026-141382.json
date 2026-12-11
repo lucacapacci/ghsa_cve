@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-pprw-j4qc-27g2",
-  "modified": "2026-12-01T18:31:52Z",
+  "modified": "2026-12-11T03:30:29Z",
   "published": "2026-12-01T18:31:52Z",
   "aliases": [
     "CVE-2026-141382"
@@ -18,6 +18,10 @@
     {
       "type": "ADVISORY",
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141382"
+    },
+    {
+      "type": "WEB",
+      "url": "https://lists.debian.org/debian-lts-announce/2026/12/msg00023.html"
     },
     {
       "type": "WEB",

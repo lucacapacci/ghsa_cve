@@ -1,0 +1,34 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-3rwm-f4xc-355w",
+  "modified": "2026-12-11T03:30:33Z",
+  "published": "2026-12-11T03:30:33Z",
+  "aliases": [
+    "CVE-2026-57594"
+  ],
+  "details": "There is a Local Privilege Escalation Vulnerability in some HikCentral Professional versions. An attacker who logs into the server with administrator privileges could obtain SYSTEM privileges through file hijacking.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:L/AC:H/PR:H/UI:N/S:U/C:H/I:H/A:H"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-57594"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.hikvision.com/en/support/cybersecurity/security-advisory/security-vulnerabilities-in-hikcentral-professional-20261209"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-11T03:20:27Z"
+  }
+}

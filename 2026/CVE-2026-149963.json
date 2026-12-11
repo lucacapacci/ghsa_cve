@@ -1,0 +1,60 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-43qm-rv7c-r2mg",
+  "modified": "2026-12-11T00:33:17Z",
+  "published": "2026-12-11T00:33:16Z",
+  "aliases": [
+    "CVE-2026-149963"
+  ],
+  "details": "Semaphore UI before 2.19.20 contains an authorization bypass vulnerability that allows authenticated Manager-role users to hijack other projects' template vault bindings by supplying foreign binding IDs. Attackers can send POST /api/project/{project_id}/templates or update their own templates with another project's vault binding ID, moving it into their template and removing it from the victim's.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:L/A:L"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:N/VI:L/VA:L/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "WEB",
+      "url": "https://github.com/semaphoreui/semaphore/security/advisories/GHSA-ffp6-w57q-758q"
+    },
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149963"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/semaphoreui/semaphore/commit/9445ee9101ba3c49f5adc53cd73aae437c65a74f"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/semaphoreui/semaphore/blob/v2.19.18/db/sql/template.go#L66-L73"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/semaphoreui/semaphore/blob/v2.19.18/db/sql/template_vault.go#L46-L84"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/semaphoreui/semaphore/releases/tag/v2.19.20"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/semaphore-ui-before-2.19.20-authorization-bypass-via-template-vault-binding-id"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-639"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-11T00:17:16Z"
+  }
+}

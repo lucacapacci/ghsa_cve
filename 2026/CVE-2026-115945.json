@@ -1,0 +1,44 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-7jgf-r834-54pm",
+  "modified": "2026-12-11T06:30:34Z",
+  "published": "2026-12-11T06:30:34Z",
+  "aliases": [
+    "CVE-2026-115945"
+  ],
+  "details": "An OS command injection vulnerability in the Archer AX73 speed-test functionality allows an adjacent authenticated attacker to inject arbitrary shell commands due to insufficient input validation. \n\nSuccessful exploitation could result in arbitrary command execution and full control of the affected device.",
+  "severity": [
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:A/AC:L/AT:N/PR:H/UI:N/VC:H/VI:H/VA:H/SC:L/SI:L/SA:L/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-115945"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.tp-link.com/en/support/download/archer-ax73/v1/#Firmware"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.tp-link.com/us/support/download/archer-ax73/v1/#Firmware"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.tp-link.com/us/support/faq/5431"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-78"
+    ],
+    "severity": "HIGH",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-11T04:17:46Z"
+  }
+}

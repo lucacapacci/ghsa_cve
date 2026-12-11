@@ -1,0 +1,60 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-37cx-p36r-8g2m",
+  "modified": "2026-12-10T21:34:37Z",
+  "published": "2026-12-10T21:34:36Z",
+  "aliases": [
+    "CVE-2026-149829"
+  ],
+  "details": "DjVuLibre through 3.5.30.1 contains a path traversal vulnerability that allows attackers to read local files by supplying crafted DIRM component ids in indirect multi-file documents. Attackers can use absolute paths or ../ sequences with a decoy basename to make djvm, ddjvu, or djvmcvt read files, with djvmcvt -b embedding their contents in output.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:L/I:N/A:N"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:P/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149829"
+    },
+    {
+      "type": "WEB",
+      "url": "https://sourceforge.net/p/djvu/bugs/374"
+    },
+    {
+      "type": "WEB",
+      "url": "https://sourceforge.net/p/djvu/djvulibre-git/ci/release.3.5.30.1/tree/libdjvu/DjVmDir.cpp#l313"
+    },
+    {
+      "type": "WEB",
+      "url": "https://sourceforge.net/p/djvu/djvulibre-git/ci/release.3.5.30.1/tree/libdjvu/DjVmDoc.cpp#l525"
+    },
+    {
+      "type": "WEB",
+      "url": "https://sourceforge.net/p/djvu/djvulibre-git/ci/release.3.5.30.1/tree/libdjvu/DjVuDocument.cpp#l1521"
+    },
+    {
+      "type": "WEB",
+      "url": "https://sourceforge.net/p/djvu/djvulibre-git/ci/release.3.5.30.1/tree/libdjvu/GURL.cpp#l1199"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/djvulibre-through-3.5.30.1-path-traversal-via-indirect-document-component-ids"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-22"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-10T20:21:24Z"
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-552v-7hvj-q5mg",
+  "modified": "2026-12-10T21:34:38Z",
+  "published": "2026-12-10T21:34:37Z",
+  "aliases": [
+    "CVE-2026-149838"
+  ],
+  "details": "CellProfiler through 4.2.9 contains an eval injection vulnerability in Joiner.parse() that allows attackers to execute code via crafted pipeline or project settings. Attackers can craft .cppipe or .cpproj files that escape the empty builtins namespace through object subclasses, executing code with the user's privileges upon opening.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:P/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149838"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/CellProfiler/CellProfiler/issues/5251"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/CellProfiler/CellProfiler/commit/23b6d3972565f5fe33c7249be67aa33d798fa3bf"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/CellProfiler/CellProfiler/releases/tag/5.0.0.dev904"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/CellProfiler/core/blob/v4.2.9/cellprofiler_core/modules/namesandtypes.py#L2365-L2376"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/CellProfiler/core/blob/v4.2.9/cellprofiler_core/setting/_joiner.py#L40-L46"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/CellProfiler/core/blob/v4.2.9/cellprofiler_core/setting/_joiner.py#L82-L86"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/cellprofiler-through-4.2.9-code-injection-via-joiner-setting-in-pipeline-files"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-95"
+    ],
+    "severity": "HIGH",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-10T20:21:26Z"
+  }
+}

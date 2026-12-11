@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-m47q-9445-w43j",
-  "modified": "2026-04-01T18:36:01Z",
+  "modified": "2026-12-11T09:31:14Z",
   "published": "2025-08-28T15:30:42Z",
   "aliases": [
     "CVE-2025-54738"

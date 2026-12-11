@@ -1,0 +1,60 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-852j-8gxg-jc7m",
+  "modified": "2026-12-11T00:33:22Z",
+  "published": "2026-12-11T00:33:21Z",
+  "aliases": [
+    "CVE-2026-149981"
+  ],
+  "details": "gptme before 0.38.0 contains a stored cross-site scripting vulnerability in the GET /api/v2/conversations/<id>/files/<path> endpoint, which serves workspace files inline without a sandboxing Content-Security-Policy. Attackers who place HTML or SVG files into a conversation workspace can execute script on the server origin when users open them, calling protected /api/ routes with the gptme_auth cookie.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:L/VI:L/VA:N/SC:L/SI:L/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "WEB",
+      "url": "https://github.com/gptme/gptme/security/advisories/GHSA-h82m-6gp8-gc59"
+    },
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149981"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/gptme/gptme/commit/81fbf6ff9b4458b981063fe10bc286be6686628d"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/gptme/gptme/blob/v0.36.0/gptme/server/auth.py#L40-L46"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/gptme/gptme/blob/v0.36.0/gptme/server/workspace_api.py#L480-L530"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/gptme/gptme/releases/tag/v0.38.0"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/gptme-before-0.38.0-stored-xss-via-conversation-workspace-file-serving"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-79"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-11T00:17:19Z"
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-5cvf-pfwg-q8x8",
+  "modified": "2026-12-11T09:31:25Z",
+  "published": "2026-12-11T09:31:24Z",
+  "aliases": [
+    "CVE-2026-125010"
+  ],
+  "details": "The NOPARCELS / MultiParcels Shipping For WooCommerce plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'set_sender_location' parameter in all versions up to, and including, 1.30.47 due to insufficient input sanitization and output escaping. This makes it possible for unauthenticated attackers to inject arbitrary web scripts in pages that will execute whenever a user accesses an injected page. The write endpoint is reachable without authentication because WordPress fires admin_init before the login check on /wp-admin/admin-post.php, allowing a single anonymous GET request to persist the payload.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:L/I:L/A:N"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125010"
+    },
+    {
+      "type": "WEB",
+      "url": "https://plugins.trac.wordpress.org/browser/multiparcels-shipping-for-woocommerce/tags/1.30.45/includes/class-mp-admin.php#L1767"
+    },
+    {
+      "type": "WEB",
+      "url": "https://plugins.trac.wordpress.org/browser/multiparcels-shipping-for-woocommerce/tags/1.30.45/includes/class-mp-admin.php#L5604"
+    },
+    {
+      "type": "WEB",
+      "url": "https://plugins.trac.wordpress.org/browser/multiparcels-shipping-for-woocommerce/tags/1.30.45/includes/class-mp-admin.php#L973"
+    },
+    {
+      "type": "WEB",
+      "url": "https://plugins.trac.wordpress.org/browser/multiparcels-shipping-for-woocommerce/tags/1.30.45/includes/class-mp-options.php#L286"
+    },
+    {
+      "type": "WEB",
+      "url": "https://plugins.trac.wordpress.org/changeset/3849459/multiparcels-shipping-for-woocommerce/trunk/includes/class-mp-admin.php"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.wordfence.com/threat-intel/vulnerabilities/id/51c86192-434a-4ab7-8e81-50e715bc0a28?source=cve"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-79"
+    ],
+    "severity": "HIGH",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-11T08:17:42Z"
+  }
+}

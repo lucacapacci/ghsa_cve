@@ -1,0 +1,44 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-wxhw-ghqj-5w4r",
+  "modified": "2026-12-11T03:30:34Z",
+  "published": "2026-12-11T03:30:34Z",
+  "aliases": [
+    "CVE-2026-78700"
+  ],
+  "details": "The eSCL interface in affected Toshiba e-STUDIO multifunction printers does not require authentication when the product is operated with its default settings. \n\nAn attacker on the same network segment as the device can initiate scan jobs and retrieve scanned data without requiring user authentication, which may result in disclosure of the contents of documents placed on the scanner. Successful exploitation requires the eSCL service to be reachable, authentication for the function to remain disabled, and a document to be available for scanning.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-78700"
+    },
+    {
+      "type": "WEB",
+      "url": "https://jvn.jp/vu/JVNVU95465400"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.toshibatec.co.jp/news/info/20261211-01.html"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.toshibatec.com/information/20261211_01.html"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-1188"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-11T03:20:27Z"
+  }
+}

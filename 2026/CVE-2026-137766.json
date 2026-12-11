@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-993f-x34p-8xh2",
+  "modified": "2026-12-11T00:32:16Z",
+  "published": "2026-12-11T00:32:15Z",
+  "aliases": [
+    "CVE-2026-137766"
+  ],
+  "details": "Permission control vulnerability in the network management module. Impact: Successful exploitation of this vulnerability may affect availability.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:L/AC:L/PR:L/UI:R/S:U/C:L/I:N/A:H"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137766"
+    },
+    {
+      "type": "WEB",
+      "url": "https://consumer.huawei.com/en/support/bulletin/2026/12"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-273"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-09T07:20:54Z"
+  }
+}

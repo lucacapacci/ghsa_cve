@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-2j7m-cjh4-j78f",
-  "modified": "2026-12-07T15:31:48Z",
+  "modified": "2026-12-10T21:31:19Z",
   "published": "2026-12-07T15:31:48Z",
   "aliases": [
     "CVE-2026-133543"
@@ -18,6 +18,10 @@
     {
       "type": "ADVISORY",
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133543"
+    },
+    {
+      "type": "WEB",
+      "url": "https://takeonme.org/cves/cve-2026-133543"
     },
     {
       "type": "WEB",

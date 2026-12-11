@@ -1,0 +1,60 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-w6c6-3hwg-8p8f",
+  "modified": "2026-12-11T00:33:21Z",
+  "published": "2026-12-11T00:33:20Z",
+  "aliases": [
+    "CVE-2026-149966"
+  ],
+  "details": "Rejetto HFS 3.4.0 before 3.4.2 contains a stored cross-site scripting vulnerability that allows users with upload permission to bypass the upload approval check for active content when the fs-x-attributes module cannot load. Attackers, including anonymous users where uploads are public, can upload HTML or SVG files with script that executes in the HFS origin with an administrator's session when the administrator opens the file.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:L/VI:L/VA:N/SC:L/SI:L/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "WEB",
+      "url": "https://github.com/rejetto/hfs/security/advisories/GHSA-wmgw-w6cm-83j4"
+    },
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149966"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/rejetto/hfs/commit/96e4659362e4ac01714b295a895692cc156773b8"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/rejetto/hfs/blob/v3.4.1/src/fileAttr.ts#L40-L45"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/rejetto/hfs/blob/v3.4.1/src/serveFile.ts#L60-L63"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/rejetto/hfs/releases/tag/v3.4.2"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/rejetto-hfs-3.4.0-before-3.4.2-stored-xss-via-unapproved-html-uploads"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-79"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-11T00:17:17Z"
+  }
+}

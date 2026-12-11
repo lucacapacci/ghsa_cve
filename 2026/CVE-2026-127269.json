@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-vg29-m4qw-5934",
+  "modified": "2026-12-10T21:34:05Z",
+  "published": "2026-12-10T21:34:05Z",
+  "aliases": [
+    "CVE-2026-127269"
+  ],
+  "details": "In Progress® Kendo® UI for jQuery versions prior to 2026.4.1111, the Form component's _errorTemplate interpolates the validation message and field name into rendered markup without HTML encoding. An attacker who can influence either value, for example through a remotely loaded schema, tenant configuration, or form builder, can cause attacker-controlled markup to execute as JavaScript when the form is validated. Successful exploitation may compromise the confidentiality and integrity of data available in the user's browser context. The issue was reported in version 2026.3.1015; the first affected release has not been established.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:L"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-127269"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.telerik.com/kendo-jquery-ui/documentation/knowledge-base/kb-security-kendo-form-error-template-xss-cve-2026-127269"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-79"
+    ],
+    "severity": "HIGH",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-10T19:20:11Z"
+  }
+}

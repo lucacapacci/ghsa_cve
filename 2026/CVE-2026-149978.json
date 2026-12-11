@@ -1,0 +1,60 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-fm54-373c-rrxg",
+  "modified": "2026-12-11T00:33:22Z",
+  "published": "2026-12-11T00:33:21Z",
+  "aliases": [
+    "CVE-2026-149978"
+  ],
+  "details": "Bastillion before 6.0.5 contains an insufficient session expiration vulnerability in the /admin/terms.ws terminal WebSocket because SecureShellWS checks authentication only in onOpen(). Users with an already open WebSocket can keep sending commands to cached SSH sessions after account deletion, session expiry, or logout.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:H/AT:P/PR:L/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "WEB",
+      "url": "https://github.com/Loophole-LLC/Bastillion/security/advisories/GHSA-29q2-xwmm-rg2c"
+    },
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149978"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/Loophole-LLC/Bastillion/commit/f3859a6b36726458be98b1701155c994a108460b"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/Loophole-LLC/Bastillion/blob/v6.0.4/src/main/java/io/bastillion/manage/socket/SecureShellWS.java#L100-L130"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/Loophole-LLC/Bastillion/blob/v6.0.4/src/main/java/io/bastillion/manage/socket/SecureShellWS.java#L41-L82"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/Loophole-LLC/Bastillion/releases/tag/v6.0.5"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/bastillion-before-6.0.5-insufficient-session-expiration-via-terminal-websocket"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-613"
+    ],
+    "severity": "HIGH",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-11T00:17:19Z"
+  }
+}

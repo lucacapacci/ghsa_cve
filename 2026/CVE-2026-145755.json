@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-w8pm-5f44-vc43",
-  "modified": "2026-12-06T09:30:25Z",
+  "modified": "2026-12-11T03:30:28Z",
   "published": "2026-12-06T09:30:24Z",
   "aliases": [
     "CVE-2026-145755"
@@ -22,6 +22,10 @@
     {
       "type": "WEB",
       "url": "https://codeberg.org/Shibboleth/cpp-opensaml/commit/ba8fb40945176567b50a01c77787f432ddb662cf"
+    },
+    {
+      "type": "WEB",
+      "url": "https://lists.debian.org/debian-lts-announce/2026/12/msg00024.html"
     },
     {
       "type": "WEB",

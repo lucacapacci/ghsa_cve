@@ -1,13 +1,18 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-8782-x3cx-rxmx",
-  "modified": "2026-12-10T00:32:27Z",
+  "modified": "2026-12-10T21:33:26Z",
   "published": "2026-12-10T00:32:27Z",
   "aliases": [
     "CVE-2026-148967"
   ],
   "details": "Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal') vulnerability in Drupal Webform allows Path Traversal. This issue affects Webform versions: from 0.0.0 to 6.2.13, from 6.3.0 to 6.3.2.",
-  "severity": [],
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:N"
+    }
+  ],
   "affected": [],
   "references": [
     {
@@ -23,7 +28,7 @@
     "cwe_ids": [
       "CWE-22"
     ],
-    "severity": null,
+    "severity": "HIGH",
     "github_reviewed": false,
     "github_reviewed_at": null,
     "nvd_published_at": "2026-12-10T00:18:51Z"

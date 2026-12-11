@@ -1,0 +1,60 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-gmhw-7cf9-mrhr",
+  "modified": "2026-12-11T00:33:22Z",
+  "published": "2026-12-11T00:33:21Z",
+  "aliases": [
+    "CVE-2026-149974"
+  ],
+  "details": "Hanko 3.0.0 before 3.2.0 contains an incorrect authorization vulnerability that allows attackers to log in through disabled SAML identity providers because GetByEntityID() ignores the provider's enabled flag. Attackers with a validly signed assertion from a disabled provider can complete IdP-initiated login or account linking and receive a Hanko one-time token.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:L/A:N"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:L/VI:L/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "WEB",
+      "url": "https://github.com/teamhanko/hanko/security/advisories/GHSA-pm29-79w6-73xj"
+    },
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149974"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/teamhanko/hanko/commit/37e6bd5b485109deee70f2bb732104f434253ecf"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/teamhanko/hanko/blob/backend/v3.1.2/backend/persistence/saml_provider_persister.go#L69-L79"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/teamhanko/hanko/blob/backend/v3.1.2/backend/saml/service_provider.go#L58-L75"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/teamhanko/hanko/releases/tag/backend/v3.2.0"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/hanko-3.0.0-before-3.2.0-incorrect-authorization-via-disabled-saml-idp-login"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-863"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-11T00:17:18Z"
+  }
+}

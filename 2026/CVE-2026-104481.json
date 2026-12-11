@@ -1,0 +1,31 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-mqpj-5w7r-4hvm",
+  "modified": "2026-12-11T06:30:33Z",
+  "published": "2026-12-11T06:30:32Z",
+  "aliases": [
+    "CVE-2026-104481"
+  ],
+  "details": "A web page that contains unusual GPU shader code is loaded into the GPU compiler process and can trigger an  write on use-after-free in the GPU shader compiler library. On certain platforms, when the compiler process has system privileges this could enable further exploits on the device.",
+  "severity": [],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-104481"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.imaginationtech.com/gpu-driver-vulnerabilities"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-787"
+    ],
+    "severity": null,
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-11T04:17:46Z"
+  }
+}

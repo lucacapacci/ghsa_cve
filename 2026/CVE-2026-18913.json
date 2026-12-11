@@ -1,0 +1,31 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-83wj-wc74-4738",
+  "modified": "2026-12-11T03:30:32Z",
+  "published": "2026-12-11T03:30:32Z",
+  "aliases": [
+    "CVE-2026-18913"
+  ],
+  "details": "Software installed and run as a non-privileged user may conduct improper GPU system calls through the kernel module interface. Under misuse of the interface, concurrent destruction of related driver resources can corrupt a shared reference count, leading to a double-free of kernel memory and potential kernel memory corruption.\n\n\n\nThe product contains a concurrent code sequence that requires temporary, exclusive access to a shared resource, but a timing window exists in which the shared resource can be modified by another code sequence operating concurrently. This allows a shared reference count to be decremented incorrectly, resulting in the same memory being released twice and leading to memory corruption.",
+  "severity": [],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-18913"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.imaginationtech.com/gpu-driver-vulnerabilities"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-362"
+    ],
+    "severity": null,
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-11T03:20:27Z"
+  }
+}

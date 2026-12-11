@@ -1,0 +1,64 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-rhwm-4gqp-wmjh",
+  "modified": "2026-12-11T00:33:23Z",
+  "published": "2026-12-11T00:33:22Z",
+  "aliases": [
+    "CVE-2026-149982"
+  ],
+  "details": "Rejetto HFS 3.1.0 before 3.4.1 contains an incorrect authorization vulnerability in the WebDAV PUT handler in src/webdav.ts that lets unauthenticated attackers delete files without can_delete permission. Attackers can send a PUT with a WebDAV user agent within the ten-second overwrite grace, keyed only by path and empty username, to delete and replace another anonymous session's uploaded file.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:L/A:L"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:N/VI:L/VA:L/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "WEB",
+      "url": "https://github.com/rejetto/hfs/security/advisories/GHSA-c3w7-ff56-j345"
+    },
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149982"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/rejetto/hfs/commit/9a33df2c318f2f88d213590a5cc548aacccf949c"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/rejetto/hfs/blob/v3.4.0/src/auth.ts#L43-L45"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/rejetto/hfs/blob/v3.4.0/src/webdav.ts#L208-L235"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/rejetto/hfs/blob/v3.4.0/src/webdav.ts#L525-L528"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/rejetto/hfs/releases/tag/v3.4.1"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/rejetto-hfs-3.1.0-before-3.4.1-incorrect-authorization-via-webdav-overwrite-grace"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-863"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-11T00:17:20Z"
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-32qj-cx62-p257",
+  "modified": "2026-12-10T21:34:25Z",
+  "published": "2026-12-10T21:34:24Z",
+  "aliases": [
+    "CVE-2026-149767"
+  ],
+  "details": "Orion Visor through 2.5.8 contains an authorization bypass vulnerability that allows authenticated users to delete other users' terminal command snippets and path bookmarks by supplying their record IDs. Attackers, even lowest-privilege operators, can send another user's snippet, bookmark or group ID to the terminal delete endpoints, which lack ownership checks, to remove that user's saved data.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:L/A:L"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:N/VI:L/VA:L/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149767"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/dromara/orion-visor/issues/174"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/dromara/orion-visor/blob/v2.5.7/orion-visor-modules/orion-visor-module-terminal/orion-visor-module-terminal-service/src/main/java/org/dromara/visor/module/terminal/controller/CommandSnippetController.java#L78-L83"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/dromara/orion-visor/blob/v2.5.7/orion-visor-modules/orion-visor-module-terminal/orion-visor-module-terminal-service/src/main/java/org/dromara/visor/module/terminal/controller/PathBookmarkController.java#L75-L80"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/dromara/orion-visor/blob/v2.5.7/orion-visor-modules/orion-visor-module-terminal/orion-visor-module-terminal-service/src/main/java/org/dromara/visor/module/terminal/dao/CommandSnippetDAO.java#L63-L67"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/dromara/orion-visor/blob/v2.5.7/orion-visor-modules/orion-visor-module-terminal/orion-visor-module-terminal-service/src/main/java/org/dromara/visor/module/terminal/service/impl/CommandSnippetServiceImpl.java#L177-L188"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/dromara/orion-visor/blob/v2.5.7/orion-visor-modules/orion-visor-module-terminal/orion-visor-module-terminal-service/src/main/java/org/dromara/visor/module/terminal/service/impl/PathBookmarkServiceImpl.java#L177-L188"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/dromara/orion-visor/blob/v2.5.8/orion-visor-modules/orion-visor-module-terminal/orion-visor-module-terminal-service/src/main/java/org/dromara/visor/module/terminal/service/impl/CommandSnippetServiceImpl.java#L177-L188"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/dromara/orion-visor/blob/v2.5.8/orion-visor-modules/orion-visor-module-terminal/orion-visor-module-terminal-service/src/main/java/org/dromara/visor/module/terminal/service/impl/PathBookmarkServiceImpl.java#L177-L188"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/orion-visor-through-2.5.8-authorization-bypass-via-command-snippet-and-path-bookmark-delete"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-639"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-10T19:21:46Z"
+  }
+}

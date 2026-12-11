@@ -1,0 +1,64 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-6x62-w2m2-phw8",
+  "modified": "2026-12-11T00:33:21Z",
+  "published": "2026-12-11T00:33:20Z",
+  "aliases": [
+    "CVE-2026-149969"
+  ],
+  "details": "django-import-export before 4.4.6 contains an authorization bypass vulnerability in the import row update path that allows authenticated users to overwrite out-of-scope records by reassigning primary keys. Attackers with import permission can supply an in-scope import_id_fields identifier alongside an out-of-scope primary key, causing instance.save() to overwrite records outside their scoped queryset.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:H/A:N"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:N/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "WEB",
+      "url": "https://github.com/django-import-export/django-import-export/security/advisories/GHSA-jxgg-j4fr-4v6r"
+    },
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149969"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/django-import-export/django-import-export/commit/6de993062ff942e63d93249ec1d2fa9eb1930a95"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/django-import-export/django-import-export/blob/4.4.5/import_export/instance_loaders.py#L24-L35"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/django-import-export/django-import-export/blob/4.4.5/import_export/resources.py#L310-L328"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/django-import-export/django-import-export/blob/4.4.5/import_export/resources.py#L714-L759"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/django-import-export/django-import-export/releases/tag/4.4.6"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/django-import-export-before-4.4.6-authorization-bypass-via-primary-key-reassignment-on-import"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-639"
+    ],
+    "severity": "HIGH",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-11T00:17:17Z"
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-2623-fj94-q6wh",
+  "modified": "2026-12-10T21:34:36Z",
+  "published": "2026-12-10T21:34:36Z",
+  "aliases": [
+    "CVE-2026-149837"
+  ],
+  "details": "pynapple 0.3.5 through 0.11.4 contains an unsafe deserialization vulnerability in its NPZ loader that unpickles object arrays via np.load with allow_pickle=True. Attackers can trick users into loading a crafted .npz file with load_file() to execute arbitrary code with that user's privileges.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:P/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149837"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/pynapple-org/pynapple/issues/688"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/pynapple-org/pynapple/commit/204aa55ca0bbf78c4d9f506d755c724a0bf0c207"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/pynapple-org/pynapple/blob/v0.11.4/pynapple/io/interface_npz.py#L66-L77"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/pynapple-org/pynapple/blob/v0.11.4/pynapple/io/misc.py#L57-L60"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/pynapple-0.3.5-through-0.11.4-unsafe-deserialization-via-npz-file-loading"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-502"
+    ],
+    "severity": "HIGH",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-10T20:21:25Z"
+  }
+}

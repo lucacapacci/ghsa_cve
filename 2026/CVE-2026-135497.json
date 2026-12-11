@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-fv5g-499j-f55m",
-  "modified": "2026-12-10T15:32:57Z",
+  "modified": "2026-12-10T21:33:53Z",
   "published": "2026-12-10T15:32:56Z",
   "aliases": [
     "CVE-2026-135497"
@@ -30,6 +30,10 @@
     {
       "type": "WEB",
       "url": "https://www.vulncheck.com/advisories/xiaomi-mi-router-3-3c-pro-hd-path-traversal-via-api-third-party-download-extdisks"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/blog/xiaomi-mi-router-3-pass-the-hash-unauth-root"
     }
   ],
   "database_specific": {

@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-hcrq-r2rc-m54f",
-  "modified": "2026-05-14T15:31:52Z",
+  "modified": "2026-12-11T06:30:26Z",
   "published": "2026-05-11T21:31:38Z",
   "aliases": [
     "CVE-2026-28920"
@@ -50,6 +50,10 @@
     {
       "type": "WEB",
       "url": "https://support.apple.com/en-us/127120"
+    },
+    {
+      "type": "WEB",
+      "url": "http://www.openwall.com/lists/oss-security/2026/12/11/2"
     }
   ],
   "database_specific": {

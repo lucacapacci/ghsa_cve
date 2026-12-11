@@ -1,13 +1,18 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-xf45-45m2-x599",
-  "modified": "2026-12-07T12:30:38Z",
+  "modified": "2026-12-10T21:31:17Z",
   "published": "2026-12-07T12:30:38Z",
   "aliases": [
     "CVE-2026-140848"
   ],
   "details": "On certain Nokia 7750 SR platforms (SR-2s, SR-2se, SR-1x, SR-1se), a sustained flood of control-plane traffic may cause control protocol session flaps, resulting in a denial of service",
-  "severity": [],
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
+    }
+  ],
   "affected": [],
   "references": [
     {
@@ -20,8 +25,10 @@
     }
   ],
   "database_specific": {
-    "cwe_ids": [],
-    "severity": null,
+    "cwe_ids": [
+      "CWE-20"
+    ],
+    "severity": "HIGH",
     "github_reviewed": false,
     "github_reviewed_at": null,
     "nvd_published_at": "2026-12-07T11:17:33Z"

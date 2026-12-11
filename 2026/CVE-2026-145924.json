@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-7r72-pmqf-6744",
-  "modified": "2026-12-10T09:32:33Z",
+  "modified": "2026-12-10T21:33:39Z",
   "published": "2026-12-10T09:32:33Z",
   "aliases": [
     "CVE-2026-145924"
@@ -17,6 +17,14 @@
     {
       "type": "WEB",
       "url": "https://git.kernel.org/stable/c/dfcc1c2997bae07570f819a21d1a6cf4c904e955"
+    },
+    {
+      "type": "WEB",
+      "url": "http://www.openwall.com/lists/oss-security/2026/12/10/9"
+    },
+    {
+      "type": "WEB",
+      "url": "http://xenbits.xen.org/xsa/advisory-545.html"
     }
   ],
   "database_specific": {

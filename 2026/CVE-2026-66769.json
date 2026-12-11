@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-9cjq-8wrf-v94x",
-  "modified": "2026-12-08T03:31:46Z",
+  "modified": "2026-12-10T21:31:27Z",
   "published": "2026-12-08T03:31:46Z",
   "aliases": [
     "CVE-2026-66769"
@@ -21,7 +21,23 @@
     },
     {
       "type": "WEB",
+      "url": "https://me.sap.com/notes/3769768"
+    },
+    {
+      "type": "WEB",
       "url": "https://me.sap.com/notes/3769768https://me.sap.com/notes/3859058https://me.sap.com/notes/3859176https://me.sap.com/notes/3859202"
+    },
+    {
+      "type": "WEB",
+      "url": "https://me.sap.com/notes/3859058"
+    },
+    {
+      "type": "WEB",
+      "url": "https://me.sap.com/notes/3859176"
+    },
+    {
+      "type": "WEB",
+      "url": "https://me.sap.com/notes/3859202"
     },
     {
       "type": "WEB",

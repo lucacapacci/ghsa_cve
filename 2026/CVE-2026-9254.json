@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-3h97-6772-mpj4",
-  "modified": "2026-08-24T18:31:58Z",
+  "modified": "2026-12-11T06:30:27Z",
   "published": "2026-08-24T18:31:58Z",
   "aliases": [
     "CVE-2026-9254"
@@ -21,6 +21,10 @@
     },
     {
       "type": "WEB",
+      "url": "https://www.tp-link.com/en/support/download/archer-ax55/v1/#Firmware"
+    },
+    {
+      "type": "WEB",
       "url": "https://www.tp-link.com/en/support/download/archer-ax75/v1/#Firmware"
     },
     {
@@ -34,6 +38,10 @@
     {
       "type": "WEB",
       "url": "https://www.tp-link.com/kr/support/download/archer-be3600/v1/#Firmware"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.tp-link.com/us/support/download/archer-ax55/v1/#Firmware"
     },
     {
       "type": "WEB",

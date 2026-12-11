@@ -1,0 +1,52 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-3qpq-m954-rhfq",
+  "modified": "2026-12-10T21:34:06Z",
+  "published": "2026-12-10T21:34:05Z",
+  "aliases": [
+    "CVE-2026-100284"
+  ],
+  "details": "Multiple OS command injection vulnerabilities in the SNMP management CGI (/cgi-bin/snmp_mgr.cgi) of Western Digital My Cloud OS 3 firmware allow a remote, unauthenticated attacker to execute arbitrary commands with root privileges through crafted HTTP requests to the uid parameter of the cgi_SNMPv3_delete_one_record and cgi_get_SNMPv3_one_record commands, the ip parameter of the cgi_set_SNMP_v2 command, and the data parameter of the cgi_SNMPv3_modify_one_record and cgi_set_SNMPv3_one_record commands. My Cloud OS 3 is no longer supported.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-100284"
+    },
+    {
+      "type": "WEB",
+      "url": "https://support-en.wd.com/app/answers/detailweb/a_id/29230"
+    },
+    {
+      "type": "WEB",
+      "url": "https://wiki.exploitee.rs/index.php/Western_Digital_MyCloud#/cgi-bin/snmp_mgr.cgi"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.westerndigital.com/support/product-security/wdc-26005-my-cloud-os-3-command-injection-vulnerabilities"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.westerndigital.com/support/software/my-cloud-os/os3/os3-eos"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-78"
+    ],
+    "severity": "CRITICAL",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-10T19:19:51Z"
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-mj92-v3r8-qgcq",
+  "modified": "2026-12-11T00:33:12Z",
+  "published": "2026-12-11T00:33:11Z",
+  "aliases": [
+    "CVE-2026-149995"
+  ],
+  "details": "Postiz checks URLs supplied by users (webhooks, media imports, the public video stream) against a list of internal address ranges, both before the request and when the connection is made. The check recognised IPv4-mapped IPv6 addresses only in their dotted form. The URL parser rewrites that form to hexadecimal, which the check treated as an ordinary public address, so a URL pointing at a loopback, private, link-local or cloud metadata address was accepted. NAT64 and 6to4 forms of the same addresses were accepted too.\n\nThe public video stream needs no account. Webhook and media import URLs need an account, and self-registration is open unless DISABLE_REGISTRATION is set.",
+  "severity": [
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:N/VA:N/SC:L/SI:L/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149995"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/gitroomhq/postiz-app/commit/5f18f1ca68d99a325054f2091bc02f4edc9c428f"
+    },
+    {
+      "type": "WEB",
+      "url": "https://gadvisory.org/advisories/PSA-2026-4ZJYF1"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/gitroomhq/postiz-app"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/gitroomhq/postiz-app/releases/tag/v2.25.2"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-184"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-10T23:17:31Z"
+  }
+}

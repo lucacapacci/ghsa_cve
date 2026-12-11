@@ -1,13 +1,18 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-9fq4-h38m-j949",
-  "modified": "2026-12-07T09:30:27Z",
+  "modified": "2026-12-10T21:31:12Z",
   "published": "2026-12-07T09:30:27Z",
   "aliases": [
     "CVE-2026-109041"
   ],
   "details": "Improper buffer size calculation in the Samsung RIL library during WLAN SIM authentication can lead to memory corruption, causing a denial of service.",
-  "severity": [],
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
+    }
+  ],
   "affected": [],
   "references": [
     {
@@ -23,7 +28,7 @@
     "cwe_ids": [
       "CWE-131"
     ],
-    "severity": null,
+    "severity": "HIGH",
     "github_reviewed": false,
     "github_reviewed_at": null,
     "nvd_published_at": "2026-12-07T09:18:41Z"

@@ -1,0 +1,48 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-hv6m-x89p-h47q",
+  "modified": "2026-12-11T00:33:12Z",
+  "published": "2026-12-11T00:33:11Z",
+  "aliases": [
+    "CVE-2026-79612"
+  ],
+  "details": "Postiz limited only the invoice list of an organization's billing to its administrators. The other billing actions, such as subscribing to a plan, changing or cancelling the subscription, ending the trial, opening the payment portal and requesting a refund, accepted any member of the organization. For members with the user role, the hidden Billing menu was the only barrier.\n\nAny member of an organization could use these actions; no further setting was needed. Postiz 2.26.0 requires administrator rights for them.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:H/A:L"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-79612"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/gitroomhq/postiz-app/commit/8cee785e42a8591c2dad3341d259308e935d1e00"
+    },
+    {
+      "type": "WEB",
+      "url": "https://gadvisory.org/advisories/PSA-2026-7DDE80"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/gitroomhq/postiz-app"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/gitroomhq/postiz-app/releases/tag/v2.26.0"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-862"
+    ],
+    "severity": "HIGH",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-10T23:17:32Z"
+  }
+}

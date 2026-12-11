@@ -1,13 +1,18 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-gw4f-9v2w-4vr9",
-  "modified": "2026-12-07T09:30:31Z",
+  "modified": "2026-12-10T21:31:13Z",
   "published": "2026-12-07T09:30:31Z",
   "aliases": [
     "CVE-2026-144738"
   ],
   "details": "Multiple malformed-packet handling vulnerabilities exist in a number of Nokia 7210 SAS OS control-plane protocols (BGP, DNS, FTP, OAM LSP Ping/Trace, OSPF, RADIUS, LLDP-MED, DHCP autoboot). Successful exploitation can result in a denial of service when receiving specifically crafted malformed packets by causing the CPM card to reset",
-  "severity": [],
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
+    }
+  ],
   "affected": [],
   "references": [
     {
@@ -20,8 +25,10 @@
     }
   ],
   "database_specific": {
-    "cwe_ids": [],
-    "severity": null,
+    "cwe_ids": [
+      "CWE-20"
+    ],
+    "severity": "MODERATE",
     "github_reviewed": false,
     "github_reviewed_at": null,
     "nvd_published_at": "2026-12-07T09:18:47Z"

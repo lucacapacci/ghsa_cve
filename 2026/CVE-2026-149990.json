@@ -1,0 +1,60 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-2gvp-wqf9-8j8j",
+  "modified": "2026-12-11T00:33:27Z",
+  "published": "2026-12-11T00:33:26Z",
+  "aliases": [
+    "CVE-2026-149990"
+  ],
+  "details": "Worklenz before 3.4.3 contains an authorization bypass vulnerability that allows authenticated guests to modify or delete tasks because verifyBulkTaskAccess ignores guest roles and project membership. Attackers who know a task UUID can call PUT /api/v1/tasks/bulk/start-date or /api/v1/tasks/bulk/delete to alter or permanently delete tasks in uninvited same-team projects.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:L/A:L"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:N/VI:L/VA:L/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "WEB",
+      "url": "https://github.com/Worklenz/worklenz/security/advisories/GHSA-fm6x-h77h-9pqq"
+    },
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149990"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/Worklenz/worklenz/commit/7ebcc3aa9e635cdd307c1003a4e5b2ed09d5a3cd"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/Worklenz/worklenz/blob/v3.4.0/worklenz-backend/src/middlewares/verify-task-access.ts#L375-L392"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/Worklenz/worklenz/blob/v3.4.0/worklenz-backend/src/routes/apis/tasks-api-router.ts#L73-L79"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/Worklenz/worklenz/releases/tag/v3.4.3"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/worklenz-before-3.4.3-authorization-bypass-via-bulk-task-start-date-and-delete-endpoints"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-639"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-11T00:17:21Z"
+  }
+}
