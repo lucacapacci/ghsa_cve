@@ -1,0 +1,44 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-6q65-357f-6g23",
+  "modified": "2026-12-11T21:32:38Z",
+  "published": "2026-12-11T21:32:38Z",
+  "aliases": [
+    "CVE-2026-150308"
+  ],
+  "details": "Nezha before 2.8.0 contains an insufficient session expiration vulnerability that allows attackers holding a stolen API token to execute requests after revocation by withholding request bodies. Attackers can open MCP or REST connections before a password change, then release bodies later to run tools/call actions like server.exec or REST writes.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:L/I:H/A:N"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:H/AT:P/PR:L/UI:N/VC:L/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "WEB",
+      "url": "https://github.com/nezhahq/nezha/security/advisories/GHSA-8wph-pwrm-7r32"
+    },
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150308"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/nezha-before-2.8.0-insufficient-session-expiration-for-revoked-api-tokens"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-367"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-11T20:18:18Z"
+  }
+}

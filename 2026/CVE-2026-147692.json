@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-3wpc-8v2x-9696",
+  "modified": "2026-12-11T21:31:44Z",
+  "published": "2026-12-11T21:31:43Z",
+  "aliases": [
+    "CVE-2026-147692"
+  ],
+  "details": "Raspberry Pi Imager before 2.0.12 on Linux contains an improper link resolution vulnerability in AsyncCacheWriter::open() that follows links when writing the lastdownload.cache file. Local attackers with write access to the invoking user's cache directory can plant a symbolic or hard link so the root-run Imager truncates and overwrites arbitrary system files.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:L/AC:L/PR:L/UI:R/S:U/C:N/I:H/A:H"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:L/AC:L/AT:N/PR:L/UI:P/VC:N/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147692"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/raspberrypi/rpi-imager/commit/29c70636063f1920b22bad7e628d613aab93d041"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/raspberrypi/rpi-imager/commit/ac2fe3fe81127a89a7d33b5594365645119cec9b"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/raspberrypi/rpi-imager/blob/v2.0.11.1/src/asynccachewriter.cpp#L62-L85"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/raspberrypi/rpi-imager/releases/tag/v2.0.12"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/raspberry-pi-imager-before-2.0.12-arbitrary-file-overwrite-via-cache-symlink"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-59"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-09T07:22:46Z"
+  }
+}

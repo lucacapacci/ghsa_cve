@@ -1,0 +1,48 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-gp8j-xwq9-fcvm",
+  "modified": "2026-12-11T18:32:20Z",
+  "published": "2026-12-11T18:32:19Z",
+  "aliases": [
+    "CVE-2026-150266"
+  ],
+  "details": "Bruno 3.3.0 before 4.4.0 contains an insufficiently protected credentials vulnerability in the renderer:clone-git-repository IPC handler, which attaches the user's GitHub token to any clone URL. Attackers can lure users into opening a bruno git import deep link to an attacker-controlled server and clicking Clone, capturing the token as HTTP Basic credentials to access private repositories.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:N"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "WEB",
+      "url": "https://github.com/usebruno/bruno/security/advisories/GHSA-rgp4-7xcc-wmvq"
+    },
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150266"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/usebruno/bruno/releases/tag/v4.4.0"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/bruno-3.3.0-before-4.4.0-github-token-exposure-via-git-clone-deep-link"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-522"
+    ],
+    "severity": "HIGH",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-11T17:20:52Z"
+  }
+}

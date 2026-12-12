@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-xjr8-cr74-w75w",
+  "modified": "2026-12-11T18:32:17Z",
+  "published": "2026-12-11T18:32:17Z",
+  "aliases": [
+    "CVE-2026-150259"
+  ],
+  "details": "ngx-cookie-service from 1.0.0 before 22.2.2 contains a cookie prefix bypass in CookieService.getAll() because it URL-decodes cookie names read from document.cookie. Attackers who can set ordinary cookies, such as from a sibling subdomain, can set %5F_Host-csrf to shadow genuine __Host- cookies and subvert CSRF token checks.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:N/I:L/A:N"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:P/VC:N/VI:L/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "WEB",
+      "url": "https://github.com/stevermeister/ngx-cookie-service/security/advisories/GHSA-hq5c-xrc8-rvf7"
+    },
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150259"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/stevermeister/ngx-cookie-service/commit/646bb95f232631cab321625387ebbe4d68f85102"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/stevermeister/ngx-cookie-service/blob/v22.2.1/projects/ngx-cookie-service/src/lib/cookie.service.ts#L130-L165"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/stevermeister/ngx-cookie-service/releases/tag/v22.2.2"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/ngx-cookie-service-from-1.0.0-before-22.2.2-cookie-prefix-bypass-via-getall"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-565"
+    ],
+    "severity": "LOW",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-11T17:20:51Z"
+  }
+}

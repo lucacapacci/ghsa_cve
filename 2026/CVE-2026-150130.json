@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-rrv4-f9q9-mr67",
+  "modified": "2026-12-11T18:32:13Z",
+  "published": "2026-12-11T18:32:12Z",
+  "aliases": [
+    "CVE-2026-150130"
+  ],
+  "details": "Seafile Seahub 9.0.7 before 13.0.31 and 14.0.0 before 14.0.11 contains a stored cross-site scripting vulnerability in format_markdown_file_content() that allows authenticated users to inject JavaScript into published legacy wiki pages. Attackers can name a directory with a double quote and event handler to break out of the img src attribute, hijacking visitor sessions including administrators to gain administrative privileges.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:R/S:C/C:L/I:L/A:N"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:P/VC:L/VI:L/VA:N/SC:L/SI:L/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150130"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/haiwen/seahub/pull/9784"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/haiwen/seahub/commit/5ec2a2331f24040290afb6cdb629f81136eb0bc1"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/haiwen/seahub/commit/fcca2e9358db727230b50b8f71ce6a449d37b9cd"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/haiwen/seahub/blob/v13.0.30-server/seahub/wiki/views.py#L70-L86"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/seafile-seahub-9.0.7-before-13.0.31-and-14.0.0-before-14.0.11-stored-xss-via-wiki-image-path"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-79"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-11T17:20:47Z"
+  }
+}

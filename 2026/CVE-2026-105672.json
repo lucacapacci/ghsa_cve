@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-9544-m82g-43mh",
-  "modified": "2026-10-09T00:31:47Z",
+  "modified": "2026-12-11T21:31:15Z",
   "published": "2026-10-09T00:31:47Z",
   "aliases": [
     "CVE-2026-105672"
@@ -21,7 +21,15 @@
     },
     {
       "type": "WEB",
+      "url": "https://www.tp-link.com/en/support/download/tapo-c210/v3/#Firmware-Release-Notes"
+    },
+    {
+      "type": "WEB",
       "url": "https://www.tp-link.com/en/support/download/tapo-c325wb/#Firmware-Release-Notes"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.tp-link.com/us/support/download/tapo-c210/v3/#Firmware-Release-Notes"
     },
     {
       "type": "WEB",

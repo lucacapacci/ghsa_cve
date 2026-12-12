@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-9mvg-pmgq-cw5j",
+  "modified": "2026-12-11T12:30:45Z",
+  "published": "2026-12-11T12:30:44Z",
+  "aliases": [
+    "CVE-2026-108091"
+  ],
+  "details": "GitLab has remediated an issue in GitLab CE/EE affecting all versions from 17.6 before 19.4.12, 19.5 before 19.5.10, and 19.6 before 19.6.3 that, under certain conditions, could have allowed an authenticated user transferring a group that used a shared customer relations contact source to modify or remove issue-contact relationships belonging to unrelated groups due to improperly scoped data migration and insufficient permission checks during group transfer.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:L/A:N"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-108091"
+    },
+    {
+      "type": "WEB",
+      "url": "https://hackerone.com/reports/3991215"
+    },
+    {
+      "type": "WEB",
+      "url": "https://gitlab.com/gitlab-org/gitlab/-/work_items/633088"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-863"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-11T12:19:55Z"
+  }
+}

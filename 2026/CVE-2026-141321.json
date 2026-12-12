@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-8f4q-2wwg-frgp",
-  "modified": "2026-12-01T18:31:47Z",
+  "modified": "2026-12-11T15:31:35Z",
   "published": "2026-12-01T18:31:47Z",
   "aliases": [
     "CVE-2026-141321"
@@ -29,7 +29,23 @@
     },
     {
       "type": "WEB",
+      "url": "https://github.com/devforth/adminforth/pull/750"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/devforth/adminforth/pull/757"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/devforth/adminforth/commit/ddaccf8377757ad58e2772a4425b7a52cabb3719"
+    },
+    {
+      "type": "WEB",
       "url": "https://github.com/devforth/adminforth/blob/v4.27.3/adminforth/modules/restApi.ts#L2042-L2073"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/devforth/adminforth/releases/tag/v4.28.12"
     },
     {
       "type": "WEB",

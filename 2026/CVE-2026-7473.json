@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-mcx4-vm6v-r473",
-  "modified": "2026-06-09T18:30:34Z",
+  "modified": "2026-12-11T21:31:12Z",
   "published": "2026-06-05T18:31:40Z",
   "aliases": [
     "CVE-2026-7473"

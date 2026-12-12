@@ -1,0 +1,44 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-q94g-95rm-4qvc",
+  "modified": "2026-12-11T21:32:37Z",
+  "published": "2026-12-11T21:32:37Z",
+  "aliases": [
+    "CVE-2026-150306"
+  ],
+  "details": "Nezha before 2.8.0 contains a TOCTOU authorization bypass in batch-delete handlers that check ownership against a snapshot then run an unscoped DELETE. Any RoleMember can loop batch-delete requests over the next sequential IDs to permanently destroy other tenants' newly created crons, services, notifications, NAT profiles, alert rules, and server groups.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:N/I:L/A:L"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:H/AT:P/PR:L/UI:N/VC:N/VI:L/VA:L/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "WEB",
+      "url": "https://github.com/nezhahq/nezha/security/advisories/GHSA-wx5f-wmgm-ghf4"
+    },
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150306"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/nezha-before-2.8.0-authorization-bypass-via-batch-delete-toctou-race"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-367"
+    ],
+    "severity": "LOW",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-11T20:18:17Z"
+  }
+}

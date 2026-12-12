@@ -1,0 +1,44 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-6935-fpp8-cpp5",
+  "modified": "2026-12-11T21:32:36Z",
+  "published": "2026-12-11T21:32:36Z",
+  "aliases": [
+    "CVE-2026-150299"
+  ],
+  "details": "NocoDB before 2026.10.2 contains an information disclosure vulnerability in shared view nested-link routes that allows unauthenticated attackers to filter linked tables on non-exposed columns by using alternative where and sort parameter spellings. Attackers with a shared view link can send repeated filtered or sorted requests that bypass restrictNestedLinkQuery to infer hidden column values of linked records.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "WEB",
+      "url": "https://github.com/nocodb/nocodb/security/advisories/GHSA-74c9-864q-2g3v"
+    },
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150299"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/nocodb-before-2026.10.2-information-disclosure-via-nested-link-query-aliases"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-203"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-11T20:18:13Z"
+  }
+}

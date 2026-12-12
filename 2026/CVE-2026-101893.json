@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-697x-p8qh-gqqh",
-  "modified": "2026-10-05T21:31:38Z",
+  "modified": "2026-12-11T21:31:16Z",
   "published": "2026-10-05T21:31:37Z",
   "aliases": [
     "CVE-2026-101893"
@@ -26,6 +26,10 @@
     {
       "type": "WEB",
       "url": "https://mediaserver.newellrubbermaid.com/industrial/Help/win/en/Content/What's%20New.htm"
+    },
+    {
+      "type": "WEB",
+      "url": "https://raw.githubusercontent.com/cisagov/CSAF/develop/csaf_files/IT/white/2026/va-26-275-01.json"
     },
     {
       "type": "WEB",

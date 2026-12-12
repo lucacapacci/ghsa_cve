@@ -1,0 +1,52 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-47qc-x2mh-hq78",
+  "modified": "2026-12-11T15:32:05Z",
+  "published": "2026-12-11T15:32:04Z",
+  "aliases": [
+    "CVE-2026-147820"
+  ],
+  "details": "chibisafe from 6.3.0 prior to 7.0.0 contains a missing authorization vulnerability in the bulk file delete endpoint that allows authenticated users to delete files belonging to other users. The POST /api/files/delete handler in packages/backend/src/routes/files/BulkDeleteFiles.ts removes file records matching the UUIDs supplied in the request body without restricting the deletion to files owned by the requesting user, so attackers who know a victim's file UUIDs, for example from shared file links or albums, can remove those files from the victim's account.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:H/A:H"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:N/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147820"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/chibisafe/chibisafe/commit/04992002b4c7ad8491284b0d18de2305b28fe804"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/chibisafe/chibisafe/blob/v6.7.0/packages/backend/src/routes/files/BulkDeleteFiles.ts"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/chibisafe/chibisafe/releases/tag/v7.0.0"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/chibisafe-before-7.0.0-missing-authorization-in-bulk-file-delete-endpoint"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-639"
+    ],
+    "severity": "HIGH",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-11T15:19:09Z"
+  }
+}

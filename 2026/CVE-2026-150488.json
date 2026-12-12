@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-vgcg-q7mp-7cgq",
+  "modified": "2026-12-12T00:31:21Z",
+  "published": "2026-12-12T00:31:20Z",
+  "aliases": [
+    "CVE-2026-150488"
+  ],
+  "details": "Postiz lets members of an organization comment on its posts. The endpoint that stored a comment took the post named in the request and did not check that the post belonged to the caller's organization, so a signed-in user who knew the identifier of another organization's post could attach comments to it.\n\nv2.25.0 removed that endpoint and moved comments to the post preview. The comment route that replaced it had the same gap: from v2.25.0 to v2.26.3, a signed-in user of another organization could still comment on a post through its preview. v2.26.4 checks the organization on every comment.\n\nPost identifiers are long random values, so the attacker needs to learn one first. Any registered user can make the request, and self-registration is open unless DISABLE_REGISTRATION is set.",
+  "severity": [
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:P/PR:L/UI:N/VC:N/VI:L/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150488"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/gitroomhq/postiz-app/commit/6fae13c7"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/gitroomhq/postiz-app/commit/b4603555b91980a52a6a481a41ca0e7695fdd68b"
+    },
+    {
+      "type": "WEB",
+      "url": "https://gadvisory.org/advisories/PSA-2026-PE2QMN"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/gitroomhq/postiz-app"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/gitroomhq/postiz-app/releases/tag/v2.25.0"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/gitroomhq/postiz-app/releases/tag/v2.26.4"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-639"
+    ],
+    "severity": "LOW",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-11T22:18:22Z"
+  }
+}

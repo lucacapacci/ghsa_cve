@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-867r-wj7c-mj46",
+  "modified": "2026-12-11T21:32:32Z",
+  "published": "2026-12-11T21:32:32Z",
+  "aliases": [
+    "CVE-2026-72002"
+  ],
+  "details": "Homarr from 1.65.0 prior to 2.5.0 contains a cross-site request forgery vulnerability in the MCP OAuth authorization endpoint that allows unauthenticated attackers to obtain a persistent API key bound to a logged-in user. The GET /api/mcp/oauth/authorize handler issues an authorization code for any session cookie sent with the request, without a consent step or origin check, and dynamic client registration is unauthenticated. Attackers can register a client with their own redirect URI and lure a logged-in user to a page that navigates to the authorization endpoint, then exchange the returned code for an API key that carries the victim's full privileges, including administrative access when the victim is an administrator.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-72002"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/homarr-labs/homarr/pull/7146"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/homarr-labs/homarr/commit/96f6bad0a09b36894edb7b093bf96023a22c1bc5"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/homarr-labs/homarr/blob/v2.4.1/apps/nextjs/src/app/api/mcp/oauth/authorize/route.ts"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/homarr-labs/homarr/releases/tag/v2.5.0"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/homarr-before-2.5.0-cross-site-request-forgery-in-mcp-oauth-authorization-endpoint"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-352"
+    ],
+    "severity": "HIGH",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-11T19:18:20Z"
+  }
+}

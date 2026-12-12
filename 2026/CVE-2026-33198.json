@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-4rwr-7gcq-frm9",
-  "modified": "2026-12-08T18:32:53Z",
+  "modified": "2026-12-11T21:31:30Z",
   "published": "2026-12-08T18:32:53Z",
   "aliases": [
     "CVE-2026-33198"
@@ -25,7 +25,9 @@
     }
   ],
   "database_specific": {
-    "cwe_ids": [],
+    "cwe_ids": [
+      "CWE-125"
+    ],
     "severity": "MODERATE",
     "github_reviewed": false,
     "github_reviewed_at": null,

@@ -1,0 +1,39 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-cfwm-55w6-hxp4",
+  "modified": "2026-12-11T18:32:11Z",
+  "published": "2026-12-11T18:32:10Z",
+  "aliases": [
+    "CVE-2026-149052"
+  ],
+  "details": "The Google provider's BigQueryToMySqlOperator rendered its dataset_id and table_id template fields twice. When a Dag passes a value a user controls (a Dag param, the Dag run conf, or an upstream task's output) into one of these fields, a user who can trigger that Dag can run code on the worker and read the credentials of any connection. Users are advised to upgrade apache-airflow-providers-google to 23.1.0 or later.",
+  "severity": [],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149052"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/apache/airflow/pull/77972"
+    },
+    {
+      "type": "WEB",
+      "url": "https://lists.apache.org/thread/834brbb1fly99ynhfj6npp1px3ll9xkv"
+    },
+    {
+      "type": "WEB",
+      "url": "http://www.openwall.com/lists/oss-security/2026/12/09/32"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-1336"
+    ],
+    "severity": null,
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-11T17:20:42Z"
+  }
+}

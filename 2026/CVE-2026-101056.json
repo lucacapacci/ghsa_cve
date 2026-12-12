@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-qh53-mf6v-496j",
-  "modified": "2026-09-27T18:30:23Z",
+  "modified": "2026-12-11T18:31:10Z",
   "published": "2026-09-27T18:30:23Z",
   "aliases": [
     "CVE-2026-101056"
@@ -26,6 +26,14 @@
     {
       "type": "ADVISORY",
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-101056"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/cloudreve/Cloudreve/blob/4.20.0/pkg/filemanager/fs/dbfs/dbfs.go#L745-L756"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/cloudreve/Cloudreve/blob/4.20.0/pkg/filemanager/fs/dbfs/share_navigator.go#L181-L189"
     },
     {
       "type": "WEB",

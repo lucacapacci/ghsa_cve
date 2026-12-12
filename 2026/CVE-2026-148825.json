@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-f6mj-p3pc-r87p",
+  "modified": "2026-12-11T12:30:48Z",
+  "published": "2026-12-11T12:30:48Z",
+  "aliases": [
+    "CVE-2026-148825"
+  ],
+  "details": "A flaw was found in 389 Directory Server. When processing Virtual List View (VLV) search requests using precomputed indexes, the server fails to perform per-entry and per-attribute access control evaluations. An authenticated attacker with permissions to issue VLV search requests can exploit this issue to determine entry counts and recover hidden attribute values and entry names from restricted parts of the Directory Information Tree (DIT), resulting in unauthorized information disclosure.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:N/A:N"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-148825"
+    },
+    {
+      "type": "WEB",
+      "url": "https://access.redhat.com/security/cve/CVE-2026-148825"
+    },
+    {
+      "type": "WEB",
+      "url": "https://bugzilla.redhat.com/show_bug.cgi?id=2595402"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-863"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-11T12:19:58Z"
+  }
+}

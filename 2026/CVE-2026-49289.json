@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-5cjr-mxj5-wmrx",
-  "modified": "2026-08-05T12:44:43Z",
+  "modified": "2026-12-12T00:33:14Z",
   "published": "2026-07-02T20:27:23Z",
   "aliases": [
     "CVE-2026-49289"
@@ -102,12 +102,47 @@
       "database_specific": {
         "last_known_affected_version_range": "<= 4.19.2"
       }
+    },
+    {
+      "package": {
+        "ecosystem": "Packagist",
+        "name": "simplesamlphp/saml2"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "5.0.0"
+            },
+            {
+              "fixed": "5.0.16"
+            }
+          ]
+        }
+      ]
     }
   ],
   "references": [
     {
       "type": "WEB",
       "url": "https://github.com/simplesamlphp/saml2/security/advisories/GHSA-5cjr-mxj5-wmrx"
+    },
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-49289"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/simplesamlphp/saml2/commit/0043033891fdba9618386ab583e1d8afdf8aea6e"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/simplesamlphp/saml2/commit/6695eb923da491f716009c2a26b34a463ac05c6b"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/simplesamlphp/saml2/commit/687a35e0b1d5323ff3f989cfaab16d4f0979898"
     },
     {
       "type": "PACKAGE",
@@ -121,6 +156,6 @@
     "severity": "HIGH",
     "github_reviewed": true,
     "github_reviewed_at": "2026-07-02T20:27:23Z",
-    "nvd_published_at": null
+    "nvd_published_at": "2026-08-19T15:17:07Z"
   }
 }

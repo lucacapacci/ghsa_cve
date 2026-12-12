@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-6vm2-4x73-m8fw",
+  "modified": "2026-12-11T21:32:35Z",
+  "published": "2026-12-11T21:32:35Z",
+  "aliases": [
+    "CVE-2026-146489"
+  ],
+  "details": "This vulnerability exists in the Tenda A9 N300 Wireless Universal Range Extender due to the use of an open wireless network during initial configuration and transmission of setup credentials over unencrypted HTTP. An unauthenticated attacker within wireless range could exploit this vulnerability by connecting to the open setup network and intercepting HTTP traffic sent to the setup wizard endpoint.\nSuccessful exploitation of this vulnerability could allow the attacker to obtain the configured Wi-Fi network name (SSID) and password and then gain unauthorized access to the wireless network of the targeted device.",
+  "severity": [
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:A/AC:L/AT:N/PR:N/UI:P/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146489"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.cert-in.org.in/s2cMainServlet?pageid=PUBVLNOTES01&VLCODE=CIVN-2026-0602"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-319"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-11T20:18:02Z"
+  }
+}

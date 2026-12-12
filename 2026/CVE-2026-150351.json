@@ -1,0 +1,44 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-g678-5qrj-w858",
+  "modified": "2026-12-11T21:32:49Z",
+  "published": "2026-12-11T21:32:49Z",
+  "aliases": [
+    "CVE-2026-150351"
+  ],
+  "details": "Incus before 7.7.0 contains an information disclosure vulnerability that exposes the live migration state connection secret in operation events and operation queries. Clients able to view a project's events or operations but not its instances can use the secret to connect to the migration websocket and obtain the instance's checkpointed runtime state.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:C/C:H/I:N/A:L"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:H/AT:P/PR:L/UI:N/VC:H/VI:N/VA:L/SC:H/SI:N/SA:L/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "WEB",
+      "url": "https://github.com/lxc/incus/security/advisories/GHSA-j5qp-xv8h-whfp"
+    },
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150351"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/incus-before-7.7.0-live-migration-state-secret-exposure-via-operation-events"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-200"
+    ],
+    "severity": "HIGH",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-11T20:18:36Z"
+  }
+}

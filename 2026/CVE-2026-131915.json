@@ -1,0 +1,64 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-r969-qgj2-m6wr",
+  "modified": "2026-12-11T21:31:47Z",
+  "published": "2026-12-11T21:31:46Z",
+  "aliases": [
+    "CVE-2026-131915"
+  ],
+  "details": "An improper state reset vulnerability in the Qt Framework QXmlStreamReader class of the QtCore module",
+  "severity": [
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:L/AC:L/AT:P/PR:N/UI:P/VC:L/VI:L/VA:H/SC:N/SI:N/SA:N/E:U/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-131915"
+    },
+    {
+      "type": "WEB",
+      "url": "https://codereview.qt-project.org/c/qt/qtbase/+/769977"
+    },
+    {
+      "type": "WEB",
+      "url": "https://codereview.qt-project.org/c/qt/qtbase/+/769985"
+    },
+    {
+      "type": "WEB",
+      "url": "https://codereview.qt-project.org/c/qt/qtbase/+/769986"
+    },
+    {
+      "type": "WEB",
+      "url": "https://codereview.qt-project.org/c/qt/qtbase/+/769987"
+    },
+    {
+      "type": "WEB",
+      "url": "https://codereview.qt-project.org/c/qt/qtbase/+/769988"
+    },
+    {
+      "type": "WEB",
+      "url": "https://codereview.qt-project.org/c/qt/qtbase/+/781996"
+    },
+    {
+      "type": "WEB",
+      "url": "https://codereview.qt-project.org/c/qt/qtbase/+/782258"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.qt.io/security-advisories?search=CVE-2026-131915"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-459"
+    ],
+    "severity": "LOW",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-09T09:18:12Z"
+  }
+}

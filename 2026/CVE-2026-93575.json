@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-fcr3-v77c-x7hx",
-  "modified": "2026-11-23T15:32:23Z",
+  "modified": "2026-12-11T21:31:14Z",
   "published": "2026-09-18T12:31:20Z",
   "aliases": [
     "CVE-2026-93575"
@@ -22,6 +22,10 @@
     {
       "type": "WEB",
       "url": "https://access.redhat.com/errata/RHSA-2026:102288"
+    },
+    {
+      "type": "WEB",
+      "url": "https://access.redhat.com/errata/RHSA-2026:113748"
     },
     {
       "type": "WEB",

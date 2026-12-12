@@ -1,0 +1,60 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-cxww-f3qg-qvpx",
+  "modified": "2026-12-11T18:32:16Z",
+  "published": "2026-12-11T18:32:15Z",
+  "aliases": [
+    "CVE-2026-150205"
+  ],
+  "details": "Tinyhttp @tinyhttp/res before 2.3.3 and @tinyhttp/app before 3.0.19 contain a path traversal vulnerability in res.download() because path.resolve() runs before the sendFile() '..' check. Unauthenticated remote attackers can supply '../' or '%2e%2e%2f' sequences in request values concatenated into download() paths to read arbitrary server-readable files.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "WEB",
+      "url": "https://github.com/tinyhttp/tinyhttp/security/advisories/GHSA-4w89-wgj7-9vpf"
+    },
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150205"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/tinyhttp/tinyhttp/commit/5e72132a6ae42a1ea18264b57fe17d536f91839b"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/tinyhttp/tinyhttp/blob/%40tinyhttp/res%402.3.2/packages/res/src/download.ts#L44-L48"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/tinyhttp/tinyhttp/blob/%40tinyhttp/res%402.3.2/packages/send/src/sendFile.ts#L70-L80"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/tinyhttp/tinyhttp/releases/tag/%40tinyhttp/res%402.3.3"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/tinyhttp-tinyhttp-res-before-2.3.3-and-tinyhttp-app-before-3.0.19-path-traversal-via-download"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-23"
+    ],
+    "severity": "HIGH",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-11T17:20:49Z"
+  }
+}

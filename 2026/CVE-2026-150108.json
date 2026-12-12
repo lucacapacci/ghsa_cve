@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-976f-9mmx-qv99",
+  "modified": "2026-12-11T15:32:05Z",
+  "published": "2026-12-11T15:32:05Z",
+  "aliases": [
+    "CVE-2026-150108"
+  ],
+  "details": "A flaw was found in 389 Directory Server. Failed authentication attempts made using Simple Authentication and Security Layer (SASL) PLAIN binds are not recorded in the password failure counter, allowing account lockout limits to be bypassed. A remote attacker with network access to the directory service can perform unlimited password guessing attempts against a known account without triggering account lockout. This vulnerability could result in information disclosure if the attacker successfully guesses the credentials and gains access to directory data.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:N/A:N"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150108"
+    },
+    {
+      "type": "WEB",
+      "url": "https://access.redhat.com/security/cve/CVE-2026-150108"
+    },
+    {
+      "type": "WEB",
+      "url": "https://bugzilla.redhat.com/show_bug.cgi?id=2596963"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-307"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-11T15:19:48Z"
+  }
+}

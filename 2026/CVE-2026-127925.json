@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-wm5h-93v3-389c",
-  "modified": "2026-12-11T09:31:15Z",
+  "modified": "2026-12-12T03:30:25Z",
   "published": "2026-11-19T18:31:54Z",
   "aliases": [
     "CVE-2026-127925"
@@ -22,6 +22,10 @@
     {
       "type": "WEB",
       "url": "https://access.redhat.com/security/cve/CVE-2026-127925"
+    },
+    {
+      "type": "WEB",
+      "url": "https://access.redhat.com/security/vulnerabilities/RHSB-2026-022"
     },
     {
       "type": "WEB",
