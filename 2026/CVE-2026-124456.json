@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-m7wh-83wm-x2gq",
-  "modified": "2026-11-08T15:31:27Z",
+  "modified": "2026-12-12T18:31:03Z",
   "published": "2026-11-08T15:31:27Z",
   "aliases": [
     "CVE-2026-124456"
@@ -26,6 +26,10 @@
     {
       "type": "ADVISORY",
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-124456"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/openemr/openemr/commit/312b5d042f7fa49cc78ebed041155fba339a991c"
     },
     {
       "type": "WEB",

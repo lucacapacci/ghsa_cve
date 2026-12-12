@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-q92c-m2xh-v2q4",
-  "modified": "2026-11-21T18:30:26Z",
+  "modified": "2026-12-12T18:31:06Z",
   "published": "2026-11-21T18:30:26Z",
   "aliases": [
     "CVE-2026-134329"
@@ -26,6 +26,10 @@
     {
       "type": "ADVISORY",
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-134329"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/ArcadeData/arcadedb/commit/289ef95608e25a39b1df7ef75f55a2bc2d87bddf"
     },
     {
       "type": "WEB",

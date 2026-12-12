@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-c599-gp9v-cp79",
-  "modified": "2026-11-25T00:36:13Z",
+  "modified": "2026-12-12T06:30:52Z",
   "published": "2026-09-18T21:32:28Z",
   "aliases": [
     "CVE-2026-93562"
@@ -26,6 +26,10 @@
     {
       "type": "WEB",
       "url": "https://access.redhat.com/errata/RHSA-2026:102699"
+    },
+    {
+      "type": "WEB",
+      "url": "https://access.redhat.com/errata/RHSA-2026:113748"
     },
     {
       "type": "WEB",

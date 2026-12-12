@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-5crg-9pmg-qx98",
-  "modified": "2026-10-11T03:30:23Z",
+  "modified": "2026-12-12T18:31:01Z",
   "published": "2026-10-11T03:30:23Z",
   "aliases": [
     "CVE-2026-108702"
@@ -22,6 +22,10 @@
     {
       "type": "ADVISORY",
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-108702"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/1Panel-dev/CordysCRM/commit/b6cfa482333940a1e91631dacd7aa3dbfaf0fe8d"
     },
     {
       "type": "WEB",

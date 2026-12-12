@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-q938-gx54-93jm",
-  "modified": "2026-12-11T21:32:46Z",
+  "modified": "2026-12-12T18:31:08Z",
   "published": "2026-12-11T21:32:45Z",
   "aliases": [
     "CVE-2026-150342"
@@ -26,6 +26,14 @@
     {
       "type": "ADVISORY",
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150342"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/lxc/incus/commit/7d4f329192fb72e82f49d06184cbcd51bf672b94"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/lxc/incus/commit/e996b99cef062cf6b2059bf558017c9c0f6b89f6"
     },
     {
       "type": "WEB",

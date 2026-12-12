@@ -1,0 +1,48 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-347v-9649-m5c8",
+  "modified": "2026-12-12T18:31:07Z",
+  "published": "2026-12-12T18:31:07Z",
+  "aliases": [
+    "CVE-2026-147644"
+  ],
+  "details": "gitoxide gix before 0.91.0 contains a trust bypass vulnerability that allows local attackers to override security-sensitive settings under Trust::Reduced by bypassing filter_config_section(). Attackers controlling a repository's .git/config can override core.symlinks, force submodules active, change fetch.recurseSubmodules, or set diff.ignoreSubmodules to hide modified submodule content from status.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:L/AC:L/PR:L/UI:R/S:U/C:N/I:L/A:N"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:L/AC:L/AT:N/PR:L/UI:P/VC:N/VI:L/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "WEB",
+      "url": "https://github.com/GitoxideLabs/gitoxide/security/advisories/GHSA-4c7q-gfc8-47vh"
+    },
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147644"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/GitoxideLabs/gitoxide/commit/5c607f4c29d3cfe7a66ea89f532f137ae4389374"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/gitoxide-through-0.90.0-configuration-trust-bypass-and-gitmodules-parser-differential"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-349"
+    ],
+    "severity": "LOW",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-09T07:22:35Z"
+  }
+}

@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-j4pw-7rqh-x2mj",
-  "modified": "2026-09-29T18:32:05Z",
+  "modified": "2026-12-12T18:30:59Z",
   "published": "2026-09-29T18:32:05Z",
   "aliases": [
     "CVE-2026-102811"
@@ -34,6 +34,10 @@
     {
       "type": "WEB",
       "url": "https://github.com/rochacbruno/marmite"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/rochacbruno/marmite/blob/4b2ddbd7595233b2e1d0086e18490fec49705098/src/cli.rs#L60"
     },
     {
       "type": "WEB",

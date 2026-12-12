@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-2hqj-j633-f566",
-  "modified": "2026-09-10T15:33:17Z",
+  "modified": "2026-12-12T18:30:58Z",
   "published": "2026-09-10T15:33:17Z",
   "aliases": [
     "CVE-2026-88874"
@@ -26,6 +26,14 @@
     {
       "type": "ADVISORY",
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-88874"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/WWBN/AVideo/commit/81d126d66d2df1b88f95ebfb1f4c1b8fd8b682b0"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/WWBN/AVideo/releases/tag/v29.1.0"
     },
     {
       "type": "WEB",

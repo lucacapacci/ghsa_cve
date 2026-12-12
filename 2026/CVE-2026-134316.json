@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-7rc3-jqv7-7gw2",
-  "modified": "2026-11-21T18:30:25Z",
+  "modified": "2026-12-12T18:31:04Z",
   "published": "2026-11-21T18:30:25Z",
   "aliases": [
     "CVE-2026-134316"
@@ -26,6 +26,14 @@
     {
       "type": "ADVISORY",
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-134316"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/better-auth/better-auth/pull/12198"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/better-auth/better-auth/commit/f25081ac0476a9a4295f7a9736ae7239974c7b1e"
     },
     {
       "type": "WEB",

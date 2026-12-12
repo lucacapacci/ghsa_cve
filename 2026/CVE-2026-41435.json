@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-7vvh-4373-p9gm",
+  "modified": "2026-12-12T06:30:59Z",
+  "published": "2026-12-12T06:30:59Z",
+  "aliases": [
+    "CVE-2026-41435"
+  ],
+  "details": "A heap buffer overflow was found in QEMU's UEFI variable service. The buffer size checks in GetVariable, GetNextVariable, QueryVariableInfo, and GetPayloadSize do not account for the mm_header prepended during DMA write-back, allowing a guest to overflow the buffer by 24 bytes.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:C/C:N/I:N/A:H"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-41435"
+    },
+    {
+      "type": "WEB",
+      "url": "https://access.redhat.com/security/cve/CVE-2026-41435"
+    },
+    {
+      "type": "WEB",
+      "url": "https://bugzilla.redhat.com/show_bug.cgi?id=2597110"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-122"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-12T06:18:59Z"
+  }
+}

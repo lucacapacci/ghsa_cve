@@ -1,0 +1,52 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-qvcm-cg7v-mhjx",
+  "modified": "2026-12-12T18:31:12Z",
+  "published": "2026-12-12T18:31:11Z",
+  "aliases": [
+    "CVE-2026-150645"
+  ],
+  "details": "TurboGears crank through 0.9.0 contains a cross-site request forgery vulnerability in RestDispatcher._dispatch() that dispatches GET requests carrying _method=POST to RestController post() handlers. Attackers can lure authenticated victims into following crafted links or top-level cross-site navigations that carry SameSite=Lax cookies, triggering state-changing post() actions.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:N/I:L/A:N"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:N/VI:L/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150645"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/TurboGears/crank/issues/4"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/TurboGears/tg2/issues/165"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/TurboGears/crank/blob/0.9.0/crank/restdispatcher.py#L216-L226"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/turbogears-crank-through-0.9.0-csrf-via-method-post-override-in-restdispatcher"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-352"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-12T17:19:22Z"
+  }
+}

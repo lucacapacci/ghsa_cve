@@ -1,0 +1,76 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-mpwf-jm88-qg6j",
+  "modified": "2026-12-12T18:31:18Z",
+  "published": "2026-12-12T18:31:17Z",
+  "aliases": [
+    "CVE-2026-150663"
+  ],
+  "details": "PyMoDAQ before 4.4.13, before 5.1.15, 5.2.0 before 5.2.14, and 5.3.0 before 5.3.10 contains a code execution vulnerability because JsonConverter.json2object passes stored JSON 'data' fields to eval(). Attackers can embed a Python expression in an HDF5 node attribute of a crafted .h5 file and execute code with the user's privileges when the file is opened or browsed.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:P/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "WEB",
+      "url": "https://github.com/PyMoDAQ/PyMoDAQ/security/advisories/GHSA-jw9g-5c9x-cf84"
+    },
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150663"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/PyMoDAQ/PyMoDAQ/commit/2236a112bf5ac6a09080d3d68a9a7e41b2646424"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/PyMoDAQ/PyMoDAQ/commit/3bf9042a58f5d4870a2b45fe2c9423aafe6b9203"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/PyMoDAQ/PyMoDAQ/commit/537011bf037634b57809177670d2115aff579222"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/PyMoDAQ/PyMoDAQ/commit/9c36d18bc9715fa3b35823e857305eb450fa58f7"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/PyMoDAQ/PyMoDAQ/releases/tag/4.4.13"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/PyMoDAQ/PyMoDAQ/releases/tag/5.1.15"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/PyMoDAQ/PyMoDAQ/releases/tag/5.2.14"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/PyMoDAQ/PyMoDAQ/releases/tag/5.3.10"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/pymodaq-before-4.4.13-before-5.1.15-5.2.0-before-5.2.14-and-5.3.0-before-5.3.10-code-execution-via-jsonconverter-json2object"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-95"
+    ],
+    "severity": "HIGH",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-12T17:19:26Z"
+  }
+}

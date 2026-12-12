@@ -1,0 +1,52 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-j3gh-6j9v-9w5r",
+  "modified": "2026-12-12T18:31:12Z",
+  "published": "2026-12-12T18:31:11Z",
+  "aliases": [
+    "CVE-2026-150646"
+  ],
+  "details": "FFmpeg through 9.1 contains a heap-based out-of-bounds read vulnerability in libswscale that allows attackers controlling bicubic scaler parameters to crash the process by supplying unvalidated param0 and param1 values. Attackers can set param1 to 60 or more, overflowing coefficient arithmetic in initFilter() so yuv2rgb_X_c_template() reads past SwsContext lookup tables during RGB4/BGR4 conversion, causing denial of service.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:N/I:N/A:H"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:P/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150646"
+    },
+    {
+      "type": "WEB",
+      "url": "https://code.ffmpeg.org/FFmpeg/FFmpeg/issues/26809"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/FFmpeg/FFmpeg/blob/n9.1/libswscale/output.c#L1820-L1842"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/FFmpeg/FFmpeg/blob/n9.1/libswscale/utils.c#L331-L350"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/ffmpeg-through-9.1-heap-out-of-bounds-read-via-libswscale-bicubic-scaler-parameters"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-125"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-12T17:19:22Z"
+  }
+}

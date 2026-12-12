@@ -1,0 +1,48 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-3hgq-f7gx-rxwj",
+  "modified": "2026-12-12T18:31:15Z",
+  "published": "2026-12-12T18:31:14Z",
+  "aliases": [
+    "CVE-2026-150655"
+  ],
+  "details": "Heym from 0.0.73 before 0.0.91 contains a server-side request forgery guard bypass vulnerability in ssrf_guard._is_public_address() that only unwraps IPv4-mapped IPv6 addresses. Authenticated attackers can supply NAT64, IPv4-compatible, or 6to4 IPv6 literals embedding internal IPv4 in HTTP node URLs to reach internal or cloud metadata services.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:C/C:L/I:N/A:N"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:H/AT:P/PR:L/UI:N/VC:L/VI:N/VA:N/SC:L/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "WEB",
+      "url": "https://github.com/heymrun/heym/security/advisories/GHSA-6rph-qqcv-jqh4"
+    },
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150655"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/heymrun/heym/commit/dd9c5548379122311e17e2b7b91b1a8f13acce28"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/heym-0.0.73-before-0.0.91-ssrf-guard-bypass-via-ipv6-transition-addresses"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-918"
+    ],
+    "severity": "LOW",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-12T17:19:24Z"
+  }
+}

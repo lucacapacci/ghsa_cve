@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-cx25-f2mf-gxw4",
-  "modified": "2026-11-18T12:31:27Z",
+  "modified": "2026-12-12T18:31:04Z",
   "published": "2026-11-18T12:31:27Z",
   "aliases": [
     "CVE-2026-130677"
@@ -26,11 +26,20 @@
     {
       "type": "ADVISORY",
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-130677"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/craftcms/cms/commit/e29090a43f1e5a0dea233bcfa06a68a31b4b9650"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/craft-cms-5.0.0-before-5.11.4-2fa-session-invalidation-and-re-authentication-bypass"
     }
   ],
   "database_specific": {
     "cwe_ids": [
-      "CWE-272"
+      "CWE-272",
+      "CWE-613"
     ],
     "severity": "HIGH",
     "github_reviewed": false,

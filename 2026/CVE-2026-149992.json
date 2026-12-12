@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-grm5-xq4c-rw33",
-  "modified": "2026-12-12T00:31:26Z",
+  "modified": "2026-12-12T09:30:20Z",
   "published": "2026-12-12T00:31:26Z",
   "aliases": [
     "CVE-2026-149992"
@@ -29,6 +29,10 @@
     {
       "type": "WEB",
       "url": "https://metacpan.org/release/TODDR/XML-Parser-2.61/changes"
+    },
+    {
+      "type": "WEB",
+      "url": "http://www.openwall.com/lists/oss-security/2026/12/12/1"
     }
   ],
   "database_specific": {

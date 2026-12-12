@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-7g79-267w-xr22",
-  "modified": "2026-12-12T00:31:18Z",
+  "modified": "2026-12-12T09:30:20Z",
   "published": "2026-12-12T00:31:18Z",
   "aliases": [
     "CVE-2026-148716"
@@ -26,6 +26,10 @@
     {
       "type": "WEB",
       "url": "https://sourceware.org/git/?p=glibc.git;a=blob_plain;f=advisories/GLIBC-SA-2026-0037;hb=HEAD"
+    },
+    {
+      "type": "WEB",
+      "url": "http://www.openwall.com/lists/oss-security/2026/12/12/4"
     }
   ],
   "database_specific": {

@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-j2hf-gf7w-2rmw",
+  "modified": "2026-12-12T15:31:15Z",
+  "published": "2026-12-12T15:31:14Z",
+  "aliases": [
+    "CVE-2026-150418"
+  ],
+  "details": "A vulnerability was detected in WPManageNinja FluentSnippets Plugin up to 10.58 on WordPress. The affected element is the function isDisabled of the file app/Hooks/Handlers/CodeHandler.php of the component Safe Mode Secret Check. Performing a manipulation of the argument snippet_secret results in improper check for unusual conditions. The attack may be initiated remotely. The exploit is now public and may be used. The vendor was contacted early about this disclosure but did not respond in any way.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:L"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:L/SC:N/SI:N/SA:N/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150418"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/qwer1230011107/vuldb-reports/blob/main/easy-code-manager/01-%E6%9C%AA%E8%AE%A4%E8%AF%81DoS.md"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/cve/CVE-2026-150418"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/submit/1089865"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/vuln/456694"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/vuln/456694/cti"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-754"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-12T13:18:59Z"
+  }
+}

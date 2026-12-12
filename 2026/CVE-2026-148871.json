@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-fg6v-4chq-3q56",
-  "modified": "2026-12-09T21:33:31Z",
+  "modified": "2026-12-12T06:30:53Z",
   "published": "2026-12-09T21:33:31Z",
   "aliases": [
     "CVE-2026-148871"
@@ -30,6 +30,10 @@
     {
       "type": "WEB",
       "url": "https://github.com/openemr/openemr/releases/tag/v8_6_0"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vincent.vulcoord.net/score/?state=Not+Scored&assigned_to=a165dae3-480e-4f7d-bbb8-9b1d78115b69&cve=CVE-2026-148871&analyze=1"
     },
     {
       "type": "WEB",
