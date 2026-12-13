@@ -1,0 +1,64 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-83g3-38fc-pmg9",
+  "modified": "2026-12-13T03:30:29Z",
+  "published": "2026-12-13T03:30:28Z",
+  "aliases": [
+    "CVE-2026-150467"
+  ],
+  "details": "A vulnerability was identified in yangzongzhuan RuoYi up to 4.8.3. This affects the function updateAvatar of the file ruoyi-admin/src/main/java/com/ruoyi/web/controller/system/SysProfileController.java of the component System Profile Module. Such manipulation of the argument Avatar leads to path traversal. The attack may be performed from remote. Upgrading to version 4.8.4 is able to mitigate this issue. The name of the patch is 065fae54b008e9b7f0bbe05b6e8e6ba78f870f3f. The affected component should be upgraded.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:L/A:L"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:N/VI:L/VA:L/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150467"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/yangzongzhuan/RuoYi/commit/065fae54b008e9b7f0bbe05b6e8e6ba78f870f3f"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/yangzongzhuan/RuoYi"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/yangzongzhuan/RuoYi/releases/tag/v4.8.4"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/cve/CVE-2026-150467"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/submit/1104790"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/vuln/456789"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/vuln/456789/cti"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-22"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-13T02:18:06Z"
+  }
+}

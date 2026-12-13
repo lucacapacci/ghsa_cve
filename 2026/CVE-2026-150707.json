@@ -1,0 +1,60 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-f2r9-wvqj-57fj",
+  "modified": "2026-12-12T21:31:12Z",
+  "published": "2026-12-12T21:31:11Z",
+  "aliases": [
+    "CVE-2026-150707"
+  ],
+  "details": "goshs 2.0.0-beta.2 through 2.1.9 contains an incorrect authorization vulnerability in the SMTP catch-all server that never applies the -smtp-domain recipient restriction. Unauthenticated remote attackers can connect to the SMTP listener to have mail for any recipient domain accepted, captured, and forwarded to the web UI and webhook.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:N"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:L/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "WEB",
+      "url": "https://github.com/goshs-labs/goshs/security/advisories/GHSA-p5mq-j48q-vhgg"
+    },
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150707"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/goshs-labs/goshs/commit/2dc4a1124a168fe83624f42c28e4c68a7dd42204"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/goshs-labs/goshs/blob/v2.1.9/smtpserver/backend.go#L13-L15"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/goshs-labs/goshs/blob/v2.1.9/smtpserver/server.go#L56"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/goshs-labs/goshs/blob/v2.1.9/smtpserver/session.go#L42-L53"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/goshs-2.0.0-beta.2-through-2.1.9-incorrect-authorization-via-unapplied-smtp-domain-restriction"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-863"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-12T19:19:48Z"
+  }
+}

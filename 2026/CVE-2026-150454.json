@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-xq64-7mqf-6ffh",
+  "modified": "2026-12-13T03:30:27Z",
+  "published": "2026-12-13T03:30:26Z",
+  "aliases": [
+    "CVE-2026-150454"
+  ],
+  "details": "A vulnerability has been found in NASA Core Flight System up to 7.0.2-rc2-oss. Affected by this issue is the function TO_LAB_ProcessGroundCommand of the file apps/to_lab/fsw/src/to_lab_dispatch.c. Such manipulation leads to improper input validation. The attack can be executed remotely. The exploit has been disclosed to the public and may be used. The vendor was contacted early about this disclosure but did not respond in any way.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150454"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/Axelioc/CVE/blob/main/NASA/cFS/TO_LAB_ProcessGroundCommand/TO_LAB_ProcessGroundCommand.md"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/cve/CVE-2026-150454"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/submit/1093940"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/vuln/456777"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/vuln/456777/cti"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-20"
+    ],
+    "severity": "CRITICAL",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-13T02:18:02Z"
+  }
+}
