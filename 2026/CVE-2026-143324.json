@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-59h6-j6xr-3pmp",
-  "modified": "2026-12-03T12:31:12Z",
+  "modified": "2026-12-14T12:31:40Z",
   "published": "2026-12-03T12:31:12Z",
   "aliases": [
     "CVE-2026-143324"
@@ -16,7 +16,15 @@
     },
     {
       "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/386c37542e07b5b0b1da06f025ae3c15a98dc72e"
+    },
+    {
+      "type": "WEB",
       "url": "https://git.kernel.org/stable/c/92b5ce3ca5b7c641e2678f92419aa7833951bc9d"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/b717fd631b71a6d8c0c14c6782c5049c98144ebc"
     },
     {
       "type": "WEB",

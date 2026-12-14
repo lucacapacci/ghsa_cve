@@ -1,0 +1,60 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-44pg-3g68-ccp2",
+  "modified": "2026-12-14T03:31:19Z",
+  "published": "2026-12-14T03:31:18Z",
+  "aliases": [
+    "CVE-2026-151151"
+  ],
+  "details": "Dropbear 2026.90 before 2026.95 contains an incorrect permission assignment vulnerability in the scp client sink() function that allows malicious SCP servers to create setuid or setgid files on clients downloading as root without -p. Attackers controlling the server can supply high mode bits in C or D records that bypass umask masking to plant setuid-root executables, letting local users gain root privileges.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:H"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:A/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151151"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/mkj/dropbear/commit/69bc83ff7ba419c1763ba983ef83bba88ea4dc79"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/mkj/dropbear/blob/DROPBEAR_2026.94/src/scp.c#L1122-L1125"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/mkj/dropbear/blob/DROPBEAR_2026.94/src/scp.c#L1287-L1289"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/mkj/dropbear/blob/DROPBEAR_2026.94/src/scp.c#L1367-L1371"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/mkj/dropbear/releases/tag/DROPBEAR_2026.95"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/dropbear-2026.90-before-2026.95-incorrect-permission-assignment-via-scp-sink"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-732"
+    ],
+    "severity": "HIGH",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-14T02:17:45Z"
+  }
+}

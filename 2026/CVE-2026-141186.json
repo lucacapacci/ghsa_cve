@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-665c-wj34-pxqh",
+  "modified": "2026-12-14T09:30:34Z",
+  "published": "2026-12-14T09:30:33Z",
+  "aliases": [
+    "CVE-2026-141186"
+  ],
+  "details": "A vulnerability involving observable discrepancies in the responses from the Blackboard Learn (Ultra) REST API, which could allow an authenticated student to determine whether other users are enrolled in specific courses based on differences in the returned HTTP status codes, thereby exposing confidential academic information.",
+  "severity": [
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141186"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.incibe.es/en/incibe-cert/notices/aviso/multiple-vulnerabilities-blackboard-learn-ultra-anthology-inc"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-200"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-14T09:17:50Z"
+  }
+}

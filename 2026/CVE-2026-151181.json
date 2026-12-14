@@ -1,0 +1,64 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-vv3f-9wjc-j775",
+  "modified": "2026-12-14T03:31:22Z",
+  "published": "2026-12-14T03:31:21Z",
+  "aliases": [
+    "CVE-2026-151181"
+  ],
+  "details": "YurunHttp before 5.2.0 contains an improper certificate validation vulnerability because HttpRequest::$isVerifyCA defaults to false, disabling TLS verification. Attackers in a man-in-the-middle position can present any certificate to intercept and modify HTTPS traffic, including credentials and API responses.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:N"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151181"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/Yurunsoft/YurunHttp/commit/43cde7bd9ef345330e90eec95a83005b17c9c1f4"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/Yurunsoft/YurunHttp/commit/6eecc3b52401bd40ad19de78fd05ca3497fb8d65"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/Yurunsoft/YurunHttp/blob/v5.1.0/src/HttpRequest.php#L82-L87"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/Yurunsoft/YurunHttp/blob/v5.1.0/src/YurunHttp/Handler/Curl.php#L537-L550"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/Yurunsoft/YurunHttp/blob/v5.1.0/src/YurunHttp/Handler/Swoole.php#L636-L650"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/Yurunsoft/YurunHttp/releases/tag/v5.2.0"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/yurunhttp-before-5.2.0-improper-certificate-validation-via-isverifyca-default"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-295"
+    ],
+    "severity": "CRITICAL",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-14T03:17:44Z"
+  }
+}

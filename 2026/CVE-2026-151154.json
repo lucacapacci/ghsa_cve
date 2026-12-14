@@ -1,0 +1,64 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-gc7j-46j3-fpg8",
+  "modified": "2026-12-14T03:31:18Z",
+  "published": "2026-12-14T03:31:17Z",
+  "aliases": [
+    "CVE-2026-151154"
+  ],
+  "details": "FusionPBX through 5.6.5 contains an OS command injection vulnerability in the inbound fax hangup hook hangup_rx.lua that allows unauthenticated remote attackers to execute commands via a crafted caller ID name. Attackers can call an inbound fax destination with a whitespace-free shell payload that bypasses quote() and shell_esc() escaping, so os.execute() runs it as the FreeSWITCH service account.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151154"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/fusionpbx/fusionpbx/commit/4236f9b42bee332577b3f2673810e420e5c9cf5a"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/fusionpbx/fusionpbx/commit/80a89904aa290c32cdf0234a285024161fc67c54"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/fusionpbx/fusionpbx/commit/c6aa5c89e6e6fb394051b61fce4ee69adcd658b1"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/fusionpbx/fusionpbx/blob/5.6.5/app/fax/resources/classes/fax.php#L195"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/fusionpbx/fusionpbx/blob/5.6.5/app/switch/resources/scripts/app/fax/resources/scripts/hangup_rx.lua#L405-L426"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/fusionpbx/fusionpbx/blob/5.6.5/app/switch/resources/scripts/app/fax/resources/scripts/hangup_rx.lua#L56-L71"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/fusionpbx-through-5.6.5-os-command-injection-via-caller-id-name-in-hangup-rx-lua"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-78"
+    ],
+    "severity": "CRITICAL",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-14T02:17:46Z"
+  }
+}

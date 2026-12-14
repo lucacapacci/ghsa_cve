@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-rjgx-7x24-wp5g",
-  "modified": "2026-12-07T15:31:21Z",
+  "modified": "2026-12-14T12:32:02Z",
   "published": "2026-12-07T03:31:10Z",
   "aliases": [
     "CVE-2026-143646"
@@ -25,11 +25,19 @@
     },
     {
       "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/0a2de9874b3c094bc47f04fa0277429ba1aede54"
+    },
+    {
+      "type": "WEB",
       "url": "https://git.kernel.org/stable/c/243660e5e967b8c0499970ff6db8d01a78c5c3e2"
     },
     {
       "type": "WEB",
       "url": "https://git.kernel.org/stable/c/63b42ad2fdd371ae4a86658295943d60a86a519b"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/b68d810a61ddf3fb9207b1a04be994125ca81983"
     },
     {
       "type": "WEB",

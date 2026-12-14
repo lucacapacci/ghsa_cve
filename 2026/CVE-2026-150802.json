@@ -1,0 +1,72 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-jj4p-73qp-prw9",
+  "modified": "2026-12-14T09:30:32Z",
+  "published": "2026-12-14T09:30:30Z",
+  "aliases": [
+    "CVE-2026-150802"
+  ],
+  "details": "A vulnerability was found in DoltHub dolt up to 2.4.2. The affected element is the function ServeHTTP of the file go/libraries/doltcore/remotesrv/http.go of the component remotesrv. Performing a manipulation results in path traversal. Remote exploitation of the attack is possible. The exploit has been made public and could be used. Upgrading to version 2.5.0 is sufficient to fix this issue. The patch is named 02e7ca4b840f47e74ab27af7c75fa75c75e70c04. It is recommended to upgrade the affected component.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:L/A:L"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:L/VA:L/SC:N/SI:N/SA:N/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150802"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/dolthub/dolt/issues/12089"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/dolthub/dolt/pull/12091"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/dolthub/dolt/commit/02e7ca4b840f47e74ab27af7c75fa75c75e70c04"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/dolthub/dolt"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/dolthub/dolt/releases/tag/v2.5.0"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/cve/CVE-2026-150802"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/submit/1122354"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/vuln/457156"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/vuln/457156/cti"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-22"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-14T07:18:59Z"
+  }
+}

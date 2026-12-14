@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-hhrx-666j-hccp",
-  "modified": "2026-12-07T15:31:21Z",
+  "modified": "2026-12-14T12:32:03Z",
   "published": "2026-12-07T03:31:10Z",
   "aliases": [
     "CVE-2026-143647"
@@ -21,11 +21,19 @@
     },
     {
       "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/0a657248266de210fb4faeb2ecdb5bd360c4adda"
+    },
+    {
+      "type": "WEB",
       "url": "https://git.kernel.org/stable/c/0ca316d0f9ed79ed44a01c6422c44c7f76c26b5a"
     },
     {
       "type": "WEB",
       "url": "https://git.kernel.org/stable/c/16b4979b346545d9531072a897df64f6437b7c64"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/6f7e037e8c5bd2ef8b1e6782e983f4d632dbd462"
     },
     {
       "type": "WEB",

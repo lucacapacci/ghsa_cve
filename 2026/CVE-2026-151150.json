@@ -1,0 +1,60 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-w3wq-mj74-qcc7",
+  "modified": "2026-12-14T03:31:18Z",
+  "published": "2026-12-14T03:31:17Z",
+  "aliases": [
+    "CVE-2026-151150"
+  ],
+  "details": "Twenty 1.19.0 through 2.71.2 contains a cross-site scripting vulnerability in validateRedirectUri() that allows unauthenticated attackers to run JavaScript by bypassing HTTPS checks for loopback hostnames. Attackers can register an OAuth client with a javascript://localhost redirect URI via POST /oauth/register, executing script in a victim's authenticated session upon consent approval.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:A/VC:N/VI:N/VA:N/SC:L/SI:L/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151150"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/twentyhq/twenty/pull/32964"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/twentyhq/twenty/commit/8207a5f7359f000113d574936eea4ce39935e4df"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/twentyhq/twenty/blob/twenty/v2.71.2/packages/twenty-front/src/pages/auth/Authorize.tsx#L229-L233"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/twentyhq/twenty/blob/twenty/v2.71.2/packages/twenty-server/src/engine/core-modules/application/application-oauth/controllers/oauth-registration.controller.ts#L54-L73"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/twentyhq/twenty/blob/twenty/v2.71.2/packages/twenty-server/src/engine/core-modules/auth/utils/validate-redirect-uri.util.ts#L18-L28"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/twenty-1.19.0-through-2.71.2-xss-via-javascript-loopback-oauth-redirect-uri"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-79"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-14T02:17:44Z"
+  }
+}

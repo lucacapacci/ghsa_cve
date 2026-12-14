@@ -1,0 +1,64 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-pcm9-57fg-cwjw",
+  "modified": "2026-12-14T12:32:33Z",
+  "published": "2026-12-14T12:32:32Z",
+  "aliases": [
+    "CVE-2026-151099"
+  ],
+  "details": "A vulnerability was found in modified eCommerce Shopsoftware 3.3.0. This affects an unknown function of the file admin/includes/modules/products_tags.php of the component Product Tags. Performing a manipulation of the argument option_order_by results in sql injection. Remote exploitation of the attack is possible. The exploit has been made public and could be used. The patch is named 14650f4892dcb93d1b42073222f85ad50b90309b. Applying a patch is the recommended action to fix this issue.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:L/I:L/A:L"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:L/VI:L/VA:L/SC:N/SI:N/SA:N/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151099"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/modified-shop/modified-shop/pull/3343"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/modified-shop/modified-shop/commit/14650f4892dcb93d1b42073222f85ad50b90309b"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/Enzofmlg/portifolio/blob/main/advisory/advisory_SQL%20Injection%20(Time-Based%20Blind).md"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/cve/CVE-2026-151099"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/submit/1093817"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/vuln/457246"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/vuln/457246/cti"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-74"
+    ],
+    "severity": "LOW",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-14T11:19:36Z"
+  }
+}

@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-6grf-gchc-fjvg",
-  "modified": "2026-10-23T15:31:32Z",
+  "modified": "2026-12-14T12:31:20Z",
   "published": "2026-10-23T15:31:32Z",
   "aliases": [
     "CVE-2026-98966"
@@ -13,6 +13,10 @@
     {
       "type": "ADVISORY",
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-98966"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/05f220249e1f0c534a35360f807d512374652745"
     },
     {
       "type": "WEB",

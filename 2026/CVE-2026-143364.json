@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-f78g-4cwq-4vc4",
-  "modified": "2026-12-03T12:31:13Z",
+  "modified": "2026-12-14T12:31:45Z",
   "published": "2026-12-03T12:31:13Z",
   "aliases": [
     "CVE-2026-143364"
@@ -13,6 +13,14 @@
     {
       "type": "ADVISORY",
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143364"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/3531a64e2a74d6213dc53126f99fe5b66af0ff55"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/4da40c24c72775eab9b4ec5c6deaa6b57afd42f5"
     },
     {
       "type": "WEB",

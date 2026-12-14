@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-69ch-wm32-w5g8",
-  "modified": "2026-10-24T15:32:46Z",
+  "modified": "2026-12-14T12:31:18Z",
   "published": "2026-10-09T09:31:05Z",
   "aliases": [
     "CVE-2026-98376"
@@ -22,6 +22,10 @@
     {
       "type": "WEB",
       "url": "https://git.kernel.org/stable/c/593980175389a05793f6060aa20e626330960395"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/babcfa733e53c39808d429e0ad81b6df6c5f427b"
     }
   ],
   "database_specific": {

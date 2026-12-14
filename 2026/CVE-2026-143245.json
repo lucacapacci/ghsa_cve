@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-4ppp-fvrq-wgx8",
-  "modified": "2026-12-03T12:31:09Z",
+  "modified": "2026-12-14T12:31:31Z",
   "published": "2026-12-03T12:31:09Z",
   "aliases": [
     "CVE-2026-143245"
@@ -25,6 +25,10 @@
     {
       "type": "WEB",
       "url": "https://git.kernel.org/stable/c/93e891850ce9ee92e788106341c18fc26591043e"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/f3c02955b7437c7deb12e3b90d4607d9acd3415c"
     }
   ],
   "database_specific": {

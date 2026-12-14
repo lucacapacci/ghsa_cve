@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-jrpc-9wvg-qjfj",
-  "modified": "2026-12-07T15:31:22Z",
+  "modified": "2026-12-14T12:32:03Z",
   "published": "2026-12-07T03:31:13Z",
   "aliases": [
     "CVE-2026-143655"
@@ -18,6 +18,10 @@
     {
       "type": "ADVISORY",
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143655"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/19006a680d15d93086c901a92affa33d2e4c2a95"
     },
     {
       "type": "WEB",

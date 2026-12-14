@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-c5mq-vq3g-756p",
-  "modified": "2026-12-07T03:31:19Z",
+  "modified": "2026-12-14T12:32:06Z",
   "published": "2026-12-07T03:31:19Z",
   "aliases": [
     "CVE-2026-143686"
@@ -13,6 +13,14 @@
     {
       "type": "ADVISORY",
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143686"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/1fe41955e69f71a51fc74861eed0f6966bb72d94"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/2d831507e6cd8142ffe9a6e74e1e03955195ed67"
     },
     {
       "type": "WEB",

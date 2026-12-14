@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-xq9j-r58r-r55p",
-  "modified": "2026-08-04T18:31:29Z",
+  "modified": "2026-12-14T12:31:15Z",
   "published": "2026-08-04T18:31:29Z",
   "aliases": [
     "CVE-2026-18790"
@@ -30,6 +30,10 @@
     {
       "type": "WEB",
       "url": "https://github.com/user-attachments/files/28907371/poc.zip"
+    },
+    {
+      "type": "WEB",
+      "url": "https://gitlab.com/systerel/S2OPC/-/releases/S2OPC_Toolkit_1.7.4"
     },
     {
       "type": "WEB",

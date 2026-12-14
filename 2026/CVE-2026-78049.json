@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-cq93-frxj-593v",
-  "modified": "2026-08-23T00:30:22Z",
+  "modified": "2026-12-14T12:31:17Z",
   "published": "2026-08-23T00:30:22Z",
   "aliases": [
     "CVE-2026-78049"
@@ -34,6 +34,10 @@
     {
       "type": "WEB",
       "url": "https://gitlab.com/systerel/S2OPC/-/merge_requests/1826"
+    },
+    {
+      "type": "WEB",
+      "url": "https://gitlab.com/systerel/S2OPC/-/releases/S2OPC_Toolkit_1.7.4"
     },
     {
       "type": "WEB",

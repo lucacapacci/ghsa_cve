@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-fj5x-x637-fp27",
-  "modified": "2026-12-07T03:31:09Z",
+  "modified": "2026-12-14T12:32:00Z",
   "published": "2026-12-07T03:31:08Z",
   "aliases": [
     "CVE-2026-143630"
@@ -25,6 +25,10 @@
     {
       "type": "WEB",
       "url": "https://git.kernel.org/stable/c/488a162df6babb6ec9cfcf0c34ab030878109019"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/91b581f89ea212fa4a67c3caf6ad1093bfd8df73"
     },
     {
       "type": "WEB",

@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-j365-j246-5hmg",
-  "modified": "2026-09-18T18:31:25Z",
+  "modified": "2026-12-14T12:31:18Z",
   "published": "2026-09-17T18:31:49Z",
   "aliases": [
     "CVE-2026-90059"
@@ -22,6 +22,10 @@
     {
       "type": "WEB",
       "url": "https://git.kernel.org/stable/c/23680bf5f8c69c923546b84a8e6c401bef8b88fe"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/2729c87b9b3d3263565a2cdbda1342002de6ad26"
     },
     {
       "type": "WEB",

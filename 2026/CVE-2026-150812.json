@@ -1,0 +1,66 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-4rp6-vqjg-j553",
+  "modified": "2026-12-14T09:30:35Z",
+  "published": "2026-12-14T09:30:34Z",
+  "aliases": [
+    "CVE-2026-150812"
+  ],
+  "details": "A weakness has been identified in wassim249 fastapi-langgraph-agent-production-ready-template up to 8acf495ad9c64a7cc8af95e06c0494e486ab91d2. This affects an unknown function of the file docker-compose.yml of the component JWT authentication. Executing a manipulation can lead to use of hard-coded cryptographic key\n . The attack may be performed from remote. The exploit has been made available to the public and could be used for attacks. This product utilizes a rolling release system for continuous delivery, and as such, version information for affected or updated releases is not disclosed. This patch is called 3aa4112934311379d7c59d3fae610f18d38a942c. Applying a patch is advised to resolve this issue.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:L/A:L"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:L/VA:L/SC:N/SI:N/SA:N/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150812"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/wassim249/fastapi-langgraph-agent-production-ready-template/issues/94"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/wassim249/fastapi-langgraph-agent-production-ready-template/pull/95"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/wassim249/fastapi-langgraph-agent-production-ready-template/commit/3aa4112934311379d7c59d3fae610f18d38a942c"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/wassim249/fastapi-langgraph-agent-production-ready-template"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/cve/CVE-2026-150812"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/submit/1122416"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/vuln/457169"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/vuln/457169/cti"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-14T08:17:41Z"
+  }
+}

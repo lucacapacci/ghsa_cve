@@ -1,0 +1,64 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-jxq4-jj6g-7hvx",
+  "modified": "2026-12-14T03:31:17Z",
+  "published": "2026-12-14T03:31:16Z",
+  "aliases": [
+    "CVE-2026-151147"
+  ],
+  "details": "Pangolin 1.25.0-rc.0 before 1.28.0 contains an inefficient regular expression complexity vulnerability in matchesPath() that compiles redirect regex matchPath values without backtracking guards. Attackers with createRedirect or updateRedirect privileges can store nested-quantifier patterns and send unauthenticated crafted paths to block the Node.js event loop, stalling request verification for all organizations.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "WEB",
+      "url": "https://github.com/fosrl/pangolin/security/advisories/GHSA-q435-g5g9-3j59"
+    },
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151147"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/fosrl/pangolin/commit/665935a072f06c0c65c268c4572abea83c37fffc"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/fosrl/pangolin/blob/1.27.2/server/lib/traefik/rule.ts#L120-L131"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/fosrl/pangolin/blob/1.27.2/server/routers/badger/verifySession.ts#L1117-L1135"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/fosrl/pangolin/blob/1.27.2/server/routers/badger/verifySession.ts#L218-L222"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/fosrl/pangolin/releases/tag/1.28.0"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/pangolin-1.25.0-rc.0-before-1.28.0-redos-via-redirect-matchpath"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-1333"
+    ],
+    "severity": "HIGH",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-14T02:17:44Z"
+  }
+}

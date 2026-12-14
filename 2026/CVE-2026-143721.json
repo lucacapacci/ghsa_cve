@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-8q37-crwp-cx84",
-  "modified": "2026-12-07T03:31:27Z",
+  "modified": "2026-12-14T12:32:12Z",
   "published": "2026-12-07T03:31:26Z",
   "aliases": [
     "CVE-2026-143721"
@@ -16,6 +16,14 @@
     },
     {
       "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/045ffb6777c53d4b0ad06a43f548ad0165261d93"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/1cca6d41dc1e4bc487e05f70d2db4ca3eb8e90b8"
+    },
+    {
+      "type": "WEB",
       "url": "https://git.kernel.org/stable/c/2d8b3d9b210a388129e41757372d70c66ae20a5b"
     },
     {
@@ -25,6 +33,10 @@
     {
       "type": "WEB",
       "url": "https://git.kernel.org/stable/c/b30980efa96d94fbca2d906749e6ec0300afa49d"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/f550821130887e7d91357a010e8dce26d8c45b53"
     }
   ],
   "database_specific": {

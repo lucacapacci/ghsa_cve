@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-8r46-mpqc-hfgc",
-  "modified": "2026-12-04T06:31:08Z",
+  "modified": "2026-12-14T12:31:24Z",
   "published": "2026-12-03T12:31:06Z",
   "aliases": [
     "CVE-2026-143138"
@@ -34,6 +34,10 @@
     {
       "type": "WEB",
       "url": "https://git.kernel.org/stable/c/6e5f08e089b690f1420b57daf03c7508b47a5a8d"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/720f625426f5a125bc15e16bf90ee6a0ea621b39"
     }
   ],
   "database_specific": {
