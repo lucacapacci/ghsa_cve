@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-9wgq-p7xw-2h93",
+  "modified": "2026-12-13T12:30:29Z",
+  "published": "2026-12-13T12:30:29Z",
+  "aliases": [
+    "CVE-2026-150633"
+  ],
+  "details": "A vulnerability was found in top-think ThinkPHP up to 8.1.4. This impacts the function __construct of the file src/think/Request.php. Performing a manipulation results in allocation of resources. The attack may be initiated remotely. The exploit has been made public and could be used. The project was informed of the problem early through an issue report but has not responded yet.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:L"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:L/SC:N/SI:N/SA:N/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150633"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/top-think/framework/issues/3214"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/cve/CVE-2026-150633"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/submit/1108058"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/vuln/456994"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/vuln/456994/cti"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-400"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-13T10:19:04Z"
+  }
+}

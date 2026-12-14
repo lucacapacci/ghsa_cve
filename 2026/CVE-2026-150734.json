@@ -1,0 +1,64 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-rp7m-67fp-588g",
+  "modified": "2026-12-13T18:30:34Z",
+  "published": "2026-12-13T18:30:33Z",
+  "aliases": [
+    "CVE-2026-150734"
+  ],
+  "details": "A weakness has been identified in pinpoint-apm pinpoint up to 4.0.1. This issue affects some unknown processing of the file collector/src/main/resources/application.yml of the component Collector. This manipulation causes missing authentication. The attack is possible to be carried out remotely. The exploit has been made available to the public and could be used for attacks. The pull request to fix this issue awaits acceptance.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:L/A:L"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:L/VA:L/SC:N/SI:N/SA:N/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150734"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/pinpoint-apm/pinpoint/issues/14729"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/pinpoint-apm/pinpoint/pull/14736"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/pinpoint-apm/pinpoint"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/cve/CVE-2026-150734"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/submit/1114068"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/vuln/457088"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/vuln/457088/cti"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-287"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-13T17:18:12Z"
+  }
+}

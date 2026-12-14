@@ -1,0 +1,60 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-2676-vfhg-cr8j",
+  "modified": "2026-12-13T12:30:31Z",
+  "published": "2026-12-13T12:30:30Z",
+  "aliases": [
+    "CVE-2026-150696"
+  ],
+  "details": "A vulnerability was identified in SourceCodester Secured E-Voting System 1.0. This affects an unknown function of the file candidate_signup.php of the component Candidate Registration. Such manipulation of the argument candidate_photo leads to unrestricted upload. The attack may be performed from remote. The exploit is publicly available and might be used.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:L/A:L"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:L/VI:L/VA:L/SC:N/SI:N/SA:N/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150696"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/qwer1230011108/vuln-reports/blob/main/e-voting/02-%E4%BB%BB%E6%84%8F%E6%96%87%E4%BB%B6%E4%B8%8A%E4%BC%A0RCE-%E7%99%BB%E5%BD%95%E7%94%A8%E6%88%B7.md"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/cve/CVE-2026-150696"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/submit/1112660"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/vuln/457059"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/vuln/457059/cti"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.sourcecodester.com"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-284"
+    ],
+    "severity": "LOW",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-13T12:17:54Z"
+  }
+}

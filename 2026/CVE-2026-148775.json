@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-wmhr-gc3w-2wq7",
+  "modified": "2026-12-13T12:30:25Z",
+  "published": "2026-12-13T12:30:25Z",
+  "aliases": [
+    "CVE-2026-148775"
+  ],
+  "details": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in WP Wham Custom Price Labels for WooCommerce woocommerce-custom-price-label allows Stored XSS.This issue affects Custom Price Labels for WooCommerce: from n/a before 2.5.16.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:L"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-148775"
+    },
+    {
+      "type": "WEB",
+      "url": "https://patchstack.com/database/wordpress/plugin/woocommerce-custom-price-label/vulnerability/wordpress-custom-price-labels-for-woocommerce-plugin-2-5-16-cross-site-scripting-xss-vulnerability?_s_id=cve"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-79"
+    ],
+    "severity": "HIGH",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-13T10:19:00Z"
+  }
+}

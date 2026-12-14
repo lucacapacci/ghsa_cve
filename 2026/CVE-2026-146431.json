@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-9q88-gf34-vpp5",
-  "modified": "2026-12-12T00:31:10Z",
+  "modified": "2026-12-13T21:31:04Z",
   "published": "2026-12-09T21:33:21Z",
   "aliases": [
     "CVE-2026-146431"
@@ -45,11 +45,23 @@
     },
     {
       "type": "WEB",
+      "url": "https://lists.debian.org/debian-lts-announce/2026/12/msg00028.html"
+    },
+    {
+      "type": "WEB",
+      "url": "https://lists.debian.org/debian-lts-announce/2026/12/msg00029.html"
+    },
+    {
+      "type": "WEB",
       "url": "https://matt.ucc.asn.au/dropbear/CHANGES"
     },
     {
       "type": "WEB",
       "url": "http://www.openwall.com/lists/oss-security/2026/12/11/4"
+    },
+    {
+      "type": "WEB",
+      "url": "http://www.openwall.com/lists/oss-security/2026/12/13/2"
     }
   ],
   "database_specific": {

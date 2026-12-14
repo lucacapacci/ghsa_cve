@@ -1,0 +1,52 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-8wf9-wpj8-7c83",
+  "modified": "2026-12-13T12:30:30Z",
+  "published": "2026-12-13T12:30:29Z",
+  "aliases": [
+    "CVE-2026-150693"
+  ],
+  "details": "A vulnerability has been found in yangzongzhuan RuoYi-Cloud up to 3.6.8. Impacted is an unknown function. The manipulation leads to session expiration. Remote exploitation of the attack is possible. The exploit has been disclosed to the public and may be used.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:L/A:L"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:L/VI:L/VA:L/SC:N/SI:N/SA:N/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150693"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/cve/CVE-2026-150693"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/submit/1112190"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/vuln/457056"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/vuln/457056/cti"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-613"
+    ],
+    "severity": "LOW",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-13T11:17:44Z"
+  }
+}
