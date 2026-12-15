@@ -1,0 +1,44 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-34jq-m4p3-8v4g",
+  "modified": "2026-12-15T00:33:23Z",
+  "published": "2026-12-15T00:33:22Z",
+  "aliases": [
+    "CVE-2026-151929"
+  ],
+  "details": "BaaRai ARTEX before 0.7.1 contains an incomplete denylist in alwaysAllowDenylist that omits git and cmake, allowing argv allow rules to skip approval for code-executing commands. Attackers can leverage an always-allow rule for cmake or git to run cmake -P scripts or git -c alias commands without human approval.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:L/I:L/A:N"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:L/VI:L/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "WEB",
+      "url": "https://github.com/BaaRai/ARTEX/security/advisories/GHSA-3rm5-h777-mmhw"
+    },
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151929"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/baarai-artex-before-0.7.1-approval-bypass-via-incomplete-always-allow-denylist"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-184"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-14T22:19:28Z"
+  }
+}

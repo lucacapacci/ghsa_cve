@@ -1,0 +1,44 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-373g-hmgq-6533",
+  "modified": "2026-12-14T15:31:22Z",
+  "published": "2026-12-14T15:31:21Z",
+  "aliases": [
+    "CVE-2026-151510"
+  ],
+  "details": "Axios 0.20.0 before 0.35.0 and 1.0.0 before 1.21.0 undercount request body size on the default redirect-capable Node.js HTTP/1 transport, because follow-redirects enforces maxBodyLength using UTF-16 code units while Node.js writes UTF-8 bytes. Attackers whose multibyte text an application relays through a string-emitting stream can push roughly three times the configured byte limit to the destination before rejection, consuming excess bandwidth or upload quota.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:L"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:L/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "WEB",
+      "url": "https://github.com/axios/axios/security/advisories/GHSA-h3x3-jpp4-wjp8"
+    },
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151510"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/axios-before-0.35.0-and-1.21.0-maxbodylength-bypass-via-string-streams"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-400"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-14T15:18:08Z"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-953r-9mvg-m75r",
+  "modified": "2026-12-14T15:31:10Z",
+  "published": "2026-12-14T15:31:10Z",
+  "aliases": [
+    "CVE-2026-59699"
+  ],
+  "details": "Apache StreamPipes hardens method-level authorization checks on several REST resources. These allowed an authenticated low-privilege user to access operations, including function registry, mail, and shared template endpoints, that should require stronger authorization.\n\n\n\nThis issue affects Apache StreamPipes: from through 0.98.0.\n\n\n\nUsers are recommended to upgrade to version 0.99.0, which fixes the issue.",
+  "severity": [],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-59699"
+    },
+    {
+      "type": "WEB",
+      "url": "https://lists.apache.org/thread.html/7o48kvphrozgmqpgllmg40crcjfpj634"
+    },
+    {
+      "type": "WEB",
+      "url": "http://www.openwall.com/lists/oss-security/2026/12/11/28"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-862"
+    ],
+    "severity": null,
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-14T13:17:55Z"
+  }
+}

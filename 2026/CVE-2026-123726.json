@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-hx2q-j9j7-c6p9",
+  "modified": "2026-12-14T18:32:11Z",
+  "published": "2026-12-14T18:32:10Z",
+  "aliases": [
+    "CVE-2026-123726"
+  ],
+  "details": "Missing origin validation in WebSockets in the /websocket/ endpoint in Posit Shiny for Python allows a remote unauthenticated attacker to open an application session from an unrelated origin and invoke server-side callbacks via a cross-origin WebSocket connection opened by a page the victim visits.",
+  "severity": [
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:L/VI:L/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:Y/R:X/V:D/RE:M/U:Amber"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123726"
+    },
+    {
+      "type": "WEB",
+      "url": "https://docs.posit.co/announcements/posts/PSA-2026-0006.html"
+    },
+    {
+      "type": "WEB",
+      "url": "https://trust.posit.co"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-1385"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-14T18:19:42Z"
+  }
+}

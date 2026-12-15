@@ -1,0 +1,44 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-5xg5-rj25-p57q",
+  "modified": "2026-12-15T00:33:10Z",
+  "published": "2026-12-15T00:33:10Z",
+  "aliases": [
+    "CVE-2026-151884"
+  ],
+  "details": "BaaRai ARTEX before 0.7.2 contains a path traversal vulnerability that allows attackers to write files into traffic/_delete_staging because the workspace API omits it from denied prefixes. Attackers can plant a crafted journal.json processed by RecoverHostDeleteStages at startup to inject files into protected subtrees, escape via symlinks with root privileges, delete indexed hosts, or block server startup.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "WEB",
+      "url": "https://github.com/BaaRai/ARTEX/security/advisories/GHSA-8539-g4w3-pxwv"
+    },
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151884"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/baarai-artex-before-0.7.2-path-traversal-via-traffic-delete-staging-journal-injection"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-22"
+    ],
+    "severity": "HIGH",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-14T22:19:21Z"
+  }
+}

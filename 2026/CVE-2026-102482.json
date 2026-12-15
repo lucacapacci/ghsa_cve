@@ -1,0 +1,35 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-m8jw-364c-gvg3",
+  "modified": "2026-12-14T15:30:55Z",
+  "published": "2026-12-14T15:30:55Z",
+  "aliases": [
+    "CVE-2026-102482"
+  ],
+  "details": "When OAuth login is enabled, accounts provisioned from identity provider claims were not checked for conflicts with existing accounts.\nA user of the configured identity provider could be authenticated as an existing account.\n\nThis issue affects Apache StreamPipes: from 0.97.0 before 0.99.0.\n\nUsers are recommended to upgrade to version 0.99.0, which fixes the issue. Administrators should also check for duplicate accounts with the same username.",
+  "severity": [],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-102482"
+    },
+    {
+      "type": "WEB",
+      "url": "https://lists.apache.org/thread.html/03o0rhbqlkxfvnm32j3dpo54gxh53g4q"
+    },
+    {
+      "type": "WEB",
+      "url": "http://www.openwall.com/lists/oss-security/2026/12/11/31"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-290"
+    ],
+    "severity": null,
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-14T13:17:44Z"
+  }
+}

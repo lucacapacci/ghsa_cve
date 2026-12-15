@@ -1,0 +1,44 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-cj3x-fxxx-ccv3",
+  "modified": "2026-12-15T00:33:19Z",
+  "published": "2026-12-15T00:33:19Z",
+  "aliases": [
+    "CVE-2026-151923"
+  ],
+  "details": "BaaRai ARTEX before 0.7.1 contains local secret exposure and target-gate bypass vulnerabilities that allow agent subprocesses and local users to access server secrets in non-root installations. Attackers can induce agent commands to read jwt.key, secret.key, and the world-readable config.json database password, or use custom Python tools to reach unapproved targets.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "WEB",
+      "url": "https://github.com/BaaRai/ARTEX/security/advisories/GHSA-8g8c-cj8r-3x3m"
+    },
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151923"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/baarai-artex-before-0.7.1-local-secret-exposure-and-target-gate-bypass"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-732"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-14T22:19:27Z"
+  }
+}

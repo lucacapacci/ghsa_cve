@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-9mg3-23c3-x7gf",
+  "modified": "2026-12-15T00:32:13Z",
+  "published": "2026-12-15T00:32:12Z",
+  "aliases": [
+    "CVE-2026-114016"
+  ],
+  "details": "A permissions issue was addressed with additional restrictions. This issue is fixed in iOS 26.7.4 and iPadOS 26.7.4, iOS 27.3 and iPadOS 27.3, macOS Golden Gate 27.3, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4. An app may be able to access user-sensitive data.",
+  "severity": [],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-114016"
+    },
+    {
+      "type": "WEB",
+      "url": "https://support.apple.com/en-us/150141"
+    },
+    {
+      "type": "WEB",
+      "url": "https://support.apple.com/en-us/150142"
+    },
+    {
+      "type": "WEB",
+      "url": "https://support.apple.com/en-us/150143"
+    },
+    {
+      "type": "WEB",
+      "url": "https://support.apple.com/en-us/150144"
+    },
+    {
+      "type": "WEB",
+      "url": "https://support.apple.com/en-us/150145"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [],
+    "severity": null,
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-14T22:18:14Z"
+  }
+}

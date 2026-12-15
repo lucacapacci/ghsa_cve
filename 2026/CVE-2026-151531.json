@@ -1,0 +1,44 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-vmff-x9x4-59rx",
+  "modified": "2026-12-14T15:31:26Z",
+  "published": "2026-12-14T15:31:26Z",
+  "aliases": [
+    "CVE-2026-151531"
+  ],
+  "details": "pnpm from 11.5.3 before 11.28.5 contains a verification bypass that lets attackers evade tarball URL binding by wrapping attacker tarballs in variations resolutions within pnpm-lock.yaml. Attackers can submit a crafted lockfile impersonating an allowBuilds-approved package like esbuild, causing CI/CD pnpm install to run malicious lifecycle scripts.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:H"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:P/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "WEB",
+      "url": "https://github.com/pnpm/pnpm/security/advisories/GHSA-vhr2-359g-qgjm"
+    },
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151531"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/pnpm-from-11.5.3-before-11.28.5-lockfile-verifier-bypass-via-variations-resolution"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-829"
+    ],
+    "severity": "HIGH",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-14T15:18:13Z"
+  }
+}

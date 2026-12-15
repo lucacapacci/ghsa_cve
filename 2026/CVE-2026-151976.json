@@ -1,0 +1,52 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-25qj-fqj2-7crq",
+  "modified": "2026-12-15T00:33:30Z",
+  "published": "2026-12-15T00:33:30Z",
+  "aliases": [
+    "CVE-2026-151976"
+  ],
+  "details": "GPAC MP4Box through 26.07.0 contains a NULL pointer dereference vulnerability in gf_filter_pid_send_event_downstream() in src/filter_core/filter_pid.c that dereferences detached PID filter pointers. Attackers can supply a crafted scene imported with MP4Box -add whose STOP event reset leaves a detached destination, crashing MP4Box and causing denial of service.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:N/I:N/A:H"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:P/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151976"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/gpac/gpac/issues/4146"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/gpac/gpac/commit/84ed88f01bebb7acaa8ea9c9dc46f1d4c4dae12e"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/gpac/gpac/blob/v26.07.0/src/filter_core/filter_pid.c#L8328-L8344"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/gpac-mp4box-through-26.07.0-null-pointer-dereference-in-gf-filter-pid-send-event-downstream"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-476"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-14T23:18:09Z"
+  }
+}

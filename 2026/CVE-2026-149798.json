@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-whw3-qjh4-cqrm",
-  "modified": "2026-12-10T21:34:26Z",
+  "modified": "2026-12-14T18:31:45Z",
   "published": "2026-12-10T21:34:25Z",
   "aliases": [
     "CVE-2026-149798"
@@ -42,6 +42,10 @@
     {
       "type": "WEB",
       "url": "https://github.com/eikek/sharry/blob/v1.17.0/modules/store/src/main/scala/sharry/store/records/RAliasMember.scala#L49-L62"
+    },
+    {
+      "type": "WEB",
+      "url": "https://hackmd.io/@hieund/sharry-alias-member-authz-bypass"
     },
     {
       "type": "WEB",

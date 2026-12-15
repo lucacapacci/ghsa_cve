@@ -1,0 +1,44 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-f4vg-6wq2-93jg",
+  "modified": "2026-12-14T15:31:26Z",
+  "published": "2026-12-14T15:31:25Z",
+  "aliases": [
+    "CVE-2026-151522"
+  ],
+  "details": "Axios 0.20.0 before 0.35.0 and 1.0.0 before 1.21.0 contains an uncontrolled recursion vulnerability in utils.merge(), which deep-copies plain-object params during config merging without a depth limit. Remote attackers can crash Node services that forward attacker-supplied, deeply nested JSON as params to method shortcuts like axios.get(), because the resulting RangeError is thrown before a Promise is returned and escapes .catch() handlers.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "WEB",
+      "url": "https://github.com/axios/axios/security/advisories/GHSA-mw39-9473-h7mr"
+    },
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151522"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/axios-from-0.20.0-before-0.35.0-denial-of-service-via-unbounded-params-merge"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-674"
+    ],
+    "severity": "HIGH",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-14T15:18:11Z"
+  }
+}

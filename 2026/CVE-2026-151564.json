@@ -1,0 +1,58 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-gjqw-c8jm-7g27",
+  "modified": "2026-12-15T09:30:30Z",
+  "published": "2026-12-15T09:30:29Z",
+  "aliases": [
+    "CVE-2026-151564"
+  ],
+  "details": "A vulnerability was identified in Tencent RapidJSON 1.1.0. The affected element is the function GenericSchemaValidator::AppendToken in the library include/rapidjson/schema.h of the component Schema Validation. The manipulation leads to integer overflow. The attack may be initiated remotely. The pull request to fix this issue awaits acceptance.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:L/A:L"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:L/VA:L/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151564"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/Tencent/rapidjson/pull/2432"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/Tencent/rapidjson"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/cve/CVE-2026-151564"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/submit/1124078"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/vuln/457464"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/vuln/457464/cti"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-15T07:17:54Z"
+  }
+}

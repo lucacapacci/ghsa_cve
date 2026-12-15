@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-2957-hf48-5hfp",
+  "modified": "2026-12-14T18:32:12Z",
+  "published": "2026-12-14T18:32:11Z",
+  "aliases": [
+    "CVE-2026-133833"
+  ],
+  "details": "In Progress ShareFile Storage Zones Controller v6.0.0 through v6.0.3, insufficient verification of the authenticity of WOPI access tokens allows a remote unauthenticated attacker to forge tokens that the WOPI service accepts, permitting unauthorized reading and modification of resources.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133833"
+    },
+    {
+      "type": "WEB",
+      "url": "https://support.sharefile.com/s/article/Security-vulnerability-fix-for-ShareFile-Storage-Zones-Controller-5-x-and-6-x-November-2026"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-287"
+    ],
+    "severity": "CRITICAL",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-14T18:19:46Z"
+  }
+}

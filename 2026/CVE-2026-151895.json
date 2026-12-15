@@ -1,0 +1,44 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-67pr-6rg6-3xrr",
+  "modified": "2026-12-15T00:33:14Z",
+  "published": "2026-12-15T00:33:13Z",
+  "aliases": [
+    "CVE-2026-151895"
+  ],
+  "details": "BaaRai ARTEX before 0.7.2 contains an incomplete fix in fuzzy_ip asset interception rules that allows agents to bypass block rules using equivalent expanded IPv6 spellings. Attackers can submit addresses like expanded loopback forms through the insert_assets handler to register blocked IPs as assets, though target-gate egress checks still apply.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:L/A:N"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:N/VI:L/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "WEB",
+      "url": "https://github.com/BaaRai/ARTEX/security/advisories/GHSA-5m26-hpxm-c3jq"
+    },
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151895"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/baarai-artex-before-0.7.2-asset-block-rule-bypass-via-ipv6-spellings"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-693"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-14T22:19:23Z"
+  }
+}

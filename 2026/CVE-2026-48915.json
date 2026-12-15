@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-pp3j-5f5c-7mrm",
+  "modified": "2026-12-14T18:32:22Z",
+  "published": "2026-12-14T18:32:21Z",
+  "aliases": [
+    "CVE-2026-48915"
+  ],
+  "details": "A heap buffer overflow was found in QEMU's UEFI variable JSON import. The parse_hexstr function does not reject odd-length hex strings, causing a one-byte write past the allocated buffer when importing a crafted varstore JSON file. An attacker who can supply a crafted JSON varstore file to QEMU could exploit this flaw to cause a denial of service or limited heap corruption.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:N/I:L/A:H"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-48915"
+    },
+    {
+      "type": "WEB",
+      "url": "https://access.redhat.com/security/cve/CVE-2026-48915"
+    },
+    {
+      "type": "WEB",
+      "url": "https://bugzilla.redhat.com/show_bug.cgi?id=2597996"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-122"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-14T18:20:16Z"
+  }
+}

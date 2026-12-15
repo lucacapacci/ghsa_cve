@@ -1,0 +1,60 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-59cc-hvvg-46mc",
+  "modified": "2026-12-15T00:33:11Z",
+  "published": "2026-12-15T00:33:10Z",
+  "aliases": [
+    "CVE-2026-151306"
+  ],
+  "details": "A weakness has been identified in D-Link DCS-6501LH 3.03.02. The affected element is the function HandleDlinkRTSP/RTSPSessionThread of the file /mnt/mtd/aoni_ipc of the component RTSP Server. This manipulation causes improper authentication. Remote exploitation of the attack is possible. The exploit has been made available to the public and could be used for attacks.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151306"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/dujiaode/D-Link/tree/main/dcs-6501lh/v3.03.02/DCS6501LH-F7"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/cve/CVE-2026-151306"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/submit/1122990"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/vuln/457376"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/vuln/457376/cti"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.dlink.com"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-287"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-14T22:19:20Z"
+  }
+}

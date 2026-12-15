@@ -1,0 +1,35 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-wh9w-7698-993c",
+  "modified": "2026-12-14T15:31:11Z",
+  "published": "2026-12-14T15:31:11Z",
+  "aliases": [
+    "CVE-2026-63049"
+  ],
+  "details": "Missing object-level authorization vulnerability in Apache StreamPipes Data Lake measurement writes allows an authenticated user with dataset write privileges to write data into measurements they do not have access to.\n\n\n\n\nThis issue affects Apache StreamPipes: from 0.98.0 before 0.99.0. \n\n\n\n\nUsers are recommended to upgrade to version 0.99.0, which fixes the issue.",
+  "severity": [],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-63049"
+    },
+    {
+      "type": "WEB",
+      "url": "https://lists.apache.org/thread.html/7s1dpo7hgsgh80ly2crq3pf23vd1t2rx"
+    },
+    {
+      "type": "WEB",
+      "url": "http://www.openwall.com/lists/oss-security/2026/12/11/29"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-639"
+    ],
+    "severity": null,
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-14T13:17:56Z"
+  }
+}

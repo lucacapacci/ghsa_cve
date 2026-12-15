@@ -1,0 +1,53 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-5wv2-96hw-jgcq",
+  "modified": "2026-12-15T00:31:50Z",
+  "published": "2026-12-15T00:31:49Z",
+  "aliases": [
+    "CVE-2026-112419"
+  ],
+  "details": "An out-of-bounds read was addressed with improved bounds checking. This issue is fixed in iOS 26.7.4 and iPadOS 26.7.4, iOS 27.2 and iPadOS 27.2, macOS Golden Gate 27.2, macOS Tahoe 26.7.4, tvOS 27.2, visionOS 27.2, watchOS 27.2. Processing a maliciously crafted image may result in disclosure of process memory.",
+  "severity": [],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-112419"
+    },
+    {
+      "type": "WEB",
+      "url": "https://support.apple.com/en-us/149230"
+    },
+    {
+      "type": "WEB",
+      "url": "https://support.apple.com/en-us/149521"
+    },
+    {
+      "type": "WEB",
+      "url": "https://support.apple.com/en-us/149524"
+    },
+    {
+      "type": "WEB",
+      "url": "https://support.apple.com/en-us/149525"
+    },
+    {
+      "type": "WEB",
+      "url": "https://support.apple.com/en-us/149526"
+    },
+    {
+      "type": "WEB",
+      "url": "https://support.apple.com/en-us/150142"
+    },
+    {
+      "type": "WEB",
+      "url": "https://support.apple.com/en-us/150144"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [],
+    "severity": null,
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-14T22:17:58Z"
+  }
+}

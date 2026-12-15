@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-6224-9cmr-pch2",
+  "modified": "2026-12-14T15:31:32Z",
+  "published": "2026-12-14T15:31:31Z",
+  "aliases": [
+    "CVE-2026-151650"
+  ],
+  "details": "Antiword before 0.38 contains an out-of-bounds read vulnerability in vGet6Stylesheet() and vGet8Stylesheet() in stylesheet.c that reads STSHI header and STD record fields without checking the lcbStshf-sized buffer bounds. Attackers can supply a crafted Word 6/7 or Word 97 document that, when converted, causes heap buffer over-reads and crashes antiword with a segmentation fault.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:N/I:N/A:H"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:P/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151650"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/grobian/antiword/commit/9c9c15828cc2bf2cdf0504b56602ba706d7e7261"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/grobian/antiword/blob/v0.37/stylesheet.c#L444-L478"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/grobian/antiword/blob/v0.37/stylesheet.c#L645-L662"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/grobian/antiword/releases/tag/v0.38"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/antiword-before-0.38-out-of-bounds-read-via-vget6stylesheet-and-vget8stylesheet"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-125"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-14T15:18:16Z"
+  }
+}

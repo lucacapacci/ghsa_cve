@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-fmfv-g752-pc5w",
-  "modified": "2026-12-14T12:32:37Z",
+  "modified": "2026-12-14T15:30:54Z",
   "published": "2026-12-14T12:32:37Z",
   "aliases": [
     "CVE-2026-149050"
@@ -22,6 +22,10 @@
     {
       "type": "WEB",
       "url": "https://lists.apache.org/thread.html/d10qj099pvj57r4ol8xqhfprw81md55x"
+    },
+    {
+      "type": "WEB",
+      "url": "http://www.openwall.com/lists/oss-security/2026/12/11/8"
     }
   ],
   "database_specific": {

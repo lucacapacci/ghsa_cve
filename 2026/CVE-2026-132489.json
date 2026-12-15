@@ -1,0 +1,33 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-h923-m8fx-rxxc",
+  "modified": "2026-12-15T00:32:45Z",
+  "published": "2026-12-15T00:32:44Z",
+  "aliases": [
+    "CVE-2026-132489"
+  ],
+  "details": "A permissions issue was addressed with improved validation. This issue is fixed in iOS 26.7.4 and iPadOS 26.7.4, iOS 27.3 and iPadOS 27.3. An app may be able to access information about a user’s contacts.",
+  "severity": [],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-132489"
+    },
+    {
+      "type": "WEB",
+      "url": "https://support.apple.com/en-us/150141"
+    },
+    {
+      "type": "WEB",
+      "url": "https://support.apple.com/en-us/150142"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [],
+    "severity": null,
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-14T22:18:34Z"
+  }
+}

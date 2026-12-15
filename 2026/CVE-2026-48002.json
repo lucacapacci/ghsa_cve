@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-qcj6-267c-q6cp",
+  "modified": "2026-12-14T15:31:10Z",
+  "published": "2026-12-14T15:31:09Z",
+  "aliases": [
+    "CVE-2026-48002"
+  ],
+  "details": "A heap out-of-bounds write vulnerability was found in QEMU. When the VNC server's lossy adaptive refresh is enabled and the display height is not a multiple of 64 pixels, the vnc_refresh_lossy_rect() function writes past the end of the VncState dirty bitmap array, leading to a denial of service (QEMU process crash).",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:C/C:N/I:N/A:H"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-48002"
+    },
+    {
+      "type": "WEB",
+      "url": "https://access.redhat.com/security/cve/CVE-2026-48002"
+    },
+    {
+      "type": "WEB",
+      "url": "https://bugzilla.redhat.com/show_bug.cgi?id=2597860"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-787"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-14T13:17:55Z"
+  }
+}

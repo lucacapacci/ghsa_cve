@@ -1,13 +1,18 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-5qrp-jxg3-6jcj",
-  "modified": "2026-12-11T06:30:34Z",
+  "modified": "2026-12-14T18:31:44Z",
   "published": "2026-12-11T06:30:34Z",
   "aliases": [
     "CVE-2026-115254"
   ],
   "details": "The RD Station WordPress plugin through 5.7.4 does not properly restrict access to one of its credential-returning AJAX actions, allowing any user with Contributor-level access or above to retrieve the site's stored RD Station OAuth access token, the server-side credential used to authenticate to the RD Station Marketing API.",
-  "severity": [],
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:N/A:N"
+    }
+  ],
   "affected": [],
   "references": [
     {
@@ -20,8 +25,10 @@
     }
   ],
   "database_specific": {
-    "cwe_ids": [],
-    "severity": null,
+    "cwe_ids": [
+      "CWE-200"
+    ],
+    "severity": "MODERATE",
     "github_reviewed": false,
     "github_reviewed_at": null,
     "nvd_published_at": "2026-12-11T06:18:11Z"

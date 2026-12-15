@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-9686-4jg7-g9h3",
-  "modified": "2026-12-02T21:31:39Z",
+  "modified": "2026-12-15T00:30:32Z",
   "published": "2026-11-09T18:32:01Z",
   "aliases": [
     "CVE-2026-19706"
@@ -22,6 +22,26 @@
     {
       "type": "WEB",
       "url": "https://access.redhat.com/errata/RHSA-2026:106950"
+    },
+    {
+      "type": "WEB",
+      "url": "https://access.redhat.com/errata/RHSA-2026:113671"
+    },
+    {
+      "type": "WEB",
+      "url": "https://access.redhat.com/errata/RHSA-2026:113676"
+    },
+    {
+      "type": "WEB",
+      "url": "https://access.redhat.com/errata/RHSA-2026:113687"
+    },
+    {
+      "type": "WEB",
+      "url": "https://access.redhat.com/errata/RHSA-2026:113696"
+    },
+    {
+      "type": "WEB",
+      "url": "https://access.redhat.com/errata/RHSA-2026:113701"
     },
     {
       "type": "WEB",

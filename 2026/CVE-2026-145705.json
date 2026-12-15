@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-grhg-ph4p-9cr6",
-  "modified": "2026-12-10T21:32:46Z",
+  "modified": "2026-12-14T21:31:19Z",
   "published": "2026-12-08T18:38:47Z",
   "aliases": [
     "CVE-2026-145705"
@@ -18,6 +18,10 @@
     {
       "type": "ADVISORY",
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145705"
+    },
+    {
+      "type": "WEB",
+      "url": "https://cert-portal.siemens.com/productcert/html/ssa-476645.html"
     },
     {
       "type": "WEB",

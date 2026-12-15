@@ -1,0 +1,35 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-qfvp-xr33-f97m",
+  "modified": "2026-12-14T18:32:11Z",
+  "published": "2026-12-14T18:32:10Z",
+  "aliases": [
+    "CVE-2026-126698"
+  ],
+  "details": "GearUps HyperV Router firmware contains a command injection vulnerability within the site-survey handler function, which will concatenate SSID data to a shell, enabling an attacker with WIFI range to perform RCE within any router in range.",
+  "severity": [],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-126698"
+    },
+    {
+      "type": "WEB",
+      "url": "https://article-cve-2026-126698.havce-github-io.pages.dev"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.gearupbooster.com/hyperev/web"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-78"
+    ],
+    "severity": null,
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-14T18:19:44Z"
+  }
+}

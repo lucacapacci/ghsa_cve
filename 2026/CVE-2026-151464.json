@@ -1,0 +1,60 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-p3f7-w75r-h2pp",
+  "modified": "2026-12-15T03:31:27Z",
+  "published": "2026-12-15T03:31:26Z",
+  "aliases": [
+    "CVE-2026-151464"
+  ],
+  "details": "A flaw has been found in rhysmorgan134 react-carplay up to 4.0.5. Affected by this issue is the function sendSettings of the file src/main/Socket.ts of the component Socket.IO Service. Executing a manipulation can lead to information disclosure. The attack may be launched remotely. The exploit has been published and may be used. The project was informed of the problem early through an issue report but has not responded yet.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151464"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/rhysmorgan134/react-carplay/issues/111"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/rhysmorgan134/react-carplay"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/cve/CVE-2026-151464"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/submit/1123100"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/vuln/457415"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/vuln/457415/cti"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-200"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-15T03:17:53Z"
+  }
+}

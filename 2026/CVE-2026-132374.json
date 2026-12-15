@@ -1,0 +1,33 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-5p7r-vxc9-chhc",
+  "modified": "2026-12-15T00:32:26Z",
+  "published": "2026-12-15T00:32:26Z",
+  "aliases": [
+    "CVE-2026-132374"
+  ],
+  "details": "A logic issue was addressed with improved checks. This issue is fixed in Safari 27.3, macOS Golden Gate 27.3. An app may bypass Gatekeeper checks.",
+  "severity": [],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-132374"
+    },
+    {
+      "type": "WEB",
+      "url": "https://support.apple.com/en-us/150143"
+    },
+    {
+      "type": "WEB",
+      "url": "https://support.apple.com/en-us/150149"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [],
+    "severity": null,
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-14T22:18:25Z"
+  }
+}

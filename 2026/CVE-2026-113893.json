@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-fw76-mp3r-5hcp",
+  "modified": "2026-12-15T00:32:04Z",
+  "published": "2026-12-15T00:32:03Z",
+  "aliases": [
+    "CVE-2026-113893"
+  ],
+  "details": "An out-of-bounds write issue was addressed with improved bounds checking. This issue is fixed in iOS 26.7.4 and iPadOS 26.7.4, iOS 27.3 and iPadOS 27.3, macOS Golden Gate 27.3, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4, visionOS 27.3. Processing a maliciously crafted USD file may lead to unexpected app termination.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:L"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-113893"
+    },
+    {
+      "type": "WEB",
+      "url": "https://support.apple.com/en-us/150141"
+    },
+    {
+      "type": "WEB",
+      "url": "https://support.apple.com/en-us/150142"
+    },
+    {
+      "type": "WEB",
+      "url": "https://support.apple.com/en-us/150143"
+    },
+    {
+      "type": "WEB",
+      "url": "https://support.apple.com/en-us/150144"
+    },
+    {
+      "type": "WEB",
+      "url": "https://support.apple.com/en-us/150145"
+    },
+    {
+      "type": "WEB",
+      "url": "https://support.apple.com/en-us/150148"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-787"
+    ],
+    "severity": "LOW",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-14T22:18:09Z"
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-4q2f-994x-f8gx",
+  "modified": "2026-12-15T00:33:28Z",
+  "published": "2026-12-15T00:33:27Z",
+  "aliases": [
+    "CVE-2026-151969"
+  ],
+  "details": "ION-DTN through 4.2.1-a.2 contains an improper validation of specified quantity vulnerability in the BPv7 IMC destinations extension block parser that allows unauthenticated remote attackers to crash the convergence-layer input daemon. Attackers can send a single bundle with an IMC block declaring zero destinations, causing imc_parse() to call MTAKE() with size zero and trigger an unrecoverable SDR error that terminates daemons like udpcli.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151969"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/nasa-jpl/ION-DTN/pull/160"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/nasa-jpl/ION-DTN/blob/ion-open-source-4.2.1-a.2/bpv7/library/ext/imc/imc.c#L202-L215"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/ion-dtn-through-4.2.1-a.2-denial-of-service-via-bpv7-imc-block-zero-destinations"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-1284"
+    ],
+    "severity": "HIGH",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-14T23:18:07Z"
+  }
+}

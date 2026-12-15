@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-pr96-94w5-mx2h",
-  "modified": "2026-04-16T22:34:30Z",
+  "modified": "2026-12-14T21:02:48Z",
   "published": "2026-04-16T22:34:30Z",
   "aliases": [
     "CVE-2026-6410"
@@ -46,6 +46,10 @@
     {
       "type": "ADVISORY",
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-6410"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/fastify/fastify-static/commit/9921faa7ffe4931f4bbd2d1a8b6d90e720081856"
     },
     {
       "type": "WEB",

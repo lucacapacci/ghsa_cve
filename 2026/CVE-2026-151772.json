@@ -1,0 +1,60 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-q9hj-7pwv-m599",
+  "modified": "2026-12-14T21:32:14Z",
+  "published": "2026-12-14T21:32:13Z",
+  "aliases": [
+    "CVE-2026-151772"
+  ],
+  "details": "RomM before 5.5.0-beta.2 contains an improper authentication vulnerability in get_current_active_user_from_openid_token() that links unlinked OIDC identities to existing password accounts by matching email. Attackers can set their account email to a provider user's email to inherit that user's role such as administrator, or use a provider identity with a matching email to hijack password accounts.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:R/S:U/C:H/I:H/A:H"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:P/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151772"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/rommapp/romm/pull/5815"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/rommapp/romm/commit/c2367176c5d6fa2cb86cfb819dc893498fb8f80f"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/rommapp/romm/blob/5.5.0-beta.1/backend/handler/auth/base_handler.py#L758-L781"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/rommapp/romm/blob/5.5.0-beta.1/backend/handler/auth/base_handler.py#L814-L831"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/rommapp/romm/releases/tag/5.5.0-beta.2"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/romm-before-5.5.0-beta.2-improper-authentication-via-oidc-email-fallback-account-linking"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-287"
+    ],
+    "severity": "HIGH",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-14T19:18:35Z"
+  }
+}

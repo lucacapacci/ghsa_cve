@@ -1,13 +1,18 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-r54r-8c5f-27fg",
-  "modified": "2026-12-12T06:30:59Z",
+  "modified": "2026-12-14T18:31:46Z",
   "published": "2026-12-12T06:30:58Z",
   "aliases": [
     "CVE-2026-121856"
   ],
   "details": "The Tích hợp Thanh Toán Quét Mã QR Code  WordPress plugin through 1.0.2 does not verify that the requester owns an order before returning its status, allowing unauthenticated visitors to read the status of any WooCommerce order and to enumerate which orders exist.",
-  "severity": [],
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N"
+    }
+  ],
   "affected": [],
   "references": [
     {
@@ -20,8 +25,10 @@
     }
   ],
   "database_specific": {
-    "cwe_ids": [],
-    "severity": null,
+    "cwe_ids": [
+      "CWE-200"
+    ],
+    "severity": "MODERATE",
     "github_reviewed": false,
     "github_reviewed_at": null,
     "nvd_published_at": "2026-12-12T06:18:53Z"

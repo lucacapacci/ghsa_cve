@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-3qpq-m954-rhfq",
-  "modified": "2026-12-10T21:34:06Z",
+  "modified": "2026-12-14T18:31:44Z",
   "published": "2026-12-10T21:34:05Z",
   "aliases": [
     "CVE-2026-100284"
@@ -30,6 +30,10 @@
     {
       "type": "WEB",
       "url": "https://wiki.exploitee.rs/index.php/Western_Digital_MyCloud#/cgi-bin/snmp_mgr.cgi"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.westerndigital.com/support/product-security/wdc-26004-security-advisory-for-my-cloud-os-3-device"
     },
     {
       "type": "WEB",

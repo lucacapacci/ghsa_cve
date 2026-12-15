@@ -1,0 +1,48 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-8j95-56qx-p55p",
+  "modified": "2026-12-14T18:32:15Z",
+  "published": "2026-12-14T18:32:14Z",
+  "aliases": [
+    "CVE-2026-146455"
+  ],
+  "details": "In Eclipse Mojarra versions 2.3.3.102 through 4.0.31, 4.1.0 through 4.1.22 and 5.0.0-M1 through 5.0.0-M14, several values are written into generated JavaScript between single quotes without escaping. This covers the target attribute of h:commandLink, the fragment attribute and the target URL of h:button, and the websocket URL of f:websocket, which is derived from the Host header of the request. When such a value holds attacker-controlled data, a single quote ends the string literal and the remainder runs as script in the browser of the victim.",
+  "severity": [
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:H/AT:N/PR:N/UI:A/VC:N/VI:N/VA:N/SC:L/SI:L/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146455"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/eclipse-ee4j/mojarra/commit/014dc642675ac243da6628b4fe7a699ca6184e08"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/eclipse-ee4j/mojarra/commit/fc3cf845839d278349c6de843bb7d50584e442cf"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/eclipse-ee4j/mojarra/commit/fd0c0b7472d54c6a5457b2bb9fb370ca8d528262"
+    },
+    {
+      "type": "WEB",
+      "url": "https://gitlab.eclipse.org/security/cve-assignment/-/work_items/720"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-79"
+    ],
+    "severity": "LOW",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-14T18:19:54Z"
+  }
+}

@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-w9qr-77fg-vpph",
-  "modified": "2026-12-10T21:32:43Z",
+  "modified": "2026-12-14T21:31:18Z",
   "published": "2026-12-08T18:38:14Z",
   "aliases": [
     "CVE-2026-142748"
@@ -18,6 +18,10 @@
     {
       "type": "ADVISORY",
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142748"
+    },
+    {
+      "type": "WEB",
+      "url": "https://cert-portal.siemens.com/productcert/html/ssa-476645.html"
     },
     {
       "type": "WEB",

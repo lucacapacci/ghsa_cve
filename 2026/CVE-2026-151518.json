@@ -1,0 +1,44 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-g7cx-wcwg-m93w",
+  "modified": "2026-12-14T15:31:25Z",
+  "published": "2026-12-14T15:31:25Z",
+  "aliases": [
+    "CVE-2026-151518"
+  ],
+  "details": "Axios from 1.7.8 before 1.21.0 contains an origin validation flaw in isURLSameOrigin that allows attackers to obtain XSRF tokens by injecting a cross-origin base element. Attackers who inject a base href can redirect relative Axios requests to their origin, receiving the X-XSRF-TOKEN header and weakening CSRF protection.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:L/I:N/A:N"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:P/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "WEB",
+      "url": "https://github.com/axios/axios/security/advisories/GHSA-v2qg-6486-r9rf"
+    },
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151518"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/axios-1.7.8-before-1.21.0-xsrf-token-disclosure-via-base-element"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-346"
+    ],
+    "severity": "LOW",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-14T15:18:10Z"
+  }
+}

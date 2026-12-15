@@ -1,0 +1,33 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-g6rr-g293-6q85",
+  "modified": "2026-12-15T00:32:32Z",
+  "published": "2026-12-15T00:32:31Z",
+  "aliases": [
+    "CVE-2026-132414"
+  ],
+  "details": "A file quarantine bypass was addressed with additional checks. This issue is fixed in macOS Golden Gate 27.3, macOS Tahoe 26.7.4. An archive may be able to bypass Gatekeeper.",
+  "severity": [],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-132414"
+    },
+    {
+      "type": "WEB",
+      "url": "https://support.apple.com/en-us/150143"
+    },
+    {
+      "type": "WEB",
+      "url": "https://support.apple.com/en-us/150144"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [],
+    "severity": null,
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-14T22:18:28Z"
+  }
+}

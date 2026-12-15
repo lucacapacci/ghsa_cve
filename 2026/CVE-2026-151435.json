@@ -1,0 +1,68 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-q3gw-3wrx-r2rc",
+  "modified": "2026-12-15T03:31:24Z",
+  "published": "2026-12-15T03:31:23Z",
+  "aliases": [
+    "CVE-2026-151435"
+  ],
+  "details": "A vulnerability was found in BlueBubblesApp bluebubbles-server up to 1.9.9. Impacted is the function saveAttachment/copyAttachment of the file packages/server/src/server/fileSystem/index.ts of the component Filesystem Attachment Handler. Performing a manipulation of the argument name/attachmentName results in path traversal. The attack is possible to be carried out remotely. The exploit has been made public and could be used. Upgrading to version 1.9.10 is recommended to address this issue. The patch is named 8449c25d75e7f5bd5567e5a68b22bfc83e137f7e. It is recommended to upgrade the affected component.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:L/A:L"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:L/VI:L/VA:L/SC:N/SI:N/SA:N/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151435"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/BlueBubblesApp/bluebubbles-server/issues/861"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/BlueBubblesApp/bluebubbles-server/commit/8449c25d75e7f5bd5567e5a68b22bfc83e137f7e"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/BlueBubblesApp/bluebubbles-server"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/BlueBubblesApp/bluebubbles-server/releases/tag/v1.9.10"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/cve/CVE-2026-151435"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/submit/1123092"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/vuln/457408"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/vuln/457408/cti"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-22"
+    ],
+    "severity": "LOW",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-15T02:19:47Z"
+  }
+}

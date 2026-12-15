@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-ww6p-94xh-4rqm",
+  "modified": "2026-12-14T15:31:19Z",
+  "published": "2026-12-14T15:31:18Z",
+  "aliases": [
+    "CVE-2026-151461"
+  ],
+  "details": "Keycloak is an open-source identity and access management solution. A flaw was found in how Keycloak handles SAML requests when acting as an identity provider. If a client is configured to require signatures, Keycloak may incorrectly validate a completely unsigned request if it contains a signed piece of data (an assertion) hidden inside it. An attacker can use this to send forged logout commands, allowing them to prematurely end the sessions of other users if they can obtain certain non-public session identifiers.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:N/I:N/A:L"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151461"
+    },
+    {
+      "type": "WEB",
+      "url": "https://access.redhat.com/security/cve/CVE-2026-151461"
+    },
+    {
+      "type": "WEB",
+      "url": "https://bugzilla.redhat.com/show_bug.cgi?id=2597920"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-347"
+    ],
+    "severity": "LOW",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-14T15:18:05Z"
+  }
+}

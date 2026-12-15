@@ -1,0 +1,35 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-hwrr-99qr-8543",
+  "modified": "2026-12-14T15:30:57Z",
+  "published": "2026-12-14T15:30:57Z",
+  "aliases": [
+    "CVE-2026-129458"
+  ],
+  "details": "Incorrect Authorization in Apache StreamPipes allows an authenticated user with adapter-write privileges to modify another user's adapter. The update endpoint checks access using a stream identifier supplied in the request, while updating the adapter identified independently in the same request. A caller able to supply the target adapter identifiers can substitute a permitted stream identifier and bypass the intended object-level check. \n\nThis issue affects Apache StreamPipes: from 0.97.0 before 0.99.0.\n\nUsers are recommended to upgrade to version 0.99.0, which fixes the issue.",
+  "severity": [],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-129458"
+    },
+    {
+      "type": "WEB",
+      "url": "https://lists.apache.org/thread.html/vl0svl1rhwll5df4sssg0b2zpj3gqo42"
+    },
+    {
+      "type": "WEB",
+      "url": "http://www.openwall.com/lists/oss-security/2026/12/11/16"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-639"
+    ],
+    "severity": null,
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-14T13:17:46Z"
+  }
+}

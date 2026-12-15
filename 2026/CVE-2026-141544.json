@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-c3rg-jwq9-3233",
-  "modified": "2026-12-02T21:14:18Z",
+  "modified": "2026-12-14T17:51:07Z",
   "published": "2026-12-02T21:14:18Z",
   "aliases": [
     "CVE-2026-141544"
@@ -38,7 +38,15 @@
   "references": [
     {
       "type": "WEB",
+      "url": "https://github.com/convex/convex-auth/security/advisories/GHSA-c3rg-jwq9-3233"
+    },
+    {
+      "type": "WEB",
       "url": "https://github.com/get-convex/convex-auth/security/advisories/GHSA-c3rg-jwq9-3233"
+    },
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141544"
     },
     {
       "type": "WEB",
@@ -56,6 +64,6 @@
     "severity": "HIGH",
     "github_reviewed": true,
     "github_reviewed_at": "2026-12-02T21:14:18Z",
-    "nvd_published_at": null
+    "nvd_published_at": "2026-12-11T23:17:49Z"
   }
 }

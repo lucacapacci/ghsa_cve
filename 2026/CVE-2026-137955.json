@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-5mff-4hvq-m2ch",
-  "modified": "2026-11-27T18:30:31Z",
+  "modified": "2026-12-14T15:30:37Z",
   "published": "2026-11-27T18:30:31Z",
   "aliases": [
     "CVE-2026-137955"
@@ -26,6 +26,10 @@
     {
       "type": "WEB",
       "url": "https://github.com/plantuml/plantuml/commit/6683a81a7ab74f5265a606fa3f81406c43c58bdb"
+    },
+    {
+      "type": "WEB",
+      "url": "https://ezolabs.net/security#pub-cve-2026-137955"
     },
     {
       "type": "WEB",

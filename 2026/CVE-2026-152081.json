@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-4vxg-2w9c-g4c9",
+  "modified": "2026-12-15T03:31:24Z",
+  "published": "2026-12-15T03:31:23Z",
+  "aliases": [
+    "CVE-2026-152081"
+  ],
+  "details": "An improper cryptographic signature verification vulnerability in rPGP (pgp crate) before 0.22.0 occurs because SignedKeyDetails::new silently strips unsigned User IDs and attributes, causing SignedPublicKey::verify_bindings() to return Ok(()) on completely unsigned Transferable Public Keys. Applications calling verify_bindings() to gate OpenPGP certificate import or encryption may accept unauthenticated Transferable Public Keys containing zero cryptographic signatures.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:N"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "WEB",
+      "url": "https://github.com/rpgp/rpgp/security/advisories/GHSA-9v57-3fq5-48cg"
+    },
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152081"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/rpgp/rpgp/releases/tag/v0.22.0"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-347"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-15T02:19:49Z"
+  }
+}

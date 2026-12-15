@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-h7pj-7gxv-7hrm",
+  "modified": "2026-12-15T06:31:28Z",
+  "published": "2026-12-15T06:31:27Z",
+  "aliases": [
+    "CVE-2026-77796"
+  ],
+  "details": "The Cornerstone Site Builder by Themeco for WordPress is vulnerable to Directory Traversal in all versions up to, and including, 7.9.8 via the 'looper_provider_csv_content' parameter. This makes it possible for unauthenticated attackers to read the contents of arbitrary files on the server, which can contain sensitive information. PHP stream wrappers such as php://filter are accepted by the underlying filter_var URL validation, enabling base64-encoded exfiltration of otherwise unreadable files, and the same primitive can be abused for outbound SSRF via http/https URLs. The builder is included in the the x and pro themes by themeco.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:N"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-77796"
+    },
+    {
+      "type": "WEB",
+      "url": "https://theme.co/blog/cs11"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.wordfence.com/threat-intel/vulnerabilities/id/58a841ed-e83c-4b6b-9f82-802cd14fc456?source=cve"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-22"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-15T06:20:38Z"
+  }
+}

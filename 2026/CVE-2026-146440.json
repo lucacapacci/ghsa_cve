@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-9gwh-f499-2mvf",
+  "modified": "2026-12-14T15:31:18Z",
+  "published": "2026-12-14T15:31:17Z",
+  "aliases": [
+    "CVE-2026-146440"
+  ],
+  "details": "Verbose error messages in Checkmk <2.5.0p24, <2.4.0p44 and 2.3.0 (EOL) allow an authenticated user with the permissions \"Make changes, perform actions\" and \"Modify existing hosts\" or \"Move existing hosts\" to read the SNMP communities, SNMPv3 passwords and IPMI credentials of all hosts of a site through the error response for a missing or mismatching ETag header.",
+  "severity": [
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:L/VI:N/VA:N/SC:L/SI:L/SA:L/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146440"
+    },
+    {
+      "type": "WEB",
+      "url": "https://checkmk.com/werk/22439"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-209"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-14T15:18:03Z"
+  }
+}

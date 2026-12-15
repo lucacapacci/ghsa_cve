@@ -1,0 +1,29 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-h874-pwjw-m57c",
+  "modified": "2026-12-15T00:32:13Z",
+  "published": "2026-12-15T00:32:13Z",
+  "aliases": [
+    "CVE-2026-132301"
+  ],
+  "details": "An authorization issue was addressed with improved state management. This issue is fixed in macOS Golden Gate 27.3. An app may be able to access sensitive user data.",
+  "severity": [],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-132301"
+    },
+    {
+      "type": "WEB",
+      "url": "https://support.apple.com/en-us/150143"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [],
+    "severity": null,
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-14T22:18:19Z"
+  }
+}

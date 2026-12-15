@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-55qf-wx44-79f8",
+  "modified": "2026-12-14T15:31:00Z",
+  "published": "2026-12-14T15:31:00Z",
+  "aliases": [
+    "CVE-2026-142143"
+  ],
+  "details": "Joomla Extension - fabrikar.com - Unauthenticated access to migration backups and restore script in Fabrik Migrate < 5.28.0 - The migration tool stored database backups and a restore script in an unprotected, predictably named folder in the web root. The restore script disclosed its own access token, allowing unauthenticated attackers to download the backups and access the restore functionality.",
+  "severity": [
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:L/VA:L/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142143"
+    },
+    {
+      "type": "WEB",
+      "url": "https://fabrikar.com/kunena/important-announcements/46-fabrik-migrate-security-announcement"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.fabrikar.com"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-552"
+    ],
+    "severity": "HIGH",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-14T13:17:49Z"
+  }
+}

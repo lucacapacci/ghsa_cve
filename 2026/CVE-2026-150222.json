@@ -1,0 +1,52 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-3g6w-pm3c-47x2",
+  "modified": "2026-12-14T18:32:16Z",
+  "published": "2026-12-14T18:32:15Z",
+  "aliases": [
+    "CVE-2026-150222"
+  ],
+  "details": "Kavita through 0.9.1.4 contains a missing authorization vulnerability in the reader bookmark endpoints that allows authenticated users with the Bookmark role to access series in libraries they have not been granted. The BookmarkPage action in ReaderController (POST /api/reader/bookmark) performs no chapter access check and stores the client-supplied series and chapter IDs, and GetAllBookmarkDtos in UserRepository, used by POST /api/reader/all-bookmarks, does not filter results by library access. Attackers can bookmark a chapter in a restricted library, forcing the server to extract and cache it, and then read that series' metadata and server filesystem path through the bookmark list.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:N/A:N"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150222"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/Kareadita/Kavita/commit/4a57570c5aee9f36fe176d7f14fbc0fcc7640510"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/Kareadita/Kavita/commit/66edcdfccca0672a1a2bc585b1fc3845b0e4218e"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/Kareadita/Kavita/blob/v0.9.1.4/Kavita.Server/Controllers/ReaderController.cs"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/kavita-through-0.9.1.4-missing-authorization-in-reader-bookmark-endpoints"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-862"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-14T18:20:02Z"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-rm8h-jrpc-rgmm",
+  "modified": "2026-12-14T15:30:47Z",
+  "published": "2026-12-14T15:30:46Z",
+  "aliases": [
+    "CVE-2026-82196"
+  ],
+  "details": "Weak encoding for password vulnerability in Kardelen Global Bilgi Teknolojileri A.Ş. KarMed HBYS-Poliklinik Masaüstü, Kardelen Global Bilgi Teknolojileri A.Ş. KarMed HBYS-Poliklinik Web, and Kardelen Global Bilgi Teknolojileri A.Ş. KarMed HBYS-Uzaktan Eğitim Web allows Interception.\n\nThis issue affects KarMed HBYS-Poliklinik Masaüstü: before 12.11.217.37; KarMed HBYS-Poliklinik Web: before 1.0.89; KarMed HBYS-Uzaktan Eğitim Web: before 1.3.44.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:N/A:N"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-82196"
+    },
+    {
+      "type": "WEB",
+      "url": "https://siberguvenlik.gov.tr/guvenlik-bildirimleri/detay/tr-26-1726"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-261"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-09T12:17:25Z"
+  }
+}

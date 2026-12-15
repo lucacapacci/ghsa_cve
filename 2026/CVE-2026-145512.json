@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-fp87-53f2-xwc6",
+  "modified": "2026-12-14T15:31:05Z",
+  "published": "2026-12-14T15:31:04Z",
+  "aliases": [
+    "CVE-2026-145512"
+  ],
+  "details": "Joomla Extension - fabrikar.com - Missing row-level access checks in AJAX handlers in Fabrik 1.0.0-4.7.9, 5.0.0-5.5.0 - Several AJAX handlers did not enforce row-level access checks, allowing registered users to access or modify rows they are not authorized to.",
+  "severity": [
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:L/VI:L/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145512"
+    },
+    {
+      "type": "WEB",
+      "url": "https://fabrikar.com/kunena/important-announcements/47-security-announcement-fabrik-4-and-fabrik-5"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.fabrikar.com"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-639"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-14T13:17:50Z"
+  }
+}

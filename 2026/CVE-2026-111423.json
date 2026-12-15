@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-j724-v8x3-7874",
+  "modified": "2026-12-15T06:31:09Z",
+  "published": "2026-12-15T06:31:08Z",
+  "aliases": [
+    "CVE-2026-111423"
+  ],
+  "details": "MIT krb5 (aka Kerberos 5) 1.21 through 1.22.x before 1.22.3 can improperly treat PACs as verified due to a logic error when validating their cryptographic checksums.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:C/C:H/I:H/A:N"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-111423"
+    },
+    {
+      "type": "WEB",
+      "url": "https://web.mit.edu/kerberos/advisories/MITKRB5-SA-2026-001.txt"
+    },
+    {
+      "type": "WEB",
+      "url": "https://web.mit.edu/kerberos/krb5-1.22"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-347"
+    ],
+    "severity": "HIGH",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-15T06:20:16Z"
+  }
+}

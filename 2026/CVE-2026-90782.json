@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-wj27-rfm4-9hp4",
-  "modified": "2026-09-13T15:30:21Z",
+  "modified": "2026-12-14T15:30:27Z",
   "published": "2026-09-13T15:30:21Z",
   "aliases": [
     "CVE-2026-90782"
@@ -42,6 +42,10 @@
     {
       "type": "WEB",
       "url": "https://gitlab.com/systerel/S2OPC/-/merge_requests/1862"
+    },
+    {
+      "type": "WEB",
+      "url": "https://gitlab.com/systerel/S2OPC/-/releases/S2OPC_Toolkit_1.7.4"
     },
     {
       "type": "WEB",
