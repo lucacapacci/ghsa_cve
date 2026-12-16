@@ -1,0 +1,52 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-jrrw-m5h2-v8c9",
+  "modified": "2026-12-16T06:30:35Z",
+  "published": "2026-12-16T06:30:34Z",
+  "aliases": [
+    "CVE-2026-144219"
+  ],
+  "details": "The Ultimate Gift Cards for WooCommerce plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'wps_wgm_message' parameter in all versions up to, and including, 3.2.14 due to insufficient input sanitization and output escaping. This makes it possible for unauthenticated attackers to inject arbitrary web scripts in pages that will execute whenever a user accesses an injected page. The add-to-cart handler is accessible to unauthenticated visitors because its only access gate is a nonce (wps_wgm_single_nonce) that the plugin itself emits on the public gift card product page, requiring no capability check to pass.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:L/I:L/A:N"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144219"
+    },
+    {
+      "type": "WEB",
+      "url": "https://plugins.trac.wordpress.org/browser/woo-gift-cards-lite/tags/3.2.14/public/class-woocommerce-gift-cards-lite-public.php#L1739"
+    },
+    {
+      "type": "WEB",
+      "url": "https://plugins.trac.wordpress.org/browser/woo-gift-cards-lite/tags/3.2.14/public/class-woocommerce-gift-cards-lite-public.php#L390"
+    },
+    {
+      "type": "WEB",
+      "url": "https://plugins.trac.wordpress.org/browser/woo-gift-cards-lite/tags/3.2.14/public/class-woocommerce-gift-cards-lite-public.php#L803"
+    },
+    {
+      "type": "WEB",
+      "url": "https://plugins.trac.wordpress.org/browser/woo-gift-cards-lite/tags/3.2.15/public/class-woocommerce-gift-cards-lite-public.php"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.wordfence.com/threat-intel/vulnerabilities/id/b174a500-6f85-400a-b1a8-2e742d63ba6f?source=cve"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-79"
+    ],
+    "severity": "HIGH",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-16T04:17:47Z"
+  }
+}

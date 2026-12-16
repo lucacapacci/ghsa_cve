@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-vw2j-gf7x-2f84",
+  "modified": "2026-12-16T09:31:17Z",
+  "published": "2026-12-16T09:31:17Z",
+  "aliases": [
+    "CVE-2026-121467"
+  ],
+  "details": "The Datadog data source plugin kept the secure SOCKS proxy (Private Data Source Connect) settings of the most recently loaded proxy-enabled data source in a process-wide variable and applied them to data sources created afterwards. Data sources without the proxy configured could therefore send their requests through another data source's proxy connection and credentials. This could cause queries to fail, or let a user who can configure a data source send requests through a proxy connection that belongs to another data source. Affected versions are 3.14.0 and later. Grafana Cloud has been patched.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:L/I:N/A:L"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-121467"
+    },
+    {
+      "type": "WEB",
+      "url": "https://grafana.com/security/security-advisories/cve-2026-121467"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-488"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-16T08:19:15Z"
+  }
+}

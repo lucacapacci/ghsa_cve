@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-45rg-hw26-rrg3",
+  "modified": "2026-12-16T09:31:29Z",
+  "published": "2026-12-16T09:31:29Z",
+  "aliases": [
+    "CVE-2026-148738"
+  ],
+  "details": "Cross-Site Request Forgery (CSRF) vulnerability in FunnelKit Funnel Builder by FunnelKit funnel-builder allows Cross Site Request Forgery.This issue affects Funnel Builder by FunnelKit: from n/a before 3.20.0.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-148738"
+    },
+    {
+      "type": "WEB",
+      "url": "https://patchstack.com/database/wordpress/plugin/funnel-builder/vulnerability/wordpress-funnel-builder-by-funnelkit-plugin-3-20-0-cross-site-request-forgery-csrf-vulnerability?_s_id=cve"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-352"
+    ],
+    "severity": "HIGH",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-16T09:17:46Z"
+  }
+}

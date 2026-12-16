@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-6vph-r463-38gj",
-  "modified": "2026-12-15T09:30:26Z",
+  "modified": "2026-12-16T09:31:15Z",
   "published": "2026-12-15T09:30:25Z",
   "aliases": [
     "CVE-2026-128787"
@@ -22,6 +22,10 @@
     {
       "type": "WEB",
       "url": "https://jvn.jp/vu/JVNVU91053774"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-02"
     },
     {
       "type": "WEB",

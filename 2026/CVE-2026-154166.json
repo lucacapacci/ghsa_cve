@@ -1,0 +1,60 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-fc7q-67rp-9hrm",
+  "modified": "2026-12-16T15:31:58Z",
+  "published": "2026-12-16T15:31:57Z",
+  "aliases": [
+    "CVE-2026-154166"
+  ],
+  "details": "LiveHelperChat before 5.05v contains a server-side request forgery vulnerability in executeRequest that allows unauthenticated attackers to bypass deny_local by exploiting unpinned redirect hops. Attackers knowing an incoming webhook identifier can post an image URL redirecting to a host with a loopback AAAA record to fetch internal IPv6 services stored as chat files.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:C/C:N/I:L/A:N"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:N/VI:L/VA:N/SC:N/SI:L/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "WEB",
+      "url": "https://github.com/LiveHelperChat/livehelperchat/security/advisories/GHSA-6vvg-4c78-r7qh"
+    },
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154166"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/LiveHelperChat/livehelperchat/commit/039ec8676314991a055d8f4d722974a600e8bf4b"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/LiveHelperChat/livehelperchat/blob/5.04v/lhc_web/lib/models/lhchat/erlhcoreclassmodelchatonlineuser.php#L515-L545"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/LiveHelperChat/livehelperchat/blob/5.04v/lhc_web/lib/models/lhchat/erlhcoreclassmodelchatonlineuser.php#L590-L611"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/LiveHelperChat/livehelperchat/releases/tag/5.05v"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/livehelperchat-before-5-05v-ssrf-via-unpinned-redirect-hops-in-executerequest"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-918"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-16T14:20:12Z"
+  }
+}

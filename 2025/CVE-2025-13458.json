@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-vg4h-pmfv-hh2g",
+  "modified": "2026-12-16T09:31:17Z",
+  "published": "2026-12-16T09:31:16Z",
+  "aliases": [
+    "CVE-2025-13458"
+  ],
+  "details": "Multiple plugins for WordPress by merkulove are vulnerable to unauthorized access due to a missing capability check on the ajax_export_settings() and ajax_import_settings() functions of the TabMigration class in various versions. This makes it possible for authenticated attackers, with Subscriber-level access and above, to import and export plugin settings.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:L/A:N"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-13458"
+    },
+    {
+      "type": "WEB",
+      "url": "https://elements.envato.com/price-list-for-elementor-T3BVFA2"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.wordfence.com/threat-intel/vulnerabilities/id/8c3c8dcd-e420-4521-9c2a-e1a2c0cac89f?source=cve"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-862"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-16T08:19:13Z"
+  }
+}

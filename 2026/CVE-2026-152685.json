@@ -1,0 +1,44 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-qp4h-7h6f-vfjj",
+  "modified": "2026-12-16T15:31:50Z",
+  "published": "2026-12-16T15:31:50Z",
+  "aliases": [
+    "CVE-2026-152685"
+  ],
+  "details": "A flaw was found in the LokiStack gateway (observatorium/api). The gateway's label enforcement does not correctly handle negative LogQL matchers (!=, !~) on the namespace label, and separately enforces the authorized namespace selector against the request URL only, not the POST body. A user or service account with log-viewer access scoped to a single namespace (via the standard cluster-logging-application-view RoleBinding) can craft a request that is authorized for their own namespace but is forwarded to Loki in a form that returns logs for all other namespaces. This allows an authorized low-privilege user to read application log data belonging to other namespaces/tenants, including any secrets or credentials present in those logs.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:N"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152685"
+    },
+    {
+      "type": "WEB",
+      "url": "https://access.redhat.com/security/cve/CVE-2026-152685"
+    },
+    {
+      "type": "WEB",
+      "url": "https://bugzilla.redhat.com/show_bug.cgi?id=2600493"
+    },
+    {
+      "type": "WEB",
+      "url": "https://redhat.atlassian.net/browse/PSIRTSUPT-32959"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-863"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-16T14:20:08Z"
+  }
+}

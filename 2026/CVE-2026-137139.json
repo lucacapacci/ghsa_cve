@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-2vm3-qff4-w855",
+  "modified": "2026-12-16T09:31:29Z",
+  "published": "2026-12-16T09:31:28Z",
+  "aliases": [
+    "CVE-2026-137139"
+  ],
+  "details": "The Event Tickets with Ticket Scanner plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'sasoEventtickets_seat_selection' parameter in all versions up to, and including, 3.4.2 due to insufficient input sanitization and output escaping. This makes it possible for unauthenticated attackers to inject arbitrary web scripts in pages that will execute whenever a user accesses an injected page. The injected payload persists through cart item meta, order item meta, and the ticket's wc_ticket.seat_label metaObj without sanitization at any storage step, and the esc_html mitigation present in the ticket-scanner UI does not apply to the Twig renderer used by the public ticket detail page.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:L/I:L/A:N"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137139"
+    },
+    {
+      "type": "WEB",
+      "url": "https://plugins.trac.wordpress.org/browser/event-tickets-with-ticket-scanner/tags/3.4.1/includes/woocommerce/class-frontend.php#L2201"
+    },
+    {
+      "type": "WEB",
+      "url": "https://plugins.trac.wordpress.org/browser/event-tickets-with-ticket-scanner/tags/3.4.1/sasoEventtickets_AdminSettings.php#L3293"
+    },
+    {
+      "type": "WEB",
+      "url": "https://plugins.trac.wordpress.org/browser/event-tickets-with-ticket-scanner/tags/3.4.1/sasoEventtickets_TicketDesigner.php#L279"
+    },
+    {
+      "type": "WEB",
+      "url": "https://plugins.trac.wordpress.org/browser/event-tickets-with-ticket-scanner/tags/3.4.1/sasoEventtickets_TicketDesigner.php#L526"
+    },
+    {
+      "type": "WEB",
+      "url": "https://plugins.trac.wordpress.org/changeset/3847760/event-tickets-with-ticket-scanner/trunk/sasoEventtickets_TicketDesigner.php"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.wordfence.com/threat-intel/vulnerabilities/id/c1505794-ff88-40cf-b24c-173926aab326?source=cve"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-79"
+    ],
+    "severity": "HIGH",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-16T09:17:46Z"
+  }
+}

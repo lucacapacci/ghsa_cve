@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-64xf-9j7q-37jc",
+  "modified": "2026-12-16T15:32:01Z",
+  "published": "2026-12-16T15:32:00Z",
+  "aliases": [
+    "CVE-2026-154177"
+  ],
+  "details": "FeinCMS before 26.12.1 contains an open redirect vulnerability in translation_set_language() that allows unauthenticated attackers to redirect users by abusing unvalidated request.get_full_path() targets. Attackers can send victims links containing an encoded %2F path under a page prefix, causing the language redirect to send browsers to attacker-controlled hosts.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:L/VI:L/VA:N/SC:L/SI:L/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154177"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/feincms/feincms/issues/755"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/feincms/feincms/commit/980a90c82d4dceaedd587e2ef197e95cab5c0e9d"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/feincms/feincms/blob/v26.10.1/feincms/extensions/translations.py#L82-L92"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/feincms/feincms/blob/v26.12.1/CHANGELOG.rst"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/feincms-before-26.12.1-open-redirect-via-translations-extension-language-redirect"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-601"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-16T14:20:14Z"
+  }
+}

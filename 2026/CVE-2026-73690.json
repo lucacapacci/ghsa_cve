@@ -1,0 +1,48 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-r587-pjw9-gvjg",
+  "modified": "2026-12-16T15:32:11Z",
+  "published": "2026-12-16T15:32:11Z",
+  "aliases": [
+    "CVE-2026-73690"
+  ],
+  "details": "ICTBroadcast before 7.3.01 contains a PHP code injection vulnerability in node.php and trunk.php that allows authenticated administrators to execute arbitrary PHP code. The multi-select flag fields gateway_flag and server_flag in node.php and service_flag in trunk.php are expected to hold numeric bitmask values, but the submitted values are joined and passed to eval() without validation. Attackers can execute code as the asterisk service user, and because the product ships a sudoers entry granting that user passwordless sudo for systemctl, asterisk and init scripts, can escalate to root.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-73690"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.ictbroadcast.com"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/ictbroadcast-before-7.3.01-authenticated-php-code-injection-via-eval-in-node-php-and-trunk-php"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/blog/ictbroadcast-response-php-unauthenticated-sql-injection"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-94"
+    ],
+    "severity": "HIGH",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-16T15:18:11Z"
+  }
+}

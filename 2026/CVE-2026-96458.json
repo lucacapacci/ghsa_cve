@@ -1,0 +1,64 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-8645-775j-rhw5",
+  "modified": "2026-12-16T15:32:13Z",
+  "published": "2026-12-16T15:32:12Z",
+  "aliases": [
+    "CVE-2026-96458"
+  ],
+  "details": "In Eclipse Grizzly versions before 4.1.0, and 5.x versions before 5.0.3, the HTTP/1.1 parser treats a request body as chunked when the Transfer-Encoding header value starts with \"chunked\", instead of checking that chunked is the final transfer coding and a complete token as RFC 9112 requires. A value such as \"chunkedX\" is treated as chunked and overrides Content-Length, while a valid value such as \"gzip, chunked\" is not treated as chunked. When Grizzly runs behind a front-end proxy that parses Transfer-Encoding as the RFC requires and reuses backend connections, the two disagree on where a request ends, which allows HTTP request smuggling.",
+  "severity": [
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:L/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-96458"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/eclipse-ee4j/glassfish-grizzly/pull/2317"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/eclipse-ee4j/glassfish-grizzly/commit/218013402fc2263d559adbb5bc55305841acefd9"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/eclipse-ee4j/glassfish-grizzly/commit/eea67a259efd642c2df852898d8c0a7e4209f801"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/eclipse-ee4j/glassfish-grizzly/releases/tag/4.1.0"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/eclipse-ee4j/glassfish-grizzly/releases/tag/5.0.3"
+    },
+    {
+      "type": "WEB",
+      "url": "https://gitlab.eclipse.org/security/cve-assignment/-/work_items/319"
+    },
+    {
+      "type": "WEB",
+      "url": "https://gitlab.eclipse.org/security/vulnerability-reports/-/work_items/1102"
+    },
+    {
+      "type": "WEB",
+      "url": "https://gitlab.eclipse.org/security/vulnerability-reports/-/work_items/867"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-444"
+    ],
+    "severity": "HIGH",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-16T15:18:11Z"
+  }
+}

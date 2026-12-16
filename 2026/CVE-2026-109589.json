@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-9rfw-r9x7-2pg5",
+  "modified": "2026-12-16T15:32:04Z",
+  "published": "2026-12-16T15:32:04Z",
+  "aliases": [
+    "CVE-2026-109589"
+  ],
+  "details": "Insufficient session expiration vulnerability in upKeeper Solutions upKeeper Instant Privilege Access allows Reusing Session IDs (aka Session Replay).\n\nThis issue affects upKeeper Instant Privilege Access: through 1.8.0.",
+  "severity": [
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:L/AC:L/AT:P/PR:N/UI:A/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-109589"
+    },
+    {
+      "type": "WEB",
+      "url": "https://support.upkeeper.se/hc/en-us/articles/32641031930012-CVE-2026-109589-Insufficient-session-expiration"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-613"
+    ],
+    "severity": "HIGH",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-16T15:17:54Z"
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-89h6-gjwq-7789",
+  "modified": "2026-12-16T15:31:52Z",
+  "published": "2026-12-16T15:31:51Z",
+  "aliases": [
+    "CVE-2026-152984"
+  ],
+  "details": "ARTEX-Ultra through commit e71b3b3 contains an indirect prompt injection vulnerability that allows remote attackers to execute shell commands by bypassing the untrusted-content check in Guard.postToolUse. Attackers controlling a fetched website can embed instructions that evade ScanContent's six fixed regexes, steering Bash, Monitor or custom command tool calls without human approval.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152984"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/markmini1234/ARTEX-Ultra/pull/5"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/markmini1234/ARTEX-Ultra/blob/e71b3b3cc66435c99a406b46b704ac3c57145401/guard/guard.go#L402-L410"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/markmini1234/ARTEX-Ultra/blob/e71b3b3cc66435c99a406b46b704ac3c57145401/security/policy/content.go#L25-L60"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/artex-ultra-through-commit-e71b3b3-rce-via-indirect-prompt-injection-in-webfetch"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-250"
+    ],
+    "severity": "HIGH",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-16T14:20:09Z"
+  }
+}

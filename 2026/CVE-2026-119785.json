@@ -1,0 +1,37 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-7w7x-gcph-mrmq",
+  "modified": "2026-12-16T12:31:44Z",
+  "published": "2026-12-16T12:31:43Z",
+  "aliases": [
+    "CVE-2026-119785"
+  ],
+  "details": "Xenstore-stubdom uses xen-9pfsd as a file backend during live update.\nFor writing data, xen-9pfsd is using memcpy() to copy the data to be\nwritten with potentially overlapping source and destination areas.  This\nis undefined behavior for memcpy().",
+  "severity": [],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-119785"
+    },
+    {
+      "type": "WEB",
+      "url": "https://xenbits.xenproject.org/xsa/advisory-533.html"
+    },
+    {
+      "type": "WEB",
+      "url": "http://www.openwall.com/lists/oss-security/2026/12/15/7"
+    },
+    {
+      "type": "WEB",
+      "url": "http://xenbits.xen.org/xsa/advisory-533.html"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [],
+    "severity": null,
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-16T10:17:47Z"
+  }
+}

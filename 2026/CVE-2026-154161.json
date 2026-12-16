@@ -1,0 +1,52 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-gr34-pr52-wj5j",
+  "modified": "2026-12-16T15:31:55Z",
+  "published": "2026-12-16T15:31:55Z",
+  "aliases": [
+    "CVE-2026-154161"
+  ],
+  "details": "Valve Source SDK 2013 before commit f7095e3 contains an incorrect authorization vulnerability in the CC_Ent_Create handler that lets unprivileged players apply arbitrary keyvalues to spawned entities. On servers with sv_cheats 1, attackers can create a logic_auto entity whose OnMapSpawn output runs VScript to spawn point_servercommand, set rcon_password, and take over the server console.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154161"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/ValveSoftware/source-sdk-2013/commit/f7095e388c7206b2597e82cd33d2f73faa05d90d"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/ValveSoftware/source-sdk-2013/blob/c8244ba0afbffc3220826b7c71f1e39257c7c99f/src/game/server/baseentity.cpp#L8516-L8582"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/ValveSoftware/source-sdk-2013/blob/f7095e388c7206b2597e82cd33d2f73faa05d90d/src/game/server/baseentity.cpp#L8517-L8540"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/valve-source-sdk-2013-before-commit-f7095e3-incorrect-authorization-via-ent-create"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-863"
+    ],
+    "severity": "CRITICAL",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-16T14:20:11Z"
+  }
+}

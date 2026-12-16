@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-m37f-qr93-p7wv",
-  "modified": "2024-08-13T18:31:14Z",
+  "modified": "2026-12-16T15:31:21Z",
   "published": "2024-08-12T18:30:47Z",
   "aliases": [
     "CVE-2023-7249"
@@ -26,6 +26,10 @@
     {
       "type": "WEB",
       "url": "https://support.opentext.com/csm?id=kb_article_view&sysparm_article=KB0807814"
+    },
+    {
+      "type": "WEB",
+      "url": "https://support.opentext.com/csm?id=ot_kb_unauthenticated&sysparm_article=KB0807814"
     }
   ],
   "database_specific": {

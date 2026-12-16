@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-qjpx-79gc-wjgv",
-  "modified": "2026-08-27T21:31:52Z",
+  "modified": "2026-12-16T09:31:11Z",
   "published": "2026-08-27T21:31:52Z",
   "aliases": [
     "CVE-2026-65931"
@@ -18,6 +18,10 @@
     {
       "type": "ADVISORY",
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-65931"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/LimeSurvey/LimeSurvey/commit/8facffc7b19c4339a49ca49667ffc48f3e0b3c14"
     },
     {
       "type": "WEB",

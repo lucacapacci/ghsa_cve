@@ -1,0 +1,68 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-xwqf-48q4-f9qj",
+  "modified": "2026-12-16T06:30:35Z",
+  "published": "2026-12-16T06:30:34Z",
+  "aliases": [
+    "CVE-2026-146741"
+  ],
+  "details": "The Redux Framework plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the '{opt_name}[{social_profiles_field_id}][0][data] (URL-encoded JSON) and {opt_name}[{media_field_id}][id]/[url]' parameter in all versions up to, and including, 4.5.19 due to insufficient input sanitization and output escaping. This makes it possible for authenticated attackers, with subscriber-level access and above, to inject arbitrary web scripts in pages that will execute whenever a user accesses an injected page. The bypass is effective because wp_kses_post() sees no raw HTML markup in the URL-encoded JSON payload on save, and the missing capability check in Redux_Options_Constructor::set() allows a Subscriber's poisoned user meta to be promoted to the site-wide option during their own admin_init request, without any administrator involvement.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:L/I:L/A:N"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146741"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/reduxframework/redux-framework/pull/4133"
+    },
+    {
+      "type": "WEB",
+      "url": "https://plugins.trac.wordpress.org/browser/redux-framework/tags/4.5.19/redux-core/inc/classes/class-redux-options-constructor.php#L189"
+    },
+    {
+      "type": "WEB",
+      "url": "https://plugins.trac.wordpress.org/browser/redux-framework/tags/4.5.19/redux-core/inc/classes/class-redux-options-constructor.php#L632"
+    },
+    {
+      "type": "WEB",
+      "url": "https://plugins.trac.wordpress.org/browser/redux-framework/tags/4.5.19/redux-core/inc/extensions/social_profiles/social_profiles/class-redux-social-profiles.php#L165"
+    },
+    {
+      "type": "WEB",
+      "url": "https://plugins.trac.wordpress.org/browser/redux-framework/tags/4.5.19/redux-core/inc/extensions/social_profiles/social_profiles/inc/class-redux-social-profiles-functions.php#L331"
+    },
+    {
+      "type": "WEB",
+      "url": "https://plugins.trac.wordpress.org/browser/redux-framework/tags/4.5.19/redux-core/inc/extensions/users/class-redux-extension-users.php#L365"
+    },
+    {
+      "type": "WEB",
+      "url": "https://plugins.trac.wordpress.org/browser/redux-framework/tags/4.5.19/redux-core/inc/extensions/users/class-redux-extension-users.php#L952"
+    },
+    {
+      "type": "WEB",
+      "url": "https://plugins.trac.wordpress.org/browser/redux-framework/tags/4.5.20/redux-core/inc/extensions/social_profiles/social_profiles/inc/class-redux-social-profiles-functions.php"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.wordfence.com/threat-intel/vulnerabilities/id/14b94874-ccdc-43ef-af26-d59a0f5b8fe8?source=cve"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-79"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-16T04:17:47Z"
+  }
+}

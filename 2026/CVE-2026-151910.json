@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-83rh-h57c-95h9",
-  "modified": "2026-12-15T00:33:18Z",
+  "modified": "2026-12-16T15:31:34Z",
   "published": "2026-12-15T00:33:18Z",
   "aliases": [
     "CVE-2026-151910"
@@ -22,6 +22,10 @@
     {
       "type": "WEB",
       "url": "https://github.com/BaaRai/ARTEX/security/advisories/GHSA-4m9x-c3fg-cwjr"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/BaaRai/ARTEX/security/advisories/GHSA-fcx3-hv8m-jq46"
     },
     {
       "type": "ADVISORY",

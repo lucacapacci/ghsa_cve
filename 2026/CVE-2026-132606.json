@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-qmcj-q8v9-x26c",
+  "modified": "2026-12-16T12:32:11Z",
+  "published": "2026-12-16T12:32:10Z",
+  "aliases": [
+    "CVE-2026-132606"
+  ],
+  "details": "The Avada | Website Builder For WordPress & WooCommerce theme for WordPress is vulnerable to Sensitive Information Exposure in all versions up to, and including, 7.17 via the 'type' and 'recaptcha_error' parameters. This is due to the comment-form reCAPTCHA handler building a shortcode from these unsanitized request values, which allows Avada Builder dynamic-data tokens to be injected and resolved. This makes it possible for unauthenticated attackers to extract arbitrary WordPress user metadata, including WooCommerce billing name, address, city, postcode, country, and email address, for any user on the site. Exploitation requires the reCAPTCHA for comments feature to be enabled in the Avada theme options and a post that renders a comment form.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:L/I:N/A:N"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-132606"
+    },
+    {
+      "type": "WEB",
+      "url": "https://themeforest.net/item/avada-responsive-multipurpose-theme/2833226"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.wordfence.com/threat-intel/vulnerabilities/id/07dd05e4-4ef5-43c3-86f6-bb67195ad7f9?source=cve"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-200"
+    ],
+    "severity": "LOW",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-16T12:18:19Z"
+  }
+}

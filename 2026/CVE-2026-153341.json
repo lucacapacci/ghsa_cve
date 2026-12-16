@@ -1,0 +1,60 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-h6q9-w5x9-r895",
+  "modified": "2026-12-16T09:31:45Z",
+  "published": "2026-12-16T09:31:45Z",
+  "aliases": [
+    "CVE-2026-153341"
+  ],
+  "details": "A vulnerability was detected in chenqimiao qm-music up to 2.5.0. This issue affects the function updateUser of the file qm-music-parent/qm-music-app/src/main/java/com/github/chenqimiao/qmmusic/app/controller/subsonic/UserController.java of the component Subsonic REST API. The manipulation of the argument isAdmin results in incorrect authorization. It is possible to launch the attack remotely. The exploit is now public and may be used. The reported GitHub issue was closed with the reason \"completed\". However, it was not possible to determine the PR or commit which could have fixed this issue.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:L/A:L"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:L/VI:L/VA:L/SC:N/SI:N/SA:N/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-153341"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/chenqimiao/qm-music/issues/87"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/chenqimiao/qm-music"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/cve/CVE-2026-153341"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/submit/1129595"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/vuln/458881"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/vuln/458881/cti"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-285"
+    ],
+    "severity": "LOW",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-16T09:18:02Z"
+  }
+}

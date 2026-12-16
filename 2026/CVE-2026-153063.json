@@ -1,0 +1,64 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-mvcv-cfm8-6r52",
+  "modified": "2026-12-16T06:30:38Z",
+  "published": "2026-12-16T06:30:37Z",
+  "aliases": [
+    "CVE-2026-153063"
+  ],
+  "details": "A vulnerability was determined in jonschlinkert gray-matter up to 4.0.3. The affected element is the function parseMatter of the file index.js. Executing a manipulation can lead to inefficient regular expression complexity. The attack may be launched remotely. The pull request to fix this issue awaits acceptance.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:L"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:L/SC:N/SI:N/SA:N/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-153063"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/jonschlinkert/gray-matter/issues/200"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/jonschlinkert/gray-matter/pull/201"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/jonschlinkert/gray-matter"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/cve/CVE-2026-153063"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/submit/1129427"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/vuln/458795"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/vuln/458795/cti"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-400"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-16T04:17:49Z"
+  }
+}
