@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-fq86-9hg5-6f3p",
+  "modified": "2026-12-15T12:32:00Z",
+  "published": "2026-12-15T12:31:59Z",
+  "aliases": [
+    "CVE-2026-138659"
+  ],
+  "details": "The web interface (ipstweb) in Zenitel VSFT before 9.6.3.2 does not require authentication for the user-management forms, which allows remote attackers to read local user accounts, create administrative accounts, and remove access limits from protected URLs via direct requests to the user-management form endpoints.",
+  "severity": [
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138659"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.zenitel.com/sites/default/files/2026-12/A100K12418-Zenitel-Security-Advisory_0.pdf"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-306"
+    ],
+    "severity": "CRITICAL",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-15T12:19:51Z"
+  }
+}

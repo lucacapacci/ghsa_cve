@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-3rx9-8534-c5w7",
-  "modified": "2026-12-12T03:30:33Z",
+  "modified": "2026-12-16T03:31:10Z",
   "published": "2026-12-11T15:32:04Z",
   "aliases": [
     "CVE-2026-147483"
@@ -29,7 +29,15 @@
     },
     {
       "type": "WEB",
+      "url": "https://github.com/python/cpython/commit/03cc8bb1ea4d62d069124cebba437e2c7145021c"
+    },
+    {
+      "type": "WEB",
       "url": "https://github.com/python/cpython/commit/04a2d78c194449a288525b58f071756d183ac625"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/python/cpython/commit/095a8c223edea836e093e11c96bbc324a8e73ad8"
     },
     {
       "type": "WEB",

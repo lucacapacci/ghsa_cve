@@ -1,0 +1,25 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-6grm-4r79-5j77",
+  "modified": "2026-12-15T12:31:42Z",
+  "published": "2026-12-15T12:31:42Z",
+  "aliases": [
+    "CVE-2026-135108"
+  ],
+  "details": "Rejected reason: This CVE has been rejected at Upstream. Ref: https://bugzilla.samba.org/show_bug.cgi?id=16166#c8",
+  "severity": [],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-135108"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [],
+    "severity": null,
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-15T10:19:53Z"
+  }
+}

@@ -1,13 +1,18 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-8mx7-pvg9-3m5x",
-  "modified": "2026-12-10T15:33:38Z",
+  "modified": "2026-12-15T21:31:58Z",
   "published": "2026-12-10T15:33:37Z",
   "aliases": [
     "CVE-2026-149526"
   ],
   "details": "Exposure of sensitive information in the variable management component in Devolutions PowerShell Universal 2026.3.5 and earlier allows an authenticated user with variable read permission to retrieve the cleartext value of secret variables via a request that reads the variable by name.",
-  "severity": [],
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:N"
+    }
+  ],
   "affected": [],
   "references": [
     {
@@ -23,7 +28,7 @@
     "cwe_ids": [
       "CWE-522"
     ],
-    "severity": null,
+    "severity": "MODERATE",
     "github_reviewed": false,
     "github_reviewed_at": null,
     "nvd_published_at": "2026-12-10T15:18:50Z"

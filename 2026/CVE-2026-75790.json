@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-gw3p-q69j-3whm",
+  "modified": "2026-12-15T12:31:53Z",
+  "published": "2026-12-15T12:31:53Z",
+  "aliases": [
+    "CVE-2026-75790"
+  ],
+  "details": "Unvalidated SQL table identifiers in inventory data retrieval, combined with an AJAX authentication bypass, allow unauthenticated disclosure of arbitrary database tables. Affects Pandora ITSM 5.0.109-260603.",
+  "severity": [
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:N/AU:Y/R:A/V:C/RE:L/U:Red"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-75790"
+    },
+    {
+      "type": "WEB",
+      "url": "https://pandorafms.com/en/security/common-vulnerabilities-and-exposures"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-89"
+    ],
+    "severity": "HIGH",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-15T10:20:08Z"
+  }
+}

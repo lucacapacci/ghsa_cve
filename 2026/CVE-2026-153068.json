@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-662v-2j5f-whr7",
+  "modified": "2026-12-16T00:32:21Z",
+  "published": "2026-12-16T00:32:21Z",
+  "aliases": [
+    "CVE-2026-153068"
+  ],
+  "details": "Missing integrity protection and use of a predictable initialization vector in the AES-256-CBC encryption of stored API key secrets in Cyberwatch Vulnerability Manager and Compliance Manager 5.0 before 15.8.0 allows an attacker with write access to the application database who knows the secret of one API key to obtain a valid secret for any other API key, including administrator keys, without knowing the server-side encryption key, by copying the known ciphertext into the record of the target key.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:L/I:L/A:N"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:P/PR:H/UI:N/VC:L/VI:L/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-153068"
+    },
+    {
+      "type": "WEB",
+      "url": "https://security.cyberwatch.com/advisories/CBW-SA-2026-0001"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-329"
+    ],
+    "severity": "LOW",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-15T23:18:38Z"
+  }
+}

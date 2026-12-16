@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-8jqr-m9vx-92cr",
+  "modified": "2026-12-15T21:31:39Z",
+  "published": "2026-12-15T21:31:38Z",
+  "aliases": [
+    "CVE-2026-148025"
+  ],
+  "details": "Confused deputy in Proxy in Google Chrome prior to 159.0.8154.58 allowed an adjacent attacker to obtain sensitive information via crafted network traffic. (Chromium security severity: Low)",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:A/AC:L/PR:N/UI:R/S:U/C:H/I:N/A:N"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-148025"
+    },
+    {
+      "type": "WEB",
+      "url": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_01009249016.html"
+    },
+    {
+      "type": "WEB",
+      "url": "https://issues.chromium.org/issues/533413149"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-441"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-09T07:23:21Z"
+  }
+}

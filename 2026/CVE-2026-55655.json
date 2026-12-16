@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-wcvf-3x75-j4c6",
-  "modified": "2026-11-12T12:31:32Z",
+  "modified": "2026-12-15T15:30:31Z",
   "published": "2026-06-23T06:30:41Z",
   "aliases": [
     "CVE-2026-55655"
@@ -21,7 +21,7 @@
     },
     {
       "type": "WEB",
-      "url": "https://access.redhat.com/errata/RHSA-2026:36759"
+      "url": "https://access.redhat.com/errata/RHSA-2026:82900"
     },
     {
       "type": "WEB",
@@ -125,6 +125,14 @@
     },
     {
       "type": "WEB",
+      "url": "https://access.redhat.com/errata/RHSA-2026:113971"
+    },
+    {
+      "type": "WEB",
+      "url": "https://access.redhat.com/errata/RHSA-2026:36759"
+    },
+    {
+      "type": "WEB",
       "url": "https://access.redhat.com/errata/RHSA-2026:47755"
     },
     {
@@ -222,10 +230,6 @@
     {
       "type": "WEB",
       "url": "https://access.redhat.com/errata/RHSA-2026:82899"
-    },
-    {
-      "type": "WEB",
-      "url": "https://access.redhat.com/errata/RHSA-2026:82900"
     }
   ],
   "database_specific": {

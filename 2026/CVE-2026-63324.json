@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-hq4x-c8xq-5mvh",
+  "modified": "2026-12-15T15:31:24Z",
+  "published": "2026-12-15T15:31:23Z",
+  "aliases": [
+    "CVE-2026-63324"
+  ],
+  "details": "A flaw was found in QEMU's packed virtqueue descriptor processing. A malicious guest can submit a packed virtqueue descriptor with the VRING_DESC_F_INDIRECT flag set and a length of zero, triggering an assertion failure (assert(len > 0)) in address_space_cache_init() that aborts the QEMU host process.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:C/C:N/I:N/A:H"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-63324"
+    },
+    {
+      "type": "WEB",
+      "url": "https://access.redhat.com/security/cve/CVE-2026-63324"
+    },
+    {
+      "type": "WEB",
+      "url": "https://bugzilla.redhat.com/show_bug.cgi?id=2599411"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-617"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-15T14:18:16Z"
+  }
+}

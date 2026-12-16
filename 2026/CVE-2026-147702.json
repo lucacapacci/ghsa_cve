@@ -1,13 +1,18 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-vfpv-4wpg-57vh",
-  "modified": "2026-12-08T21:35:03Z",
+  "modified": "2026-12-15T21:31:35Z",
   "published": "2026-12-08T21:35:02Z",
   "aliases": [
     "CVE-2026-147702"
   ],
   "details": "When the adaptive junk mail filter was in use, a crafted email with a very long word of punctuation characters could exhaust the stack during classification and crash Thunderbird. A long word in some scripts, such as Thai, could also make classification very slow and leave Thunderbird unresponsive. No user interaction was required beyond receiving the message. This vulnerability was fixed in Thunderbird 162 and Thunderbird 153.9.",
-  "severity": [],
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:N/I:N/A:H"
+    }
+  ],
   "affected": [],
   "references": [
     {
@@ -28,8 +33,10 @@
     }
   ],
   "database_specific": {
-    "cwe_ids": [],
-    "severity": null,
+    "cwe_ids": [
+      "CWE-770"
+    ],
+    "severity": "MODERATE",
     "github_reviewed": false,
     "github_reviewed_at": null,
     "nvd_published_at": "2026-12-08T20:18:34Z"

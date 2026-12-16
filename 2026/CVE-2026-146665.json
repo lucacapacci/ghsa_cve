@@ -1,13 +1,18 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-jwv4-x3gf-4j76",
-  "modified": "2026-12-10T00:32:04Z",
+  "modified": "2026-12-15T21:31:50Z",
   "published": "2026-12-10T00:32:03Z",
   "aliases": [
     "CVE-2026-146665"
   ],
   "details": "Improper access control in role save in Devolutions Server 2026.3.16.0 and earlier and 2026.2.26.0 and earlier allows an authenticated user with a delegated user group editing role to remove administrator status from an existing administrator group via a crafted role save request.",
-  "severity": [],
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:N/I:L/A:L"
+    }
+  ],
   "affected": [],
   "references": [
     {
@@ -23,7 +28,7 @@
     "cwe_ids": [
       "CWE-284"
     ],
-    "severity": null,
+    "severity": "LOW",
     "github_reviewed": false,
     "github_reviewed_at": null,
     "nvd_published_at": "2026-12-09T21:41:35Z"

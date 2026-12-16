@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-f345-62f6-cx37",
-  "modified": "2026-12-02T18:31:53Z",
+  "modified": "2026-12-15T18:32:43Z",
   "published": "2026-12-02T18:31:53Z",
   "aliases": [
     "CVE-2026-142317"
@@ -25,7 +25,19 @@
     },
     {
       "type": "WEB",
+      "url": "https://github.com/HabitRPG/habitica/issues/15750"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/HabitRPG/habitica/commit/44ff32235c1053b608160ecb8b0d40a1186e8483"
+    },
+    {
+      "type": "WEB",
       "url": "https://github.com/HabitRPG/habitica/blob/v5.53.1/website/server/middlewares/rateLimiter.js#L91-L112"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/HabitRPG/habitica/releases/tag/v5.55.1"
     },
     {
       "type": "WEB",

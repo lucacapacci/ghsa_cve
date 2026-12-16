@@ -1,0 +1,48 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-g565-cj47-89wf",
+  "modified": "2026-12-15T21:32:39Z",
+  "published": "2026-12-15T21:32:38Z",
+  "aliases": [
+    "CVE-2026-143981"
+  ],
+  "details": "MistServer before 3.13.1 contains a heap out-of-bounds read vulnerability that allows remote attackers to disclose server heap memory by supplying a crafted custom audio file with an unbounded ADTS frame length field via the RTMP play audio parameter. Attackers can exploit the unchecked frameSize value passed to the aac::adts constructor to read past the heap buffer boundary, causing the server to send the leaked memory contents back to the viewer as audio data.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143981"
+    },
+    {
+      "type": "WEB",
+      "url": "https://mistserver.org/download"
+    },
+    {
+      "type": "WEB",
+      "url": "https://releases.mistserver.org/changelog"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/mistserver-before-3.13.1-heap-out-of-bounds-read-via-rtmp-custom-audio"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-125"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-15T20:20:41Z"
+  }
+}

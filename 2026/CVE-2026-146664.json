@@ -1,13 +1,18 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-243w-v7jx-cw7c",
-  "modified": "2026-12-10T00:32:03Z",
+  "modified": "2026-12-15T21:31:49Z",
   "published": "2026-12-10T00:32:03Z",
   "aliases": [
     "CVE-2026-146664"
   ],
   "details": "Information disclosure in entry read and vault load in Devolutions Server 2026.3.16.0 and earlier and 2026.2.26.0 and earlier allows a low-privilege user with view access to a vault to obtain stored secrets of BeyondTrust and data report entries via incomplete server-side masking of sensitive fields.",
-  "severity": [],
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:N"
+    }
+  ],
   "affected": [],
   "references": [
     {
@@ -23,7 +28,7 @@
     "cwe_ids": [
       "CWE-200"
     ],
-    "severity": null,
+    "severity": "MODERATE",
     "github_reviewed": false,
     "github_reviewed_at": null,
     "nvd_published_at": "2026-12-09T21:41:35Z"

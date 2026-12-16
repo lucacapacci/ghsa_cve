@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-pj32-fwjw-hwgc",
+  "modified": "2026-12-15T15:31:24Z",
+  "published": "2026-12-15T15:31:23Z",
+  "aliases": [
+    "CVE-2025-52932"
+  ],
+  "details": "Path traversal vulnerability was discovered in ZTS CLIserver filesystem, potentially allowing arbitrary file uploads to unauthorized directories within the pod filesystem due to insufficient path validation mechanisms.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:A/AC:L/PR:H/UI:N/S:U/C:L/I:H/A:H"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-52932"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.nokia.com/we-are-nokia/security/product-security-advisory/cve-2025-52932"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-22"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-15T15:17:50Z"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-8m9v-x4g8-jvxw",
+  "modified": "2026-12-15T21:32:33Z",
+  "published": "2026-12-15T21:32:33Z",
+  "aliases": [
+    "CVE-2026-104325"
+  ],
+  "details": "A flaw was found in realmd. A local user can exploit this vulnerability by sending a specially crafted message missing an interface header over the Desktop Bus (D-Bus) system. The realmd daemon fails to verify the presence of the header before processing, resulting in an unhandled error that crashes the service. Successful exploitation enables an attacker to cause a denial of service (DoS), disrupting domain discovery and authentication management functions.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:L"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-104325"
+    },
+    {
+      "type": "WEB",
+      "url": "https://access.redhat.com/security/cve/CVE-2026-104325"
+    },
+    {
+      "type": "WEB",
+      "url": "https://bugzilla.redhat.com/show_bug.cgi?id=2462790"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-476"
+    ],
+    "severity": "LOW",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-15T19:18:11Z"
+  }
+}

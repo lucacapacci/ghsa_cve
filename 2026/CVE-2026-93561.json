@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-7p33-hhxj-4qcr",
-  "modified": "2026-09-18T15:32:14Z",
+  "modified": "2026-12-15T12:31:17Z",
   "published": "2026-09-18T12:31:19Z",
   "aliases": [
     "CVE-2026-93561"
@@ -18,6 +18,10 @@
     {
       "type": "ADVISORY",
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-93561"
+    },
+    {
+      "type": "WEB",
+      "url": "https://access.redhat.com/errata/RHSA-2026:111330"
     },
     {
       "type": "WEB",

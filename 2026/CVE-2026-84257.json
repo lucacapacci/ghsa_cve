@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-rmvr-9754-xccm",
+  "modified": "2026-12-15T18:34:26Z",
+  "published": "2026-12-15T18:34:26Z",
+  "aliases": [
+    "CVE-2026-84257"
+  ],
+  "details": "Missing Release of Memory after Effective Lifetime vulnerability in RTI Connext Professional (Security Plugins) allows Excessive Allocation. This issue affects Connext Professional: from 7.5.0 before 7.7.0.2.",
+  "severity": [
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:L/AC:L/AT:N/PR:L/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-84257"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.rti.com/vulnerabilities/#cve-2026-84257"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-401"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-15T16:19:14Z"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-hh4x-crw8-rwj7",
+  "modified": "2026-12-15T21:32:35Z",
+  "published": "2026-12-15T21:32:34Z",
+  "aliases": [
+    "CVE-2026-61405"
+  ],
+  "details": "A resource exhaustion vulnerability was found in QEMU's uefi-vars device. Variable policy entries are not accounted against the storage quota, allowing a guest to exhaust host memory by repeatedly submitting large LOCK_VARIABLE requests through the uefi-vars MMIO/DMA interface.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:L/AC:L/PR:H/UI:N/S:C/C:N/I:N/A:H"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-61405"
+    },
+    {
+      "type": "WEB",
+      "url": "https://access.redhat.com/security/cve/CVE-2026-61405"
+    },
+    {
+      "type": "WEB",
+      "url": "https://bugzilla.redhat.com/show_bug.cgi?id=2599766"
+    },
+    {
+      "type": "WEB",
+      "url": "https://gitlab.com/qemu-project/qemu/-/work_items/3890"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-770"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-15T19:19:42Z"
+  }
+}

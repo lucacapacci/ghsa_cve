@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-fjhf-84f2-7cpg",
+  "modified": "2026-12-15T15:31:24Z",
+  "published": "2026-12-15T15:31:23Z",
+  "aliases": [
+    "CVE-2026-6288"
+  ],
+  "details": "A flaw was found in QEMU's cryptodev-backend-lkcf implementation for virtio-crypto. Session objects lack proper lifetime management: the close path immediately frees a session and its key material without checking whether a worker task still holds a reference, causing a use-after-free when the worker thread later accesses the freed session.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:L/AC:H/PR:H/UI:N/S:C/C:N/I:N/A:H"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-6288"
+    },
+    {
+      "type": "WEB",
+      "url": "https://access.redhat.com/security/cve/CVE-2026-6288"
+    },
+    {
+      "type": "WEB",
+      "url": "https://bugzilla.redhat.com/show_bug.cgi?id=2599410"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-416"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-15T14:18:18Z"
+  }
+}

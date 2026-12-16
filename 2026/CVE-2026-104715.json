@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-pvh7-9hhh-pfhr",
-  "modified": "2026-11-25T12:31:48Z",
+  "modified": "2026-12-15T18:32:39Z",
   "published": "2026-10-16T09:30:25Z",
   "aliases": [
     "CVE-2026-104715"
@@ -38,6 +38,14 @@
     {
       "type": "WEB",
       "url": "https://access.redhat.com/errata/RHSA-2026:103485"
+    },
+    {
+      "type": "WEB",
+      "url": "https://access.redhat.com/errata/RHSA-2026:113670"
+    },
+    {
+      "type": "WEB",
+      "url": "https://access.redhat.com/errata/RHSA-2026:113675"
     },
     {
       "type": "WEB",

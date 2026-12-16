@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-r8jf-hq9h-p5wx",
-  "modified": "2026-12-14T12:32:38Z",
+  "modified": "2026-12-15T21:32:13Z",
   "published": "2026-12-14T12:32:38Z",
   "aliases": [
     "CVE-2026-151237"
@@ -38,6 +38,10 @@
     {
       "type": "WEB",
       "url": "https://gitlab.gnome.org/GNOME/evince/-/issues/2153"
+    },
+    {
+      "type": "WEB",
+      "url": "https://gitlab.gnome.org/GNOME/evince/-/work_items/2153"
     }
   ],
   "database_specific": {

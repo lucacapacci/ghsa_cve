@@ -1,0 +1,64 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-rf9j-4xrx-92g3",
+  "modified": "2026-12-15T18:34:17Z",
+  "published": "2026-12-15T18:34:17Z",
+  "aliases": [
+    "CVE-2026-152628"
+  ],
+  "details": "Pangolin before 1.27.2 contains a server-side request forgery vulnerability that allows organization administrators to expose internal listeners through Traefik by creating local sites. Attackers can create an organization, target internal ports to reach the unauthenticated traefik-config route, and steal other organizations' routing data and AI gateway trust tokens.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:L/A:N"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:L/VA:N/SC:H/SI:L/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "WEB",
+      "url": "https://github.com/fosrl/pangolin/security/advisories/GHSA-jrw8-9wwj-v598"
+    },
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152628"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/fosrl/pangolin/commit/8419370e5b60e48ccacfe5d91c56394361f6b1fe"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/fosrl/pangolin/commit/98e4824b18ae6295f666ee29b649490dfb5c2e18"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/fosrl/pangolin/blob/1.27.1/server/routers/internal.ts#L26"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/fosrl/pangolin/blob/1.27.1/server/routers/site/createSite.ts#L29-L53"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/fosrl/pangolin/releases/tag/1.27.2"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/pangolin-before-1.27.2-ssrf-via-local-site-targets-exposing-internal-api"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-918"
+    ],
+    "severity": "HIGH",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-15T16:18:59Z"
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-34h5-24v6-9cjj",
+  "modified": "2026-12-16T00:32:07Z",
+  "published": "2026-12-16T00:32:06Z",
+  "aliases": [
+    "CVE-2026-152752"
+  ],
+  "details": "A weakness has been identified in AstrBotDevs AstrBot up to 4.30.4. Affected by this issue is the function _resolve_using_provider of the file astrbot/core/provider/manager.py of the component Provider Manager. Executing a manipulation can lead to not failing securely. The attack requires local access. Attacks of this nature are highly complex. The exploitation is known to be difficult. The exploit has been made available to the public and could be used for attacks. The vendor explains, that agent.config.model.provider_id is a documented default-with-fallback rather than an approval or data-residency control and that the defect is \"not an authorization bypass, and not remotely triggerable\", while confirming the fail-open behaviour itself is real.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:L/I:N/A:N"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:L/AC:H/AT:N/PR:L/UI:N/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152752"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/AstrBotDevs/AstrBot/issues/11539"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/AstrBotDevs/AstrBot"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/cve/CVE-2026-152752"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/submit/1129404"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/vuln/458339"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/vuln/458339/cti"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-636"
+    ],
+    "severity": "LOW",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-15T22:20:04Z"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-29gf-vp5m-grmj",
+  "modified": "2026-12-16T00:32:05Z",
+  "published": "2026-12-16T00:32:04Z",
+  "aliases": [
+    "CVE-2026-149864"
+  ],
+  "details": "Cookie::Jar versions before 0.5.0 for Perl allow any server to set cookies for another host via a Host header in its response.\n\nCookie::Jar is a cookie jar for HTTP servers and clients.\n\nextract takes the host that a Set-Cookie header belongs to from a Host header in the response, then from the request's Host header, and only then from the request URI. The Domain attribute check and the host-only scope are applied to that host.\n\nA server the client contacts can add a Host header naming another site, and the jar stores its cookies for that site and sends them there.",
+  "severity": [],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149864"
+    },
+    {
+      "type": "WEB",
+      "url": "https://metacpan.org/release/JDEGUEST/Cookie-v0.5.0/changes"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-346"
+    ],
+    "severity": null,
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-15T22:19:54Z"
+  }
+}

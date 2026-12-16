@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-hpw8-wj8m-h48f",
+  "modified": "2026-12-15T12:32:01Z",
+  "published": "2026-12-15T12:32:01Z",
+  "aliases": [
+    "CVE-2026-149042"
+  ],
+  "details": "The backend module of the extension is restricted to system maintainers, but its AJAX routes had no access check. Any authenticated backend user, even one without access to any backend module, could therefore call these routes. This allowed reading license data and access logs, adding, changing or removing domains of a stored license, starting license trials, sending license e-mails to arbitrary addresses and triggering the download and installation of licensed extensions from the vendor's license server.",
+  "severity": [
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:L/VI:L/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149042"
+    },
+    {
+      "type": "WEB",
+      "url": "https://news.typo3.com/security/advisory/typo3-ext-sa-2026-050"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-862"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-15T12:19:59Z"
+  }
+}

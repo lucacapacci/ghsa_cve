@@ -1,0 +1,48 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-j8m4-p87h-qwxg",
+  "modified": "2026-12-15T21:32:49Z",
+  "published": "2026-12-15T21:32:48Z",
+  "aliases": [
+    "CVE-2026-152876"
+  ],
+  "details": "FreeSWITCH through 1.11.5 contains an XML injection vulnerability in mod_sofia that allows registered SIP users to inject markup into presence NOTIFY bodies via SIP PUBLISH. Attackers can publish a PIDF note with entity-encoded markup that gen_pidf() emits unescaped, adding forged tuples, contact URIs and status elements delivered to every watcher.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:L/A:N"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:N/VI:L/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152876"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/signalwire/freeswitch/blob/v1.11.5/src/mod/endpoints/mod_sofia/sofia_presence.c#L2580-L2594"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/signalwire/freeswitch/blob/v1.11.5/src/mod/endpoints/mod_sofia/sofia_presence.c#L4617-L4708"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/freeswitch-through-1.11.5-xml-injection-in-mod-sofia-presence-notify-via-sip-publish"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-91"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-15T20:21:25Z"
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-7vg8-rhpq-r89m",
+  "modified": "2026-12-16T00:32:26Z",
+  "published": "2026-12-16T00:32:26Z",
+  "aliases": [
+    "CVE-2024-58411"
+  ],
+  "details": "Afterlogic WebMail Lite before 9.7.7.build12 contains a stored cross-site scripting vulnerability in MailSo HtmlUtils::ClearHtml() because its event-handler denylist omits ontoggle. Unauthenticated attackers can send an HTML e-mail with a details open ontoggle payload that executes JavaScript when opened, stealing authentication tokens and acting as the victim.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:L/VI:L/VA:N/SC:L/SI:L/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-58411"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/afterlogic/MailSo/commit/2409c27217fe0ff2260b76f0e2635abaac8909e4"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/afterlogic/MailSo/commit/65807fd74a183fa8a554797fecdba56261d515ce"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/afterlogic/MailSo/blob/1.5.66/lib/MailSo/Base/HtmlUtils.php#L901-L909"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/afterlogic/webmail-lite/blob/99ca488cb286af22581bef99d6795dd3413bf0fc/libraries/MailSo/Base/HtmlUtils.php#L582-L591"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/afterlogic/webmail-lite/blob/99ca488cb286af22581bef99d6795dd3413bf0fc/static/js/app.js#L28077-L28112"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/afterlogic-webmail-lite-before-9.7.7-build12-stored-xss-via-ontoggle-in-htmlutils-clearhtml"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-79"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-16T00:18:59Z"
+  }
+}

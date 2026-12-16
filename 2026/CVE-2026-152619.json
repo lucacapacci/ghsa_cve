@@ -1,0 +1,52 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-8g7f-6p82-hffr",
+  "modified": "2026-12-15T12:32:11Z",
+  "published": "2026-12-15T12:32:11Z",
+  "aliases": [
+    "CVE-2026-152619"
+  ],
+  "details": "GLPI 10.0.0 before 11.0.15, and 12.0.x, lets users who may only read a rule collection reset it. front/rule.common.php handles the reinit action, which deletes every rule in the collection and recreates the defaults, after checking only READ rights on the collection, and accepts it over GET without a CSRF token. A user with read-only access to a rule collection (ticket and asset business rules, dictionaries, authorization rules and others) can discard all of its custom rules, and an unauthenticated attacker can do the same by getting a logged-in user with read access to that collection to open a link.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:N/I:L/A:L"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:N/VI:L/VA:L/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152619"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/glpi-project/glpi/pull/26728"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/glpi-project/glpi/commit/724bcead01ad549a143c8541d36fd6ad9e4c4875"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/glpi-project/glpi/commit/c6876828734102a8708cebc9e924ec0f17f4c837"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/glpi-project/glpi"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-862"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-15T12:20:24Z"
+  }
+}

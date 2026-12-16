@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-57pr-hqp7-3264",
+  "modified": "2026-12-15T21:32:33Z",
+  "published": "2026-12-15T21:32:33Z",
+  "aliases": [
+    "CVE-2026-127239"
+  ],
+  "details": "SolarWinds Observability command line interface was affected by a conditional token exfiltration vulnerability. Tokens could be extracted when specific conditions were met.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:N/A:N"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-127239"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.solarwinds.com/trust-center/security-advisories/CVE-2026-127239"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-200"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-15T19:18:14Z"
+  }
+}

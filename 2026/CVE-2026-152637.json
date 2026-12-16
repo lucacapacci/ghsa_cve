@@ -1,0 +1,60 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-fj3q-jvr9-qph7",
+  "modified": "2026-12-15T18:34:21Z",
+  "published": "2026-12-15T18:34:20Z",
+  "aliases": [
+    "CVE-2026-152637"
+  ],
+  "details": "GoDoxy 0.35.2 before 0.35.3 contains an authentication bypass by spoofing vulnerability in the ForwardAuth middleware that allows attackers to pass forged identity headers upstream. Attackers can send underscore header spellings like Remote_User or X_Forwarded_For, which evade stripClientIdentity() filtering, to impersonate users on CGI and PHP backends.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:N"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "WEB",
+      "url": "https://github.com/yusing/godoxy/security/advisories/GHSA-vq9j-8r8f-p6g2"
+    },
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152637"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/yusing/godoxy/commit/2c995f6d246114b6af9f126e02227ad2659c27bc"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/yusing/godoxy/blob/v0.35.2/internal/net/gphttp/middleware/forwardauth.go#L100-L110"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/yusing/godoxy/blob/v0.35.2/internal/net/gphttp/middleware/forwardauth.go#L51-L65"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/yusing/godoxy/releases/tag/v0.35.3"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/godoxy-before-0.35.3-authentication-bypass-via-underscore-headers-in-forwardauth"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-290"
+    ],
+    "severity": "HIGH",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-15T16:19:01Z"
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-3rh7-2fgg-9fhc",
+  "modified": "2026-12-15T21:32:42Z",
+  "published": "2026-12-15T21:32:42Z",
+  "aliases": [
+    "CVE-2026-150233"
+  ],
+  "details": "SSH.NET before 2026.0.1 contains a path traversal vulnerability in ScpClient.Download(string, DirectoryInfo) that allows a malicious or compromised SCP server, or a man-in-the-middle, to write files outside the caller's destination directory. The recursive download loop decrements a directory depth counter on every SCP E (end-of-directory) record without a lower bound and only stops when the counter equals zero, so an E record sent before any D record moves the current directory to the parent of the destination and each further E record climbs another level. A following C record with an ordinary file name such as .bashrc then creates or overwrites a file in an ancestor directory with the privileges of the client process, which can lead to code execution on the client host. This bypasses the name validation added in 2026.0.0 for CVE-2026-48798.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:N/I:H/A:L"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:P/VC:N/VI:H/VA:L/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "WEB",
+      "url": "https://github.com/sshnet/SSH.NET/security/advisories/GHSA-h4g8-5qcx-7ccw"
+    },
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150233"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/sshnet/SSH.NET/commit/7d54d88b65a531cb51954a01303e5d2e281735ea"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/sshnet/SSH.NET/releases/tag/2026.0.1"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/ssh-net-before-2026.0.1-path-traversal-via-unbalanced-scp-directory-records"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-22"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-15T20:21:06Z"
+  }
+}

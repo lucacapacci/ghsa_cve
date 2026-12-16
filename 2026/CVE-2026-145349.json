@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-fmvh-24wj-33fr",
-  "modified": "2026-12-08T18:33:10Z",
+  "modified": "2026-12-15T18:32:47Z",
   "published": "2026-12-08T18:33:09Z",
   "aliases": [
     "CVE-2026-145349"
@@ -26,6 +26,10 @@
     {
       "type": "WEB",
       "url": "https://github.com/EnterpriseDB/pldebugger/releases/tag/v1.11"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.enterprisedb.com/docs/pg_extensions/pldebugger/rel_notes/pldebugger_1.11_rel_notes"
     },
     {
       "type": "WEB",

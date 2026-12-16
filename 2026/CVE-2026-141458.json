@@ -1,13 +1,18 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-vf2p-wpg2-53f5",
-  "modified": "2026-12-10T00:32:02Z",
+  "modified": "2026-12-15T21:31:47Z",
   "published": "2026-12-10T00:32:01Z",
   "aliases": [
     "CVE-2026-141458"
   ],
   "details": "Improper access control in entry move in Devolutions Server 2026.3.16.0 and earlier allows an authenticated low-privilege user to escalate privileges on another user's entry via a crafted destination folder permission block.",
-  "severity": [],
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:L/I:L/A:N"
+    }
+  ],
   "affected": [],
   "references": [
     {
@@ -23,7 +28,7 @@
     "cwe_ids": [
       "CWE-284"
     ],
-    "severity": null,
+    "severity": "MODERATE",
     "github_reviewed": false,
     "github_reviewed_at": null,
     "nvd_published_at": "2026-12-09T21:41:29Z"

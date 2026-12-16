@@ -1,0 +1,35 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-9w96-7q97-q4fp",
+  "modified": "2026-12-16T00:32:47Z",
+  "published": "2026-12-16T00:32:47Z",
+  "aliases": [
+    "CVE-2026-153182"
+  ],
+  "details": "Use after free in XML in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+  "severity": [],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-153182"
+    },
+    {
+      "type": "WEB",
+      "url": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
+    },
+    {
+      "type": "WEB",
+      "url": "https://issues.chromium.org/issues/573533411"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-416"
+    ],
+    "severity": null,
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-16T00:23:42Z"
+  }
+}

@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-74cm-5prx-222c",
-  "modified": "2026-10-30T03:32:00Z",
+  "modified": "2026-12-15T21:31:17Z",
   "published": "2026-10-30T03:32:00Z",
   "aliases": [
     "CVE-2026-118959"
@@ -18,6 +18,14 @@
     {
       "type": "ADVISORY",
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-118959"
+    },
+    {
+      "type": "WEB",
+      "url": "https://access.redhat.com/errata/RHSA-2026:115616"
+    },
+    {
+      "type": "WEB",
+      "url": "https://access.redhat.com/errata/RHSA-2026:115617"
     },
     {
       "type": "WEB",

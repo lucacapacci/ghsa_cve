@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-wr2q-49hx-qw4q",
-  "modified": "2026-12-14T18:32:24Z",
+  "modified": "2026-12-15T18:33:41Z",
   "published": "2026-12-14T18:32:23Z",
   "aliases": [
     "CVE-2026-76643"
@@ -34,6 +34,10 @@
     {
       "type": "WEB",
       "url": "https://github.com/Leantime/leantime/releases/tag/v3.10.2"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/tinykidpro/cve-advisories/blob/main/2026/Leantime/CVE-2026-76643.md"
     },
     {
       "type": "WEB",

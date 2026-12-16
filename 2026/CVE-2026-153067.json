@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-72q3-4mh3-j8w5",
+  "modified": "2026-12-16T00:32:21Z",
+  "published": "2026-12-16T00:32:21Z",
+  "aliases": [
+    "CVE-2026-153067"
+  ],
+  "details": "Improper restriction of excessive authentication attempts in Cyberwatch Vulnerability Manager and Compliance Manager 14.6.0 before 15.8.0 allows a network attacker whose source address is in a trusted private range to bypass the per-IP login brute-force protection, block arbitrary source addresses, and forge the client IP recorded in user sessions and audit logs, by spoofing the X-Forwarded-For request header that the application trusts by default.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:L/I:L/A:L"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:H/AT:N/PR:N/UI:N/VC:L/VI:L/VA:L/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-153067"
+    },
+    {
+      "type": "WEB",
+      "url": "https://security.cyberwatch.com/advisories/CBW-SA-2025-0002"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-348"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-15T23:18:38Z"
+  }
+}

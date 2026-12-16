@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-h558-gqj2-gqhq",
+  "modified": "2026-12-15T18:34:18Z",
+  "published": "2026-12-15T18:34:17Z",
+  "aliases": [
+    "CVE-2026-152630"
+  ],
+  "details": "Wizarr 2025.7.8 before 2026.12.0 contains an incorrect authorization vulnerability in password_prompt() that allows holders of used or expired invitation codes to create additional accounts. Attackers can submit the /j/<code>/password form with an exhausted or expired code to create accounts on non-Plex media servers, bypassing usage limits and expiry.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:L/A:N"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:N/VI:L/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "WEB",
+      "url": "https://github.com/wizarrrr/wizarr/security/advisories/GHSA-gp3h-2wx6-9ccw"
+    },
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152630"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/wizarrrr/wizarr/commit/e0618fad80cf004a7a47960088fe851a2ec0a85d"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/wizarrrr/wizarr/blob/v2026.10.1/app/blueprints/public/routes.py#L394-L440"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/wizarrrr/wizarr/releases/tag/v2026.12.0"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/wizarr-2025.7.8-before-2026.12.0-incorrect-authorization-via-invitation-password-step"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-863"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-15T16:19:00Z"
+  }
+}

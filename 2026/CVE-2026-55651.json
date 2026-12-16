@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-4vmm-5qvc-w5p7",
-  "modified": "2026-07-29T16:22:17Z",
+  "modified": "2026-12-15T19:15:46Z",
   "published": "2026-07-29T16:22:17Z",
   "aliases": [
     "CVE-2026-55651"
@@ -20,9 +20,22 @@
         "ecosystem": "Packagist",
         "name": "alextselegidis/easyappointments"
       },
-      "versions": [
-        "1.5.2"
-      ]
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1.6.1"
+            }
+          ]
+        }
+      ],
+      "database_specific": {
+        "last_known_affected_version_range": "<= 1.5.2"
+      }
     }
   ],
   "references": [

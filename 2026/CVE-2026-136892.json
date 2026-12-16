@@ -1,0 +1,72 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-h3v4-mr2f-53ch",
+  "modified": "2026-12-15T12:31:59Z",
+  "published": "2026-12-15T12:31:58Z",
+  "aliases": [
+    "CVE-2026-136892"
+  ],
+  "details": "The AMP for WP – Accelerated Mobile Pages plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'comment' parameter in all versions up to, and including, 1.1.22 due to insufficient input sanitization and output escaping. This makes it possible for unauthenticated attackers to inject arbitrary web scripts in pages that will execute whenever a user accesses an injected page. Exploitation requires the attacker to have had at least one previously approved comment under the same name and email address, satisfying WordPress's default comment moderation rule and allowing the payload comment to bypass the moderation queue.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:L/I:L/A:N"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136892"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/ahmedkaludi/accelerated-mobile-pages/commit/7ab5000a28cbda56bb2b42cbe5fb83ea8988f7b9"
+    },
+    {
+      "type": "WEB",
+      "url": "https://plugins.trac.wordpress.org/browser/accelerated-mobile-pages/tags/1.1.22/components/comments/comments.php#L90"
+    },
+    {
+      "type": "WEB",
+      "url": "https://plugins.trac.wordpress.org/browser/accelerated-mobile-pages/tags/1.1.22/includes/features/functions.php#L306"
+    },
+    {
+      "type": "WEB",
+      "url": "https://plugins.trac.wordpress.org/browser/accelerated-mobile-pages/tags/1.1.22/includes/features/functions.php#L314"
+    },
+    {
+      "type": "WEB",
+      "url": "https://plugins.trac.wordpress.org/browser/accelerated-mobile-pages/tags/1.1.22/templates/features.php#L8845"
+    },
+    {
+      "type": "WEB",
+      "url": "https://plugins.trac.wordpress.org/browser/accelerated-mobile-pages/tags/1.1.22/templates/features.php#L8900"
+    },
+    {
+      "type": "WEB",
+      "url": "https://plugins.trac.wordpress.org/browser/accelerated-mobile-pages/tags/1.1.22/templates/features.php#L8903"
+    },
+    {
+      "type": "WEB",
+      "url": "https://plugins.trac.wordpress.org/browser/accelerated-mobile-pages/tags/1.1.22/wp-comments-post.php"
+    },
+    {
+      "type": "WEB",
+      "url": "https://plugins.trac.wordpress.org/changeset/3817831/accelerated-mobile-pages/trunk/templates/features.php"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.wordfence.com/threat-intel/vulnerabilities/id/6588a04f-3e14-4285-8bc7-619d36226667?source=cve"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-79"
+    ],
+    "severity": "HIGH",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-15T12:19:50Z"
+  }
+}

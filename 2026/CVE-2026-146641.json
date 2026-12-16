@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-mx6v-x22x-v72p",
-  "modified": "2026-12-10T15:33:06Z",
+  "modified": "2026-12-15T21:31:58Z",
   "published": "2026-12-10T15:33:06Z",
   "aliases": [
     "CVE-2026-146641"
@@ -25,7 +25,9 @@
     }
   ],
   "database_specific": {
-    "cwe_ids": [],
+    "cwe_ids": [
+      "CWE-269"
+    ],
     "severity": "HIGH",
     "github_reviewed": false,
     "github_reviewed_at": null,

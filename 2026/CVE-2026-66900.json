@@ -1,0 +1,44 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-4vrx-gvm4-cp56",
+  "modified": "2026-12-15T21:32:38Z",
+  "published": "2026-12-15T21:32:37Z",
+  "aliases": [
+    "CVE-2026-66900"
+  ],
+  "details": "A heap out-of-bounds write vulnerability was found in QEMU's virtio-net RSC (Receive Segment Coalescing) implementation. A mismatch between the IP length field used for bounds checking and the actual buffer write offset allows a guest to overflow the coalescing buffer when a second packet is coalesced with a padded first packet.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:C/C:N/I:N/A:H"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-66900"
+    },
+    {
+      "type": "WEB",
+      "url": "https://access.redhat.com/security/cve/CVE-2026-66900"
+    },
+    {
+      "type": "WEB",
+      "url": "https://bugzilla.redhat.com/show_bug.cgi?id=2599750"
+    },
+    {
+      "type": "WEB",
+      "url": "https://gitlab.com/qemu-project/qemu/-/work_items/3879"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-787"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-15T19:19:44Z"
+  }
+}

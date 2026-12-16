@@ -1,0 +1,52 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-m92c-f379-mf76",
+  "modified": "2026-12-15T21:32:44Z",
+  "published": "2026-12-15T21:32:43Z",
+  "aliases": [
+    "CVE-2026-152860"
+  ],
+  "details": "Jellyfin through 12.4 contains a missing authorization vulnerability that allows authenticated Live TV users to bypass parental controls by supplying arbitrary UserId values to POST /LiveTv/Programs. Attackers can send another user's id or omit UserId so rating, unrated item and tag restrictions are skipped, exposing hidden guide entries.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:N/A:N"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152860"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/jellyfin/jellyfin/blob/v12.4/Jellyfin.Api/Controllers/LiveTvController.cs#L626-L631"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/jellyfin/jellyfin/blob/v12.4/Jellyfin.Api/Helpers/RequestHelpers.cs#L67-L85"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/jellyfin/jellyfin/blob/v12.4/MediaBrowser.Controller/Entities/InternalItemsQuery.cs#L525-L549"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/jellyfin-through-12.4-parental-control-bypass-via-post-livetv-programs"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-639"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-15T20:21:22Z"
+  }
+}

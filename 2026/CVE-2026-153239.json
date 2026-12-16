@@ -1,0 +1,35 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-6vr6-qpw7-m53h",
+  "modified": "2026-12-16T00:33:03Z",
+  "published": "2026-12-16T00:33:02Z",
+  "aliases": [
+    "CVE-2026-153239"
+  ],
+  "details": "Buffer overflow in Device in Google Chrome prior to 159.0.8154.107 allowed an adjacent attacker to execute arbitrary code outside the sandbox via a malicious peripheral. (Chromium security severity: High)",
+  "severity": [],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-153239"
+    },
+    {
+      "type": "WEB",
+      "url": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
+    },
+    {
+      "type": "WEB",
+      "url": "https://issues.chromium.org/issues/589385544"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-122"
+    ],
+    "severity": null,
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-16T00:23:49Z"
+  }
+}

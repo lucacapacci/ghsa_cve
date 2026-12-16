@@ -1,13 +1,18 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-2v32-x2f4-52p5",
-  "modified": "2026-12-10T00:32:03Z",
+  "modified": "2026-12-15T21:31:48Z",
   "published": "2026-12-10T00:32:03Z",
   "aliases": [
     "CVE-2026-144433"
   ],
   "details": "Incorrect authorization in session validation in Devolutions Server 2026.3.16.0 and earlier and 2026.2.26.0 and earlier allows an authenticated user who must change their password to modify data via PUT requests and paths containing api/password.",
-  "severity": [],
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:L/A:N"
+    }
+  ],
   "affected": [],
   "references": [
     {
@@ -23,7 +28,7 @@
     "cwe_ids": [
       "CWE-863"
     ],
-    "severity": null,
+    "severity": "MODERATE",
     "github_reviewed": false,
     "github_reviewed_at": null,
     "nvd_published_at": "2026-12-09T21:41:32Z"

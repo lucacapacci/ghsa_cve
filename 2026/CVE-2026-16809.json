@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-qv5f-f9jj-q6qc",
-  "modified": "2026-08-27T00:30:28Z",
+  "modified": "2026-12-16T03:31:10Z",
   "published": "2026-08-27T00:30:28Z",
   "aliases": [
     "CVE-2026-16809"
@@ -18,6 +18,18 @@
     {
       "type": "ADVISORY",
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-16809"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/LimeSurvey/LimeSurvey/commit/6d2f05316d6a580ba299a07939e59da2a0951b75"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/LimeSurvey/LimeSurvey/commit/b043e8268542630dd5bb13c3cb1f8e1baf7f25a2"
+    },
+    {
+      "type": "WEB",
+      "url": "https://fluidattacks.com/advisories/wellerman"
     },
     {
       "type": "WEB",

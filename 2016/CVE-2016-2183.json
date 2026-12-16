@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-w2rw-pv8p-h9c8",
-  "modified": "2025-03-31T15:30:38Z",
+  "modified": "2026-12-15T21:31:23Z",
   "published": "2022-05-13T01:05:08Z",
   "aliases": [
     "CVE-2016-2183"
@@ -25,7 +25,7 @@
     },
     {
       "type": "WEB",
-      "url": "https://support.f5.com/csp/article/K13167034"
+      "url": "https://www.vicarius.io/vsociety/posts/cve-2016-2183-mitigate-sweet32-vulnerability"
     },
     {
       "type": "WEB",
@@ -105,7 +105,7 @@
     },
     {
       "type": "WEB",
-      "url": "https://www.vicarius.io/vsociety/posts/cve-2016-2183-mitigate-sweet32-vulnerability"
+      "url": "https://h20566.www2.hpe.com/portal/site/hpsc/public/kb/docDisplay?docId=emr_na-c05385680"
     },
     {
       "type": "WEB",
@@ -193,7 +193,11 @@
     },
     {
       "type": "WEB",
-      "url": "https://h20566.www2.hpe.com/portal/site/hpsc/public/kb/docDisplay?docId=emr_na-c05385680"
+      "url": "https://support.f5.com/csp/article/K13167034"
+    },
+    {
+      "type": "WEB",
+      "url": "https://access.redhat.com/errata/RHSA-2021:2438"
     },
     {
       "type": "WEB",
@@ -345,6 +349,14 @@
     },
     {
       "type": "WEB",
+      "url": "https://cert-portal.siemens.com/productcert/html/ssa-944461.html"
+    },
+    {
+      "type": "WEB",
+      "url": "https://cert-portal.siemens.com/productcert/html/ssa-412672.html"
+    },
+    {
+      "type": "WEB",
       "url": "https://bugzilla.redhat.com/show_bug.cgi?id=1369383"
     },
     {
@@ -358,10 +370,6 @@
     {
       "type": "WEB",
       "url": "https://access.redhat.com/security/cve/cve-2016-2183"
-    },
-    {
-      "type": "WEB",
-      "url": "https://access.redhat.com/errata/RHSA-2021:2438"
     },
     {
       "type": "WEB",

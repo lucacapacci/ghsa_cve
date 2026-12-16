@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-47gq-phmc-v3mj",
+  "modified": "2026-12-15T21:32:38Z",
+  "published": "2026-12-15T21:32:38Z",
+  "aliases": [
+    "CVE-2026-65928"
+  ],
+  "details": "A flaw was found in QEMU's DMG disk image driver. Missing validation of UDRW chunk metadata consistency allows a crafted DMG image to trigger an out-of-bounds heap read, potentially disclosing QEMU process heap contents or causing a crash.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:L/I:N/A:L"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-65928"
+    },
+    {
+      "type": "WEB",
+      "url": "https://access.redhat.com/security/cve/CVE-2026-65928"
+    },
+    {
+      "type": "WEB",
+      "url": "https://bugzilla.redhat.com/show_bug.cgi?id=2599585"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-125"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-15T19:19:42Z"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-7qx8-7qf7-mq27",
+  "modified": "2026-12-15T15:31:23Z",
+  "published": "2026-12-15T15:31:22Z",
+  "aliases": [
+    "CVE-2026-151763"
+  ],
+  "details": "A flaw was found in the WildFly application server's control over which files may be deployed. A restriction intended to limit deployments to approved locations can be bypassed through a symbolic link that points outside the approved location, because the link target is only checked after the link itself passes. Exploitation requires an administrator to have configured a custom deployment-source policy and an attacker to hold management access and influence over files on the server.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:H/PR:H/UI:N/S:U/C:H/I:H/A:N"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151763"
+    },
+    {
+      "type": "WEB",
+      "url": "https://access.redhat.com/security/cve/CVE-2026-151763"
+    },
+    {
+      "type": "WEB",
+      "url": "https://bugzilla.redhat.com/show_bug.cgi?id=2598281"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-59"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-15T14:18:14Z"
+  }
+}

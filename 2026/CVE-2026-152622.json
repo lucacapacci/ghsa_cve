@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-g2wg-4cxp-36gr",
+  "modified": "2026-12-15T18:34:16Z",
+  "published": "2026-12-15T18:34:15Z",
+  "aliases": [
+    "CVE-2026-152622"
+  ],
+  "details": "Speakr before 0.10.21-alpha contains an incorrect authorization vulnerability in delete_event() that allows view-only share recipients to delete calendar events because has_recording_access() is called without require_edit=True. Attackers with view access can read event IDs from GET /api/recording/<recording_id>/events and send DELETE /api/event/<event_id> requests to remove events for the owner and all recipients.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:L/A:N"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:N/VI:L/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "WEB",
+      "url": "https://github.com/murtaza-nasir/speakr/security/advisories/GHSA-v8c2-6x5r-c4mc"
+    },
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152622"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/murtaza-nasir/speakr/commit/0bfb3737227828a28fb3b1dcab780b6271f541cb"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/murtaza-nasir/speakr/blob/v0.10.20-alpha/src/api/events.py#L117-L130"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/murtaza-nasir/speakr/releases/tag/v0.10.21-alpha"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/speakr-before-0.10.21-alpha-incorrect-authorization-via-delete-api-event"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-863"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-15T16:18:58Z"
+  }
+}

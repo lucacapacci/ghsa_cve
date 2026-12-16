@@ -1,0 +1,31 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-gx6g-pp2q-f47r",
+  "modified": "2026-12-15T18:34:32Z",
+  "published": "2026-12-15T18:34:31Z",
+  "aliases": [
+    "CVE-2026-94232"
+  ],
+  "details": "Improper input validation vulnerability in Apache Tomcat due to incomplete fix for CVE-2026-65637.\n\n\n\nThis issue affects Apache Tomcat: from 11.0.25 through 11.0.29, from 10.1.58 through 10.1.62, from 9.0.121 through 9.0.124.\n\n\n\nUsers are recommended to upgrade to version 11.0.30, 10.1.63 or 9.0.125, which fix the issue.",
+  "severity": [],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-94232"
+    },
+    {
+      "type": "WEB",
+      "url": "https://lists.apache.org/thread.html/w09fr7bl10hbmd08x0vw5xhvcn3y5khg"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-20"
+    ],
+    "severity": null,
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-15T17:17:59Z"
+  }
+}

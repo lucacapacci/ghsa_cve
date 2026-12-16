@@ -1,0 +1,60 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-7r5j-49gm-c526",
+  "modified": "2026-12-15T21:32:44Z",
+  "published": "2026-12-15T21:32:43Z",
+  "aliases": [
+    "CVE-2026-152670"
+  ],
+  "details": "A vulnerability has been found in Kocoro-lab Shannon up to 0.5.1. This affects the function NewOPAEngine/Evaluate/AuthorizeTeamAction of the file go/orchestrator/internal/policy/engine.go of the component Orchestrator OPA Policy Engine. Such manipulation leads to incorrect authorization. The attack can be executed remotely. The exploit has been disclosed to the public and may be used. The project was informed of the problem early through an issue report but has not responded yet.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:L/A:L"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:L/VI:L/VA:L/SC:N/SI:N/SA:N/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152670"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/Kocoro-lab/Shannon/issues/202"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/Kocoro-lab/Shannon"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/cve/CVE-2026-152670"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/submit/1129386"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/vuln/458307"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/vuln/458307/cti"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-285"
+    ],
+    "severity": "LOW",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-15T20:21:21Z"
+  }
+}

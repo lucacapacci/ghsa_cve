@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-4hfh-fch3-5q7p",
-  "modified": "2026-04-22T16:24:14Z",
+  "modified": "2026-12-15T19:18:25Z",
   "published": "2026-02-19T19:40:08Z",
   "aliases": [
     "CVE-2026-27120"
@@ -25,10 +25,10 @@
           "type": "ECOSYSTEM",
           "events": [
             {
-              "introduced": "0"
+              "introduced": "1.13.0"
             },
             {
-              "fixed": "1.4.1"
+              "fixed": "1.14.1"
             }
           ]
         }
@@ -51,6 +51,10 @@
     {
       "type": "PACKAGE",
       "url": "https://github.com/vapor/leaf-kit"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/vapor/leaf-kit/releases/tag/1.14.1"
     }
   ],
   "database_specific": {

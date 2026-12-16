@@ -1,13 +1,18 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-r2wx-wg9c-433g",
-  "modified": "2026-12-08T21:35:03Z",
+  "modified": "2026-12-15T21:31:35Z",
   "published": "2026-12-08T21:35:02Z",
   "aliases": [
     "CVE-2026-147704"
   ],
   "details": "Thunderbird treated e-mail addresses in parts of an S/MIME certificate that name constraints do not cover as belonging to the certificate's owner. The holder of a name-constrained intermediate certificate could use this to make signed messages appear validly signed by an address outside the permitted domain. Thunderbird could also choose the attacker's certificate when encrypting messages to that address. This vulnerability was fixed in Thunderbird 162 and Thunderbird 153.9.",
-  "severity": [],
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:N"
+    }
+  ],
   "affected": [],
   "references": [
     {
@@ -28,8 +33,10 @@
     }
   ],
   "database_specific": {
-    "cwe_ids": [],
-    "severity": null,
+    "cwe_ids": [
+      "CWE-295"
+    ],
+    "severity": "HIGH",
     "github_reviewed": false,
     "github_reviewed_at": null,
     "nvd_published_at": "2026-12-08T20:18:34Z"

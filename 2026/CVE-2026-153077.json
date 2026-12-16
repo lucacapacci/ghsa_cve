@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-2589-65r4-ppgf",
+  "modified": "2026-12-16T00:32:23Z",
+  "published": "2026-12-16T00:32:22Z",
+  "aliases": [
+    "CVE-2026-153077"
+  ],
+  "details": "Missing authentication for a critical function in the Cyberwatch WAPT integration proxy (cyberwatch_wapt_proxy) before commit 8bdb451 allows an unauthenticated remote attacker who can reach the proxy port to make the proxy install any package of the WAPT repository on any WAPT-managed host, using the WAPT credentials and signing key of the proxy, via a crafted POST request to the /install_package endpoint.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:L"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:L/VA:N/SC:N/SI:L/SA:L/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-153077"
+    },
+    {
+      "type": "WEB",
+      "url": "https://security.cyberwatch.com/advisories/CBW-SA-2026-0011"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-306"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-15T23:18:40Z"
+  }
+}

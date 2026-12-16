@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-cvfx-pp4f-92h6",
-  "modified": "2026-03-06T06:30:31Z",
+  "modified": "2026-12-16T00:30:24Z",
   "published": "2026-03-02T21:31:31Z",
   "aliases": [
     "CVE-2026-0020"
@@ -26,6 +26,14 @@
     {
       "type": "WEB",
       "url": "https://source.android.com/security/bulletin/2026-03-01"
+    },
+    {
+      "type": "WEB",
+      "url": "http://seclists.org/fulldisclosure/2026/Dec/19"
+    },
+    {
+      "type": "WEB",
+      "url": "http://www.openwall.com/lists/oss-security/2026/12/09/4"
     }
   ],
   "database_specific": {

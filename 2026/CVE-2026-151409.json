@@ -1,0 +1,48 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-769f-xr79-mcx2",
+  "modified": "2026-12-15T15:31:22Z",
+  "published": "2026-12-15T15:31:21Z",
+  "aliases": [
+    "CVE-2026-151409"
+  ],
+  "details": "safe-json-to-csv before 1.0.8 for Node.js does not fully neutralize formula elements in generated CSV and XLSX files (CWE-1236). Values beginning with tab, carriage return, line feed, leading whitespace before =, +, - or @, or full-width equivalents were not escaped. Column headers were not escaped. Passing any options object without sanitize: true disabled escaping. In XLSX output, object values could become formula or hyperlink cells. If an application exports attacker-controlled data with this package, a formula may run when a user opens the file in a spreadsheet application.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:L/I:L/A:N"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151409"
+    },
+    {
+      "type": "WEB",
+      "url": "https://gitlab.com/npm8632017/safe-json-to-csv/-/blob/v1.0.8/CHANGELOG.md"
+    },
+    {
+      "type": "WEB",
+      "url": "https://gitlab.com/npm8632017/safe-json-to-csv/-/commit/bbd9c1a982626df75e47571cdba5b569906826b5"
+    },
+    {
+      "type": "WEB",
+      "url": "https://gitlab.com/npm8632017/safe-json-to-csv/-/tags/v1.0.8"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.npmjs.com/package/safe-json-to-csv"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-1236"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-15T14:18:14Z"
+  }
+}

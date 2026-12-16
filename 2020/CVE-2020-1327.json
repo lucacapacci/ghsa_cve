@@ -1,13 +1,18 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-p4m2-x92c-xpph",
-  "modified": "2022-05-24T17:20:00Z",
+  "modified": "2026-12-15T21:31:10Z",
   "published": "2022-05-24T17:20:00Z",
   "aliases": [
     "CVE-2020-1327"
   ],
   "details": "A spoofing vulnerability exists in Microsoft Azure DevOps Server when it fails to properly handle web requests, aka 'Azure DevOps Server HTML Injection Vulnerability'.",
-  "severity": [],
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N"
+    }
+  ],
   "affected": [],
   "references": [
     {
@@ -21,7 +26,8 @@
   ],
   "database_specific": {
     "cwe_ids": [
-      "CWE-74"
+      "CWE-74",
+      "CWE-79"
     ],
     "severity": "MODERATE",
     "github_reviewed": false,

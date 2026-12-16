@@ -1,13 +1,18 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-5gj3-49w2-h2p7",
-  "modified": "2026-12-08T21:32:16Z",
+  "modified": "2026-12-16T00:30:35Z",
   "published": "2026-12-08T15:32:23Z",
   "aliases": [
     "CVE-2026-147044"
   ],
   "details": "Invalid pointer in the Layout component. This vulnerability was fixed in Firefox 162, Firefox ESR 115.47, and Firefox ESR 153.9.",
-  "severity": [],
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:N/I:N/A:H"
+    }
+  ],
   "affected": [],
   "references": [
     {
@@ -40,8 +45,10 @@
     }
   ],
   "database_specific": {
-    "cwe_ids": [],
-    "severity": null,
+    "cwe_ids": [
+      "CWE-824"
+    ],
+    "severity": "MODERATE",
     "github_reviewed": false,
     "github_reviewed_at": null,
     "nvd_published_at": "2026-12-08T14:19:00Z"

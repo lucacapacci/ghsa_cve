@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-frh9-7wfp-w73p",
-  "modified": "2026-11-10T21:31:28Z",
+  "modified": "2026-12-15T21:31:16Z",
   "published": "2025-12-10T09:30:25Z",
   "aliases": [
     "CVE-2025-14087"
@@ -21,7 +21,7 @@
     },
     {
       "type": "WEB",
-      "url": "https://access.redhat.com/errata/RHSA-2026:15953"
+      "url": "https://access.redhat.com/errata/RHSA-2026:29197"
     },
     {
       "type": "WEB",
@@ -89,6 +89,14 @@
     },
     {
       "type": "WEB",
+      "url": "https://access.redhat.com/errata/RHSA-2026:114996"
+    },
+    {
+      "type": "WEB",
+      "url": "https://access.redhat.com/errata/RHSA-2026:15953"
+    },
+    {
+      "type": "WEB",
       "url": "https://access.redhat.com/errata/RHSA-2026:15969"
     },
     {
@@ -150,10 +158,6 @@
     {
       "type": "WEB",
       "url": "https://access.redhat.com/errata/RHSA-2026:25096"
-    },
-    {
-      "type": "WEB",
-      "url": "https://access.redhat.com/errata/RHSA-2026:29197"
     }
   ],
   "database_specific": {

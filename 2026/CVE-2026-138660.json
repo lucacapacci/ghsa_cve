@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-r9g8-3gmc-mjjh",
+  "modified": "2026-12-15T12:32:00Z",
+  "published": "2026-12-15T12:31:59Z",
+  "aliases": [
+    "CVE-2026-138660"
+  ],
+  "details": "The web interface (ipstweb) in Zenitel VSFT before 9.6.3.2 checks access limits against the raw request path while the file handler serves a decoded and resolved path, which allows remote attackers to bypass authentication and read protected files, including the station configuration file, via a request path that contains dot segments, a backslash, doubly URL-encoded characters, or URL-encoded characters together with a specific query parameter.",
+  "severity": [
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138660"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.zenitel.com/sites/default/files/2026-12/A100K12418-Zenitel-Security-Advisory_0.pdf"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-647"
+    ],
+    "severity": "HIGH",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-15T12:19:51Z"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-6vvx-r3jg-j5m4",
+  "modified": "2026-12-15T15:31:23Z",
+  "published": "2026-12-15T15:31:23Z",
+  "aliases": [
+    "CVE-2026-15705"
+  ],
+  "details": "A flaw was found in QEMU's usb-redir device (hw/usb/redirect.c). In buffered bulk-IN handling, when a multi-fragment buffered bulk packet causes the endpoint buffer queue to overflow, the final fragment's backing allocation is freed while earlier queued fragments still hold pointers into it, leading to a use-after-free read that may disclose stale host heap contents to the guest.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:C/C:L/I:N/A:N"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-15705"
+    },
+    {
+      "type": "WEB",
+      "url": "https://access.redhat.com/security/cve/CVE-2026-15705"
+    },
+    {
+      "type": "WEB",
+      "url": "https://bugzilla.redhat.com/show_bug.cgi?id=2599412"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-416"
+    ],
+    "severity": "LOW",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-15T14:18:15Z"
+  }
+}

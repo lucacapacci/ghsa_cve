@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-822r-m33h-gr5v",
-  "modified": "2026-08-26T00:31:02Z",
+  "modified": "2026-12-15T15:30:24Z",
   "published": "2026-08-26T00:31:02Z",
   "aliases": [
     "CVE-2026-80185"
@@ -18,6 +18,10 @@
     {
       "type": "ADVISORY",
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-80185"
+    },
+    {
+      "type": "WEB",
+      "url": "https://access.redhat.com/errata/RHSA-2026:113988"
     },
     {
       "type": "WEB",

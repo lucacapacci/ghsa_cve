@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-5ph7-cxxf-8hr9",
+  "modified": "2026-12-15T18:34:01Z",
+  "published": "2026-12-15T18:34:01Z",
+  "aliases": [
+    "CVE-2026-146956"
+  ],
+  "details": "Improper\nsymbolic link handling in the clipboard file transfer functionality of\nTeamViewer for macOS prior version 15.85 allows a remote attacker controlling a\nconnected endpoint to write files outside the intended destination directory.\nSuccessful exploitation requires an active TeamViewer session with clipboard\nsynchronization enabled and the victim to paste specially crafted clipboard\ncontent into a local folder. The resulting file writes occur with the\nprivileges of the logged-in user.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:H"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146956"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1019"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-59"
+    ],
+    "severity": "HIGH",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-15T16:18:19Z"
+  }
+}

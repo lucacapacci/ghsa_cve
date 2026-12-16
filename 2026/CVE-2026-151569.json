@@ -1,0 +1,60 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-7wgr-8p3w-qf56",
+  "modified": "2026-12-15T12:31:49Z",
+  "published": "2026-12-15T12:31:48Z",
+  "aliases": [
+    "CVE-2026-151569"
+  ],
+  "details": "A vulnerability has been found in D-Link DIR-665 1.00NA. Affected by this issue is some unknown functionality of the file /router_info.xml of the component httpd. The manipulation leads to missing authorization. It is possible to initiate the attack remotely. The exploit has been disclosed to the public and may be used.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151569"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/limou89/vul/blob/main/D-Link_DIR-665_router_info.xml_device.xml_save_log_Unauthenticated_Information_Disclosure.md"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/cve/CVE-2026-151569"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/submit/1124762"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/vuln/457470"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/vuln/457470/cti"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.dlink.com"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-862"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-15T10:20:02Z"
+  }
+}
