@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-254w-f98v-hx59",
-  "modified": "2026-08-27T00:30:28Z",
+  "modified": "2026-12-17T03:31:52Z",
   "published": "2026-08-27T00:30:28Z",
   "aliases": [
     "CVE-2026-65930"
@@ -18,6 +18,14 @@
     {
       "type": "ADVISORY",
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-65930"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/LimeSurvey/LimeSurvey/commit/1772a6891511722bcb5a6edb97c8773153d4828c"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/LimeSurvey/LimeSurvey/commit/b043e8268542630dd5bb13c3cb1f8e1baf7f25a2"
     },
     {
       "type": "WEB",
