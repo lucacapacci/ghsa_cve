@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-jrx5-4fv3-4mcq",
-  "modified": "2026-12-16T00:30:44Z",
+  "modified": "2026-12-17T15:31:27Z",
   "published": "2026-10-21T21:32:38Z",
   "aliases": [
     "CVE-2026-114406"
@@ -221,7 +221,7 @@
     },
     {
       "type": "WEB",
-      "url": "https://access.redhat.com/errata/RHSA-2026:89651"
+      "url": "https://access.redhat.com/errata/RHSA-2026:91243"
     },
     {
       "type": "WEB",
@@ -293,6 +293,10 @@
     },
     {
       "type": "WEB",
+      "url": "https://access.redhat.com/errata/RHSA-2026:117108"
+    },
+    {
+      "type": "WEB",
       "url": "https://access.redhat.com/errata/RHSA-2026:115245"
     },
     {
@@ -318,10 +322,6 @@
     {
       "type": "WEB",
       "url": "https://access.redhat.com/errata/RHSA-2026:100634"
-    },
-    {
-      "type": "WEB",
-      "url": "https://access.redhat.com/errata/RHSA-2026:91243"
     },
     {
       "type": "WEB",
@@ -418,6 +418,10 @@
     {
       "type": "WEB",
       "url": "https://access.redhat.com/errata/RHSA-2026:89714"
+    },
+    {
+      "type": "WEB",
+      "url": "https://access.redhat.com/errata/RHSA-2026:89651"
     }
   ],
   "database_specific": {

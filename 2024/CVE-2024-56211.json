@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-gjrg-88x4-jg2g",
-  "modified": "2026-04-01T18:32:53Z",
+  "modified": "2026-12-17T15:31:07Z",
   "published": "2024-12-31T12:30:44Z",
   "aliases": [
     "CVE-2024-56211"

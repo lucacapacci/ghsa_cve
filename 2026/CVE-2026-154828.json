@@ -1,0 +1,60 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-cc38-9g9m-gh37",
+  "modified": "2026-12-17T15:34:03Z",
+  "published": "2026-12-17T15:34:03Z",
+  "aliases": [
+    "CVE-2026-154828"
+  ],
+  "details": "Monoscope before 0.6.28 contains a stored cross-site scripting vulnerability in the Log Explorer that allows attackers holding a project ingest API key to inject HTML via log bodies. Attackers can submit logs through the OTLP /v1/logs endpoint containing an img tag with an onerror handler, which renders via unsafeHTML() to execute JavaScript in project members' browsers.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:R/S:C/C:L/I:L/A:N"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:P/VC:L/VI:L/VA:N/SC:L/SI:L/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "WEB",
+      "url": "https://github.com/monoscope-tech/monoscope/security/advisories/GHSA-5f4r-4pc2-8vmg"
+    },
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154828"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/monoscope-tech/monoscope/commit/8ce149bbb3d72297ba8b84fb0d8d1112eb7283ae"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/monoscope-tech/monoscope/blob/v0.6.27/web-components/src/log-list.ts#L2930-L2938"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/monoscope-tech/monoscope/blob/v0.6.27/web-components/src/log-list.ts#L2972-L2977"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/monoscope-tech/monoscope/releases/tag/v0.6.28"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/monoscope-before-0.6.28-stored-xss-via-ingested-log-body-in-log-explorer"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-79"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-17T15:26:05Z"
+  }
+}

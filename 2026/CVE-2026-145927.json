@@ -1,13 +1,18 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-69xh-4c83-9vq9",
-  "modified": "2026-12-14T12:32:23Z",
+  "modified": "2026-12-17T15:31:38Z",
   "published": "2026-12-10T12:31:02Z",
   "aliases": [
     "CVE-2026-145927"
   ],
   "details": "In the Linux kernel, the following vulnerability has been resolved:\n\nxen/blkback: avoid freeing xenbus-device before end of use\n\nThe struct xen_blkif memory is freed by xen_blkif_free() via a worker\nthread. xen_blkif_free() calls xen_blkif_disconnect(), which might\nuse the xenbus-device.\n\nAvoid to free the xenbus-device before xen_blkif_free() is being\ncalled by letting connect_ring() take a reference to the device and\ndrop that reference in xen_blkif_disconnect().\n\nThis is part of XSA-544.",
-  "severity": [],
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H"
+    }
+  ],
   "affected": [],
   "references": [
     {
@@ -41,7 +46,7 @@
   ],
   "database_specific": {
     "cwe_ids": [],
-    "severity": null,
+    "severity": "HIGH",
     "github_reviewed": false,
     "github_reviewed_at": null,
     "nvd_published_at": "2026-12-10T11:17:57Z"

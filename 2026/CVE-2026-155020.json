@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-f63j-cm8q-g577",
+  "modified": "2026-12-17T15:34:18Z",
+  "published": "2026-12-17T15:34:17Z",
+  "aliases": [
+    "CVE-2026-155020"
+  ],
+  "details": "Edrys through commit 9aae4c8 contains a stored cross-site scripting vulnerability that allows authenticated attackers to inject HTML by submitting an unvalidated class meta field to POST /data/updateClass/:class_id. Attackers can create a class with a malicious description, rendered via v-html in client/pages/index.vue, to execute JavaScript in browsers of joining students or teachers.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:R/S:C/C:L/I:L/A:N"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:P/VC:L/VI:L/VA:N/SC:L/SI:L/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155020"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/edrys-org/edrys/issues/30"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/edrys-org/edrys/blob/9aae4c801f1b1912961d842ff5f6165bacd449c0/client/pages/class/_id.vue#L98-L110"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/edrys-org/edrys/blob/9aae4c801f1b1912961d842ff5f6165bacd449c0/client/pages/index.vue#L45"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/edrys-org/edrys/blob/9aae4c801f1b1912961d842ff5f6165bacd449c0/server/data.ts#L297-L313"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/edrys-through-commit-9aae4c8-stored-xss-via-class-meta-description"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-79"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-17T15:26:16Z"
+  }
+}

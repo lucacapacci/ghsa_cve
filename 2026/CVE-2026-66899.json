@@ -1,0 +1,44 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-4j4p-4p4f-22c7",
+  "modified": "2026-12-17T15:34:24Z",
+  "published": "2026-12-17T15:34:23Z",
+  "aliases": [
+    "CVE-2026-66899"
+  ],
+  "details": "A flaw was found in QEMU's virtio-balloon device. When a guest triggers PCIe hot-unplug while the free-page-hint bottom half is running on an IOThread, the BH deletion is asynchronous and does not wait for an already-running callback to finish. The subsequent virtio_delete_queue() frees the vq->used_elems array while the IOThread BH continues to access it, resulting in a cross-thread use-after-free.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:C/C:N/I:N/A:H"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-66899"
+    },
+    {
+      "type": "WEB",
+      "url": "https://access.redhat.com/security/cve/CVE-2026-66899"
+    },
+    {
+      "type": "WEB",
+      "url": "https://bugzilla.redhat.com/show_bug.cgi?id=2601617"
+    },
+    {
+      "type": "WEB",
+      "url": "https://gitlab.com/qemu-project/qemu/-/issues/4079"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-416"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-17T15:26:25Z"
+  }
+}

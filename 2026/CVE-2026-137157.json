@@ -1,0 +1,44 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-5q78-w6vx-f97m",
+  "modified": "2026-12-17T15:32:56Z",
+  "published": "2026-12-17T15:32:55Z",
+  "aliases": [
+    "CVE-2026-137157"
+  ],
+  "details": "GroupSession provided by Japan Total System Co.,Ltd. contains an SQL Injection vulnerability. An authenticated attacker may obtain or tamper with information stored in the database.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.0/AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:L/A:L"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:L/VI:L/VA:L/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137157"
+    },
+    {
+      "type": "WEB",
+      "url": "https://groupsession.jp/info/info-security/security202612"
+    },
+    {
+      "type": "WEB",
+      "url": "https://jvn.jp/en/jp/JVN10589590"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-89"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-17T15:23:13Z"
+  }
+}

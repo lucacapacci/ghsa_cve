@@ -1,0 +1,52 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-6f67-h298-x9xh",
+  "modified": "2026-12-17T15:33:46Z",
+  "published": "2026-12-17T15:33:45Z",
+  "aliases": [
+    "CVE-2026-154642"
+  ],
+  "details": "A flaw has been found in LinkStackOrg LinkStack up to 4.8.8. This affects the function editUser of the file app/Http/Controllers/AdminController.php of the component Admin User Management. This manipulation of the argument littlelink_description causes cross site scripting. Remote exploitation of the attack is possible. The exploit has been published and may be used. The vendor was contacted early about this disclosure but did not respond in any way.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:H/UI:R/S:U/C:N/I:L/A:N"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:P/VC:N/VI:L/VA:N/SC:N/SI:N/SA:N/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154642"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/cve/CVE-2026-154642"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/submit/1097160"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/vuln/460106"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/vuln/460106/cti"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-79"
+    ],
+    "severity": "LOW",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-17T15:25:45Z"
+  }
+}

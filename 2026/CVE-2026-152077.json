@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-65g8-5qm3-wgwm",
+  "modified": "2026-12-17T15:33:33Z",
+  "published": "2026-12-17T15:33:33Z",
+  "aliases": [
+    "CVE-2026-152077"
+  ],
+  "details": "Stored cross-site scripting (XSS) in the File Manager. The following products are affected: Acronis Backup extension for Plesk (Linux) before build 1.8.13.666.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.0/AV:N/AC:L/PR:L/UI:R/S:U/C:H/I:H/A:N"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152077"
+    },
+    {
+      "type": "WEB",
+      "url": "https://security-advisory.acronis.com/advisories/SEC-12776"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-79"
+    ],
+    "severity": "HIGH",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-17T15:24:43Z"
+  }
+}

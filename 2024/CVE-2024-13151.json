@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-h8h7-vv55-qhxg",
-  "modified": "2026-06-01T15:30:33Z",
+  "modified": "2026-12-17T15:31:08Z",
   "published": "2025-09-18T12:30:27Z",
   "aliases": [
     "CVE-2024-13151"
@@ -30,7 +30,8 @@
   ],
   "database_specific": {
     "cwe_ids": [
-      "CWE-566"
+      "CWE-566",
+      "CWE-89"
     ],
     "severity": "CRITICAL",
     "github_reviewed": false,

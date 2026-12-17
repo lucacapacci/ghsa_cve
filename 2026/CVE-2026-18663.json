@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-m545-9vp4-qjrp",
-  "modified": "2026-12-16T12:31:23Z",
+  "modified": "2026-12-17T15:31:12Z",
   "published": "2026-08-12T12:32:54Z",
   "aliases": [
     "CVE-2026-18663"
@@ -26,6 +26,10 @@
     {
       "type": "WEB",
       "url": "https://access.redhat.com/errata/RHSA-2026:116552"
+    },
+    {
+      "type": "WEB",
+      "url": "https://access.redhat.com/errata/RHSA-2026:116732"
     },
     {
       "type": "WEB",

@@ -1,13 +1,18 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-7r72-pmqf-6744",
-  "modified": "2026-12-14T12:32:23Z",
+  "modified": "2026-12-17T15:31:38Z",
   "published": "2026-12-10T09:32:33Z",
   "aliases": [
     "CVE-2026-145924"
   ],
   "details": "In the Linux kernel, the following vulnerability has been resolved:\n\nxen/pciback: fix config space access validation\n\nThe validation of config space accesses regarding especially the offset\nof the access is broken, as the offset should be within the config\nspace page, but it is checked to only be properly aligned.\n\nThis is XSA-545.",
-  "severity": [],
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:C/C:H/I:N/A:H"
+    }
+  ],
   "affected": [],
   "references": [
     {
@@ -49,7 +54,7 @@
   ],
   "database_specific": {
     "cwe_ids": [],
-    "severity": null,
+    "severity": "HIGH",
     "github_reviewed": false,
     "github_reviewed_at": null,
     "nvd_published_at": "2026-12-10T09:17:36Z"

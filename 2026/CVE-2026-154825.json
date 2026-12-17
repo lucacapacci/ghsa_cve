@@ -1,0 +1,60 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-g76j-wwg2-qw3v",
+  "modified": "2026-12-17T15:34:04Z",
+  "published": "2026-12-17T15:34:03Z",
+  "aliases": [
+    "CVE-2026-154825"
+  ],
+  "details": "Monoscope before 0.6.32 contains an authorization bypass vulnerability in the alertSingleGetH and alertUpsertPostH handlers that lets authenticated users access other tenants' monitors by UUID alone. Attackers can supply another tenant's monitor UUID to read its log query and alert configuration, then overwrite it to redirect notifications or disable it.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:H/A:N"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:L/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "WEB",
+      "url": "https://github.com/monoscope-tech/monoscope/security/advisories/GHSA-qpp5-jx3w-x8f9"
+    },
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154825"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/monoscope-tech/monoscope/commit/1b894df08e99148d6c56d4091d0e503f9fa0025b"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/monoscope-tech/monoscope/blob/v0.6.31/src/Models/Apis/Monitors.hs#L181-L226"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/monoscope-tech/monoscope/blob/v0.6.31/src/Pages/Monitors.hs#L217-L258"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/monoscope-tech/monoscope/releases/tag/v0.6.32"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/monoscope-before-0.6.32-cross-tenant-monitor-read-and-overwrite-via-querymonitorbyid"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-639"
+    ],
+    "severity": "HIGH",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-17T15:26:02Z"
+  }
+}

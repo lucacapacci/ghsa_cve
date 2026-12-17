@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-wh92-6q6g-px7j",
-  "modified": "2025-10-27T15:13:09Z",
+  "modified": "2026-12-17T15:54:01Z",
   "published": "2025-09-09T15:31:19Z",
   "aliases": [
     "CVE-2025-54236"
@@ -144,15 +144,6 @@
             }
           ]
         }
-      ]
-    },
-    {
-      "package": {
-        "ecosystem": "Packagist",
-        "name": "magento/community-edition"
-      },
-      "versions": [
-        "2.4.9"
       ]
     },
     {

@@ -1,13 +1,18 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-9vw5-6rrx-rrxm",
-  "modified": "2026-12-16T18:33:55Z",
+  "modified": "2026-12-17T15:32:25Z",
   "published": "2026-12-16T18:33:54Z",
   "aliases": [
     "CVE-2026-146153"
   ],
   "details": "In the Linux kernel, the following vulnerability has been resolved:\n\nxfrm: serialize SA activation with state deletion\n\nxfrm_add_sa() publishes a newly constructed state and arms its lifetime\ntimer before marking it VALID. The final VOID-to-VALID test and store\nare not serialized with state deletion. If hard expiry deletes the state\nbetween the test and the store, the store resurrects the unlinked state.\n\nAn input lookup which found the state before it was removed can then add\nit to the per-CPU cache after deletion has removed the cache entries.\nOnce the remaining references are dropped, the cache points to freed\nmemory.\n\nTake x->lock around the conditional transition, with bottom halves\ndisabled as in xfrm_state_delete(). This preserves DEAD if expiry won\nthe race. The same protection covers UPDSA when it installs a replacement\nfor an ACQ state.",
-  "severity": [],
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H"
+    }
+  ],
   "affected": [],
   "references": [
     {
@@ -41,7 +46,7 @@
   ],
   "database_specific": {
     "cwe_ids": [],
-    "severity": null,
+    "severity": "HIGH",
     "github_reviewed": false,
     "github_reviewed_at": null,
     "nvd_published_at": "2026-12-16T16:19:33Z"

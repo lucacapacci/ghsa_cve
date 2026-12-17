@@ -1,13 +1,18 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-85fm-6c8h-w5q2",
-  "modified": "2026-12-16T18:34:15Z",
+  "modified": "2026-12-17T15:32:35Z",
   "published": "2026-12-16T18:34:14Z",
   "aliases": [
     "CVE-2026-146234"
   ],
   "details": "In the Linux kernel, the following vulnerability has been resolved:\n\nLoongArch: KVM: Flush TLBs *before* dropping mmu_lock\n\nWhen flushing/unmapping stage-2 mappings in response to a memslot updates\n(including the \"flush everything\" when a VM is being destroyed), flush TLBs\n*before* dropping mmu_lock, as KVM relies on the stage-2 mappings being\ncompletely unreachable prior to dropping mmu_lock.\n\nE.g. if a MMU notifier invalidation event runs after mmu_lock is dropped,\nbut before TLBs are flushed, then the MMU notifier task can observe the\nmissing PTE and return without issuing its own TLB flush, resulting in a\nuse-after-free (if the to-be-invalidated page was freed or moved).\n\n[sean: rewrite changelog]",
-  "severity": [],
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H"
+    }
+  ],
   "affected": [],
   "references": [
     {
@@ -33,7 +38,7 @@
   ],
   "database_specific": {
     "cwe_ids": [],
-    "severity": null,
+    "severity": "HIGH",
     "github_reviewed": false,
     "github_reviewed_at": null,
     "nvd_published_at": "2026-12-16T16:19:47Z"

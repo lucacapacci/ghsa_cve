@@ -1,0 +1,64 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-498x-w43w-35vc",
+  "modified": "2026-12-17T15:33:50Z",
+  "published": "2026-12-17T15:33:49Z",
+  "aliases": [
+    "CVE-2026-154726"
+  ],
+  "details": "Flagsmith before 2.298.1 contains an information disclosure vulnerability that allows view-only members to read integration API keys and webhook secrets via configuration endpoints. Authenticated users with only VIEW_PROJECT or VIEW_ENVIRONMENT permission can list or retrieve integration and webhook records to obtain unmasked Datadog, New Relic, Grafana, Dynatrace, Sentry and webhook signing secrets.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:N/A:N"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154726"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/Flagsmith/flagsmith/pull/9273"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/Flagsmith/flagsmith/commit/298a2ca58da8c202228c8617e044927f6e6418d0"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/Flagsmith/flagsmith/blob/v2.298.0/api/environments/serializers.py#L167-L171"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/Flagsmith/flagsmith/blob/v2.298.0/api/integrations/common/views.py#L39-L45"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/Flagsmith/flagsmith/blob/v2.298.0/api/integrations/common/views.py#L69-L75"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/Flagsmith/flagsmith/releases/tag/v2.298.1"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/flagsmith-before-2.298.1-information-disclosure-of-integration-api-keys-and-webhook-secrets"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-200"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-17T15:25:47Z"
+  }
+}

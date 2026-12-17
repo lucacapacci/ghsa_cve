@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-65x5-6vw6-2f55",
-  "modified": "2026-08-27T00:30:28Z",
+  "modified": "2026-12-17T15:31:13Z",
   "published": "2026-08-27T00:30:28Z",
   "aliases": [
     "CVE-2026-63360"
@@ -18,6 +18,10 @@
     {
       "type": "ADVISORY",
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-63360"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/LimeSurvey/LimeSurvey/commit/b043e8268542630dd5bb13c3cb1f8e1baf7f25a2"
     },
     {
       "type": "WEB",

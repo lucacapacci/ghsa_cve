@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-3x49-v32v-wwwq",
+  "modified": "2026-12-17T15:34:18Z",
+  "published": "2026-12-17T15:34:17Z",
+  "aliases": [
+    "CVE-2026-155019"
+  ],
+  "details": "Edrys through commit 9aae4c8 contains an information disclosure vulnerability that allows authenticated students to read teacher-only data because onClassUpdated() broadcasts the full live class object to every user. Attackers can read every room's teacherPrivateState and set their own room to the Teacher's Lounge via /data/updateLiveClass/:class_id to receive teacher-only chat messages.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:N/A:N"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155019"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/edrys-org/edrys/issues/28"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/edrys-org/edrys/blob/9aae4c801f1b1912961d842ff5f6165bacd449c0/server/data_web.ts#L461-L466"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/edrys-org/edrys/blob/9aae4c801f1b1912961d842ff5f6165bacd449c0/server/data_web.ts#L541-L569"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/edrys-org/edrys/blob/9aae4c801f1b1912961d842ff5f6165bacd449c0/server/data_web.ts#L577-L605"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/edrys-through-commit-9aae4c8-information-disclosure-via-live-class-server-sent-events"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-200"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-17T15:26:15Z"
+  }
+}

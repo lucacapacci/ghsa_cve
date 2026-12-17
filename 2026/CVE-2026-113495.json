@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-rq8f-q9xv-wmhm",
-  "modified": "2026-12-16T09:31:13Z",
+  "modified": "2026-12-17T15:31:16Z",
   "published": "2026-10-20T12:31:37Z",
   "aliases": [
     "CVE-2026-113495"
@@ -34,6 +34,10 @@
     {
       "type": "WEB",
       "url": "https://access.redhat.com/errata/RHSA-2026:116485"
+    },
+    {
+      "type": "WEB",
+      "url": "https://access.redhat.com/errata/RHSA-2026:116728"
     },
     {
       "type": "WEB",

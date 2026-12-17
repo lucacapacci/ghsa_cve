@@ -1,13 +1,18 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-9rq4-hmfg-r7mv",
-  "modified": "2026-12-16T18:34:12Z",
+  "modified": "2026-12-17T15:32:33Z",
   "published": "2026-12-16T18:34:11Z",
   "aliases": [
     "CVE-2026-146226"
   ],
   "details": "In the Linux kernel, the following vulnerability has been resolved:\n\nirqchip/gic-v4: Contain VMAPTI vINTID to the expected boundaries\n\nDo not blindly trust the vINTID field coming from KVM, and reject\nanything that is out of the boundaries that the hardware ITS is\nconfigured to support. These LPIs can still be injected as purely\nvirtual interrupt.",
-  "severity": [],
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H"
+    }
+  ],
   "affected": [],
   "references": [
     {
@@ -41,7 +46,7 @@
   ],
   "database_specific": {
     "cwe_ids": [],
-    "severity": null,
+    "severity": "HIGH",
     "github_reviewed": false,
     "github_reviewed_at": null,
     "nvd_published_at": "2026-12-16T16:19:46Z"

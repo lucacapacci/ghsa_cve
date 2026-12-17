@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-cm5q-w6v7-gmmq",
+  "modified": "2026-12-17T15:33:12Z",
+  "published": "2026-12-17T15:33:12Z",
+  "aliases": [
+    "CVE-2026-149296"
+  ],
+  "details": "An out-of-bounds write vulnerability exists in the handling of TCP connections to the Telnet service that are terminated by a TCP reset (RST). When the Telnet service is enabled, an unauthenticated remote attacker with network access to it can repeatedly open connections to the service and reset them. Whether this causes a failure depends on the runtime memory state of the device, which the attacker cannot control. When the failure occurs, the device becomes entirely unresponsive and remains so until it is power cycled. This vulnerability impacts availability only.",
+  "severity": [
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149296"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.moxa.com/en/support/product-support/security-advisory/mpsa-269360-cve-2026-149296-denial-of-service-vulnerability-in-protocol-gateway-via-tcp-reset-handling"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-787"
+    ],
+    "severity": "HIGH",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-17T15:23:55Z"
+  }
+}

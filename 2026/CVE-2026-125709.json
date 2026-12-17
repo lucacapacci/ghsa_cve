@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-grvf-fp92-82c6",
-  "modified": "2026-12-08T15:31:22Z",
+  "modified": "2026-12-17T15:31:18Z",
   "published": "2026-11-10T12:31:49Z",
   "aliases": [
     "CVE-2026-125709"
@@ -22,6 +22,10 @@
     {
       "type": "WEB",
       "url": "https://access.redhat.com/errata/RHSA-2026:100125"
+    },
+    {
+      "type": "WEB",
+      "url": "https://access.redhat.com/errata/RHSA-2026:117392"
     },
     {
       "type": "WEB",
