@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-x259-55rm-vg5c",
-  "modified": "2026-12-16T15:32:03Z",
+  "modified": "2026-12-17T18:33:47Z",
   "published": "2026-12-16T15:32:03Z",
   "aliases": [
     "CVE-2026-154181"
@@ -42,6 +42,10 @@
     {
       "type": "WEB",
       "url": "https://github.com/lilishop/lilishop/blob/v4.4/seller-api/src/main/java/cn/lili/controller/order/OrderStoreController.java#L231-L243"
+    },
+    {
+      "type": "WEB",
+      "url": "https://hackmd.io/@hieuPenguinnn/cve-2026-154181-154182-lilishop-seller-order-package-cross-store-idor"
     },
     {
       "type": "WEB",

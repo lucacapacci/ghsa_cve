@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-gxpm-hhm4-cmmj",
-  "modified": "2026-12-16T15:32:04Z",
+  "modified": "2026-12-17T18:33:47Z",
   "published": "2026-12-16T15:32:03Z",
   "aliases": [
     "CVE-2026-154185"
@@ -38,6 +38,10 @@
     {
       "type": "WEB",
       "url": "https://github.com/lilishop/lilishop/blob/v4.4/framework/src/main/java/cn/lili/modules/message/serviceimpl/MemberMessageServiceImpl.java#L46-L55"
+    },
+    {
+      "type": "WEB",
+      "url": "https://hackmd.io/@hieund/cve-2026-154184-154185-lilishop-buyer-message-aftersale-log-missing-authz"
     },
     {
       "type": "WEB",

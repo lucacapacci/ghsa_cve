@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-c3qm-65mc-p5gh",
+  "modified": "2026-12-17T18:35:15Z",
+  "published": "2026-12-17T18:35:15Z",
+  "aliases": [
+    "CVE-2026-155155"
+  ],
+  "details": "pdf.js-extract 1.0.0 before 1.0.2 contains a path traversal vulnerability in getAttachments() that returns raw /EmbeddedFiles name-tree keys as attachment filenames. Attackers can supply a PDF with traversal sequences, absolute paths, or Windows drive paths so applications writing attachments create or overwrite files outside the intended directory.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:N"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "WEB",
+      "url": "https://github.com/ffalt/pdf.js-extract/security/advisories/GHSA-gj2j-338h-gm2h"
+    },
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155155"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/ffalt/pdf.js-extract/commit/491a413a5a1419e889ddac80bfc6482d350fc397"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/ffalt/pdf.js-extract/blob/v1.0.1/lib/extraction/attachments.mjs#L9-L15"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/ffalt/pdf.js-extract/releases/tag/v1.0.2"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/pdf-js-extract-1.0.0-before-1.0.2-path-traversal-via-attachment-filenames"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-22"
+    ],
+    "severity": "HIGH",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-17T18:18:36Z"
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-pc3g-h82x-84vm",
+  "modified": "2026-12-17T18:35:15Z",
+  "published": "2026-12-17T18:35:14Z",
+  "aliases": [
+    "CVE-2026-155154"
+  ],
+  "details": "StevenBlack hosts before 3.16.137 contains an input validation vulnerability in remove_dups_and_excl() of updateHostsFile.py that lets whitespace-prefixed source lines bypass exclusions, whitelisting, and normalize_rule(). Attackers controlling a consumed hosts source list can add leading-whitespace entries to map domains, including whitelisted ones, to attacker-chosen IP addresses in the generated hosts file.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:N/I:L/A:N"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:P/VC:N/VI:L/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155154"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/StevenBlack/hosts/pull/3334"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/StevenBlack/hosts/commit/cfe27ecd882edc28745bb7a7a741262447a9ed6c"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/StevenBlack/hosts/blob/eb148e08206b672f572f5c3f5c1ea014e2987707/updateHostsFile.py#L971-L1007"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/StevenBlack/hosts/releases/tag/3.16.137"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/stevenblack-hosts-before-3.16.137-whitelist-bypass-via-leading-whitespace-lines"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-1286"
+    ],
+    "severity": "LOW",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-17T18:18:36Z"
+  }
+}

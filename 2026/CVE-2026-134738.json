@@ -1,0 +1,31 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-w8hc-6r2w-7g2r",
+  "modified": "2026-12-17T18:34:43Z",
+  "published": "2026-12-17T18:34:42Z",
+  "aliases": [
+    "CVE-2026-134738"
+  ],
+  "details": "A user who can set their own preferences for spamd can stop rules from running on other users' mail in SpamAssassin.\n  This issue affects Apache SpamAssassin: from 3.4.3 before 4.0.3.\n  Users are recommended to upgrade to version 4.0.3, which fixes the issue.",
+  "severity": [],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-134738"
+    },
+    {
+      "type": "WEB",
+      "url": "https://lists.apache.org/thread.html/7o6skkx9zto3jdtofrtns0qkwd8yoq99"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-488"
+    ],
+    "severity": null,
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-17T16:18:21Z"
+  }
+}

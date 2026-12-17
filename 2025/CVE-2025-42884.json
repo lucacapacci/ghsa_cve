@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-gpv6-m7fj-wr5v",
-  "modified": "2026-11-20T21:31:32Z",
+  "modified": "2026-12-17T18:30:42Z",
   "published": "2025-11-11T03:30:28Z",
   "aliases": [
     "CVE-2025-42884"
@@ -22,6 +22,10 @@
     {
       "type": "WEB",
       "url": "https://me.sap.com/notes/3660969"
+    },
+    {
+      "type": "WEB",
+      "url": "https://onapsis.com/blog/cve-2025-42884-sap-netweaver-jndi-injection-rce"
     },
     {
       "type": "WEB",

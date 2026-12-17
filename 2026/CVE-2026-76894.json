@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-vqff-r82h-9crc",
-  "modified": "2026-10-16T19:23:48Z",
+  "modified": "2026-12-17T20:41:58Z",
   "published": "2026-10-16T19:23:48Z",
   "aliases": [
     "CVE-2026-76894"
@@ -41,8 +41,20 @@
       "url": "https://github.com/ondata/ckan-mcp-server/security/advisories/GHSA-vqff-r82h-9crc"
     },
     {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-76894"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/ondata/ckan-mcp-server/commit/3b827af72b228d42aa7b0d7dac5347d16af3f4e5"
+    },
+    {
       "type": "PACKAGE",
       "url": "https://github.com/ondata/ckan-mcp-server"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/ondata/ckan-mcp-server/releases/tag/v0.4.112"
     }
   ],
   "database_specific": {
@@ -53,6 +65,6 @@
     "severity": "LOW",
     "github_reviewed": true,
     "github_reviewed_at": "2026-10-16T19:23:48Z",
-    "nvd_published_at": null
+    "nvd_published_at": "2026-11-03T21:17:43Z"
   }
 }

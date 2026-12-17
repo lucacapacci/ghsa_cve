@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-2phh-j6x2-vwc2",
+  "modified": "2026-12-17T18:34:45Z",
+  "published": "2026-12-17T18:34:45Z",
+  "aliases": [
+    "CVE-2026-147479"
+  ],
+  "details": "Mattermost versions 11.7.x <= 11.7.14 fail to validate the privileges of the user assigned as an outgoing webhook creator which allows a team administrator to post messages attributed to another user, including a system administrator, via the creator_id field when creating an outgoing webhook.. Mattermost Advisory ID: MMSA-2026-00733",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:N/I:L/A:N"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147479"
+    },
+    {
+      "type": "WEB",
+      "url": "https://mattermost.com/security-updates"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-863"
+    ],
+    "severity": "LOW",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-17T16:18:25Z"
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-mc4q-8grx-jhfg",
+  "modified": "2026-12-17T18:35:00Z",
+  "published": "2026-12-17T18:34:59Z",
+  "aliases": [
+    "CVE-2026-154875"
+  ],
+  "details": "A vulnerability was determined in Malwarebytes 5.7.3.376 on Windows. This impacts an unknown function of the component MBAMService. This manipulation causes protection mechanism failure. The attack needs to be launched locally. The exploit has been publicly disclosed and may be utilized. The vendor was contacted early about this disclosure but did not respond in any way.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:L/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:L/AC:L/AT:N/PR:H/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154875"
+    },
+    {
+      "type": "WEB",
+      "url": "https://gist.github.com/JerryLinLinLin/813f9f04b11d0a1afcf1bb6621c9e4ee"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/cve/CVE-2026-154875"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/submit/1097543"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/vuln/460316"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/vuln/460316/cti"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-693"
+    ],
+    "severity": "HIGH",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-17T17:20:42Z"
+  }
+}

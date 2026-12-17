@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-mr39-87pf-73px",
+  "modified": "2026-12-17T18:34:49Z",
+  "published": "2026-12-17T18:34:49Z",
+  "aliases": [
+    "CVE-2026-117483"
+  ],
+  "details": "Improper handling of highly compressed data ('Data Amplification') vulnerability in the Apache SpamAssassin OLEVBMacro plugin.\nA crafted email attachment can cause excessive cpu consumption during scanning.\n\n\n\n\n\n\n\n\n\nThis issue affects Apache SpamAssassin: from 3.4.3 before 4.0.3.\n\n\n\nUsers are recommended to upgrade to version 4.0.3, which fixes the issue.",
+  "severity": [
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:H/E:U/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-117483"
+    },
+    {
+      "type": "WEB",
+      "url": "https://lists.apache.org/thread.html/7o6skkx9zto3jdtofrtns0qkwd8yoq99"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-409"
+    ],
+    "severity": "HIGH",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-17T17:19:20Z"
+  }
+}

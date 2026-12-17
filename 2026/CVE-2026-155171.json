@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-q6g8-mh6q-w4j9",
+  "modified": "2026-12-17T18:35:20Z",
+  "published": "2026-12-17T18:35:19Z",
+  "aliases": [
+    "CVE-2026-155171"
+  ],
+  "details": "CuyZ Valinor 2.4.0 before 2.8.1 contains a key collision check bypass in KeyConverterNodeBuilder::convert() that records keys only when the converter changes them. Attackers can submit an already-converted key followed by a variant like role_ to override mapped values while raw-input WAFs, allow-lists or signature checks see the first value.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:N"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:L/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "WEB",
+      "url": "https://github.com/CuyZ/Valinor/security/advisories/GHSA-q5qq-3rwr-cmp5"
+    },
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155171"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/CuyZ/Valinor/commit/3e2b72357a63353a4a7ec8721439cf7a01e28628"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/CuyZ/Valinor/blob/2.8.0/src/Mapper/Tree/Builder/KeyConverterNodeBuilder.php#L142-L160"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/CuyZ/Valinor/releases/tag/2.8.1"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/cuyz-valinor-2.4.0-before-2.8.1-key-collision-check-bypass-via-keyconverternodebuilder"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-235"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-17T18:18:40Z"
+  }
+}

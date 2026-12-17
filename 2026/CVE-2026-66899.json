@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-4j4p-4p4f-22c7",
-  "modified": "2026-12-17T15:34:24Z",
+  "modified": "2026-12-17T18:34:36Z",
   "published": "2026-12-17T15:34:23Z",
   "aliases": [
     "CVE-2026-66899"
@@ -30,6 +30,10 @@
     {
       "type": "WEB",
       "url": "https://gitlab.com/qemu-project/qemu/-/issues/4079"
+    },
+    {
+      "type": "WEB",
+      "url": "https://gitlab.com/qemu-project/qemu/-/work_items/4079"
     }
   ],
   "database_specific": {
