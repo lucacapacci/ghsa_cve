@@ -1,13 +1,18 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-2v9p-99f6-xmx5",
-  "modified": "2026-12-16T00:31:06Z",
+  "modified": "2026-12-17T00:33:17Z",
   "published": "2026-12-15T18:34:28Z",
   "aliases": [
     "CVE-2026-133868"
   ],
   "details": "Missing release of memory after effective lifetime vulnerability in Apache Tomcat.\n\n\n\nThis issue affects Apache Tomcat: from 11.0.0-M26 through 11.0.29, from 10.1.30 through 10.1.62, 9.0.95 through 9.0.124.\n\n\n\nUsers are recommended to upgrade to version 11.0.30, 10.1.63 or 9.0.125 which fix the issue.",
-  "severity": [],
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
+    }
+  ],
   "affected": [],
   "references": [
     {
@@ -27,7 +32,7 @@
     "cwe_ids": [
       "CWE-401"
     ],
-    "severity": null,
+    "severity": "HIGH",
     "github_reviewed": false,
     "github_reviewed_at": null,
     "nvd_published_at": "2026-12-15T17:17:50Z"

@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-fj56-qgg9-xp2v",
+  "modified": "2026-12-16T18:33:02Z",
+  "published": "2026-12-16T18:33:01Z",
+  "aliases": [
+    "CVE-2026-145935"
+  ],
+  "details": "In the Linux kernel, the following vulnerability has been resolved:\n\nUSB: cdc-acm: fix NULL-deref on hangup\n\nMake sure to take a reference to the port tty when processing carrier\ndetect changes to avoid dereferencing a NULL pointer when the port is\nbeing hung up.",
+  "severity": [],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145935"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/4c382d43fb7172c358dc467647ad59b5bb1fea7e"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/5c3fedbe2c742a26ce7cce93fa119e940da31d86"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/81cc4a777fa00129b090e4d131a33f51a1c1e3bc"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/9cb006f18cf288ef59709de52989857b1093468f"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/bc9dd21ec61acd152d9e7c12cb07db37c63ad41a"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [],
+    "severity": null,
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-16T16:19:03Z"
+  }
+}

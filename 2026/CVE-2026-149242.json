@@ -1,13 +1,18 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-6vqp-rcc3-3x69",
-  "modified": "2026-12-10T12:31:05Z",
+  "modified": "2026-12-16T18:31:41Z",
   "published": "2026-12-10T12:31:04Z",
   "aliases": [
     "CVE-2026-149242"
   ],
   "details": "When reading a zip64 archive, zip4j allocates a buffer whose size is taken directly from a field in the archive, without comparing it to the actual file size. A 98-byte archive can request an allocation of about 2 GiB, causing an out-of-memory error and denial of service in any application that opens the archive. This issue affects versions prior to 2.12.0.",
-  "severity": [],
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:N/I:N/A:H"
+    }
+  ],
   "affected": [],
   "references": [
     {
@@ -23,7 +28,7 @@
     "cwe_ids": [
       "CWE-789"
     ],
-    "severity": null,
+    "severity": "MODERATE",
     "github_reviewed": false,
     "github_reviewed_at": null,
     "nvd_published_at": "2026-12-10T11:17:58Z"

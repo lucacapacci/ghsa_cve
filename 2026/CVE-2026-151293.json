@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-c7xm-h24q-wrj5",
+  "modified": "2026-12-17T00:34:32Z",
+  "published": "2026-12-17T00:34:32Z",
+  "aliases": [
+    "CVE-2026-151293"
+  ],
+  "details": "Exposure of Sensitive Information to an Unauthorized Actor vulnerability in Wikimedia Foundation MediaWiki - OAuth Extension. This vulnerability is associated with program files src/Backend/MWOAuthException.php, src/Backend/MWOAuthServer.php, src/Frontend/SpecialPages/SpecialMWOAuth.php, src/Frontend/SpecialPages/SpecialOAuth.php, src/SessionProvider.php. This issue affects MediaWiki - OAuth Extension: 1.43, 1.45, 1.46, 1.47.",
+  "severity": [
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151293"
+    },
+    {
+      "type": "WEB",
+      "url": "https://gerrit.wikimedia.org/r/q/Icea7644e2ced67286b703d13c40ed1fb61073897"
+    },
+    {
+      "type": "WEB",
+      "url": "https://phabricator.wikimedia.org/T445570"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-74"
+    ],
+    "severity": "HIGH",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-16T21:21:59Z"
+  }
+}

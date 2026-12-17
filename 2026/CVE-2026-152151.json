@@ -1,13 +1,18 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-9jjw-8jfq-2494",
-  "modified": "2026-12-15T12:32:12Z",
+  "modified": "2026-12-17T00:33:11Z",
   "published": "2026-12-15T12:32:11Z",
   "aliases": [
     "CVE-2026-152151"
   ],
   "details": "Source review identified potential custom-host authorization bypass in RHDH Operator. A tenant-controlled Backstage resource can supply a Route hostname that the operator creates using its broader custom-host permission. If accepted by ingress admission, this may allow a tenant to claim a hostname they could not create directly.",
-  "severity": [],
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:N"
+    }
+  ],
   "affected": [],
   "references": [
     {
@@ -35,7 +40,7 @@
     "cwe_ids": [
       "CWE-269"
     ],
-    "severity": null,
+    "severity": "HIGH",
     "github_reviewed": false,
     "github_reviewed_at": null,
     "nvd_published_at": "2026-12-15T12:20:23Z"

@@ -1,0 +1,52 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-73h5-xpg6-q648",
+  "modified": "2026-12-16T18:34:40Z",
+  "published": "2026-12-16T18:34:40Z",
+  "aliases": [
+    "CVE-2026-154387"
+  ],
+  "details": "FileGator 7.15.0 through 7.16.9 contains a duplicate identifier vulnerability in UploadController.php that allows authenticated users to access other users' pending upload chunks via colliding temporary prefixes. Attackers with upload permission and colliding sanitized usernames or shifted resumableIdentifier values can probe, assemble, and delete victims' chunks to steal files and block their uploads.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:L/I:L/A:L"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:H/AT:P/PR:L/UI:N/VC:L/VI:L/VA:L/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154387"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/filegator/filegator/pull/603"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/filegator/filegator/blob/v7.16.9/backend/Controllers/UploadController.php#L43-L58"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/filegator/filegator/blob/v7.16.9/backend/Controllers/UploadController.php#L60-L140"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/filegator-7.15.0-through-7.16.9-cross-user-upload-access-via-temporary-file-prefix-collision"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-694"
+    ],
+    "severity": "LOW",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-16T18:19:31Z"
+  }
+}

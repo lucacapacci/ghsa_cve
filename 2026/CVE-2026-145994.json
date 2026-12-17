@@ -1,0 +1,49 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-2fwh-94ff-qjp2",
+  "modified": "2026-12-16T18:33:17Z",
+  "published": "2026-12-16T18:33:17Z",
+  "aliases": [
+    "CVE-2026-145994"
+  ],
+  "details": "In the Linux kernel, the following vulnerability has been resolved:\n\nusb: host: oxu210hp-hcd: fix oxu_qh_alloc() deadlock\n\noxu_qh_alloc() calls ehci_qtd_alloc() with mem_lock held, and that\nfunction takes the same spinlock.\n\nAllocate the dummy qtd before taking the lock, and give it back, without\nthe lock, if there is no free queue head.",
+  "severity": [],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145994"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/1254e78aa148cad026782dcc092de7052f96ddff"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/1b7f44d5fb4a3eefd47abf96e1fca20cd4831caa"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/68004b9c406dd89ca9fc4d0f39921c226365baba"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/97002d33afe7c66aea1c76c783fbb2e8712a9564"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/b89c50f8187ddcd8df7e05f0d8b01013349047c0"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/df2a8dc2adcf3a20084c4f2004c5bd6fb435193d"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [],
+    "severity": null,
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-16T16:19:12Z"
+  }
+}

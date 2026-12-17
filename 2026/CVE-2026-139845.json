@@ -1,13 +1,18 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-5h6x-fgfh-pr6x",
-  "modified": "2026-12-15T00:32:55Z",
+  "modified": "2026-12-17T00:33:01Z",
   "published": "2026-12-15T00:32:55Z",
   "aliases": [
     "CVE-2026-139845"
   ],
   "details": "File::Path versions from 2.12_008 before 2.21 for Perl block indefinitely in remove_tree when a directory is replaced with a symlink to a FIFO.\n\nFile::Path creates and removes directory trees.\n\nWhen remove_tree or rmtree cannot chdir into an entry that lstat reported as a directory, they open it by name to change its permissions, and compare the handle with the lstat result only afterwards. The open follows symlinks and blocks. If the entry was replaced with a symlink to a FIFO after the lstat, the chdir fails and the open waits for a writer.\n\nA local user who can rename entries in a tree that another process removes can hang that process.",
-  "severity": [],
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:H/A:N"
+    }
+  ],
   "affected": [],
   "references": [
     {
@@ -27,7 +32,7 @@
     "cwe_ids": [
       "CWE-367"
     ],
-    "severity": null,
+    "severity": "MODERATE",
     "github_reviewed": false,
     "github_reviewed_at": null,
     "nvd_published_at": "2026-12-14T22:18:43Z"

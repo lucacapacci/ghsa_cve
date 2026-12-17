@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-c4qq-7ff4-6ghw",
+  "modified": "2026-12-16T18:34:29Z",
+  "published": "2026-12-16T18:34:28Z",
+  "aliases": [
+    "CVE-2026-154348"
+  ],
+  "details": "blueprintUE Self-Hosted Edition 1.0.0 before 4.3.13 contains a stored CSS injection vulnerability in Pin.prototype.convertColorToRgbaCssFromValue() in render.js that copies LinearColor alpha values unvalidated into inline rgba() styles. Unauthenticated attackers can craft a blueprint Pin DefaultValue appending background-image:url() declarations, causing visitors' browsers to contact attacker servers and disclose IP addresses and request metadata.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:N/A:N"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:L/VI:N/VA:N/SC:L/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "WEB",
+      "url": "https://github.com/blueprintue/blueprintue-self-hosted-edition/security/advisories/GHSA-x2h9-99f2-9jq2"
+    },
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154348"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/blueprintue/blueprintue-self-hosted-edition/commit/31c3c1353251bc756bf40f0394e3aa8ec37225ce"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/blueprintue/blueprintue-self-hosted-edition/blob/v4.3.12/www/bue-render/render.js#L41"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/blueprintue/blueprintue-self-hosted-edition/releases/tag/v4.3.13"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/blueprintue-self-hosted-edition-1.0.0-before-4.3.13-stored-css-injection-via-linearcolor-pin"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-74"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-16T18:19:19Z"
+  }
+}

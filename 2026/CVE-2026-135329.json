@@ -1,13 +1,18 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-m2mx-jpq9-qm4m",
-  "modified": "2026-12-16T00:31:07Z",
+  "modified": "2026-12-17T00:33:17Z",
   "published": "2026-12-15T18:34:29Z",
   "aliases": [
     "CVE-2026-135329"
   ],
   "details": "Inconsistent interpretation of HTTP requests ('HTTP Request/Response smuggling') vulnerability in Apache Tomcat's AJP connector.\n\n\n\nThis issue affects Apache Tomcat: from 11.0.0-M1 through 11.2.29, from 10.1.0-M1 through 10.1.62, from 9.0.0.M1 through 9.0.124.\n\n\n\nThe following versions were EOL at the time the CVE was created but are known to be affected: from 8.5.0 through 8.5.100, from 7.0.55 through 7.0.109. Older unsupported versions may also be affected.\n\n\n\nUsers are recommended to upgrade to version 11.0.30, 10.1.63 or 9.0.125, which fix the issue.",
-  "severity": [],
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N"
+    }
+  ],
   "affected": [],
   "references": [
     {
@@ -27,7 +32,7 @@
     "cwe_ids": [
       "CWE-444"
     ],
-    "severity": null,
+    "severity": "CRITICAL",
     "github_reviewed": false,
     "github_reviewed_at": null,
     "nvd_published_at": "2026-12-15T17:17:51Z"

@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-8458-33ch-fg2h",
-  "modified": "2026-12-16T00:31:11Z",
+  "modified": "2026-12-16T18:32:07Z",
   "published": "2026-12-15T18:34:34Z",
   "aliases": [
     "CVE-2026-150246"
@@ -30,6 +30,10 @@
     {
       "type": "WEB",
       "url": "https://gitlab.freedesktop.org/accountsservice/accountsservice/-/work_items/157"
+    },
+    {
+      "type": "WEB",
+      "url": "https://lists.debian.org/debian-lts-announce/2026/12/msg00033.html"
     },
     {
       "type": "WEB",

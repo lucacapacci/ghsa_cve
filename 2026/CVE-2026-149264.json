@@ -1,13 +1,18 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-chcj-crmw-2vcc",
-  "modified": "2026-12-14T00:30:24Z",
+  "modified": "2026-12-16T18:31:50Z",
   "published": "2026-12-14T00:30:23Z",
   "aliases": [
     "CVE-2026-149264"
   ],
   "details": "ClearPress::controller versions before 2026.12.13 for Perl skip request cleanup when a request is rejected, leaking a database handle per request under mod_perl2.\n\nClearPress is a web application framework.\n\nWhen process_request rejects a request, handler calls handle_error, which runs process_request again outside an eval. The second failure propagates out of handler before the session is saved and before the util object's cleanup runs. Under mod_perl2, ClearPress::util keeps each request's util object, with the database handle the controller opened, in a process-wide table that only cleanup removes. Any rejected request triggers this without authentication, for example a method that does not match the aspect.\n\nA remote attacker can exhaust database connections, file descriptors and worker memory by repeating rejected requests. Under CGI the process exits without a response.",
-  "severity": [],
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
+    }
+  ],
   "affected": [],
   "references": [
     {
@@ -27,7 +32,7 @@
     "cwe_ids": [
       "CWE-460"
     ],
-    "severity": null,
+    "severity": "HIGH",
     "github_reviewed": false,
     "github_reviewed_at": null,
     "nvd_published_at": "2026-12-14T00:17:48Z"

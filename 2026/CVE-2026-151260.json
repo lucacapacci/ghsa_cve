@@ -1,0 +1,44 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-6w43-999c-g273",
+  "modified": "2026-12-17T00:34:24Z",
+  "published": "2026-12-17T00:34:23Z",
+  "aliases": [
+    "CVE-2026-151260"
+  ],
+  "details": "Improper Authorization vulnerability in Wikimedia Foundation MediaWiki - AntiSpoof Extension, MediaWiki - CentralAuth Extension. This vulnerability is associated with program files extension.json, i18n/en.json, i18n/qqq.json, includes/AntiSpoofPreAuthenticationProvider.php, includes/User/CentralAuthAntiSpoofManager.php. This issue affects MediaWiki - AntiSpoof Extension, MediaWiki - CentralAuth Extension: 1.43, 1.45, 1.46, 1.47.",
+  "severity": [
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151260"
+    },
+    {
+      "type": "WEB",
+      "url": "https://gerrit.wikimedia.org/r/q/I4a0a69f4d0b9d45f76b3cbbb89b69ef8f8fa73fd"
+    },
+    {
+      "type": "WEB",
+      "url": "https://gerrit.wikimedia.org/r/q/I68421bc2b263f45a907b9b568cac2a0e9eacb638"
+    },
+    {
+      "type": "WEB",
+      "url": "https://phabricator.wikimedia.org/T435882"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-200"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-16T21:21:55Z"
+  }
+}

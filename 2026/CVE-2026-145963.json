@@ -1,0 +1,33 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-5gg4-6p63-f3h2",
+  "modified": "2026-12-16T18:33:07Z",
+  "published": "2026-12-16T18:33:07Z",
+  "aliases": [
+    "CVE-2026-145963"
+  ],
+  "details": "In the Linux kernel, the following vulnerability has been resolved:\n\nntfs: avoid overflow when limiting attribute read length\n\nntfs_inode_attr_pread() limits a read to the attribute size using\npos + count. A large count can overflow the signed sum and bypass\nthe attribute EOF boundary check. Compare count with isize - pos\ninstead, after validating pos, so the read length limit cannot wrap.",
+  "severity": [],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145963"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/4b927614d92d7326f265d22b50ba7b4a33966e48"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/e7ed79cf55cdb9cf2e9e917bec9dfe3898c435c0"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [],
+    "severity": null,
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-16T16:19:07Z"
+  }
+}

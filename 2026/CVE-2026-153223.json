@@ -1,13 +1,18 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-9gc9-rp6m-m794",
-  "modified": "2026-12-16T00:32:59Z",
+  "modified": "2026-12-16T18:32:32Z",
   "published": "2026-12-16T00:32:58Z",
   "aliases": [
     "CVE-2026-153223"
   ],
   "details": "Missing authorization in PDF in Google Chrome prior to 159.0.8154.107 allowed a remote attacker who had compromised the renderer process to obtain cross-origin data via a crafted HTML page. (Chromium security severity: High)",
-  "severity": [],
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:L/I:N/A:N"
+    }
+  ],
   "affected": [],
   "references": [
     {
@@ -27,7 +32,7 @@
     "cwe_ids": [
       "CWE-862"
     ],
-    "severity": null,
+    "severity": "MODERATE",
     "github_reviewed": false,
     "github_reviewed_at": null,
     "nvd_published_at": "2026-12-16T00:23:47Z"

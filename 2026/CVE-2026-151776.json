@@ -1,13 +1,18 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-h9q5-pqhm-57v8",
-  "modified": "2026-12-16T00:31:09Z",
+  "modified": "2026-12-17T00:33:18Z",
   "published": "2026-12-15T18:34:31Z",
   "aliases": [
     "CVE-2026-151776"
   ],
   "details": "CryptX versions before 0.091_002 for Perl allow CPU exhaustion via an oversized modulus or public exponent in Crypt::PK::RSA import_key.\n\nCrypt::PK::RSA provides RSA public key cryptography.\n\nA key given as a hash of hex strings, a JWK or an ssh-rsa key has each component converted to a number before its size is compared with a fixed buffer, 1024 bytes for the modulus and 128 bytes for the public exponent. The conversion takes time quadratic in the component's length, so an oversized one is rejected only after that time is spent. A DER or PEM key has no limit on its public exponent. It is accepted, and each later public key operation takes time proportional to the exponent's length.\n\nAn attacker who can supply an RSA public key can make import_key, and each signature verification with a key it accepts, take seconds of CPU time.",
-  "severity": [],
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
+    }
+  ],
   "affected": [],
   "references": [
     {
@@ -35,7 +40,7 @@
     "cwe_ids": [
       "CWE-407"
     ],
-    "severity": null,
+    "severity": "HIGH",
     "github_reviewed": false,
     "github_reviewed_at": null,
     "nvd_published_at": "2026-12-15T17:17:58Z"

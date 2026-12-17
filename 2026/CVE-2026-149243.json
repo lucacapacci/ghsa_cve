@@ -1,13 +1,18 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-ggr5-7j37-gmpm",
-  "modified": "2026-12-10T12:31:04Z",
+  "modified": "2026-12-16T18:31:41Z",
   "published": "2026-12-10T12:31:04Z",
   "aliases": [
     "CVE-2026-149243"
   ],
   "details": "When extracting an entry marked as a symbolic link, zip4j allocates a buffer sized from the entry's declared uncompressed size without any upper limit. A 117-byte archive declaring a link target of about 2 GiB causes an out-of-memory error during extraction, regardless of the configured Java heap size. This issue affects versions 2.4.0 through 2.11.6.",
-  "severity": [],
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:H"
+    }
+  ],
   "affected": [],
   "references": [
     {
@@ -23,7 +28,7 @@
     "cwe_ids": [
       "CWE-789"
     ],
-    "severity": null,
+    "severity": "CRITICAL",
     "github_reviewed": false,
     "github_reviewed_at": null,
     "nvd_published_at": "2026-12-10T11:17:58Z"

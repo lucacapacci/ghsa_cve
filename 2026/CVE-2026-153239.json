@@ -1,13 +1,18 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-6vr6-qpw7-m53h",
-  "modified": "2026-12-16T00:33:03Z",
+  "modified": "2026-12-16T18:32:35Z",
   "published": "2026-12-16T00:33:02Z",
   "aliases": [
     "CVE-2026-153239"
   ],
   "details": "Buffer overflow in Device in Google Chrome prior to 159.0.8154.107 allowed an adjacent attacker to execute arbitrary code outside the sandbox via a malicious peripheral. (Chromium security severity: High)",
-  "severity": [],
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:A/AC:H/PR:N/UI:N/S:C/C:H/I:H/A:H"
+    }
+  ],
   "affected": [],
   "references": [
     {
@@ -27,7 +32,7 @@
     "cwe_ids": [
       "CWE-122"
     ],
-    "severity": null,
+    "severity": "HIGH",
     "github_reviewed": false,
     "github_reviewed_at": null,
     "nvd_published_at": "2026-12-16T00:23:49Z"

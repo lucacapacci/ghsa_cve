@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-4m4g-p795-cmq7",
-  "modified": "2024-07-03T18:34:15Z",
+  "modified": "2026-12-16T22:16:41Z",
   "published": "2024-04-10T21:30:32Z",
   "aliases": [
     "CVE-2024-3157"
@@ -38,6 +38,10 @@
     {
       "type": "WEB",
       "url": "https://lists.fedoraproject.org/archives/list/package-announce@lists.fedoraproject.org/message/NDHNEFD76ORM7WBWAEZT6HSYDMZVIED4"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2024-3157"
     }
   ],
   "database_specific": {

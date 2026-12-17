@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-6jw2-rv23-6vmg",
-  "modified": "2025-09-09T18:31:21Z",
+  "modified": "2026-12-16T22:16:45Z",
   "published": "2025-09-09T18:31:21Z",
   "aliases": [
     "CVE-2025-54249"
@@ -21,7 +21,15 @@
     },
     {
       "type": "WEB",
+      "url": "https://csirt.regione.toscana.it/impiego-di-agenti-di-ia-in-campagne-di-compromissione-automatizzate-bl01-261123-csirt-ita"
+    },
+    {
+      "type": "WEB",
       "url": "https://helpx.adobe.com/security/products/experience-manager/apsb25-90.html"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2025-54249"
     }
   ],
   "database_specific": {

@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-gxf3-x9gq-2w9x",
+  "modified": "2026-12-17T00:34:42Z",
+  "published": "2026-12-17T00:34:42Z",
+  "aliases": [
+    "CVE-2026-151334"
+  ],
+  "details": "Improper Access Control vulnerability in Wikimedia Foundation MediaWiki - SocialProfile Extension. This vulnerability is associated with program files UserBoard/i18n/en.json, UserBoard/i18n/qqq.json, UserBoard/includes/UserBoard.php, UserBoard/includes/api/ApiSendUserBoardMessage.php, UserBoard/includes/specials/SpecialUserBoard.php. This issue affects MediaWiki - SocialProfile Extension: 1.47.",
+  "severity": [
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:L/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151334"
+    },
+    {
+      "type": "WEB",
+      "url": "https://gerrit.wikimedia.org/r/q/I9b1e4c7a2f5d8b3e6a0c4f7d1e9b2a5c8f3d6e0a"
+    },
+    {
+      "type": "WEB",
+      "url": "https://phabricator.wikimedia.org/T446620"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-284"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-16T21:22:04Z"
+  }
+}

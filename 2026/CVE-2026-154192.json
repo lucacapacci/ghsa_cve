@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-8pwr-7p6h-w5v8",
+  "modified": "2026-12-16T18:34:28Z",
+  "published": "2026-12-16T18:34:28Z",
+  "aliases": [
+    "CVE-2026-154192"
+  ],
+  "details": "A flaw was found in cryptsetup. An attacker with direct write access to a closed Linux Unified Key Setup (LUKS2) disk header can insert unauthorized reencryption metadata. When the device owner later executes a reencryption command, cryptsetup processes the tampered metadata without proper validation. This can result in the silent decryption of the storage volume, leading to full data disclosure.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:P/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:N"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154192"
+    },
+    {
+      "type": "WEB",
+      "url": "https://access.redhat.com/security/cve/CVE-2026-154192"
+    },
+    {
+      "type": "WEB",
+      "url": "https://bugzilla.redhat.com/show_bug.cgi?id=2600579"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-349"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-16T18:19:17Z"
+  }
+}

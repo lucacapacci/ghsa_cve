@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-985h-r854-8q78",
+  "modified": "2026-12-16T18:32:59Z",
+  "published": "2026-12-16T18:32:58Z",
+  "aliases": [
+    "CVE-2026-125646"
+  ],
+  "details": "Missing critical step in authentication vulnerability in Progress MOVEit Transfer.\n\nThis issue affects MOVEit Transfer: before 2025.1.8 and from 2026.0.0 before 2026.0.6.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125646"
+    },
+    {
+      "type": "WEB",
+      "url": "https://community.progress.com/s/article/MOVEit-Transfer-Critical-Security-Bulletin---November-2026"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-304"
+    ],
+    "severity": "HIGH",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-16T16:18:57Z"
+  }
+}

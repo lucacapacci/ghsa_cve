@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-jjcp-2p26-gm8g",
-  "modified": "2026-12-14T12:32:35Z",
+  "modified": "2026-12-17T00:32:22Z",
   "published": "2026-12-14T12:32:34Z",
   "aliases": [
     "CVE-2026-141963"
@@ -22,6 +22,10 @@
     {
       "type": "WEB",
       "url": "https://www.joomlacontenteditor.net"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.joomlacontenteditor.net/news/security/jce-3-0-8-and-2-9-99-17-released-security-update"
     }
   ],
   "database_specific": {

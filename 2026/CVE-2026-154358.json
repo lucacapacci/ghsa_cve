@@ -1,0 +1,64 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-f2c2-6pv2-x2rc",
+  "modified": "2026-12-16T18:34:34Z",
+  "published": "2026-12-16T18:34:34Z",
+  "aliases": [
+    "CVE-2026-154358"
+  ],
+  "details": "Forgejo before 15.0.10 and 16.0.0 before 16.0.6 contains an information disclosure vulnerability in Release.LoadAttributes() that exposes attachment metadata. When createTag() loads attributes before inserting a new release, the query uses release ID 0 with no repository scope. Authenticated attackers can create a draft release via POST /api/v1/repos/{owner}/{repo}/releases to read names, UUIDs and sizes of unlinked attachments. This includes issue and comment attachments in private repositories they cannot access.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:N/A:N"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "WEB",
+      "url": "https://github.com/go-gitea/gitea/security/advisories/GHSA-8j56-f865-gqq2"
+    },
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154358"
+    },
+    {
+      "type": "WEB",
+      "url": "https://codeberg.org/forgejo/forgejo/commit/1b980f3558583271691afb2e6d5bfb96a67cc1e0"
+    },
+    {
+      "type": "WEB",
+      "url": "https://codeberg.org/forgejo/forgejo/pulls/14785"
+    },
+    {
+      "type": "WEB",
+      "url": "https://codeberg.org/forgejo/forgejo/releases/tag/v15.0.10"
+    },
+    {
+      "type": "WEB",
+      "url": "https://codeberg.org/forgejo/forgejo/src/tag/v15.0.9/models/repo/release.go#L98-L121"
+    },
+    {
+      "type": "WEB",
+      "url": "https://codeberg.org/forgejo/forgejo/src/tag/v15.0.9/services/release/release.go#L38-L39"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/forgejo-before-15.0.10-and-16.0.6-information-disclosure-via-draft-release-attachments"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-200"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-16T18:19:21Z"
+  }
+}

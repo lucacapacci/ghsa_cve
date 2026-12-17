@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-jmvm-rp8p-9x25",
+  "modified": "2026-12-17T00:34:23Z",
+  "published": "2026-12-17T00:34:23Z",
+  "aliases": [
+    "CVE-2026-149393"
+  ],
+  "details": "Generation of Error Message Containing Sensitive Information Vulnerability in the SonicWall Email Security Capture ATP console allows a remote unauthenticated attacker to obtain Capture ATP component version information and backend error details.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149393"
+    },
+    {
+      "type": "WEB",
+      "url": "https://psirt.global.sonicwall.com/vuln-detail/SNWLID-2026-0023"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-209"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-16T21:21:41Z"
+  }
+}

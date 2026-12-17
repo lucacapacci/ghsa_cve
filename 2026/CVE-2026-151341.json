@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-9hw5-8g37-9f87",
+  "modified": "2026-12-17T00:34:43Z",
+  "published": "2026-12-17T00:34:42Z",
+  "aliases": [
+    "CVE-2026-151341"
+  ],
+  "details": "Dependency on Vulnerable Third-Party Component vulnerability in Wikimedia Foundation MediaWiki - SyntaxHighlight_GeSHi Extension. This vulnerability is associated with program files includes/SyntaxHighlight.php. This issue affects MediaWiki - SyntaxHighlight_GeSHi Extension: from 1.43.0 before 1.43.14, from 1.45.0 before 1.45.9, from 1.46.0 before 1.46.5, from 1.47.0 before 1.47.1.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:R/S:C/C:L/I:L/A:N"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151341"
+    },
+    {
+      "type": "WEB",
+      "url": "https://gerrit.wikimedia.org/r/q/I1ff48341b7f25491082ca8aa80ae74d5c5b590b6"
+    },
+    {
+      "type": "WEB",
+      "url": "https://phabricator.wikimedia.org/T447646"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-79"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-16T21:22:04Z"
+  }
+}

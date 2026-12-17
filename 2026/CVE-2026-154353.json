@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-f2mr-4q3h-fv3v",
+  "modified": "2026-12-16T18:34:31Z",
+  "published": "2026-12-16T18:34:31Z",
+  "aliases": [
+    "CVE-2026-154353"
+  ],
+  "details": "xpopple through 3.04+git20260802 contains a heap-based buffer overflow in XPDFCore::updateTileData() that allows attackers to corrupt heap memory by writing bitmap pixels without clipping to tile dimensions. Attackers can supply a crafted PDF with a very large MediaBox x origin, causing out-of-bounds XPutPixel() writes that crash the xpdf viewer or potentially execute code.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:P/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154353"
+    },
+    {
+      "type": "WEB",
+      "url": "https://bugs.debian.org/1157841"
+    },
+    {
+      "type": "WEB",
+      "url": "https://offog.org/code/xpopple"
+    },
+    {
+      "type": "WEB",
+      "url": "https://sources.debian.org/src/xpdf/3.04+git20260802-1/xpdf/PDFCore.cc/#L2093-L2095"
+    },
+    {
+      "type": "WEB",
+      "url": "https://sources.debian.org/src/xpdf/3.04+git20260802-1/xpdf/XPDFCore.cc/#L1262-L1290"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/xpopple-through-3.04-git20260802-heap-buffer-overflow-via-xpdfcore-updatetiledata"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-122"
+    ],
+    "severity": "HIGH",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-16T18:19:20Z"
+  }
+}

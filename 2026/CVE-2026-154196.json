@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-9fpf-x6g3-55v5",
+  "modified": "2026-12-16T18:34:28Z",
+  "published": "2026-12-16T18:34:28Z",
+  "aliases": [
+    "CVE-2026-154196"
+  ],
+  "details": "A flaw was found in cryptsetup. An unauthorized individual with read access to the underlying raw storage device can retrieve unencrypted sensitive data left on the disk following an in-place disk encryption operation. Under non-default re-encryption parameters, cryptsetup fails to completely overwrite the original data area after relocating it, leading to an information disclosure of residual plaintext.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:L/AC:H/PR:N/UI:N/S:U/C:H/I:N/A:N"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154196"
+    },
+    {
+      "type": "WEB",
+      "url": "https://access.redhat.com/security/cve/CVE-2026-154196"
+    },
+    {
+      "type": "WEB",
+      "url": "https://bugzilla.redhat.com/show_bug.cgi?id=2600587"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-226"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-16T18:19:17Z"
+  }
+}

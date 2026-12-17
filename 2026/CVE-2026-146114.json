@@ -1,0 +1,49 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-cpgg-g5q5-4whq",
+  "modified": "2026-12-16T18:33:47Z",
+  "published": "2026-12-16T18:33:46Z",
+  "aliases": [
+    "CVE-2026-146114"
+  ],
+  "details": "In the Linux kernel, the following vulnerability has been resolved:\n\nnet/mlx5: fix a stack over-read in the QP debugfs\n\ndbg_read() formats the field into char tbuf[18] and passes the return\nvalue of snprintf() to simple_read_from_buffer() as the number of\navailable bytes.  snprintf() returns the length the output would have\nhad, not the number of bytes written, so when the string does not fit\nthat value is larger than the buffer: the longest QP transport string is\n\"Invalid transport type\" (22 characters), so with the trailing newline\nthe function returns 23 while only 18 bytes were written.\n\nsimple_read_from_buffer() uses that length to bound the copy to\nuserspace, so reading .../qp/<qpn>/transport copies up to 23 bytes out of\nthe 18 byte stack array, leaking 5 bytes of stack.\n\nEnlarge the buffer so the longest string fits and use scnprintf(), which\nreturns the number of bytes actually written.",
+  "severity": [],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146114"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/1b0b844e787e83f4a49f6b08a5ad61afa36336da"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/622f31147e578d19a509fd55fbbc68119c0f0c77"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/86dbad417fa710f87cf13fc4219d03eb8b22e321"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/b85ce8acfa315876e22000855437c647eaa50b19"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/e2aedc5ee28290e57ed39b3e1bdd5b71a5f35613"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/f894964d1fcb7b87db079df1550eafc5873e6a2d"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [],
+    "severity": null,
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-16T16:19:27Z"
+  }
+}

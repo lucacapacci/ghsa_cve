@@ -1,0 +1,72 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-pjg4-mj6j-f6c9",
+  "modified": "2026-12-17T00:34:46Z",
+  "published": "2026-12-17T00:34:45Z",
+  "aliases": [
+    "CVE-2026-154146"
+  ],
+  "details": "A vulnerability was determined in HestiaCP up to 1.10.5. This issue affects the function add_web_config of the file func/domain.sh. This manipulation of the argument v-custom-doc-folder causes os command injection. The attack is possible to be carried out remotely. The exploit has been publicly disclosed and may be utilized. Upgrading to version 1.10.6 is capable of addressing this issue. Patch name: 0f589cc2496bd3bdd85d2d473993e6a636cea6bb. It is advisable to upgrade the affected component.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "WEB",
+      "url": "https://github.com/hestiacp/hestiacp/security/advisories/GHSA-whvg-4fmh-9rxg"
+    },
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154146"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/hestiacp/hestiacp/pull/5759"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/hestiacp/hestiacp/commit/0f589cc2496bd3bdd85d2d473993e6a636cea6bb"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/hestiacp/hestiacp"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/hestiacp/hestiacp/releases/tag/1.10.6"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/cve/CVE-2026-154146"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/submit/1129808"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/vuln/459398"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/vuln/459398/cti"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-77"
+    ],
+    "severity": "HIGH",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-16T21:22:21Z"
+  }
+}

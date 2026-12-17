@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-h5xf-8gvq-cm89",
-  "modified": "2026-10-20T15:31:22Z",
+  "modified": "2026-12-17T00:31:53Z",
   "published": "2026-10-20T03:32:47Z",
   "aliases": [
     "CVE-2026-86919"
@@ -42,6 +42,10 @@
     {
       "type": "WEB",
       "url": "https://support.apple.com/en-us/149043"
+    },
+    {
+      "type": "WEB",
+      "url": "https://support.apple.com/en-us/150142"
     }
   ],
   "database_specific": {

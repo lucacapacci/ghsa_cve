@@ -1,0 +1,49 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-5p34-5w97-ghg3",
+  "modified": "2026-12-16T18:33:54Z",
+  "published": "2026-12-16T18:33:53Z",
+  "aliases": [
+    "CVE-2026-146146"
+  ],
+  "details": "In the Linux kernel, the following vulnerability has been resolved:\n\nnvme-pci: handle the missed doorbell write due to passthrough req\n\nCommit 1cc4cdae2a3b (\"nvme-pci: fix missed admin queue sq doorbell\nwrite\") lets blk-mq invoke ->commit_rqs when nvme_queue_rq returns\nfailure or there are still pending requests in the dispatch list.\nHowever, it doesn't handle the case when only passthrough reqs are\nqueued after the req initiated from nvme_init_ctrl_finish().\nnvme_queue_rq() will return BLK_STS_OK for these passthrough reqs due to\nREQ_FAILFAST_DRIVER flag, and the controller reset will fail.\n\nFix it by invoking nvme_commit_rqs when nvme_queue_rq() returns\nBLK_STS_OK and bd->last is true.",
+  "severity": [],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146146"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/2be387e7a73dfb497e1538c5973051a332217c18"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/32cde43001ae2316b9eec81cc4b7d484cc7c419d"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/4af3ea9d8049d883a912a5fab5eeb483982ad9a9"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/7d1f8368fd8fdb171163e6eb303dbd2daf1023a7"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/86835ad76d3610dd1f09b51ea450f15547c9ab2d"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/a3812e87db6da353f8d020a56651492fb1e7bf2d"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [],
+    "severity": null,
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-16T16:19:32Z"
+  }
+}

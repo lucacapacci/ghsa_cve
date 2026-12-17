@@ -1,13 +1,18 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-74g7-v63g-6gr6",
-  "modified": "2026-12-10T15:32:43Z",
+  "modified": "2026-12-16T18:31:43Z",
   "published": "2026-12-10T15:32:42Z",
   "aliases": [
     "CVE-2026-135118"
   ],
   "details": "Incorrect authorization vulnerability in Apache HTTP Server's mod_authnz_ldap with both of \"AuthLDAPCompareDNOnServer  ON\" and \"Require ldap-dn\" configured.\n\n\n\nThis issue affects Apache HTTP Server: from 2.4.0 through 2.4.71.",
-  "severity": [],
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:L/I:N/A:N"
+    }
+  ],
   "affected": [],
   "references": [
     {
@@ -23,7 +28,7 @@
     "cwe_ids": [
       "CWE-863"
     ],
-    "severity": null,
+    "severity": "LOW",
     "github_reviewed": false,
     "github_reviewed_at": null,
     "nvd_published_at": "2026-12-10T13:17:45Z"

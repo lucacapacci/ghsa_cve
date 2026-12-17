@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-f9pc-h3c9-6xr9",
-  "modified": "2026-12-14T15:31:15Z",
+  "modified": "2026-12-16T18:31:51Z",
   "published": "2026-12-14T15:31:15Z",
   "aliases": [
     "CVE-2026-151156"
@@ -42,6 +42,10 @@
     {
       "type": "WEB",
       "url": "https://vuldb.com/vuln/457287/cti"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.ruijie.com/en-global/support/securitybulletins/cybersecurity-bulletins/10010"
     }
   ],
   "database_specific": {

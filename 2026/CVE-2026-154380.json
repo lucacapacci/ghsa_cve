@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-4449-fc87-4653",
+  "modified": "2026-12-16T18:34:40Z",
+  "published": "2026-12-16T18:34:39Z",
+  "aliases": [
+    "CVE-2026-154380"
+  ],
+  "details": "Bitpoll through 0.11.0 contains a server-side request forgery vulnerability that allows authenticated users to reach internal services by submitting unrestricted CalDAV calendar URLs. Attackers, including self-registered accounts, can add calendars targeting loopback, private or link-local addresses and read responses through calendar error messages and parsed events.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:L/I:L/A:N"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:L/VI:L/VA:N/SC:L/SI:L/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154380"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/fsinfuhh/Bitpoll/issues/208"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/fsinfuhh/Bitpoll/commit/e26a51b1abc0a1334d673f244693e2ba4a6182f2"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/fsinfuhh/Bitpoll/blob/0.11.0/bitpoll/caldav/utils.py#L14-L34"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/fsinfuhh/Bitpoll/blob/0.11.0/bitpoll/caldav/views.py#L19-L45"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/bitpoll-through-0.11.0-server-side-request-forgery-via-caldav-calendar-url"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-918"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-16T18:19:30Z"
+  }
+}

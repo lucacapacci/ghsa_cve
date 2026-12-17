@@ -1,0 +1,44 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-cwmj-r53w-jp47",
+  "modified": "2026-12-17T00:35:03Z",
+  "published": "2026-12-17T00:35:02Z",
+  "aliases": [
+    "CVE-2026-149325"
+  ],
+  "details": "Joomla Extension - joomunited.com - CSRF in cloud connection through static nonce in Dropfiles extension 1.0.0-6.5.18 - The nonce protecting the Google Drive, Dropbox and OneDrive connection links was a static value identical on every site, allowing attackers to connect the cloud storage of a site to an attacker-controlled account through a forged link opened by a Super User.",
+  "severity": [
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:A/VC:L/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149325"
+    },
+    {
+      "type": "WEB",
+      "url": "https://mysites.guru/blog/dropfiles-6-6-0-security-release"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.joomunited.com/changelog/dropfiles-changelog"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.joomunited.com/products/dropfiles"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-352"
+    ],
+    "severity": "HIGH",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-16T22:22:13Z"
+  }
+}

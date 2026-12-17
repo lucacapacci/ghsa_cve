@@ -1,0 +1,34 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-9fj5-q8fw-ff8j",
+  "modified": "2026-12-16T18:32:57Z",
+  "published": "2026-12-16T18:32:57Z",
+  "aliases": [
+    "CVE-2026-125642"
+  ],
+  "details": "Improper Session Invalidation vulnerability in Progress MOVEit Transfer.\n\nThis issue affects MOVEit Transfer: before 2025.1.8 and from 2026.0.0 before 2026.0.6.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:H"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125642"
+    },
+    {
+      "type": "WEB",
+      "url": "https://community.progress.com/s/article/MOVEit-Transfer-Critical-Security-Bulletin---November-2026"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [],
+    "severity": "HIGH",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-16T16:18:56Z"
+  }
+}

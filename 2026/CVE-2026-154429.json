@@ -1,0 +1,60 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-25g9-332f-g88x",
+  "modified": "2026-12-17T00:34:49Z",
+  "published": "2026-12-17T00:34:48Z",
+  "aliases": [
+    "CVE-2026-154429"
+  ],
+  "details": "libgit2 before 1.8.8 and 1.9.x before 1.9.8 contains a path traversal vulnerability in merge_diff_detect_df_conflict that misses directory/file conflicts by comparing only adjacent entries. Attackers who get a victim application to merge a crafted branch can have checkout write conflict files through a retained symlink, creating or overwriting files outside the working tree.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:N/I:L/A:N"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:N/VI:L/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154429"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/libgit2/libgit2/commit/c4618ba48a81170a6c0211caf20e5321d8527c61"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/libgit2/libgit2/commit/de78ecfd93d8e23d46f14baa27ba3d412de6b4b7"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/libgit2/libgit2/blob/49e408b3208bc3093757a1c2db938d3590f3f412/src/libgit2/merge.c#L1656-L1681"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/libgit2/libgit2/releases/tag/v1.8.8"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/libgit2/libgit2/releases/tag/v1.9.8"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/libgit2-before-1.8.8-and-1.9.8-symlink-write-outside-working-tree-via-merge"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-59"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-16T21:22:27Z"
+  }
+}

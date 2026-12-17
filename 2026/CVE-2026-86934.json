@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-wwj7-3493-4j3w",
-  "modified": "2026-09-24T15:31:23Z",
+  "modified": "2026-12-16T22:16:46Z",
   "published": "2026-09-23T18:31:58Z",
   "aliases": [
     "CVE-2026-86934"
@@ -21,7 +21,15 @@
     },
     {
       "type": "WEB",
+      "url": "https://csirt.regione.toscana.it/impiego-di-agenti-di-ia-in-campagne-di-compromissione-automatizzate-bl01-261123-csirt-ita"
+    },
+    {
+      "type": "WEB",
       "url": "https://support.claris.com/s/answerview?anum=000049217&language=en_US"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-86934"
     }
   ],
   "database_specific": {

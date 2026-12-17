@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-9vqq-hw6m-cx7f",
+  "modified": "2026-12-17T00:34:33Z",
+  "published": "2026-12-17T00:34:32Z",
+  "aliases": [
+    "CVE-2026-151298"
+  ],
+  "details": "Missing Authorization vulnerability in Wikimedia Foundation MediaWiki - ExternalData Extension. This vulnerability is associated with program files extension.json, includes/connectors/EDConnectorDirectory.php. This issue affects MediaWiki - ExternalData Extension: before commit c2df1cec7b2f.",
+  "severity": [
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151298"
+    },
+    {
+      "type": "WEB",
+      "url": "https://gerrit.wikimedia.org/r/q/I6d1401c7285e26d234c732c3615dbc82561e19a2"
+    },
+    {
+      "type": "WEB",
+      "url": "https://phabricator.wikimedia.org/T434533"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-862"
+    ],
+    "severity": "HIGH",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-16T21:22:00Z"
+  }
+}

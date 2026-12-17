@@ -1,0 +1,60 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-pgc2-vf3p-9vhj",
+  "modified": "2026-12-17T00:34:49Z",
+  "published": "2026-12-17T00:34:48Z",
+  "aliases": [
+    "CVE-2026-154430"
+  ],
+  "details": "Refit before 18.2.1 and Refit.Reflection 14.0.0-beta.1 before 18.2.1 contain a path traversal vulnerability because route parameter values escaped with Uri.EscapeDataString keep '.' and '..' dot segments. Attackers controlling route or catch-all {**path} parameter values can retarget requests to other paths on the same host, reaching unintended API endpoints with the client's credentials and headers.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:L/A:N"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:L/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "WEB",
+      "url": "https://github.com/reactiveui/refit/security/advisories/GHSA-9j67-h845-c745"
+    },
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154430"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/reactiveui/refit/pull/2446"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/reactiveui/refit/commit/dc28c70ac05c9d2e9a67133787b5ed10ea01651e"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/reactiveui/refit/blob/670311cfa4b5c08b5c9c847455cbae272f16b9d9/src/Refit/GeneratedRequestRunner.cs#L114"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/reactiveui/refit/releases/tag/v18.2.1"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/refit-before-18.2.1-path-traversal-via-route-parameter-dot-segments"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-22"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-16T21:22:28Z"
+  }
+}

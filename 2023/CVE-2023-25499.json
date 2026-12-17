@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-5f9v-mv5g-jh5q",
-  "modified": "2023-06-22T20:01:11Z",
+  "modified": "2026-12-16T22:38:52Z",
   "published": "2023-06-22T20:01:11Z",
   "aliases": [
     "CVE-2023-25499"
@@ -219,6 +219,44 @@
             },
             {
               "fixed": "24.1.0"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "Maven",
+        "name": "com.vaadin:vaadin"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "15.0.0"
+            },
+            {
+              "fixed": "22.1.0"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "Maven",
+        "name": "com.vaadin:flow-server"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "2.9.0"
+            },
+            {
+              "fixed": "2.9.1"
             }
           ]
         }

@@ -1,0 +1,33 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-4xmp-r293-7gvj",
+  "modified": "2026-12-16T18:33:24Z",
+  "published": "2026-12-16T18:33:24Z",
+  "aliases": [
+    "CVE-2026-146024"
+  ],
+  "details": "In the Linux kernel, the following vulnerability has been resolved:\n\nbpf: Keep skb->transport_header for ESP offload\n\nA decap with bpf_skb_adjust_room() corrupts a non-GSO packet if ESP still\nhas to encrypt it.\n\nThe transport header has to stay at the ESP header until esp_xmit() runs.\nbpf_skb_net_shrink() checks for ESP on GSO packets, but not on others:\n\n    sch_handle_egress()\n      bpf_skb_net_shrink()        /* decap of IP | IP | ESP | UDP */\n        bpf_skb_clear_encap()     /* transport_header: ESP -> UDP */\n    validate_xmit_xfrm()\n      esp_xmit()                  /* writes the SPI over the UDP header */\n\nThe fix used here is to check for a pending ESP offload on non-GSO\npackets too.",
+  "severity": [],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146024"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/b9402346df887f453f5d2f3993a8addfe5b6c0db"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/ec7c654fa8fca5493a395bcbc8ce7b02011402dc"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [],
+    "severity": null,
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-16T16:19:15Z"
+  }
+}

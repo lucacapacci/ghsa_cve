@@ -1,0 +1,52 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-2462-6hw8-r8g5",
+  "modified": "2026-12-17T00:34:43Z",
+  "published": "2026-12-17T00:34:43Z",
+  "aliases": [
+    "CVE-2026-151802"
+  ],
+  "details": "Incorrect authorization exists in the Field-Level Security enforcement logic in the OpenSearch Security plugin versions 3.0.0 through 3.9.0. This might allow a remote user with read access to multiple indices to bypass Field-Level Security restrictions and access protected data fields via a crafted multi-index search request. This affects clusters where a Document-Level Security rule on another index uses a terms_lookup that references the protected index.\n\n\n\nTo remediate this issue, users should upgrade to OpenSearch 3.10.0. For Amazon OpenSearch Service, the fix is available in all affected versions through a service software update. Users should update their domains to the latest service software version.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:N"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "WEB",
+      "url": "https://github.com/opensearch-project/security/security/advisories/GHSA-x6gm-jvgm-mm8x"
+    },
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151802"
+    },
+    {
+      "type": "WEB",
+      "url": "https://aws.amazon.com/security/security-bulletins/2026-222-aws"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/opensearch-project/security/releases/tag/3.10.0.0"
+    },
+    {
+      "type": "WEB",
+      "url": "https://opensearch.org/blog/explore-opensearch-3-10"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-863"
+    ],
+    "severity": "HIGH",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-16T21:22:07Z"
+  }
+}

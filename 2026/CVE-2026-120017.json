@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-7x9g-g222-fmqj",
-  "modified": "2026-11-10T03:30:31Z",
+  "modified": "2026-12-16T22:16:45Z",
   "published": "2026-11-10T03:30:30Z",
   "aliases": [
     "CVE-2026-120017"
@@ -26,6 +26,10 @@
     {
       "type": "WEB",
       "url": "https://url.sap/sapsecuritypatchday"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-120017"
     }
   ],
   "database_specific": {

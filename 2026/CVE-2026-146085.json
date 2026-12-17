@@ -1,0 +1,33 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-8q2c-qgjr-375m",
+  "modified": "2026-12-16T18:33:38Z",
+  "published": "2026-12-16T18:33:38Z",
+  "aliases": [
+    "CVE-2026-146085"
+  ],
+  "details": "In the Linux kernel, the following vulnerability has been resolved:\n\nmm/hugetlb: charge the copy made at fork to the parent\n\nWhen copying page tables during fork(), the child is not yet assigned to\nthe right memcg.  When copying possibly pinned anon hugetlb folios, we\nmust charge them to the parent's memcg, otherwise we can end up allocating\nmore hugetlb folios than allowed.\n\nLet's fix it by charging the copy to the parent's mm, like we do when\ncopying small folios in copy_present_page(), introducing a new helper\nfunction alloc_hugetlb_folio_for_fork().\n\n\n mm/hugetlb.c |   26 ++++++++++++++++++++++----\n 1 file changed, 22 insertions(+), 4 deletions(-)",
+  "severity": [],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146085"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/858187069c7923cadd022db0fdbc563a57720287"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/a309f55fcd23e7ad17fb18c57b58aa036fa4b446"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [],
+    "severity": null,
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-16T16:19:23Z"
+  }
+}

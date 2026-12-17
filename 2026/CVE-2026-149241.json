@@ -1,13 +1,18 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-cpgh-jcrg-ffw9",
-  "modified": "2026-12-10T12:31:05Z",
+  "modified": "2026-12-16T18:31:41Z",
   "published": "2026-12-10T12:31:05Z",
   "aliases": [
     "CVE-2026-149241"
   ],
   "details": "A ZIP archive containing a symbolic-link entry followed by a regular-file entry with the same name causes zip4j to write a file outside the directory it is extracting into. The path-traversal check is bypassed because it does not resolve a symlink whose target does not yet exist. The attacker controls the file's location, content, permissions and modification time, which can lead to code execution when an application extracts an untrusted archive. This issue affects versions 2.4.0 through 2.11.6.",
-  "severity": [],
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H"
+    }
+  ],
   "affected": [],
   "references": [
     {
@@ -35,7 +40,7 @@
     "cwe_ids": [
       "CWE-22"
     ],
-    "severity": null,
+    "severity": "HIGH",
     "github_reviewed": false,
     "github_reviewed_at": null,
     "nvd_published_at": "2026-12-10T11:17:58Z"

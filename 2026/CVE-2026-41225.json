@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-mpcv-vxv9-9h8x",
-  "modified": "2026-05-13T18:30:55Z",
+  "modified": "2026-12-16T22:16:45Z",
   "published": "2026-05-13T18:30:55Z",
   "aliases": [
     "CVE-2026-41225"
@@ -25,7 +25,15 @@
     },
     {
       "type": "WEB",
+      "url": "https://csirt.regione.toscana.it/impiego-di-agenti-di-ia-in-campagne-di-compromissione-automatizzate-bl01-261123-csirt-ita"
+    },
+    {
+      "type": "WEB",
       "url": "https://my.f5.com/manage/s/article/K000160916"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-41225"
     }
   ],
   "database_specific": {

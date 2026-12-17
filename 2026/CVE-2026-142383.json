@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-8rv4-82v8-7pcf",
-  "modified": "2026-12-10T00:32:07Z",
+  "modified": "2026-12-17T00:32:12Z",
   "published": "2026-12-10T00:32:07Z",
   "aliases": [
     "CVE-2026-142383"
@@ -22,6 +22,14 @@
     {
       "type": "WEB",
       "url": "https://fortiguard.fortinet.com/psirt/#7607"
+    },
+    {
+      "type": "WEB",
+      "url": "https://lava.security/blog/fortiweb-cve-2026-142383-exploited-in-the-wild"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-142383"
     }
   ],
   "database_specific": {

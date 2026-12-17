@@ -1,0 +1,60 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-73pf-6mqg-989c",
+  "modified": "2026-12-16T18:34:40Z",
+  "published": "2026-12-16T18:34:39Z",
+  "aliases": [
+    "CVE-2026-154383"
+  ],
+  "details": "VanBlog before 1.0.0 contains a stored cross-site scripting vulnerability that allows unauthenticated attackers to inject scripts by supplying HTML in the unvalidated X-Real-IP header. Attackers can send a failed login request with a payload that executes when an administrator opens the System log tab, stealing the admin token from localStorage.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:L/VI:L/VA:N/SC:L/SI:L/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154383"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/Mereithhh/vanblog/issues/615"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/Mereithhh/vanblog/commit/446b802e53900d0aa0357b2ab4c371695b6a5494"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/Mereithhh/vanblog/blob/v0.54.0/packages/admin/src/components/TerminalDisplay/index.tsx#L1-L7"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/Mereithhh/vanblog/blob/v0.54.0/packages/server/src/provider/log/utils.ts#L3-L50"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/Mereithhh/vanblog/releases/tag/v1.0.0"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/vanblog-before-1.0.0-stored-xss-via-x-real-ip-header-in-admin-system-log"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-79"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-16T18:19:30Z"
+  }
+}
