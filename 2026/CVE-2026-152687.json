@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-f552-8hj6-6wq7",
+  "modified": "2026-12-18T18:33:19Z",
+  "published": "2026-12-18T18:33:19Z",
+  "aliases": [
+    "CVE-2026-152687"
+  ],
+  "details": "In JetBrains DataGrip before 2026.1.4.3, 2026.2.9, 2026.3.2 code execution was possible in untrusted projects via SQL data source settings",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152687"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.jetbrains.com/privacy-security/issues-fixed"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-23"
+    ],
+    "severity": "HIGH",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-18T17:18:10Z"
+  }
+}

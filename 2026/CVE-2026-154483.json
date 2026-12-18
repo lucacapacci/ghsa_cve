@@ -1,13 +1,18 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-gq9j-7jp2-c33c",
-  "modified": "2026-12-17T00:35:09Z",
+  "modified": "2026-12-18T18:32:23Z",
   "published": "2026-12-17T00:35:08Z",
   "aliases": [
     "CVE-2026-154483"
   ],
   "details": "Clone versions before 0.53 for Perl read freed memory when a tied FETCH run during the clone unties the variable being cloned.\n\nClone recursively copies Perl data structures.\n\nTo copy a tied variable, clone clones its tie object and then goes on reading the variable's tie magic. Cloning the tie object can run perl code, such as the FETCH of a tied scalar it refers to. If that code unties the variable, perl frees the magic and clone reads freed memory, which can crash the process.",
-  "severity": [],
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:L/I:N/A:N"
+    }
+  ],
   "affected": [],
   "references": [
     {
@@ -27,7 +32,7 @@
     "cwe_ids": [
       "CWE-416"
     ],
-    "severity": null,
+    "severity": "LOW",
     "github_reviewed": false,
     "github_reviewed_at": null,
     "nvd_published_at": "2026-12-16T23:17:49Z"

@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-x968-qj2r-r49p",
-  "modified": "2026-09-17T00:31:25Z",
+  "modified": "2026-12-18T18:31:32Z",
   "published": "2026-09-17T00:31:25Z",
   "aliases": [
     "CVE-2026-92582"

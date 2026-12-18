@@ -1,0 +1,37 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-66f6-8385-37q5",
+  "modified": "2026-12-18T18:33:23Z",
+  "published": "2026-12-18T18:33:23Z",
+  "aliases": [
+    "CVE-2026-153640"
+  ],
+  "details": "tecnick tcpdf <6.9.3 is vulnerable to Deserialization of Untrusted Data.",
+  "severity": [],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-153640"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/tecnickcom/TCPDF/issues/801"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/tecnickcom/TCPDF/commit/d0e8dd17f8a1df3c97b94b9af8356e88e811ed59"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/tecnickcom/TCPDF/commit/ea258d4d16e02c799beb58bb75fe192dd26c49d1"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [],
+    "severity": null,
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-18T18:19:14Z"
+  }
+}

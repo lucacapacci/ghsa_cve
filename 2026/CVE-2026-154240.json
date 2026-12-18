@@ -1,13 +1,18 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-v437-392c-cq4v",
-  "modified": "2026-12-17T00:35:09Z",
+  "modified": "2026-12-18T18:32:23Z",
   "published": "2026-12-17T00:35:09Z",
   "aliases": [
     "CVE-2026-154240"
   ],
   "details": "HTTP::Message::Signature versions from 0.0.3 before 0.2.4 for Perl include unescaped component names from the Signature-Input header in error messages.\n\nHTTP::Message::Signature verifies HTTP Message Signatures (RFC 9421).\n\nCovered component names are not required to be strings or tokens, so a client can send one as a byte sequence containing newlines or other control characters. The name appears unescaped in error messages, such as the one for an unsupported component, which are raised before the signature is checked.\n\nThis is an incomplete fix for CVE-2026-147788, which escaped key ids and query parameter names in version 0.2.1.\n\nA remote client without a valid signature can insert misleading text into logs that record these errors.",
-  "severity": [],
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N"
+    }
+  ],
   "affected": [],
   "references": [
     {
@@ -31,7 +36,7 @@
     "cwe_ids": [
       "CWE-117"
     ],
-    "severity": null,
+    "severity": "MODERATE",
     "github_reviewed": false,
     "github_reviewed_at": null,
     "nvd_published_at": "2026-12-16T23:17:49Z"

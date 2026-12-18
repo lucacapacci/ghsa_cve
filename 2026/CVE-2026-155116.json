@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-m2hf-7rvm-8h84",
+  "modified": "2026-12-18T18:33:15Z",
+  "published": "2026-12-18T18:33:15Z",
+  "aliases": [
+    "CVE-2026-155116"
+  ],
+  "details": "An improper authentication vulnerability in the NuPoint Unified Messaging (NPM) component of Mitel MiCollab through 10.3 (10.3.0.18) could allow an unauthenticated attacker with prior knowledge of specific system information to gain unauthorized access to subscriber voicemail mailboxes due to improper validation of authentication credentials. A successful exploit could allow an attacker to access and manage subscriber voicemail content, potentially exposing sensitive information.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:L"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155116"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0015"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-1390"
+    ],
+    "severity": "HIGH",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-18T16:18:16Z"
+  }
+}

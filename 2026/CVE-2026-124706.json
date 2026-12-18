@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-7rqj-98ff-2gqq",
+  "modified": "2026-12-18T18:33:18Z",
+  "published": "2026-12-18T18:33:18Z",
+  "aliases": [
+    "CVE-2026-124706"
+  ],
+  "details": "In Progress Telerik UI for ASP.NET Core and Telerik UI for ASP.NET MVC, the server-side JavaScript initializer writes string values for url options into initialization scripts without JavaScript string encoding. In an application that supplies attacker-controlled URL values to an affected component, an attacker with permission to supply those values can inject JavaScript into the initialization script. When another user loads the affected page, the script can execute in that user's browser in the application's origin, potentially compromising data accessible to that user.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:H/PR:L/UI:R/S:C/C:L/I:L/A:N"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-124706"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.telerik.com/aspnet-core-ui/documentation/knowledge-base/kb-security-url-serialization-xss-cve-2026-124706"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.telerik.com/aspnet-mvc/documentation/knowledge-base/kb-security-url-serialization-xss-cve-2026-124706"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-79"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-18T17:17:54Z"
+  }
+}

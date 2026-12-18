@@ -1,13 +1,18 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-h39x-m8q6-3jjq",
-  "modified": "2026-12-17T00:35:09Z",
+  "modified": "2026-12-18T18:32:24Z",
   "published": "2026-12-17T00:35:08Z",
   "aliases": [
     "CVE-2026-132405"
   ],
   "details": "A memory initialization issue was addressed with improved memory handling. This issue is fixed in iPadOS 26.7.4, macOS Tahoe 26.7.4. Processing a maliciously crafted movie may result in the disclosure of process memory.",
-  "severity": [],
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:N/A:N"
+    }
+  ],
   "affected": [],
   "references": [
     {
@@ -24,8 +29,10 @@
     }
   ],
   "database_specific": {
-    "cwe_ids": [],
-    "severity": null,
+    "cwe_ids": [
+      "CWE-200"
+    ],
+    "severity": "MODERATE",
     "github_reviewed": false,
     "github_reviewed_at": null,
     "nvd_published_at": "2026-12-17T00:18:33Z"

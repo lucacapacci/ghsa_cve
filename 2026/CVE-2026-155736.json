@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-g72q-pxfq-44wf",
+  "modified": "2026-12-18T18:33:24Z",
+  "published": "2026-12-18T18:33:23Z",
+  "aliases": [
+    "CVE-2026-155736"
+  ],
+  "details": "A flaw was found in Dogtag PKI within its Automated Certificate Management Environment (ACME) responder. Specific endpoints fail to validate JSON Web Signature (JWS) authentication tokens on incoming requests. An unauthenticated remote attacker who knows or derives an account or certificate identifier can exploit this issue to view account orders or download certificate chains. This flaw leads to information disclosure, exposing subject and domain details of certificates owned by other accounts.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155736"
+    },
+    {
+      "type": "WEB",
+      "url": "https://access.redhat.com/security/cve/CVE-2026-155736"
+    },
+    {
+      "type": "WEB",
+      "url": "https://bugzilla.redhat.com/show_bug.cgi?id=2602938"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-306"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-18T18:19:19Z"
+  }
+}

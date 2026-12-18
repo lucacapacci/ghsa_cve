@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-9jhh-xxq5-xmxj",
-  "modified": "2026-11-12T18:31:54Z",
+  "modified": "2026-12-18T18:31:35Z",
   "published": "2026-11-12T18:31:54Z",
   "aliases": [
     "CVE-2026-127101"
@@ -18,6 +18,10 @@
     {
       "type": "ADVISORY",
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-127101"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/SSSD/sssd/pull/9812"
     },
     {
       "type": "WEB",

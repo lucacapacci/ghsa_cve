@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-x572-f784-hr65",
+  "modified": "2026-12-18T18:33:17Z",
+  "published": "2026-12-18T18:33:17Z",
+  "aliases": [
+    "CVE-2026-74028"
+  ],
+  "details": "A flaw was found in the image-customization-controller. A remote attacker, by sending concurrent requests to the image streaming endpoint, can trigger a data race. This can lead to a denial of service due to application crashes and data corruption, where incomplete or mixed image data is served to provisioning nodes.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-74028"
+    },
+    {
+      "type": "WEB",
+      "url": "https://access.redhat.com/security/cve/CVE-2026-74028"
+    },
+    {
+      "type": "WEB",
+      "url": "https://bugzilla.redhat.com/show_bug.cgi?id=2516025"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-362"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-18T16:18:26Z"
+  }
+}

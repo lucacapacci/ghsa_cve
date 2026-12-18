@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-25jx-vqmc-84rq",
-  "modified": "2026-06-07T21:30:24Z",
+  "modified": "2026-12-18T18:31:11Z",
   "published": "2026-06-07T21:30:24Z",
   "aliases": [
     "CVE-2026-11460"
@@ -29,7 +29,15 @@
     },
     {
       "type": "WEB",
+      "url": "https://github.com/boostorg/serialization/issues/331#issuecomment-7765400444"
+    },
+    {
+      "type": "WEB",
       "url": "https://gist.github.com/TrebledJ/b7c872f869b5ed7cbd936f71f16c7d75"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/boostorg/serialization/security/policy"
     },
     {
       "type": "WEB",
