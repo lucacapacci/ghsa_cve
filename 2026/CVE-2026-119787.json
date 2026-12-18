@@ -1,13 +1,18 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-cw8v-j75g-29xw",
-  "modified": "2026-12-16T12:31:45Z",
+  "modified": "2026-12-18T15:31:22Z",
   "published": "2026-12-16T12:31:44Z",
   "aliases": [
     "CVE-2026-119787"
   ],
   "details": "When descending NPT page tables, truncation of the incoming GFN can\noccur, as it is expected that the upper bits are all zero.  Due to a\nmissing bounds check they may not be, resulting in P2M and IOMMU\nmappings to potentially go out of sync: An entry may thus later be\nremoved from the P2M (as the authoritative source) wihtout also being\nremoved from the IOMMU page tables.",
-  "severity": [],
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+    }
+  ],
   "affected": [],
   "references": [
     {
@@ -28,8 +33,10 @@
     }
   ],
   "database_specific": {
-    "cwe_ids": [],
-    "severity": null,
+    "cwe_ids": [
+      "CWE-193"
+    ],
+    "severity": "CRITICAL",
     "github_reviewed": false,
     "github_reviewed_at": null,
     "nvd_published_at": "2026-12-16T10:17:47Z"

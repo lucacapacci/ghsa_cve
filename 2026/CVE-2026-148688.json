@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-wq8f-7v2q-x835",
+  "modified": "2026-12-18T12:34:01Z",
+  "published": "2026-12-18T12:34:01Z",
+  "aliases": [
+    "CVE-2026-148688"
+  ],
+  "details": "In Progress Flowmon 12 versions prior to 12.5.12, 13.0 versions prior to 13.0.17, and 13.1 versions prior to 13.1.6, an authenticated tenant administrator could perform actions outside their authorized scope during tenant configuration, potentially affecting the configuration and data of other tenants.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-148688"
+    },
+    {
+      "type": "WEB",
+      "url": "https://community.progress.com/s/article/PAB-December-2026-CVE-2026-148688"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-863"
+    ],
+    "severity": "HIGH",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-18T10:17:56Z"
+  }
+}

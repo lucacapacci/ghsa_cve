@@ -1,13 +1,18 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-8g6m-v722-3q3j",
-  "modified": "2026-12-16T12:31:44Z",
+  "modified": "2026-12-18T15:31:22Z",
   "published": "2026-12-16T12:31:44Z",
   "aliases": [
     "CVE-2026-119788"
   ],
   "details": "The VM Generation ID lives at a fixed position in guest memory chosen by\nhvmloader, but the HVM_PARAM which hvmloader uses to communicates the\nlocation to the toolstack is generally writable by the guest kernel.\n\nWhen libxl comes to update the Generation ID, it maps only a single page\nof guest RAM, without checking whether the ID crosses a page boundary.",
-  "severity": [],
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:R/S:U/C:H/I:H/A:N"
+    }
+  ],
   "affected": [],
   "references": [
     {
@@ -28,8 +33,10 @@
     }
   ],
   "database_specific": {
-    "cwe_ids": [],
-    "severity": null,
+    "cwe_ids": [
+      "CWE-787"
+    ],
+    "severity": "HIGH",
     "github_reviewed": false,
     "github_reviewed_at": null,
     "nvd_published_at": "2026-12-16T10:17:47Z"

@@ -1,0 +1,52 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-422v-w96h-7fwf",
+  "modified": "2026-12-18T15:31:51Z",
+  "published": "2026-12-18T15:31:50Z",
+  "aliases": [
+    "CVE-2026-155652"
+  ],
+  "details": "pdf-reader through 2.16.0 contains a memory allocation without limits vulnerability in PDF::Reader::CidWidths#parse_second_form that expands CID font /W ranges without bounds. Attackers can supply a tiny PDF declaring a huge /W first-final-width range to exhaust memory during text extraction, causing denial of service.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155652"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/yob/pdf-reader/pull/623"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/yob/pdf-reader/commit/3140bb75d279e60daa8b88a09dacc33a6291ba22"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/yob/pdf-reader/blob/v2.16.0/lib/pdf/reader/cid_widths.rb#L60-L69"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/pdf-reader-through-2.16.0-denial-of-service-via-cid-font-w-range-expansion"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-770"
+    ],
+    "severity": "HIGH",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-18T13:18:02Z"
+  }
+}

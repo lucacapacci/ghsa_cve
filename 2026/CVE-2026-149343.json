@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-3v6x-c4qc-f2ph",
+  "modified": "2026-12-18T12:34:14Z",
+  "published": "2026-12-18T12:34:14Z",
+  "aliases": [
+    "CVE-2026-149343"
+  ],
+  "details": "Joomla Extension - yootheme.com - Unauthenticated disclosure of access-restricted content via customizer preview in YOOtheme Pro 5.0.0-5.0.58 - An access control flaw in the customizer preview handling allows an unauthenticated attacker to cause content to be rendered in the context of another user, selected via a user-controlled ID. This can lead to the disclosure of non-public content, such as unpublished articles and other access-restricted information.",
+  "severity": [
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149343"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.yootheme.com"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-639"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-18T12:18:46Z"
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-v9v6-9f65-83rx",
+  "modified": "2026-12-18T15:31:52Z",
+  "published": "2026-12-18T15:31:52Z",
+  "aliases": [
+    "CVE-2026-155661"
+  ],
+  "details": "LobsterAI 2026.3.23 through 2026.12.17 contains a sensitive information in log file vulnerability that allows attackers to recover OAuth tokens because the api:fetch IPC handler logs raw request and response bodies. Attackers who obtain persisted daily log files or a shared diagnostic export can extract MiniMax access_token and refresh_token values to use the victim's MiniMax provider account.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:N"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:L/AC:L/AT:N/PR:L/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155661"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/netease-youdao/LobsterAI/issues/2795"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/netease-youdao/LobsterAI/blob/2026.12.17/src/main/logger.ts#L58-L70"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/netease-youdao/LobsterAI/blob/2026.12.17/src/main/main.ts#L16185-L16223"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/lobsterai-2026.3.23-through-2026.12.17-oauth-token-exposure-via-api-fetch-logs"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-532"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-18T13:18:05Z"
+  }
+}

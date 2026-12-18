@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-qj8x-vw86-g2jf",
+  "modified": "2026-12-18T15:31:58Z",
+  "published": "2026-12-18T15:31:57Z",
+  "aliases": [
+    "CVE-2026-128899"
+  ],
+  "details": "External control of file name or path vulnerability in Secomea GateManager allows File Manipulation.\n\nThis issue affects GateManager: 11.9.626463021;0.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:N/I:H/A:H"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-128899"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.secomea.com/support/cybersecurity-advisory"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-73"
+    ],
+    "severity": "CRITICAL",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-18T14:18:02Z"
+  }
+}

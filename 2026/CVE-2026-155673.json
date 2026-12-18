@@ -1,0 +1,48 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-x3vp-29c9-c2r6",
+  "modified": "2026-12-18T15:31:57Z",
+  "published": "2026-12-18T15:31:56Z",
+  "aliases": [
+    "CVE-2026-155673"
+  ],
+  "details": "pdfmake 0.3.8 through 0.3.16 contains an information disclosure vulnerability in fetchUrl() in src/URLResolver.js that resends caller-supplied headers to cross-origin redirect targets. Attackers who control or induce a redirect from a credential-bearing resource can capture Authorization or Cookie headers intended for the original origin.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:N/A:N"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155673"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/bpampuch/pdfmake/commit/e328d69e23fc1dd5d3722fac603bcacbd2c0b9fe"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/bpampuch/pdfmake/blob/0.3.16/src/URLResolver.js#L10-L25"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/pdfmake-0.3.8-through-0.3.16-credential-header-disclosure-via-cross-origin-redirect"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-200"
+    ],
+    "severity": "HIGH",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-18T13:18:08Z"
+  }
+}

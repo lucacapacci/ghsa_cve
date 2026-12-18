@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-jg65-7pxx-rcqq",
+  "modified": "2026-12-18T15:31:56Z",
+  "published": "2026-12-18T15:31:56Z",
+  "aliases": [
+    "CVE-2026-78297"
+  ],
+  "details": "Authorization bypass through User-Controlled key vulnerability in Secomea GateManager allows Privilege Abuse.\n\nThis issue affects GateManager: 11.8;0.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-78297"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.secomea.com/support/cybersecurity-advisory"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-639"
+    ],
+    "severity": "HIGH",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-18T13:18:09Z"
+  }
+}

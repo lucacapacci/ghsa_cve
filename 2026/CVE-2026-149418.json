@@ -1,0 +1,48 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-56c7-q86w-745x",
+  "modified": "2026-12-18T15:31:44Z",
+  "published": "2026-12-18T15:31:43Z",
+  "aliases": [
+    "CVE-2026-149418"
+  ],
+  "details": "In Eclipse Ankaios version 1.0.0 to 1.1.0, the Control Interface\n\n\n\nauthorizer's path pattern comparison treats a wildcard (\"*\") in an\n\n\n\nallow/deny rule as matching any value, but does not apply the same\n\n\n\ntreatment when the wildcard appears in the request's own field or\n\n\n\nupdate mask. This allows a workload to bypass a more specific\n\n\n\ndenyRules entry using a wildcarded request mask, granting it\n\n\n\nunauthorized read or write access to cluster state it should have been\n\n\n\ndenied.",
+  "severity": [
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:L/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149418"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/eclipse-ankaios/ankaios/pull/853"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/eclipse-ankaios/ankaios/releases/tag/v1.1.1"
+    },
+    {
+      "type": "WEB",
+      "url": "https://gitlab.eclipse.org/security/cve-assignment/-/work_items/749"
+    },
+    {
+      "type": "WEB",
+      "url": "https://gitlab.eclipse.org/security/vulnerability-reports/-/work_items/1583"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-697"
+    ],
+    "severity": "HIGH",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-18T13:17:50Z"
+  }
+}

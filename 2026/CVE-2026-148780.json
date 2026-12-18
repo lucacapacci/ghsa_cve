@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-w8p8-xhc8-w6x4",
+  "modified": "2026-12-18T12:34:07Z",
+  "published": "2026-12-18T12:34:06Z",
+  "aliases": [
+    "CVE-2026-148780"
+  ],
+  "details": "Authentication Bypass by Alternate Name vulnerability in WP ManageNinja LLC Fluent Support fluent-support allows Authentication Abuse.This issue affects Fluent Support: from n/a through 2.5.1.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:L/A:N"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-148780"
+    },
+    {
+      "type": "WEB",
+      "url": "https://patchstack.com/database/wordpress/plugin/fluent-support/vulnerability/wordpress-fluent-support-plugin-2-5-1-broken-authentication-vulnerability?_s_id=cve"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-289"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-18T11:17:52Z"
+  }
+}

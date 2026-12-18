@@ -1,0 +1,52 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-5983-f4jw-8jfr",
+  "modified": "2026-12-18T15:31:52Z",
+  "published": "2026-12-18T15:31:51Z",
+  "aliases": [
+    "CVE-2026-155659"
+  ],
+  "details": "Slash through 1.0.0-rc.3 contains an authorization bypass vulnerability in the ShortcutService GetShortcutAnalytics method that skips creator, administrator and private-visibility checks. Authenticated users, including self-registered accounts, can iterate sequential shortcut ids to read referrer URLs and device and browser statistics of other users' private shortcuts.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:N/A:N"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155659"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/yourselfhosted/slash/issues/506"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/yourselfhosted/slash/blob/v1.0.0-rc.3/server/route/api/v1/acl_config.go#L5-L16"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/yourselfhosted/slash/blob/v1.0.0-rc.3/server/route/api/v1/shortcut_service.go#L250-L309"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/slash-through-1.0.0-rc.3-shortcut-analytics-disclosure-via-getshortcutanalytics"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-639"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-18T13:18:04Z"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-476w-x939-jghv",
+  "modified": "2026-12-18T15:31:58Z",
+  "published": "2026-12-18T15:31:57Z",
+  "aliases": [
+    "CVE-2026-129697"
+  ],
+  "details": "Missing authentication for critical function vulnerability in Myddleware allows unauthenticated attackers with network access to create users with role ROLE_SUPER_ADMIN, thereby take over the Myddleware instance.\n\nThis issue affects Myddleware: from 4.2.0 through 4.3.1.",
+  "severity": [],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-129697"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/sbaresearch/advisories/tree/public/2026/SBA-ADV-20261110-01_Myddleware_Missing_Authentication"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-306"
+    ],
+    "severity": null,
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-18T14:18:02Z"
+  }
+}

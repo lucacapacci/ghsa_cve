@@ -1,0 +1,52 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-cfvq-g9f3-26jg",
+  "modified": "2026-12-18T15:31:50Z",
+  "published": "2026-12-18T15:31:50Z",
+  "aliases": [
+    "CVE-2026-155651"
+  ],
+  "details": "pdf-reader through 2.16.0 contains an infinite loop vulnerability in PDF::Reader::Filter::Depredict#tiff_depredict that allows attackers to hang parsing by supplying non-positive /Columns or /Colors values. Attackers can craft a small PDF whose xref stream uses /Predictor 2 with /Columns 0 or /Colors 0, hanging PDF::Reader.new and causing denial of service.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155651"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/yob/pdf-reader/pull/627"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/yob/pdf-reader/commit/f67a848ece523585dc898cd86a3d67553f5c84f2"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/yob/pdf-reader/blob/v2.16.0/lib/pdf/reader/filter/depredict.rb#L40-L64"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/pdf-reader-through-2.16.0-denial-of-service-via-zero-tiff-predictor-columns"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-835"
+    ],
+    "severity": "HIGH",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-18T13:18:02Z"
+  }
+}

@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-2464-29qv-3mj7",
-  "modified": "2026-10-12T18:31:54Z",
+  "modified": "2026-12-18T15:31:15Z",
   "published": "2026-10-12T18:31:54Z",
   "aliases": [
     "CVE-2026-109371"
@@ -26,6 +26,10 @@
     {
       "type": "ADVISORY",
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-109371"
+    },
+    {
+      "type": "WEB",
+      "url": "https://codeant.ai/security-research/ghsa-4hgj-wm6c-q7p2"
     },
     {
       "type": "WEB",

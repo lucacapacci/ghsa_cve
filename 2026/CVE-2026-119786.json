@@ -1,13 +1,18 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-8m84-89x2-59rr",
-  "modified": "2026-12-16T12:31:44Z",
+  "modified": "2026-12-18T15:31:22Z",
   "published": "2026-12-16T12:31:44Z",
   "aliases": [
     "CVE-2026-119786"
   ],
   "details": "For HVM and PVH guests, Xen defers the IOMMU TLB flush done in\nxenmem_add_to_physmap_one() to its caller xenmem_add_to_physmap() which is\nused to implement XENMEM_add_to_physmap and XEN_DMOP_relocate_memory\nhypercalls.  However the IOMMU flush done in xenmem_add_to_physmap() might\nnot be wide enough.\n\nThis may leave stale IOMMU TLB entries, allowing the guest access to memory\nno longer assigned to it.",
-  "severity": [],
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+    }
+  ],
   "affected": [],
   "references": [
     {
@@ -28,8 +33,10 @@
     }
   ],
   "database_specific": {
-    "cwe_ids": [],
-    "severity": null,
+    "cwe_ids": [
+      "CWE-284"
+    ],
+    "severity": "CRITICAL",
     "github_reviewed": false,
     "github_reviewed_at": null,
     "nvd_published_at": "2026-12-16T10:17:47Z"

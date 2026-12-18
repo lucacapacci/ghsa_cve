@@ -1,13 +1,18 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-5vh8-4vv9-3w2w",
-  "modified": "2026-12-16T12:31:48Z",
+  "modified": "2026-12-18T15:31:23Z",
   "published": "2026-12-16T12:31:47Z",
   "aliases": [
     "CVE-2026-142569"
   ],
   "details": "x86 guests can register, for each vCPU, an area of their memory which\nXen keeps updated with time information.  A guest can modify the\nregistration for one vCPU from another vCPU, resulting in an update to\nthe time information in the area.  If multiple modifications rate, the\nnew contents can be written into an address which has been unmapped, or\nreused for a new purpose.",
-  "severity": [],
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
+    }
+  ],
   "affected": [],
   "references": [
     {
@@ -28,8 +33,10 @@
     }
   ],
   "database_specific": {
-    "cwe_ids": [],
-    "severity": null,
+    "cwe_ids": [
+      "CWE-362"
+    ],
+    "severity": "HIGH",
     "github_reviewed": false,
     "github_reviewed_at": null,
     "nvd_published_at": "2026-12-16T10:17:49Z"

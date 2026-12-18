@@ -1,13 +1,18 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-4vv3-69vv-2xcr",
-  "modified": "2026-12-16T15:32:06Z",
+  "modified": "2026-12-18T15:31:24Z",
   "published": "2026-12-16T15:32:05Z",
   "aliases": [
     "CVE-2026-141107"
   ],
   "details": "In Eclipse GLSP, the `@eclipse-glsp/client` package in stable versions `0.8.0` through `2.8.0` inserts suggestion labels, icon class strings, and validation messages into the DOM using `innerHTML`. If an attacker can influence diagram data or server responses containing those values, opening the auto-complete palette or displaying a validation result may execute attacker-supplied JavaScript in the editor's origin.",
-  "severity": [],
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:R/S:C/C:L/I:L/A:L"
+    }
+  ],
   "affected": [],
   "references": [
     {
@@ -39,7 +44,7 @@
     "cwe_ids": [
       "CWE-79"
     ],
-    "severity": null,
+    "severity": "MODERATE",
     "github_reviewed": false,
     "github_reviewed_at": null,
     "nvd_published_at": "2026-12-16T15:17:56Z"

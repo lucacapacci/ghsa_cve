@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-c3q2-9p49-qq9x",
+  "modified": "2026-12-18T15:31:44Z",
+  "published": "2026-12-18T15:31:43Z",
+  "aliases": [
+    "CVE-2026-149713"
+  ],
+  "details": "A flaw was found in Undertow. Undertow fails to sanitize Carriage Return and Line Feed (CRLF) characters when processing HTTP response headers that exceed the internal buffer size limit. A remote attacker who can inject control characters into header values and trigger large response headers can bypass sanitization to perform HTTP response splitting. This flaw enables the attacker to inject arbitrary headers and content into the response stream, potentially causing cache poisoning or cross-user content injection.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:R/S:C/C:L/I:L/A:N"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149713"
+    },
+    {
+      "type": "WEB",
+      "url": "https://access.redhat.com/security/cve/CVE-2026-149713"
+    },
+    {
+      "type": "WEB",
+      "url": "https://bugzilla.redhat.com/show_bug.cgi?id=2491609"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-93"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-18T13:17:50Z"
+  }
+}

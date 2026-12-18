@@ -1,0 +1,48 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-x3cg-pf94-rv2h",
+  "modified": "2026-12-18T12:34:16Z",
+  "published": "2026-12-18T12:34:16Z",
+  "aliases": [
+    "CVE-2026-151481"
+  ],
+  "details": "Joomla Extension - phoca.cz - Cross-site request forgery in the front-end delete and publish tasks in Phoca Guestbook 3.0.3-6.1.2 - The front-end tasks to delete, publish and unpublish guestbook entries did not require a security token. A logged-in user with the matching permission could be made to perform these actions by following a crafted link.",
+  "severity": [
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:A/VC:N/VI:L/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151481"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/PhocaCz/PhocaGuestbook/releases/tag/6.1.3"
+    },
+    {
+      "type": "WEB",
+      "url": "https://mysites.guru/blog/phoca-guestbook-6-1-3-entry-deletion-idor"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.phoca.cz/news/1563-phoca-guestbook-version-6-1-3-has-been-released"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.phoca.cz/phocaguestbook"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-352"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-18T12:18:48Z"
+  }
+}

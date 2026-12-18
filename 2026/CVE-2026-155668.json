@@ -1,0 +1,60 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-9x8g-qvw7-phgr",
+  "modified": "2026-12-18T15:31:54Z",
+  "published": "2026-12-18T15:31:53Z",
+  "aliases": [
+    "CVE-2026-155668"
+  ],
+  "details": "Pangolin 1.25.0-rc.0 before 1.27.2 contains an incorrect authorization vulnerability in createRedirect and updateRedirect that allows organization admins to claim hostnames belonging to other organizations or the dashboard. Attackers administering any organization can create a redirect on the shared wildcard domain, which is evaluated before resource authentication, to send victims' visitors to attacker-controlled URLs.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:N/I:L/A:H"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:N/VI:L/VA:H/SC:N/SI:L/SA:H/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "WEB",
+      "url": "https://github.com/fosrl/pangolin/security/advisories/GHSA-8545-x36p-gq22"
+    },
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155668"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/fosrl/pangolin/commit/6497e6d8cf2ce456dde2486ceb1d26c704b423b6"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/fosrl/pangolin/blob/1.27.1/server/routers/badger/verifySession.ts#L218-L236"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/fosrl/pangolin/blob/1.27.1/server/routers/redirect/createRedirect.ts#L165-L191"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/fosrl/pangolin/releases/tag/1.27.2"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/pangolin-1.25.0-rc.0-before-1.27.2-incorrect-authorization-via-redirect-hostname"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-863"
+    ],
+    "severity": "HIGH",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-18T13:18:06Z"
+  }
+}

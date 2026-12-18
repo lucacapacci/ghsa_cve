@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-c8hv-gqrr-grp2",
+  "modified": "2026-12-18T15:32:07Z",
+  "published": "2026-12-18T15:32:06Z",
+  "aliases": [
+    "CVE-2026-148623"
+  ],
+  "details": "Velociraptor’s secrets feature is meant to let people use credentials without seeing them. However, the http_client() plugin makes a shallow copy of its arguments and then merges the secret’s extra_headers, extra_params and cookies into the headers, params and cookies dict objects the caller passed in. This makes the content of these parameters visible to further VQL which can extract them.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:N/A:N"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-148623"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/Velocidex/velociraptor/commit/d83615ee908ad785141f6f14619b91fe5eb751dc"
+    },
+    {
+      "type": "WEB",
+      "url": "http://docs.velociraptor.app/announcements/advisories/cve-2026-148623"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-200"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-18T15:18:22Z"
+  }
+}

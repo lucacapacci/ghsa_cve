@@ -1,0 +1,52 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-4jwg-9249-gm44",
+  "modified": "2026-12-18T15:31:48Z",
+  "published": "2026-12-18T15:31:48Z",
+  "aliases": [
+    "CVE-2026-155648"
+  ],
+  "details": "large_image through 1.37.0 contains an insecure deserialization vulnerability in the girder-large-image plugin that allows authenticated users with item write access to execute code via pickle.loads. Attackers can attach a crafted pickle as a data record under the histogram cache key through POST /item/{itemId}/tiles/thumbnails, then request GET /item/{itemId}/tiles/histogram to run code in the Girder server process.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155648"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/girder/large_image/commit/ffe12876e5a58be12272e4fec60dc0641f6e70a0"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/girder/large_image/blob/v1.37.0/girder/girder_large_image/models/image_item.py#L443-L458"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/girder/large_image/blob/v1.37.0/girder/girder_large_image/rest/tiles.py#L1536-L1579"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/large-image-through-1.37.0-rce-via-unpickling-of-cached-data-records"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-502"
+    ],
+    "severity": "HIGH",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-18T13:18:02Z"
+  }
+}

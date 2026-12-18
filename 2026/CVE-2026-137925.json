@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-hjr4-mh6h-94rf",
+  "modified": "2026-12-18T12:34:12Z",
+  "published": "2026-12-18T12:34:12Z",
+  "aliases": [
+    "CVE-2026-137925"
+  ],
+  "details": "An Execution with Unnecessary Privileges vulnerability in custom training jobs in Google Cloud Vertex AI prior to 2026-11-09 on Google Cloud allows an authenticated attacker permitted to create custom jobs to obtain the project's Vertex AI Service Agent credentials and act with elevated service agent permissions using misconfigured Google-provided training container images.\n\n\nThis vulnerability was patched on 09 November 2026, and no customer action is needed.",
+  "severity": [
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:Clear"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137925"
+    },
+    {
+      "type": "WEB",
+      "url": "https://docs.cloud.google.com/gemini/platform/machine-learning/security-bulletins#gcp-2026-099"
+    },
+    {
+      "type": "WEB",
+      "url": "https://docs.cloud.google.com/support/bulletins#gcp-2026-099"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-250"
+    ],
+    "severity": "CRITICAL",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-18T12:18:42Z"
+  }
+}

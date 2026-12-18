@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-x8qf-rx7c-287x",
+  "modified": "2026-12-18T12:34:14Z",
+  "published": "2026-12-18T12:34:14Z",
+  "aliases": [
+    "CVE-2026-149346"
+  ],
+  "details": "Joomla Extension - digital-peak.com - Unpublished events and locations exposed through the web services API in DP Calendar extension 10.0.0-11.0.0 - The web services API did not restrict the publishing state for list requests, allowing API users to read unpublished, archived and trashed events and locations. Fixed in 11.1.0.",
+  "severity": [
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149346"
+    },
+    {
+      "type": "WEB",
+      "url": "https://joomla.digital-peak.com/download/dpcalendar/dpcalendar-11.1.0"
+    },
+    {
+      "type": "WEB",
+      "url": "https://joomla.digital-peak.com/products/dpcalendar"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-862"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-18T12:18:46Z"
+  }
+}

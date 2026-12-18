@@ -1,0 +1,52 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-hvmc-p37w-4c93",
+  "modified": "2026-12-18T15:31:53Z",
+  "published": "2026-12-18T15:31:53Z",
+  "aliases": [
+    "CVE-2026-155666"
+  ],
+  "details": "Ralph through 20261216.1 contains a CSV injection vulnerability that allows authenticated users to embed spreadsheet formulas in exported asset fields like hostname, barcode or sn. Formulas are not neutralized by CSVReportMixin.get_response() or RalphAdminImportExportMixin, so when an administrator opens the Asset relations report or admin export, data can be exfiltrated.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:R/S:C/C:L/I:L/A:N"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:P/VC:L/VI:L/VA:N/SC:L/SI:L/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155666"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/allegro/ralph/issues/3991"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/allegro/ralph/blob/20261216.1/src/ralph/admin/mixins.py#L384-L388"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/allegro/ralph/blob/20261216.1/src/ralph/reports/views.py#L38-L57"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/ralph-through-20261216.1-csv-injection-via-report-and-admin-exports"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-1236"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-18T13:18:06Z"
+  }
+}
