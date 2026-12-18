@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-v743-p5h4-f4vp",
+  "modified": "2026-12-18T03:32:28Z",
+  "published": "2026-12-18T03:32:28Z",
+  "aliases": [
+    "CVE-2026-155035"
+  ],
+  "details": "Template::Provider versions before 3.107 for Perl write and load compiled templates outside COMPILE_DIR via parent-directory elements in a template name.\n\nTemplate::Provider loads and compiles templates.\n\nThe compiled file name is the template's path appended to COMPILE_DIR. With ABSOLUTE or RELATIVE enabled, \"..\" elements in a template name are kept, so the compiled Perl is written to, and later loaded from, a path outside COMPILE_DIR.\n\nOn Windows, the RELATIVE check and the redirect filter's parent-directory check look only for \"/\", so names using \"..\\\" or a drive-relative \"C:x\" are not refused.\n\nAn attacker who controls a template name can make the application write compiled Perl outside COMPILE_DIR, and load and run any compiled template file found at the resulting path.",
+  "severity": [],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155035"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/abw/Template2/commit/2ead39ae185a95e500f9bc45348a675edecc678f.patch"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/abw/Template2/commit/972ffb44dda5055d97dc5787b7529300d59c063b.patch"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/abw/Template2/commit/e54f16a605b15cf393159eb132e186c09d83f149.patch"
+    },
+    {
+      "type": "WEB",
+      "url": "https://metacpan.org/release/ATOOMIC/Template-Toolkit-3.107/changes"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-22"
+    ],
+    "severity": null,
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-18T01:17:49Z"
+  }
+}

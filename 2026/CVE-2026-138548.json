@@ -1,13 +1,18 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-mpvx-g5c8-2jhm",
-  "modified": "2026-12-17T18:34:43Z",
+  "modified": "2026-12-18T00:32:16Z",
   "published": "2026-12-17T18:34:43Z",
   "aliases": [
     "CVE-2026-138548"
   ],
   "details": "A remote attacker who can connect to spamd from a host that --allowed-ips does not allow can cause a denial of service in SpamAssassin's spamd daemon by opening connections to it.\n              This issue affects Apache SpamAssassin: from 3.0.0 before 4.0.3.\n              Users are recommended to upgrade to version 4.0.3, which fixes the issue.",
-  "severity": [],
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
+    }
+  ],
   "affected": [],
   "references": [
     {
@@ -23,7 +28,7 @@
     "cwe_ids": [
       "CWE-408"
     ],
-    "severity": null,
+    "severity": "HIGH",
     "github_reviewed": false,
     "github_reviewed_at": null,
     "nvd_published_at": "2026-12-17T16:18:22Z"

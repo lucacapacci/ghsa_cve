@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-pgjr-h466-rcx9",
-  "modified": "2026-12-07T21:31:12Z",
+  "modified": "2026-12-18T00:31:09Z",
   "published": "2026-12-07T21:31:11Z",
   "aliases": [
     "CVE-2026-146758"
@@ -26,6 +26,10 @@
     {
       "type": "WEB",
       "url": "https://github.com/theonedev/onedev/commit/8ace0d6fee81bce9fc3eeb69b90e08e07ba68fd6"
+    },
+    {
+      "type": "WEB",
+      "url": "https://ezolabs.net/security/advisories/cve-2026-146758"
     },
     {
       "type": "WEB",

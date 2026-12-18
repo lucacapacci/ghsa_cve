@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-5mff-4hvq-m2ch",
-  "modified": "2026-12-14T15:30:37Z",
+  "modified": "2026-12-18T00:31:06Z",
   "published": "2026-11-27T18:30:31Z",
   "aliases": [
     "CVE-2026-137955"
@@ -30,6 +30,10 @@
     {
       "type": "WEB",
       "url": "https://ezolabs.net/security#pub-cve-2026-137955"
+    },
+    {
+      "type": "WEB",
+      "url": "https://ezolabs.net/security/advisories/cve-2026-137955"
     },
     {
       "type": "WEB",

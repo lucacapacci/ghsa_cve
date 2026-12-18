@@ -1,0 +1,31 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-23fr-rvh8-366c",
+  "modified": "2026-12-18T03:32:36Z",
+  "published": "2026-12-18T03:32:36Z",
+  "aliases": [
+    "CVE-2026-155413"
+  ],
+  "details": "Inappropriate implementation in Maglev in Google Chrome prior to 156.0.8078.47 allowed a remote attacker to potentially exploit heap corruption via a crafted HTML page. (Chromium security severity: Medium)",
+  "severity": [],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155413"
+    },
+    {
+      "type": "WEB",
+      "url": "https://issues.chromium.org/issues/561655174"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-841"
+    ],
+    "severity": null,
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-18T02:17:49Z"
+  }
+}

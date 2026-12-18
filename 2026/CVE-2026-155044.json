@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-qjxx-v6h3-48wj",
+  "modified": "2026-12-18T03:32:30Z",
+  "published": "2026-12-18T03:32:29Z",
+  "aliases": [
+    "CVE-2026-155044"
+  ],
+  "details": "Template::VMethods versions before 3.107 for Perl expose private object members to templates via hash virtual methods.\n\nTemplate::VMethods implements the virtual methods that templates call on variables.\n\nTemplate Toolkit refuses template access to members whose names start with an underscore or a dot. The hash virtual methods, including keys, values, each and item, do not apply that rule to an object, and return its private members. Hash slices and import had the same gap.\n\nA template author can read fields an object keeps private by this convention, such as password hashes or tokens.",
+  "severity": [],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155044"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/abw/Template2/commit/396aeabe754f485f09180baf1565855dd22e7297.patch"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/abw/Template2/commit/4b039aeb1c84cca9ae3adc0a086ad405d3312f1e.patch"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/abw/Template2/commit/f2945d016b40536c71f94f29dcaf6b73ad70e394.patch"
+    },
+    {
+      "type": "WEB",
+      "url": "https://metacpan.org/release/ATOOMIC/Template-Toolkit-3.107/changes"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-863"
+    ],
+    "severity": null,
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-18T01:17:50Z"
+  }
+}

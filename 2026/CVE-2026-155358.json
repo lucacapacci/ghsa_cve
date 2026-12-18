@@ -1,0 +1,60 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-cm78-9m2x-9m2q",
+  "modified": "2026-12-18T00:32:32Z",
+  "published": "2026-12-18T00:32:31Z",
+  "aliases": [
+    "CVE-2026-155358"
+  ],
+  "details": "OpenGist 1.6.0 before 1.16.0 contains an origin validation error in the /{owner}/{gist}.js embed route that allows attackers to read private gists. Attackers controlling a same-site sibling origin can load the script while the owner's SameSite=Lax session cookie is sent, reading gist content from the shadow root.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:H/I:N/A:N"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:P/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "WEB",
+      "url": "https://github.com/thomiceli/opengist/security/advisories/GHSA-q5gv-w47x-g49j"
+    },
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155358"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/thomiceli/opengist/commit/89f697736deb3f1bf4d513b91434e572e82e132e"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/thomiceli/opengist/blob/v1.15.3/internal/web/handlers/gist/gist.go#L258-L262"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/thomiceli/opengist/blob/v1.15.3/internal/web/server/middlewares.go#L497-L505"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/thomiceli/opengist/releases/tag/v1.16.0"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/opengist-1.6.0-before-1.16.0-private-gist-disclosure-via-javascript-embed"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-346"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-17T23:21:11Z"
+  }
+}

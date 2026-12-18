@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-7vx7-3vpr-3hg7",
+  "modified": "2026-12-18T00:32:38Z",
+  "published": "2026-12-18T00:32:37Z",
+  "aliases": [
+    "CVE-2026-93705"
+  ],
+  "details": "In Revive Adserver through 6.1.0, the API does not enforce some of the permissions that managers can grant or deny to advertiser and website users. A website user can delete zones of their website while the zone deletion permission is denied, and an advertiser user allowed to modify banners can activate or deactivate them while the corresponding permissions are denied. Only objects belonging to the user's own account are affected.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.0/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:L/A:N"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-93705"
+    },
+    {
+      "type": "WEB",
+      "url": "https://hackerone.com/reports/4264891"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-284"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-18T00:17:48Z"
+  }
+}

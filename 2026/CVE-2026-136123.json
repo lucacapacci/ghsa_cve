@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-66mr-rcp9-673m",
-  "modified": "2026-11-24T15:31:38Z",
+  "modified": "2026-12-18T00:31:06Z",
   "published": "2026-11-24T15:31:37Z",
   "aliases": [
     "CVE-2026-136123"
@@ -30,6 +30,10 @@
     {
       "type": "WEB",
       "url": "https://github.com/friendica/friendica/commit/075748d0728be7aa3bb0af71e02ce9b3134de328"
+    },
+    {
+      "type": "WEB",
+      "url": "https://ezolabs.net/security/advisories/cve-2026-136123"
     },
     {
       "type": "WEB",

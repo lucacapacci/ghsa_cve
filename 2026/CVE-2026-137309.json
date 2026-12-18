@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-8683-8r8c-r3c9",
-  "modified": "2026-11-26T03:30:30Z",
+  "modified": "2026-12-18T00:31:06Z",
   "published": "2026-11-26T03:30:30Z",
   "aliases": [
     "CVE-2026-137309"
@@ -30,6 +30,10 @@
     {
       "type": "WEB",
       "url": "https://github.com/friendica/friendica/commit/63dc02336f89cdd0ae851a6b85a3a48cbd0f3fa7"
+    },
+    {
+      "type": "WEB",
+      "url": "https://ezolabs.net/security/advisories/cve-2026-137309"
     },
     {
       "type": "WEB",

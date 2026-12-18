@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-88cx-2qm9-m95h",
+  "modified": "2026-12-18T00:32:31Z",
+  "published": "2026-12-18T00:32:30Z",
+  "aliases": [
+    "CVE-2026-155356"
+  ],
+  "details": "Stump before 0.1.15 contains a stored cross-site scripting vulnerability in the MarkdownPreview component that allows authenticated users with EDIT_METADATA permission to inject raw HTML into book descriptions rendered via rehype-raw without sanitization. Attackers can embed iframe srcdoc payloads in descriptions or imported EPUB metadata to execute JavaScript in viewers' browsers, including the server owner, and create API keys as them.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:R/S:C/C:L/I:L/A:N"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:P/VC:L/VI:L/VA:N/SC:L/SI:L/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "WEB",
+      "url": "https://github.com/stumpapp/stump/security/advisories/GHSA-j29w-3vf2-xpq6"
+    },
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155356"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/stumpapp/stump/commit/84082272709f72530d96919933447ef583e3c681"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/stumpapp/stump/blob/v0.1.14/packages/browser/src/components/markdown/MarkdownPreview.tsx#L15-L20"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/stumpapp/stump/releases/tag/v0.1.15"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/stump-before-0.1.15-stored-xss-via-markdown-book-descriptions"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-79"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-17T23:21:11Z"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-mp6x-fghx-q3qm",
+  "modified": "2026-12-18T03:32:29Z",
+  "published": "2026-12-18T03:32:29Z",
+  "aliases": [
+    "CVE-2026-155037"
+  ],
+  "details": "Template::App::ttree versions before 3.107 for Perl keep the setuid bit after a failed chown with --preserve and write through destination symlinks with --link.\n\nTemplate::App::ttree is the backend of the ttree command, which processes a directory tree of templates.\n\nWith --preserve, ttree sets each file's mode after calling chown, even when the chown failed. A setuid or setgid source file then becomes a setuid or setgid file owned by the user running ttree.\n\nWith --link, ttree copies the file when the hard link fails, and the copy follows a symbolic link already present at the destination.\n\nA user who can write to the source or destination tree can obtain a setuid program owned by the user running ttree, or overwrite files that user can write.",
+  "severity": [],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155037"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/abw/Template2/commit/4409150ee2006ca51aca1384f05d00f280d79c47.patch"
+    },
+    {
+      "type": "WEB",
+      "url": "https://metacpan.org/release/ATOOMIC/Template-Toolkit-3.107/changes"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-59"
+    ],
+    "severity": null,
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-18T01:17:49Z"
+  }
+}

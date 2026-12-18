@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-5gpq-9xpr-crwm",
-  "modified": "2026-11-26T03:30:30Z",
+  "modified": "2026-12-18T00:31:06Z",
   "published": "2026-11-26T03:30:30Z",
   "aliases": [
     "CVE-2026-137306"
@@ -30,6 +30,10 @@
     {
       "type": "WEB",
       "url": "https://github.com/getgrav/grav-plugin-admin/commit/4d09bd84ed1f7871e4a1a07a14eb11c33cafd5b9"
+    },
+    {
+      "type": "WEB",
+      "url": "https://ezolabs.net/security/advisories/cve-2026-137306"
     },
     {
       "type": "WEB",

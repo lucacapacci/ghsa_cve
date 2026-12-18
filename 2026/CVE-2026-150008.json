@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-hrpv-wcw5-cfgj",
-  "modified": "2026-12-11T18:32:12Z",
+  "modified": "2026-12-18T00:31:12Z",
   "published": "2026-12-11T18:32:11Z",
   "aliases": [
     "CVE-2026-150008"
@@ -30,6 +30,10 @@
     {
       "type": "WEB",
       "url": "https://github.com/open5gs/open5gs/commit/7fa3cb00034a246c7842107fde83514c2c7907e1"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/open5gs/open5gs/commit/8588a004eedb13a44f601d54afe232fb0193b67b"
     },
     {
       "type": "WEB",

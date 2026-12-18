@@ -1,13 +1,18 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-59gh-8gwv-qx35",
-  "modified": "2026-12-17T18:34:43Z",
+  "modified": "2026-12-18T00:32:16Z",
   "published": "2026-12-17T18:34:43Z",
   "aliases": [
     "CVE-2026-134736"
   ],
   "details": "A remote attacker can tie up SpamAssassin's scanning processes and bypass spam scoring by sending a message with crafted header fields.\n  This issue affects Apache SpamAssassin: from 3.3.0 before 4.0.3.\n  Users are recommended to upgrade to version 4.0.3, which fixes the issue.",
-  "severity": [],
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:N"
+    }
+  ],
   "affected": [],
   "references": [
     {
@@ -23,7 +28,7 @@
     "cwe_ids": [
       "CWE-770"
     ],
-    "severity": null,
+    "severity": "HIGH",
     "github_reviewed": false,
     "github_reviewed_at": null,
     "nvd_published_at": "2026-12-17T16:18:21Z"

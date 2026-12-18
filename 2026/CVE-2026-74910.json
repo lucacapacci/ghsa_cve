@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-x28p-fjhg-8xmh",
-  "modified": "2026-12-17T18:35:20Z",
+  "modified": "2026-12-18T00:32:24Z",
   "published": "2026-12-17T18:35:19Z",
   "aliases": [
     "CVE-2026-74910"
@@ -22,6 +22,10 @@
     {
       "type": "WEB",
       "url": "https://github.com/RackTables/racktables/commit/a3aa825f0689b1ac61b363024d46b217b132b83d"
+    },
+    {
+      "type": "WEB",
+      "url": "http://www.openwall.com/lists/oss-security/2026/12/17/11"
     }
   ],
   "database_specific": {

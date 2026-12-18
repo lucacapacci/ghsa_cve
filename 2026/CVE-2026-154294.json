@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-rj3x-377h-whx5",
+  "modified": "2026-12-18T00:32:27Z",
+  "published": "2026-12-18T00:32:27Z",
+  "aliases": [
+    "CVE-2026-154294"
+  ],
+  "details": "A flaw in XStream’s collectionUpdateLimit defense mechanism allows attackers to bypass the Denial of Service guard and pin a CPU core at 100% utilization using a payload of just a few tens of kilobytes. Because the existing protection only samples elapsed time after an item is successfully added to a collection, it fails to intercept long-running operations. An attacker can exploit this by nesting mutually referencing ArrayLists inside a single top-level HashSet, which defers all computational costs into a single highly recursive hashCode loop. This deep recursion gets stuck permanently inside AbstractList.hashCode before the post-add time check can ever execute, effectively exhausting server resources and causing a complete availability denial of service.",
+  "severity": [
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154294"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/tomasilluminati/security-research/blob/main/CVE-2026-154294/README.md"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/x-stream/xstream"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-400"
+    ],
+    "severity": "HIGH",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-17T22:18:13Z"
+  }
+}

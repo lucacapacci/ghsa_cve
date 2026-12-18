@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-fjr8-4mf4-7wvw",
-  "modified": "2026-12-14T15:30:35Z",
+  "modified": "2026-12-18T00:31:06Z",
   "published": "2026-11-26T03:30:29Z",
   "aliases": [
     "CVE-2026-137305"
@@ -34,6 +34,10 @@
     {
       "type": "WEB",
       "url": "https://ezolabs.net/security#pub-ghsa-4grx-p93p-25w8"
+    },
+    {
+      "type": "WEB",
+      "url": "https://ezolabs.net/security/advisories/cve-2026-137305"
     },
     {
       "type": "WEB",
