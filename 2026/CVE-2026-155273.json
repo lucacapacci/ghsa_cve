@@ -1,0 +1,60 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-hrv7-54jr-x2gq",
+  "modified": "2026-12-18T09:31:33Z",
+  "published": "2026-12-18T09:31:31Z",
+  "aliases": [
+    "CVE-2026-155273"
+  ],
+  "details": "A weakness has been identified in togettoyou hub-mirror up to 0a3cd37378e049a51b02edca7092fc6c670fff26. The affected element is an unknown function of the file .github/workflows/hub-mirror.yml of the component GitHub Actions Issue-Mirror Workflow. This manipulation of the argument content causes code injection. It is possible to initiate the attack remotely. The exploit has been made available to the public and could be used for attacks. The reported GitHub issue was closed automatically due to inactivity.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:L/A:L"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:L/VI:L/VA:L/SC:N/SI:N/SA:N/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155273"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/togettoyou/hub-mirror/issues/4035"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/togettoyou/hub-mirror"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/cve/CVE-2026-155273"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/submit/1135929"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/vuln/460940"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/vuln/460940/cti"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-74"
+    ],
+    "severity": "LOW",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-18T09:18:23Z"
+  }
+}

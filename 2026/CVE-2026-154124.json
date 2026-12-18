@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-5x87-65r6-ch4g",
-  "modified": "2026-12-16T18:32:57Z",
+  "modified": "2026-12-18T06:30:51Z",
   "published": "2026-12-16T15:31:54Z",
   "aliases": [
     "CVE-2026-154124"
@@ -18,6 +18,10 @@
     {
       "type": "ADVISORY",
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154124"
+    },
+    {
+      "type": "WEB",
+      "url": "https://access.redhat.com/errata/RHSA-2026:117909"
     },
     {
       "type": "WEB",

@@ -1,0 +1,34 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-h9g3-hp79-qr52",
+  "modified": "2026-12-18T09:31:13Z",
+  "published": "2026-12-18T09:31:13Z",
+  "aliases": [
+    "CVE-2026-135698"
+  ],
+  "details": "In affected versions of Octopus Server, users with the EventView permission scoped to a subset of projects could view some audit events belonging to projects they were not authorised to view. This disclosed project names and project configuration details. Events recorded before upgrading remain visible after the fix is applied.",
+  "severity": [
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:P/PR:L/UI:N/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-135698"
+    },
+    {
+      "type": "WEB",
+      "url": "https://advisories.octopus.com/post/2026/sa2026-37"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [],
+    "severity": "LOW",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-18T08:17:43Z"
+  }
+}

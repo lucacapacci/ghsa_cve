@@ -1,0 +1,64 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-8gw6-f938-r8jq",
+  "modified": "2026-12-18T06:31:01Z",
+  "published": "2026-12-18T06:31:00Z",
+  "aliases": [
+    "CVE-2026-155200"
+  ],
+  "details": "A vulnerability was determined in Arsenal21 simple-download-monitor up to 4.1.4. Impacted is an unknown function of the file main.php of the component Debug Logging. This manipulation causes sensitive information in log files. It is possible to initiate the attack remotely. Upgrading to version 4.1.5 is recommended to address this issue. Patch name: 82a56eba54b976b3ff1765d0fdf0693a7194d012. The affected component should be upgraded. The vendor was contacted early, responded in a very professional manner and quickly released a fixed version of the affected product.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155200"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/Arsenal21/simple-download-monitor/issues/149"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/Arsenal21/simple-download-monitor/commit/82a56eba54b976b3ff1765d0fdf0693a7194d012"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/Arsenal21/simple-download-monitor"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/cve/CVE-2026-155200"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/submit/1132780"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/vuln/460730"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/vuln/460730/cti"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-200"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-18T05:19:30Z"
+  }
+}

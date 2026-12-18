@@ -1,0 +1,34 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-jq92-9fhq-9979",
+  "modified": "2026-12-18T06:30:59Z",
+  "published": "2026-12-18T06:30:59Z",
+  "aliases": [
+    "CVE-2026-148252"
+  ],
+  "details": "A vulnerability has been identified in LINE for Windows prior to version 26.7.0.4035, where improper handling of line:// URLs allows argument injection that can terminate the running application when a user opens a specially crafted Internet Shortcut (.url) file.",
+  "severity": [
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:A/VC:N/VI:N/VA:L/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-148252"
+    },
+    {
+      "type": "WEB",
+      "url": "https://line.github.io/security-advisory-blog/CVE-2026-148252"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-18T05:19:25Z"
+  }
+}

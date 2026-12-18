@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-f635-2mjc-2m9p",
-  "modified": "2026-12-17T21:34:47Z",
+  "modified": "2026-12-18T06:30:56Z",
   "published": "2026-12-17T21:34:47Z",
   "aliases": [
     "CVE-2026-132787"
@@ -22,6 +22,10 @@
     {
       "type": "WEB",
       "url": "https://github.com/NetworkManager/NetworkManager/commit/74e7958c870472dea2a87383b127c372216bac70"
+    },
+    {
+      "type": "WEB",
+      "url": "https://access.redhat.com/errata/RHSA-2026:118193"
     },
     {
       "type": "WEB",

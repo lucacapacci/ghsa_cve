@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-646r-7cjg-gx89",
-  "modified": "2026-12-17T21:34:51Z",
+  "modified": "2026-12-18T06:30:59Z",
   "published": "2026-12-17T21:34:50Z",
   "aliases": [
     "CVE-2026-155066"
@@ -18,6 +18,14 @@
     {
       "type": "ADVISORY",
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155066"
+    },
+    {
+      "type": "WEB",
+      "url": "https://access.redhat.com/errata/RHSA-2026:118192"
+    },
+    {
+      "type": "WEB",
+      "url": "https://access.redhat.com/errata/RHSA-2026:118210"
     },
     {
       "type": "WEB",

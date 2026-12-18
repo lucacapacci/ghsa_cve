@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-8pcp-435v-ggh4",
+  "modified": "2026-12-18T09:31:22Z",
+  "published": "2026-12-18T09:31:22Z",
+  "aliases": [
+    "CVE-2026-144764"
+  ],
+  "details": "Improper input validation in the Cryptshare for Outlook (Classic) add-in prior to v3.0.5 allows a remote attacker to execute arbitrary code on a user's system.",
+  "severity": [
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:A/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144764"
+    },
+    {
+      "type": "WEB",
+      "url": "https://docs.pointsharp.com/psa/advisories/psa-2026-013.html"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-20"
+    ],
+    "severity": "HIGH",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-18T09:18:15Z"
+  }
+}

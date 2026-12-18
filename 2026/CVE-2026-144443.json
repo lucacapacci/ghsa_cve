@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-vwwq-3m4m-246m",
+  "modified": "2026-12-18T09:31:22Z",
+  "published": "2026-12-18T09:31:22Z",
+  "aliases": [
+    "CVE-2026-144443"
+  ],
+  "details": "In Eclipse Vert.x versions [4.0.0, 4.5.37] or [5.0.0, 5.2.4], \n\n\n\nVert.x-Web turns a route path declaring parameters, and a virtual host declaring wildcards, into a regular expression\\\n\n\n\nthat is matched against the path and the `Host` header of every request. When a path segment declares several\\\n\n\n\nparameters that can match the same characters (e.g. `/:name.:ext`), or a virtual host declares several wildcards\\\n\n\n\n(e.g. `*.*.example.com`), the generated expression backtracks: the time needed to reject a request that almost\\\n\n\n\nmatches is polynomial in the length of the request instead of linear.\n\n\n\nThe match runs on the event loop. A remote unauthenticated client can block an event loop for seconds with a single\\\n\n\n\nrequest of a few kilobytes, delaying or preventing every other request served by that event loop.",
+  "severity": [
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "WEB",
+      "url": "https://github.com/vert-x3/vertx-web/security/advisories/GHSA-473h-46xq-76wx"
+    },
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144443"
+    },
+    {
+      "type": "WEB",
+      "url": "https://gitlab.eclipse.org/security/cve-assignment/-/work_items/759"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-400"
+    ],
+    "severity": "HIGH",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-18T09:18:15Z"
+  }
+}

@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-589r-mh4x-8c8j",
-  "modified": "2026-12-16T18:34:27Z",
+  "modified": "2026-12-18T06:30:51Z",
   "published": "2026-12-16T18:34:27Z",
   "aliases": [
     "CVE-2026-154191"
@@ -18,6 +18,10 @@
     {
       "type": "ADVISORY",
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154191"
+    },
+    {
+      "type": "WEB",
+      "url": "https://access.redhat.com/errata/RHSA-2026:106931"
     },
     {
       "type": "WEB",

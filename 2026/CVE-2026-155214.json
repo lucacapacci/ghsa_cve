@@ -1,0 +1,64 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-2cr2-mhc2-cvqc",
+  "modified": "2026-12-18T09:31:13Z",
+  "published": "2026-12-18T09:31:12Z",
+  "aliases": [
+    "CVE-2026-155214"
+  ],
+  "details": "A vulnerability was identified in deepseek-ai deepseek-harness up to 0.3.0-rc.3. This affects an unknown part of the file packages/sandbox/sandbox-local/src/profiles.ts. Such manipulation leads to link following. The attack must be carried out locally. The exploit is publicly available and might be used.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:L/A:N"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:L/AC:L/AT:N/PR:L/UI:N/VC:N/VI:L/VA:N/SC:N/SI:N/SA:N/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155214"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/deepseek-ai/deepseek-harness"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/deepseek-ai/deepseek-harness/discussions/14801"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/rockmelodies/dsh-hardlink-poc"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/cve/CVE-2026-155214"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/submit/1134796"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/vuln/460749"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/vuln/460749/cti"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-59"
+    ],
+    "severity": "LOW",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-18T07:17:48Z"
+  }
+}
