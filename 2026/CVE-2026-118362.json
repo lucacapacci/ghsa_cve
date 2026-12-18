@@ -1,13 +1,18 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-29v5-jpq7-m26j",
-  "modified": "2026-12-17T18:34:39Z",
+  "modified": "2026-12-17T21:34:02Z",
   "published": "2026-12-17T18:34:39Z",
   "aliases": [
     "CVE-2026-118362"
   ],
   "details": "A remote attacker can cause excessive CPU consumption and bypass of spam scoring in SpamAssassin by sending a message with crafted header fields.\nThis issue affects Apache SpamAssassin: from 3.0.0 before 4.0.3.\nUsers are recommended to upgrade to version 4.0.3, which fixes the issue.",
-  "severity": [],
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
+    }
+  ],
   "affected": [],
   "references": [
     {
@@ -23,7 +28,7 @@
     "cwe_ids": [
       "CWE-1333"
     ],
-    "severity": null,
+    "severity": "HIGH",
     "github_reviewed": false,
     "github_reviewed_at": null,
     "nvd_published_at": "2026-12-17T16:18:15Z"

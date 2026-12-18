@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-jfrx-hcm6-4xcw",
+  "modified": "2026-12-17T21:34:48Z",
+  "published": "2026-12-17T21:34:48Z",
+  "aliases": [
+    "CVE-2026-152689"
+  ],
+  "details": "A missing authentication vulnerability exists in an internal Tenable Security Center service. An unauthenticated, remote attacker could read service metrics, and could send oversized request bodies that are parsed before authentication, which could degrade availability.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:H"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152689"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.tenable.com/security/tns-2026-44"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-306"
+    ],
+    "severity": "HIGH",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-17T19:18:31Z"
+  }
+}

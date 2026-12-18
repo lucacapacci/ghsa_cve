@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-7h3r-c98v-8h45",
+  "modified": "2026-12-17T21:34:54Z",
+  "published": "2026-12-17T21:34:53Z",
+  "aliases": [
+    "CVE-2026-131881"
+  ],
+  "details": "Tenable Security Center versions prior to 6.10.0 do not enforce ownership checks on certain export actions. An authenticated, remote user could export content belonging to groups they are not authorized to access.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:N"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-131881"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.tenable.com/security/tns-2026-39"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-862"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-17T20:18:04Z"
+  }
+}

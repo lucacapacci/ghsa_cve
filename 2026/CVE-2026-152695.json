@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-2pqj-x9v4-xjjq",
+  "modified": "2026-12-17T21:34:49Z",
+  "published": "2026-12-17T21:34:49Z",
+  "aliases": [
+    "CVE-2026-152695"
+  ],
+  "details": "An improper access control vulnerability exists in Tenable Security Center. An authenticated, remote Security Manager in one organization could view log entries that belong to another organization.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:L/A:N"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152695"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.tenable.com/security/tns-2026-44"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-284"
+    ],
+    "severity": "HIGH",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-17T19:18:31Z"
+  }
+}

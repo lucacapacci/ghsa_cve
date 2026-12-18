@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-58g8-5x5r-5m38",
+  "modified": "2026-12-17T21:34:54Z",
+  "published": "2026-12-17T21:34:54Z",
+  "aliases": [
+    "CVE-2026-131885"
+  ],
+  "details": "Tenable Security Center versions prior to 6.10.0 do not validate the owner value when objects are created. An authenticated Security Manager restricted to certain groups could create objects in groups they are not permitted to manage.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:N/I:L/A:N"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-131885"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.tenable.com/security/tns-2026-39"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-284"
+    ],
+    "severity": "LOW",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-17T20:18:04Z"
+  }
+}

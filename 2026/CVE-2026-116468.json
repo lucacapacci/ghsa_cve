@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-pp48-27fj-q9cx",
-  "modified": "2026-11-11T09:31:28Z",
+  "modified": "2026-12-17T21:31:27Z",
   "published": "2026-11-11T09:31:28Z",
   "aliases": [
     "CVE-2026-116468"
@@ -18,6 +18,10 @@
     {
       "type": "ADVISORY",
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-116468"
+    },
+    {
+      "type": "WEB",
+      "url": "https://access.redhat.com/errata/RHSA-2026:115627"
     },
     {
       "type": "WEB",

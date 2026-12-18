@@ -1,13 +1,18 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-2ghw-9863-797j",
-  "modified": "2026-12-01T12:31:24Z",
+  "modified": "2026-12-17T21:31:28Z",
   "published": "2026-12-01T12:31:24Z",
   "aliases": [
     "CVE-2026-118787"
   ],
   "details": "A time-of-check to time-of-use (TOCTOU) race condition in\nNXP rpmsg-lite before v5.6.0 may allow a compromised peer core to modify\nmessage-handling state held in shared memory, potentially resulting in\nout-of-bounds memory access, denial of service, or memory corruption on the\nreceiving core. Software version 26.12.00-pvw2 has fixed this issue.",
-  "severity": [],
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:N/I:H/A:H"
+    }
+  ],
   "affected": [],
   "references": [
     {
@@ -23,7 +28,7 @@
     "cwe_ids": [
       "CWE-125"
     ],
-    "severity": null,
+    "severity": "MODERATE",
     "github_reviewed": false,
     "github_reviewed_at": null,
     "nvd_published_at": "2026-12-01T11:18:50Z"

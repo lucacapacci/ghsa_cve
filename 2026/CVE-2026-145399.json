@@ -1,13 +1,18 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-63j5-25xw-h2h4",
-  "modified": "2026-12-15T00:32:59Z",
+  "modified": "2026-12-17T21:32:26Z",
   "published": "2026-12-15T00:32:59Z",
   "aliases": [
     "CVE-2026-145399"
   ],
   "details": "A buffer overflow was addressed with improved bounds checking. This issue is fixed in iOS 27.3 and iPadOS 27.3. A remote attacker may be able to cause unexpected application termination or heap corruption.",
-  "severity": [],
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+    }
+  ],
   "affected": [],
   "references": [
     {
@@ -20,8 +25,10 @@
     }
   ],
   "database_specific": {
-    "cwe_ids": [],
-    "severity": null,
+    "cwe_ids": [
+      "CWE-787"
+    ],
+    "severity": "CRITICAL",
     "github_reviewed": false,
     "github_reviewed_at": null,
     "nvd_published_at": "2026-12-14T22:18:54Z"

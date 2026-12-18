@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-2cfv-hx53-8gx5",
+  "modified": "2026-12-17T21:34:45Z",
+  "published": "2026-12-17T21:34:45Z",
+  "aliases": [
+    "CVE-2026-131893"
+  ],
+  "details": "When certificate authentication is enabled, Tenable Security Center versions prior to 6.10.0 verify certain internal tokens against the connecting client's own certificate. An authenticated, remote user could use this to bypass authentication checks and act as another user.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-131893"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.tenable.com/security/tns-2026-39"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-287"
+    ],
+    "severity": "HIGH",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-17T19:18:08Z"
+  }
+}

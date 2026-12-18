@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-97mr-w5pr-4c4j",
+  "modified": "2026-12-17T21:34:39Z",
+  "published": "2026-12-17T21:34:39Z",
+  "aliases": [
+    "CVE-2026-105155"
+  ],
+  "details": "IBM WebSphere Extreme Scale 8.6.1.0 through 8.6.2.2 could allow a remote attacker to bypass security restrictions due to a missing SameSite attribute in a cookie.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:N/I:L/A:N"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-105155"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.ibm.com/support/pages/node/7299469"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-1275"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-17T19:17:53Z"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-f635-2mjc-2m9p",
+  "modified": "2026-12-17T21:34:47Z",
+  "published": "2026-12-17T21:34:47Z",
+  "aliases": [
+    "CVE-2026-132787"
+  ],
+  "details": "A flaw was found in NetworkManager. An attacker on the same local network can cause a denial of service (DoS) by sending a malformed Dynamic Host Configuration Protocol (DHCP) packet during network configuration. Due to a null pointer dereference in the internal DHCP client, processing this invalid message crashes the NetworkManager daemon, disrupting network connectivity.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:A/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-132787"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/NetworkManager/NetworkManager/commit/74e7958c870472dea2a87383b127c372216bac70"
+    },
+    {
+      "type": "WEB",
+      "url": "https://access.redhat.com/security/cve/CVE-2026-132787"
+    },
+    {
+      "type": "WEB",
+      "url": "https://bugzilla.redhat.com/show_bug.cgi?id=2576084"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-476"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-17T19:18:12Z"
+  }
+}

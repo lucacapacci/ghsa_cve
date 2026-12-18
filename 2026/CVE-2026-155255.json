@@ -1,0 +1,38 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-2q9h-rfr8-g6jx",
+  "modified": "2026-12-17T21:35:03Z",
+  "published": "2026-12-17T21:35:02Z",
+  "aliases": [
+    "CVE-2026-155255"
+  ],
+  "details": "Non-equivalent data transformation in TrustedWebActivities in Google Chrome on on Android prior to 159.0.8154.112 allowed a local attacker to potentially execute arbitrary code outside the sandbox via a co-installed app. (Chromium security severity: High)",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:L/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155255"
+    },
+    {
+      "type": "WEB",
+      "url": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_01147941507.html"
+    },
+    {
+      "type": "WEB",
+      "url": "https://issues.chromium.org/issues/595879738"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [],
+    "severity": "HIGH",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-17T20:18:36Z"
+  }
+}

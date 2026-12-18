@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-8jgp-cxm2-hhrp",
+  "modified": "2026-12-17T21:34:57Z",
+  "published": "2026-12-17T21:34:57Z",
+  "aliases": [
+    "CVE-2026-131887"
+  ],
+  "details": "Tenable Security Center versions prior to 6.10.0 contain a permission check bypass in role management. An authenticated user with the role manager privilege could grant their own role scanning rights that they were not authorized to hold.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:L/I:L/A:N"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-131887"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.tenable.com/security/tns-2026-39"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-284"
+    ],
+    "severity": "LOW",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-17T20:18:05Z"
+  }
+}

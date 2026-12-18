@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-3xph-hcf4-hx94",
-  "modified": "2026-10-05T06:30:23Z",
+  "modified": "2026-12-17T21:31:24Z",
   "published": "2026-10-05T06:30:23Z",
   "aliases": [
     "CVE-2026-105302"
@@ -18,6 +18,10 @@
     {
       "type": "ADVISORY",
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-105302"
+    },
+    {
+      "type": "WEB",
+      "url": "https://access.redhat.com/errata/RHSA-2026:115627"
     },
     {
       "type": "WEB",

@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-8p62-5fqc-mp84",
+  "modified": "2026-12-17T21:34:52Z",
+  "published": "2026-12-17T21:34:52Z",
+  "aliases": [
+    "CVE-2026-119315"
+  ],
+  "details": "Tenable Identity Exposure on-premises versions 3.93.5 and earlier and 3.77.17 and earlier do not adequately limit resource use in the GraphQL API. An authenticated, remote attacker could degrade availability with crafted requests.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:L"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-119315"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.tenable.com/security/tns-2026-34"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-770"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-17T20:17:58Z"
+  }
+}

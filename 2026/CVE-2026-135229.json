@@ -1,0 +1,44 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-p4j6-w2fq-qp4g",
+  "modified": "2026-12-17T21:34:47Z",
+  "published": "2026-12-17T21:34:47Z",
+  "aliases": [
+    "CVE-2026-135229"
+  ],
+  "details": "A flaw was found in NetworkManager, specifically in its DHCPv6 (Dynamic Host Configuration Protocol for IPv6) duplicate address detection mechanism. An unauthenticated attacker on the same local network operating a rogue DHCPv6 server can trigger memory corruption. This issue allows the attacker to cause NetworkManager to crash or repeatedly discard valid network configurations, leading to a denial of service (DoS).",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-135229"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/NetworkManager/NetworkManager/commit/74e7958c870472dea2a87383b127c372216bac70"
+    },
+    {
+      "type": "WEB",
+      "url": "https://access.redhat.com/security/cve/CVE-2026-135229"
+    },
+    {
+      "type": "WEB",
+      "url": "https://bugzilla.redhat.com/show_bug.cgi?id=2577491"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-825"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-17T19:18:14Z"
+  }
+}

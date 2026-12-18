@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-5jw9-cc9v-8h8r",
-  "modified": "2026-09-24T06:31:16Z",
+  "modified": "2026-12-17T21:31:23Z",
   "published": "2026-09-24T06:31:16Z",
   "aliases": [
     "CVE-2026-97176"
@@ -18,6 +18,10 @@
     {
       "type": "ADVISORY",
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-97176"
+    },
+    {
+      "type": "WEB",
+      "url": "https://access.redhat.com/errata/RHSA-2026:115627"
     },
     {
       "type": "WEB",
