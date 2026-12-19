@@ -1,13 +1,18 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-3p6f-qrhw-j5xv",
-  "modified": "2026-12-17T15:32:59Z",
+  "modified": "2026-12-18T21:32:12Z",
   "published": "2026-12-17T15:32:59Z",
   "aliases": [
     "CVE-2026-140135"
   ],
   "details": "Missing authorization in the Apache Pinot multi-stage query engine can expose data from physical tables behind a logical table. In deployments that enforce table permissions, an authenticated user with permission to query a logical table can receive data from its backing tables without READ permission on those tables.\n\n\n\nApache Pinot 1.6.1, released December 16, 2026, is the first release containing the fix. Users should upgrade to Apache Pinot 1.6.1. If an upgrade is delayed, restrict access to logical tables that reference protected backing tables.",
-  "severity": [],
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:N"
+    }
+  ],
   "affected": [],
   "references": [
     {
@@ -27,7 +32,7 @@
     "cwe_ids": [
       "CWE-862"
     ],
-    "severity": null,
+    "severity": "MODERATE",
     "github_reviewed": false,
     "github_reviewed_at": null,
     "nvd_published_at": "2026-12-17T15:23:17Z"

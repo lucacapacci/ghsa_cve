@@ -1,13 +1,18 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-fh8v-q4qx-h74j",
-  "modified": "2026-12-17T15:33:11Z",
+  "modified": "2026-12-18T21:32:15Z",
   "published": "2026-12-17T15:33:11Z",
   "aliases": [
     "CVE-2026-149217"
   ],
   "details": "Apache Pinot 1.6.0 is affected when the broker uses either built-in Basic Auth provider, whether backed by configured principals or ZooKeeper. The broker SQL routing debug endpoints can return routing metadata to callers without valid credentials or permission to access the target table. The metadata can include server instance identifiers and segment names. It is unknown whether earlier releases are affected.\n\n\n\nUsers should upgrade to Apache Pinot 1.6.1, the first release that contains the fix. The fix was merged in Apache Pinot PR #20506 (commit 4b98b1e5bd) and backported in commit e798d0e1db.",
-  "severity": [],
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:H"
+    }
+  ],
   "affected": [],
   "references": [
     {
@@ -31,7 +36,7 @@
     "cwe_ids": [
       "CWE-306"
     ],
-    "severity": null,
+    "severity": "CRITICAL",
     "github_reviewed": false,
     "github_reviewed_at": null,
     "nvd_published_at": "2026-12-17T15:23:55Z"

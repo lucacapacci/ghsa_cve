@@ -1,13 +1,18 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-rg42-fm7h-hw5g",
-  "modified": "2026-12-17T18:34:39Z",
+  "modified": "2026-12-18T21:32:17Z",
   "published": "2026-12-17T18:34:38Z",
   "aliases": [
     "CVE-2026-120193"
   ],
   "details": "A remote attacker can make SpamAssassin take much longer than its configured time limits to scan a message, tying up its processes, by sending a message with crafted header fields.\nThis issue affects Apache SpamAssassin: from 3.4.0 before 4.0.3.\nUsers are recommended to upgrade to version 4.0.3, which fixes the issue.",
-  "severity": [],
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
+    }
+  ],
   "affected": [],
   "references": [
     {
@@ -23,7 +28,7 @@
     "cwe_ids": [
       "CWE-1088"
     ],
-    "severity": null,
+    "severity": "HIGH",
     "github_reviewed": false,
     "github_reviewed_at": null,
     "nvd_published_at": "2026-12-17T16:18:15Z"

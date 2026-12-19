@@ -1,0 +1,60 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-q42m-3wxj-h8jp",
+  "modified": "2026-12-18T21:33:13Z",
+  "published": "2026-12-18T21:33:12Z",
+  "aliases": [
+    "CVE-2026-155905"
+  ],
+  "details": "Potato (potato-annotation) before 2.16.0 contains a missing authorization vulnerability in the legacy POST /submit_annotation route that allows authenticated annotators to submit annotations for unassigned items. Attackers can repeatedly submit arbitrary instance_id values to inflate shared annotation counts and mark items completed, removing them from other annotators' queues.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:L/A:L"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:N/VI:L/VA:L/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "WEB",
+      "url": "https://github.com/davidjurgens/potato/security/advisories/GHSA-x2hq-vr2m-5vx8"
+    },
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155905"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/davidjurgens/potato/commit/35945ce11ec4de2d4529471009b1049c43a87bee"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/davidjurgens/potato/blob/v2.15.0/potato/item_state_management.py#L3710-L3730"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/davidjurgens/potato/blob/v2.15.0/potato/routes.py#L1743-L1895"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/davidjurgens/potato/releases/tag/v2.16.0"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/potato-before-2.16.0-missing-authorization-via-submit-annotation-route"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-862"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-18T21:18:26Z"
+  }
+}

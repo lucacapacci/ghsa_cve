@@ -1,0 +1,60 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-q76h-qp7q-w249",
+  "modified": "2026-12-18T21:32:59Z",
+  "published": "2026-12-18T21:32:58Z",
+  "aliases": [
+    "CVE-2026-155794"
+  ],
+  "details": "svglib before 2.6.0 contains an uncontrolled resource consumption vulnerability in svg2rlg() because the use clone budget in _UseExpansionCounter.allow_clone ignores element size. Attackers can supply a small SVG where many use elements reference one element with a huge d or points attribute, exhausting CPU and memory of the converting process.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "WEB",
+      "url": "https://github.com/deeplook/svglib/security/advisories/GHSA-66fq-8vj6-gw99"
+    },
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155794"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/deeplook/svglib/pull/625"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/deeplook/svglib/commit/b924cd31f056ce196fdd501d488de41247c1f4dd"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/deeplook/svglib/blob/v2.5.0/src/svglib/svglib.py#L1207-L1232"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/deeplook/svglib/releases/tag/v2.6.0"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/svglib-before-2.6.0-denial-of-service-via-use-clone-budget"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-400"
+    ],
+    "severity": "HIGH",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-18T20:19:16Z"
+  }
+}

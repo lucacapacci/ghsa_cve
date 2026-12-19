@@ -1,13 +1,18 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-74gf-vhq4-rpfm",
-  "modified": "2026-12-17T15:33:10Z",
+  "modified": "2026-12-18T21:32:15Z",
   "published": "2026-12-17T15:33:10Z",
   "aliases": [
     "CVE-2026-148701"
   ],
   "details": "Apache Pinot 0.10.0 through 1.6.0 allows some direct single-stage server gRPC queries to invoke Groovy even when the broker or table query policy disables it. This affects deployments where a client can reach the server query listener and satisfy any applicable transport and table access controls. Supplied Groovy can execute in the server process. The upstream fix enforces the policy at the server listener and rejects these queries at gRPC brokers before dispatch. Users should upgrade to Apache Pinot 1.6.1, the first release containing the fix.",
-  "severity": [],
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:H"
+    }
+  ],
   "affected": [],
   "references": [
     {
@@ -27,7 +32,7 @@
     "cwe_ids": [
       "CWE-693"
     ],
-    "severity": null,
+    "severity": "CRITICAL",
     "github_reviewed": false,
     "github_reviewed_at": null,
     "nvd_published_at": "2026-12-17T15:23:53Z"

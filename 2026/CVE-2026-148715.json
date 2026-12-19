@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-jccf-crc5-c434",
-  "modified": "2026-12-18T12:34:06Z",
+  "modified": "2026-12-18T21:32:34Z",
   "published": "2026-12-18T12:34:05Z",
   "aliases": [
     "CVE-2026-148715"
@@ -26,6 +26,10 @@
     {
       "type": "WEB",
       "url": "https://camel.apache.org/security/CVE-2026-148715.html"
+    },
+    {
+      "type": "WEB",
+      "url": "http://www.openwall.com/lists/oss-security/2026/12/18/2"
     }
   ],
   "database_specific": {

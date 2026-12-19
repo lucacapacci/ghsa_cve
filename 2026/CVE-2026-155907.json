@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-vwvg-fjq2-qqm2",
+  "modified": "2026-12-18T21:33:13Z",
+  "published": "2026-12-18T21:33:12Z",
+  "aliases": [
+    "CVE-2026-155907"
+  ],
+  "details": "Potato before 2.16.0 contains an authorization bypass vulnerability in the GET /api/spans/<instance_id> route in potato/routes.py that fails to verify item assignment to the caller. Authenticated annotators can supply arbitrary item ids to read full text and span data of items assigned to other annotators and held-out items.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:N/A:N"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "WEB",
+      "url": "https://github.com/davidjurgens/potato/security/advisories/GHSA-m7j5-7fr5-v3pr"
+    },
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155907"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/davidjurgens/potato/commit/35945ce11ec4de2d4529471009b1049c43a87bee"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/davidjurgens/potato/blob/v2.15.0/potato/routes.py#L7197-L7260"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/davidjurgens/potato/releases/tag/v2.16.0"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/potato-before-2.16.0-authorization-bypass-via-api-spans-instance-id"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-639"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-18T21:18:26Z"
+  }
+}

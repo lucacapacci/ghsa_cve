@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-cj7v-m2q3-mcrx",
+  "modified": "2026-12-18T21:32:58Z",
+  "published": "2026-12-18T21:32:58Z",
+  "aliases": [
+    "CVE-2026-155790"
+  ],
+  "details": "apexcharts.js before 8.10.1 contains a stored cross-site scripting vulnerability in src/modules/tooltip/Labels.js that writes unescaped z values into the tooltip Size row via innerHTML. Attackers who supply non-numeric z values in chart data, such as bubble charts, can execute JavaScript in browsers of users hovering over the point.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:L/VI:L/VA:N/SC:L/SI:L/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155790"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/apexcharts/apexcharts.js/commit/c99e8070fed986a319204aef5d1c24101e037daf"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/apexcharts/apexcharts.js/blob/v8.10.0/src/modules/tooltip/Labels.js#L676-L681"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/apexcharts/apexcharts.js/blob/v8.10.0/src/modules/tooltip/Labels.js#L851-L859"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/apexcharts/apexcharts.js/releases/tag/v8.10.1"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/apexcharts-js-before-8.10.1-stored-xss-via-z-value-in-tooltip-size-row"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-79"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-18T20:19:15Z"
+  }
+}

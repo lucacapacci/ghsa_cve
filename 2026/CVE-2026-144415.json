@@ -1,13 +1,18 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-6j35-92cr-7qcj",
-  "modified": "2026-12-17T15:33:06Z",
+  "modified": "2026-12-18T21:32:14Z",
   "published": "2026-12-17T15:33:05Z",
   "aliases": [
     "CVE-2026-144415"
   ],
   "details": "Apache Pinot Controller validates submitted schemas against stored table configuration before enforcing controller authorization. Validation errors can disclose limited table metadata, including table names and types and, in later affected versions, schema compatibility details. This affects deployments that rely on controller access controls and allow untrusted callers to reach the schema validation endpoint.\n\n\n\nApache Pinot pull request #19235 (e191209e31) moved controller authorization ahead of schema validation. Apache Pinot 1.6.1, released December 16, 2026, includes the controller backport (ab8435a9a0) and is the first fixed release. Users should upgrade to Apache Pinot 1.6.1 or later.",
-  "severity": [],
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N"
+    }
+  ],
   "affected": [],
   "references": [
     {
@@ -27,7 +32,7 @@
     "cwe_ids": [
       "CWE-862"
     ],
-    "severity": null,
+    "severity": "CRITICAL",
     "github_reviewed": false,
     "github_reviewed_at": null,
     "nvd_published_at": "2026-12-17T15:23:27Z"

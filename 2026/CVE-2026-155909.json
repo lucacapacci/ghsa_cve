@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-52qg-2j4r-hq69",
+  "modified": "2026-12-18T21:33:13Z",
+  "published": "2026-12-18T21:33:12Z",
+  "aliases": [
+    "CVE-2026-155909"
+  ],
+  "details": "TastyIgniter ti-ext-api before 4.6.1 contains an authorization bypass vulnerability in the Orders API accept() and reject() actions that lack staff-only checks and customer ownership scoping. Authenticated customers can send POST requests to the order accept or reject endpoints with any order id to accept or cancel other customers' orders and retrieve full order documents.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:H/A:L"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:L/VI:H/VA:L/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "WEB",
+      "url": "https://github.com/tastyigniter/TastyIgniter/security/advisories/GHSA-g46q-9f2c-fh48"
+    },
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155909"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/tastyigniter/ti-ext-api/commit/b9abbfb32052114f765490737659b93013e3e6f9"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/tastyigniter/ti-ext-api/blob/v4.6.0/src/ApiResources/Orders.php#L75-L122"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/tastyigniter/ti-ext-api/releases/tag/v4.6.1"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/tastyigniter-ti-ext-api-before-4.6.1-authorization-bypass-via-order-accept-reject-endpoints"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-639"
+    ],
+    "severity": "HIGH",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-18T21:18:26Z"
+  }
+}

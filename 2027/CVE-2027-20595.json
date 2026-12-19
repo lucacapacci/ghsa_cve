@@ -1,13 +1,18 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-28gg-grf5-jw4q",
-  "modified": "2026-12-18T12:34:12Z",
+  "modified": "2026-12-18T21:32:36Z",
   "published": "2026-12-18T12:34:11Z",
   "aliases": [
     "CVE-2027-20595"
   ],
   "details": "In wlan, there is a possible information disclosure due to an insecure default value. This could lead to remote (proximal/adjacent) information disclosure with no additional execution privileges needed. User interaction is not needed for exploitation. Patch ID: WCNCR00560217; Issue ID: MSV-14609.",
-  "severity": [],
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
+    }
+  ],
   "affected": [],
   "references": [
     {
@@ -23,7 +28,7 @@
     "cwe_ids": [
       "CWE-338"
     ],
-    "severity": null,
+    "severity": "MODERATE",
     "github_reviewed": false,
     "github_reviewed_at": null,
     "nvd_published_at": "2026-12-18T11:17:58Z"

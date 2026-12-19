@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-64jh-8q52-c37j",
-  "modified": "2026-12-16T09:31:16Z",
+  "modified": "2026-12-18T21:31:34Z",
   "published": "2026-11-23T12:30:30Z",
   "aliases": [
     "CVE-2026-135055"
@@ -70,6 +70,10 @@
     {
       "type": "WEB",
       "url": "https://webkitgtk.org"
+    },
+    {
+      "type": "WEB",
+      "url": "https://webkitgtk.org/security/WSA-2026-0008.html"
     },
     {
       "type": "WEB",

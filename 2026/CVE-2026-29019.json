@@ -1,0 +1,64 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-fw27-hm6m-gjr7",
+  "modified": "2026-12-18T21:33:01Z",
+  "published": "2026-12-18T21:33:00Z",
+  "aliases": [
+    "CVE-2026-29019"
+  ],
+  "details": "ScreenTinker before 2.6.2 contains a server-side request forgery vulnerability in the AI routes, where endpointAllowed() in server/routes/ai.js checks only the hostname string of a workspace admin supplied endpoint URL and never resolves it, and requests are made with a plain fetch that follows redirects. In hosted mode, an authenticated workspace admin can configure an endpoint whose hostname resolves to an internal address (such as localtest.me), an IPv4-mapped or loopback IPv6 literal (such as [::ffff:7f00:1] or [::1]), or a URL that redirects inward, and then call POST /api/ai/models or /api/ai/generate-design to make the server reach loopback, private network or cloud metadata services and return the response content.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:N/A:N"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:N/VA:N/SC:H/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "WEB",
+      "url": "https://github.com/screentinker/screentinker/security/advisories/GHSA-p76c-wc5c-r8v9"
+    },
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-29019"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/screentinker/screentinker/pull/597"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/screentinker/screentinker/commit/4250d759f2e32f297fb839dacbb9436eac1f0201"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/screentinker/screentinker/blob/6cd697c3fcc769afca3642c622bdb66066ad6deb/server/routes/ai.js#L21-L32"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/screentinker/screentinker/blob/6cd697c3fcc769afca3642c622bdb66066ad6deb/server/routes/ai.js#L214-L219"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/screentinker/screentinker/releases/tag/v2.6.2"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/screentinker-before-2.6.2-server-side-request-forgery-via-ai-endpoint-configuration"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-918"
+    ],
+    "severity": "HIGH",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-18T20:19:17Z"
+  }
+}

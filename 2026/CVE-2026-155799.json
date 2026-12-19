@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-6mv8-g99j-x35p",
+  "modified": "2026-12-18T21:33:07Z",
+  "published": "2026-12-18T21:33:06Z",
+  "aliases": [
+    "CVE-2026-155799"
+  ],
+  "details": "A flaw was found in Dogtag PKI's Token Processing System (TPS). The REST Application Programming Interface (API) Access Control List (ACL) filter treats unmapped resources as unprotected, granting access without proper authorization. An authenticated user with low-privileged permissions can exploit this vulnerability to perform restricted administrative tasks, such as enabling or disabling security profiles, authenticators, and profile mappings. This leads to privilege escalation within the system.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:L/A:L"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155799"
+    },
+    {
+      "type": "WEB",
+      "url": "https://access.redhat.com/security/cve/CVE-2026-155799"
+    },
+    {
+      "type": "WEB",
+      "url": "https://bugzilla.redhat.com/show_bug.cgi?id=2603184"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-862"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-18T21:18:22Z"
+  }
+}

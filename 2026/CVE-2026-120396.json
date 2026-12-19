@@ -1,13 +1,18 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-v7gc-9fvw-xqfc",
-  "modified": "2026-12-17T18:34:39Z",
+  "modified": "2026-12-18T21:32:17Z",
   "published": "2026-12-17T18:34:38Z",
   "aliases": [
     "CVE-2026-120396"
   ],
   "details": "A user who can set their own preferences for spamd can make other users' scans lock shared databases in a way that does not exclude other processes in SpamAssassin.\nThis issue affects Apache SpamAssassin: from 3.0.0 before 4.0.3.\nUsers are recommended to upgrade to version 4.0.3, which fixes the issue.",
-  "severity": [],
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N"
+    }
+  ],
   "affected": [],
   "references": [
     {
@@ -23,7 +28,7 @@
     "cwe_ids": [
       "CWE-413"
     ],
-    "severity": null,
+    "severity": "HIGH",
     "github_reviewed": false,
     "github_reviewed_at": null,
     "nvd_published_at": "2026-12-17T16:18:16Z"

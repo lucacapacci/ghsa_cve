@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-hm88-h262-fqmw",
-  "modified": "2026-12-12T21:31:10Z",
+  "modified": "2026-12-18T21:32:05Z",
   "published": "2026-12-12T21:31:10Z",
   "aliases": [
     "CVE-2026-150432"
@@ -42,6 +42,10 @@
     {
       "type": "WEB",
       "url": "https://vuldb.com/vuln/456707/cti"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.outsystems.com/forge/component-versions/5641/version/0/platform"
     }
   ],
   "database_specific": {

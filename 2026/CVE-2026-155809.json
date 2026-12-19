@@ -1,0 +1,60 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-pphv-464f-g36f",
+  "modified": "2026-12-18T21:33:00Z",
+  "published": "2026-12-18T21:32:59Z",
+  "aliases": [
+    "CVE-2026-155809"
+  ],
+  "details": "qcadoo MES before 3.2.3 contains a missing authorization vulnerability in the plugin installer of the qcadoo framework, where the performDownload.html action of PluginManagmentUrlController has no role check and the security configuration requires only an authenticated session. A signed-in user without an administrative role can upload a file containing JSP code and a plugin descriptor, which is kept under the web root in webapps/ROOT/tmp, then request it with a path parameter such as /tmp/name.jsp;a.html that ResourceFilter treats as an html resource, causing Tomcat to execute it as a JSP that also answers unauthenticated clients. This results in arbitrary code execution with the privileges of the application server process. The restart, enable, disable and uninstall plugin actions of the same controller also lack a role check and accept GET requests.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155809"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/qcadoo/qcadoo/commit/7560ab3a013521d32888bd6e16eac9ec6dadd418"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/qcadoo/mes/releases/tag/3.2.3"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/qcadoo/qcadoo/blob/3.2.1/qcadoo-plugin/src/main/java/com/qcadoo/plugin/internal/filemanager/DefaultPluginFileManager.java#L78-L80"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/qcadoo/qcadoo/blob/3.2.1/qcadoo-plugins-plugin-management/src/main/java/com/qcadoo/plugins/plugins/internal/PluginManagmentUrlController.java#L80-L89"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/qcadoo/qcadoo/blob/3.2.1/qcadoo-view/src/main/java/com/qcadoo/view/internal/resource/ResourceFilter.java#L59-L66"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/qcadoo-mes-before-3.2.3-missing-authorization-via-plugin-installer"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-862"
+    ],
+    "severity": "HIGH",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-18T20:19:17Z"
+  }
+}
