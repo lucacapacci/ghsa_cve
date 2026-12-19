@@ -1,13 +1,18 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-j34f-984r-53vr",
-  "modified": "2026-12-17T21:35:07Z",
+  "modified": "2026-12-19T09:31:28Z",
   "published": "2026-12-17T21:35:07Z",
   "aliases": [
     "CVE-2026-154393"
   ],
   "details": "VINCE (Vulnerability Information and Coordination Environment) exposes two VinceComm views, ViewStatusView (/vince/comm/case/<pk>/<vendor_id>/status/) and AddStatement (/vince/comm/vul/<pk>/providestmt/<vendor_id>/), that accept a vendor_id path parameter identifying the CaseMember to act as. This is a same weakness class previously fixed in GetStatementView (CVE-2026-18744); these two sibling views were not covered",
-  "severity": [],
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N"
+    }
+  ],
   "affected": [],
   "references": [
     {
@@ -23,7 +28,7 @@
     "cwe_ids": [
       "CWE-639"
     ],
-    "severity": null,
+    "severity": "HIGH",
     "github_reviewed": false,
     "github_reviewed_at": null,
     "nvd_published_at": "2026-12-17T21:18:07Z"
