@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-22f4-jpcc-fp5x",
-  "modified": "2026-12-16T18:33:50Z",
+  "modified": "2026-12-20T21:30:49Z",
   "published": "2026-12-16T18:33:50Z",
   "aliases": [
     "CVE-2026-146134"
@@ -13,6 +13,10 @@
     {
       "type": "ADVISORY",
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146134"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/048c44032ff8059c15056ca3fcd2b185b90a279f"
     },
     {
       "type": "WEB",

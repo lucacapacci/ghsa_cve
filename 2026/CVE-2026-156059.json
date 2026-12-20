@@ -1,0 +1,44 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-55vh-66hv-99hj",
+  "modified": "2026-12-20T21:32:24Z",
+  "published": "2026-12-20T21:32:23Z",
+  "aliases": [
+    "CVE-2026-156059"
+  ],
+  "details": "Parse Server from 9.12.0-alpha.9 before 9.12.0-alpha.10 contains an inefficient algorithmic complexity flaw in query condition processing, which records every searched object and array and becomes very slow when conditions contain a very large number of nested objects or arrays. Unauthenticated attackers can send a multi-megabyte REST API query below the default request size limit to block the Node.js event loop for over a minute.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "WEB",
+      "url": "https://github.com/parse-community/parse-server/security/advisories/GHSA-q5g6-5ggq-6g4h"
+    },
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156059"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/parse-server-9.12.0-alpha.9-denial-of-service-via-large-query-conditions"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-407"
+    ],
+    "severity": "HIGH",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-20T21:16:52Z"
+  }
+}

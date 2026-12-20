@@ -1,0 +1,60 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-3cc8-vj7w-gg8w",
+  "modified": "2026-12-20T21:32:15Z",
+  "published": "2026-12-20T21:32:15Z",
+  "aliases": [
+    "CVE-2026-156022"
+  ],
+  "details": "Mission Control before 2.4.1 contains an authorization bypass vulnerability that allows operator-scoped agent API keys to read and modify other agents by omitting self-access checks. Attackers can overwrite another agent's role and gateway_config, inject session messages, obtain session keys, terminate sessions, and record runs under its agent_id.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:H/A:L"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:L/VI:H/VA:L/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "WEB",
+      "url": "https://github.com/builderz-labs/mission-control/security/advisories/GHSA-5xmx-rh59-cjq7"
+    },
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156022"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/builderz-labs/mission-control/commit/d2e7d47c0788ea2a8c2e020ed6d775da96d1ffe6"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/builderz-labs/mission-control/blob/v2.4.0/src/app/api/agents/%5Bid%5D/route.ts#L59-L145"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/builderz-labs/mission-control/blob/v2.4.0/src/app/api/agents/%5Bid%5D/wake/route.ts#L7-L58"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/builderz-labs/mission-control/releases/tag/v2.4.1"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/mission-control-before-2.4.1-cross-agent-authorization-bypass-via-agent-routes"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-639"
+    ],
+    "severity": "HIGH",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-20T21:16:36Z"
+  }
+}

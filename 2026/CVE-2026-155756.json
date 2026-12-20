@@ -1,0 +1,44 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-4w9p-q5wh-ph36",
+  "modified": "2026-12-20T21:31:59Z",
+  "published": "2026-12-20T21:31:58Z",
+  "aliases": [
+    "CVE-2026-155756"
+  ],
+  "details": "A condition in the R1Soft Server Backup and Continuity Backup Manager agent authentication process involving predictable pseudorandom values may allow an unauthenticated remote party to authenticate as a trusted Backup Manager. Successful authentication may allow commands to be executed with the privileges of the affected agent. Partners with publicly exposed clients can mitigate exposure by restricting inbound access to TCP port 1167 to trusted management networks only. This issue is addressed in R1Soft Server Backup version 6.18.8.275 and Continuity Backup Agent versions 6.18.8.275 (Linux) and 6.18.8.274 (Windows).",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155756"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/ConnectWise-Advisories/Disclosures/tree/main/CVE-2026-155756"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.connectwise.com/company/trust/advisories"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.connectwise.com/company/trust/security-bulletins/2026-12-18-r1soft-vulnerability-bulletin"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-337"
+    ],
+    "severity": "CRITICAL",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-20T21:16:17Z"
+  }
+}

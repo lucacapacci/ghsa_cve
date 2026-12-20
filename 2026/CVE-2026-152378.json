@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-6hv8-j99q-29x8",
+  "modified": "2026-12-20T21:31:47Z",
+  "published": "2026-12-20T21:31:47Z",
+  "aliases": [
+    "CVE-2026-152378"
+  ],
+  "details": "Cross-Site Request Forgery (CSRF) vulnerability in WPManageNinja Fluent Connect &#8211; Connect ThriveCart with your WordPress and FluentCRM fluent-connect allows Cross Site Request Forgery.This issue affects Fluent Connect &#8211; Connect ThriveCart with your WordPress and FluentCRM: from n/a before 0.4.1.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152378"
+    },
+    {
+      "type": "WEB",
+      "url": "https://patchstack.com/database/wordpress/plugin/fluent-connect/vulnerability/wordpress-fluent-connect-connect-thrivecart-with-your-wordpress-and-fluentcrm-plugin-0-4-1-cross-site-request-forgery-csrf-vulnerability?_s_id=cve"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-352"
+    ],
+    "severity": "HIGH",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-20T21:13:55Z"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-c94w-hcr7-4x69",
+  "modified": "2026-12-20T21:31:18Z",
+  "published": "2026-12-20T21:31:18Z",
+  "aliases": [
+    "CVE-2026-106467"
+  ],
+  "details": "The Code Snippets WordPress plugin before 4.2.0 does not check whether the author of a post is allowed to manage snippets before rendering a snippet's source code through its shortcodes, allowing users with a role as low as Contributor to read the code of any snippet, including inactive ones and, on multisite, network-wide ones.",
+  "severity": [],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-106467"
+    },
+    {
+      "type": "WEB",
+      "url": "https://wpscan.com/vulnerability/5042a7bd-2b85-4848-a5fd-b2504b401574"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [],
+    "severity": null,
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-20T20:12:37Z"
+  }
+}

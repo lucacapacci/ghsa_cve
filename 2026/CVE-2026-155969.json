@@ -1,0 +1,60 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-694g-c8v2-8hxf",
+  "modified": "2026-12-20T21:32:01Z",
+  "published": "2026-12-20T21:32:00Z",
+  "aliases": [
+    "CVE-2026-155969"
+  ],
+  "details": "A vulnerability has been found in DrayTek Vigor2960 1.5.1.6. Affected is the function setSWMOption of the file /cgi-bin/mainfunction.cgi of the component Switch Management. Such manipulation of the argument mac_addr leads to command injection. The attack can be executed remotely. The exploit has been disclosed to the public and may be used. Upgrading to version 1.5.1.7 is able to address this issue. Upgrading the affected component is advised. The vendor explains: \"1.5.1.6 isn't the latest version of 2960, the latest version fixes many security issues.\"",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155969"
+    },
+    {
+      "type": "WEB",
+      "url": "https://fw.draytek.com.tw/Vigor2960/Firmware/v1.5.1.7"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/yikesoftware/DrayTek_Vigor2960_Security_Analysis/tree/main/cases/DRV2960-0035-authenticated-set-swm-option-command-injection"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/cve/CVE-2026-155969"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/submit/1098014"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/vuln/461637"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/vuln/461637/cti"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-74"
+    ],
+    "severity": "HIGH",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-20T21:16:24Z"
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-cjjj-25cm-mq8g",
+  "modified": "2026-12-20T21:32:09Z",
+  "published": "2026-12-20T21:32:08Z",
+  "aliases": [
+    "CVE-2026-156000"
+  ],
+  "details": "Source review identified potential privileged configuration injection in Policy Controller Operator. A PolicyController specification is passed into a Helm installation that can influence images, RBAC and admission-webhook configuration. A user able to edit an accepted resource may cause actions beyond their own authority, but the reviewed installation has a fail-closed webhook restricting resource creation to a fixed namespace.",
+  "severity": [],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156000"
+    },
+    {
+      "type": "WEB",
+      "url": "https://access.redhat.com/errata/RHSA-2026:119421"
+    },
+    {
+      "type": "WEB",
+      "url": "https://access.redhat.com/security/cve/CVE-2026-133354"
+    },
+    {
+      "type": "WEB",
+      "url": "https://access.redhat.com/security/cve/CVE-2026-156000"
+    },
+    {
+      "type": "WEB",
+      "url": "https://access.redhat.com/security/vulnerabilities/RHSB-2026-022"
+    },
+    {
+      "type": "WEB",
+      "url": "https://bugzilla.redhat.com/show_bug.cgi?id=2596863"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-269"
+    ],
+    "severity": null,
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-20T21:16:32Z"
+  }
+}

@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-q6gm-wm39-84ch",
-  "modified": "2025-11-14T18:31:21Z",
+  "modified": "2026-12-20T21:30:23Z",
   "published": "2025-06-18T12:30:32Z",
   "aliases": [
     "CVE-2025-38039"
@@ -22,6 +22,10 @@
     {
       "type": "WEB",
       "url": "https://git.kernel.org/stable/c/090c0ba179eaf7b670e720aa054533756a43d565"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/373700f2942635ffe98105b1696f455f0756540b"
     },
     {
       "type": "WEB",

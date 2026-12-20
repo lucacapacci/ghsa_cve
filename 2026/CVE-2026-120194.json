@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-pc2w-7g9p-pr43",
-  "modified": "2026-12-18T06:30:43Z",
+  "modified": "2026-12-20T21:30:28Z",
   "published": "2026-10-31T12:31:15Z",
   "aliases": [
     "CVE-2026-120194"
@@ -21,7 +21,7 @@
     },
     {
       "type": "WEB",
-      "url": "https://access.redhat.com/errata/RHSA-2026:110506"
+      "url": "https://access.redhat.com/errata/RHSA-2026:104770"
     },
     {
       "type": "WEB",
@@ -73,6 +73,10 @@
     },
     {
       "type": "WEB",
+      "url": "https://access.redhat.com/errata/RHSA-2026:116565"
+    },
+    {
+      "type": "WEB",
       "url": "https://access.redhat.com/errata/RHSA-2026:118197"
     },
     {
@@ -86,10 +90,6 @@
     {
       "type": "WEB",
       "url": "https://gitlab.gnome.org/GNOME/json-glib/-/issues/96"
-    },
-    {
-      "type": "WEB",
-      "url": "https://access.redhat.com/errata/RHSA-2026:104770"
     },
     {
       "type": "WEB",
@@ -158,6 +158,10 @@
     {
       "type": "WEB",
       "url": "https://access.redhat.com/errata/RHSA-2026:110505"
+    },
+    {
+      "type": "WEB",
+      "url": "https://access.redhat.com/errata/RHSA-2026:110506"
     }
   ],
   "database_specific": {

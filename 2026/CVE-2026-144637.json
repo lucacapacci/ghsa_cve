@@ -1,0 +1,34 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-5xp4-hq84-p84q",
+  "modified": "2026-12-20T21:31:40Z",
+  "published": "2026-12-20T21:31:39Z",
+  "aliases": [
+    "CVE-2026-144637"
+  ],
+  "details": "Path traversal in Bixby prior to Chinese version 4.1.22 allows physical attackers to write arbitrary files with Bixby privilege.",
+  "severity": [
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:N/VC:N/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144637"
+    },
+    {
+      "type": "WEB",
+      "url": "https://security.samsungmobile.com/serviceWeb.smsb?year=2026&month=12"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-20T21:04:36Z"
+  }
+}

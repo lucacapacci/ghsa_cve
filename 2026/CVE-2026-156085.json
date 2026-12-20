@@ -1,0 +1,48 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-6x26-4vg9-xf47",
+  "modified": "2026-12-20T21:32:28Z",
+  "published": "2026-12-20T21:32:28Z",
+  "aliases": [
+    "CVE-2026-156085"
+  ],
+  "details": "SiYuan before 3.9.0 contains an information disclosure vulnerability in the publish service's query-embed and backlink endpoints, which do not filter editor-private block and inline memos from reader-facing responses. Publish readers, including anonymous readers when publish authentication is disabled, can request query embeds or backlink previews, or apply backlink and mention filters matching private memo fields, to expose private memo contents in accessible documents.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:N/A:N"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "WEB",
+      "url": "https://github.com/siyuan-note/siyuan/security/advisories/GHSA-7m75-mmpr-wqq3"
+    },
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156085"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/siyuan-note/siyuan/commit/75b21e13e61d31b6a87f80a3df5d1a5243d3f1ba"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/siyuan-before-3.9.0-information-disclosure-of-private-memos-via-query-embeds"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-200"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-20T21:16:59Z"
+  }
+}

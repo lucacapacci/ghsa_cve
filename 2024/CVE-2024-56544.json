@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-xrf5-hv85-5f65",
-  "modified": "2026-10-21T15:39:56Z",
+  "modified": "2026-12-20T21:30:23Z",
   "published": "2024-12-27T15:31:53Z",
   "aliases": [
     "CVE-2024-56544"
@@ -34,6 +34,10 @@
     {
       "type": "WEB",
       "url": "https://git.kernel.org/stable/c/85bb72397cb63649fe493c96e27e1d0e4ed2ff63"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/add6167423398256c2c354a250c626c432cc73ca"
     }
   ],
   "database_specific": {

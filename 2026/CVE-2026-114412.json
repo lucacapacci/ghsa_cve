@@ -1,0 +1,29 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-8779-qwr2-hpw9",
+  "modified": "2026-12-20T21:31:24Z",
+  "published": "2026-12-20T21:31:24Z",
+  "aliases": [
+    "CVE-2026-114412"
+  ],
+  "details": "The ShortPixel Image Optimizer  WordPress plugin before 6.6.2 does not resolve or properly validate a user-supplied folder path before adding it to its Custom Media scanner, allowing users with Editor-level access and above to register a path that traverses outside the site's permitted directories, causing the ShortPixel Image Optimizer  WordPress plugin before 6.6.2 to enumerate and disclose the absolute paths and image file names of directories outside the web root, including other sites' uploads on multisite.",
+  "severity": [],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-114412"
+    },
+    {
+      "type": "WEB",
+      "url": "https://wpscan.com/vulnerability/2eede9c0-8982-4b74-b759-1826bbc5ee68"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [],
+    "severity": null,
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-20T20:25:02Z"
+  }
+}

@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-2479-j4pq-f6cp",
-  "modified": "2026-12-17T15:32:18Z",
+  "modified": "2026-12-20T21:30:35Z",
   "published": "2026-12-16T18:33:20Z",
   "aliases": [
     "CVE-2026-146007"
@@ -18,6 +18,10 @@
     {
       "type": "ADVISORY",
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146007"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/0e5be76a484deaec909bcb4429bff5142c2b0c02"
     },
     {
       "type": "WEB",

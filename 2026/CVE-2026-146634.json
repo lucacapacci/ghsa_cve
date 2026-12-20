@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-77gw-m5hh-qm6f",
-  "modified": "2026-12-07T15:32:02Z",
+  "modified": "2026-12-20T21:30:32Z",
   "published": "2026-12-07T15:32:01Z",
   "aliases": [
     "CVE-2026-146634"
@@ -46,6 +46,10 @@
     {
       "type": "WEB",
       "url": "https://github.com/supertokens/supertokens-node/releases/tag/v24.0.4"
+    },
+    {
+      "type": "WEB",
+      "url": "https://whitenbaker.com/cve-2026-146634-supertokens-node-apple-callback-open-redirect"
     },
     {
       "type": "WEB",

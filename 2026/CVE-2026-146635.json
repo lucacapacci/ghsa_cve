@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-5p33-66w7-2q49",
-  "modified": "2026-12-07T15:32:03Z",
+  "modified": "2026-12-20T21:30:33Z",
   "published": "2026-12-07T15:32:02Z",
   "aliases": [
     "CVE-2026-146635"
@@ -46,6 +46,10 @@
     {
       "type": "WEB",
       "url": "https://github.com/supertokens/supertokens-python/releases/tag/v0.31.4"
+    },
+    {
+      "type": "WEB",
+      "url": "https://whitenbaker.com/cve-2026-146635-supertokens-python-apple-callback-open-redirect"
     },
     {
       "type": "WEB",

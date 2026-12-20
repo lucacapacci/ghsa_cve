@@ -1,0 +1,44 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-372g-94m4-2325",
+  "modified": "2026-12-20T21:32:50Z",
+  "published": "2026-12-20T21:32:50Z",
+  "aliases": [
+    "CVE-2026-156169"
+  ],
+  "details": "Wasmtime before 36.0.24, 37.0.0 before 48.0.11, 49.0.0 before 50.0.4, and 51.0.0 before 51.0.1 allows instantiating a component's non-exported core modules, whose compiled code assumes only the component instantiates them, causing VMContext type confusion. If an embedder instantiates such a module obtained via FrameInfo::module, WasmCoreDump::modules, or debugging APIs, a malicious guest component can read and write arbitrary host memory.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:L/I:L/A:H"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:H/AT:P/PR:L/UI:N/VC:L/VI:L/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "WEB",
+      "url": "https://github.com/bytecodealliance/wasmtime/security/advisories/GHSA-m52w-cccm-qw7c"
+    },
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156169"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/wasmtime-before-36.0.24-memory-corruption-via-non-exported-component-module-instantiation"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-843"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-20T21:17:15Z"
+  }
+}

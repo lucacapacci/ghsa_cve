@@ -1,0 +1,29 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-573r-cpx3-r98h",
+  "modified": "2026-12-20T21:31:35Z",
+  "published": "2026-12-20T21:31:35Z",
+  "aliases": [
+    "CVE-2026-128900"
+  ],
+  "details": "The Photo & Video Reviews for WooCommerce — PVR Media Reviews WordPress plugin before 1.3.8 does not properly validate the type of files uploaded with reviews, allowing unauthenticated users to upload arbitrary files, including PHP files, and achieve remote code execution.",
+  "severity": [],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-128900"
+    },
+    {
+      "type": "WEB",
+      "url": "https://wpscan.com/vulnerability/4ccf8efe-14bf-486f-b463-92184a44c743"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [],
+    "severity": null,
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-20T20:43:39Z"
+  }
+}
