@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-6x96-v5fq-fjjw",
-  "modified": "2026-10-18T18:32:04Z",
+  "modified": "2026-12-21T00:30:40Z",
   "published": "2026-10-18T18:32:04Z",
   "aliases": [
     "CVE-2026-98816"
@@ -13,6 +13,10 @@
     {
       "type": "ADVISORY",
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-98816"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/20f4a139822e32f021be885b74811c71b3886856"
     },
     {
       "type": "WEB",

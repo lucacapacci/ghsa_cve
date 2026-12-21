@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-fp2w-r96h-w2cp",
-  "modified": "2026-10-07T09:32:15Z",
+  "modified": "2026-12-21T00:30:34Z",
   "published": "2026-10-06T09:31:34Z",
   "aliases": [
     "CVE-2026-98318"
@@ -22,6 +22,10 @@
     {
       "type": "WEB",
       "url": "https://git.kernel.org/stable/c/23c240d9509e15f72e4112fc95f0160ab32ec430"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/5371292bd5127cabc11a1f9a46c9f8a54bd1a6e9"
     },
     {
       "type": "WEB",

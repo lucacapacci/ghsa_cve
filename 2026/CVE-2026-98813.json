@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-8234-qcrx-h2v8",
-  "modified": "2026-10-18T18:32:04Z",
+  "modified": "2026-12-21T00:30:39Z",
   "published": "2026-10-18T18:32:04Z",
   "aliases": [
     "CVE-2026-98813"
@@ -21,6 +21,10 @@
     {
       "type": "WEB",
       "url": "https://git.kernel.org/stable/c/b506f5699e145196ee29d76cf1ca1cbb2202c055"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/fa8412a091879f30b7fe76179238d8244f08ffcd"
     }
   ],
   "database_specific": {
