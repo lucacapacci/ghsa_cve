@@ -1,0 +1,52 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-g86m-56wm-4m47",
+  "modified": "2026-12-21T12:31:10Z",
+  "published": "2026-12-21T12:31:10Z",
+  "aliases": [
+    "CVE-2026-156322"
+  ],
+  "details": "Repowise 0.57.0 before 0.64.0 contains a missing object-level authorization check in update_page_notes() that allows repository-scoped token holders to modify other repositories' wiki page notes. Attackers can supply another repository's page_id to the PATCH /api/pages/lookup/notes endpoint to set or clear human_notes that persist across page regeneration.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:N/I:L/A:N"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:H/AT:P/PR:L/UI:N/VC:N/VI:L/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156322"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/repowise-dev/repowise/commit/99488c312c3143bfb5bf833b7148f190828d3891"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/repowise-dev/repowise/blob/v0.63.0/packages/server/src/repowise/server/routers/pages.py#L285-L299"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/repowise-dev/repowise/releases/tag/v0.64.0"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/repowise-0.57.0-before-0.64.0-authorization-bypass-via-patch-api-pages-lookup-notes"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-639"
+    ],
+    "severity": "LOW",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-21T09:50:56Z"
+  }
+}

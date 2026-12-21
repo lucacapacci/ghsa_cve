@@ -1,13 +1,18 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-2q8g-crf2-whjp",
-  "modified": "2026-12-20T21:31:25Z",
+  "modified": "2026-12-21T09:31:48Z",
   "published": "2026-12-20T21:31:24Z",
   "aliases": [
     "CVE-2026-115239"
   ],
   "details": "The WP Roster WordPress plugin before 2.35 does not perform capability, nonce, or ownership checks on one of its member-update actions, allowing unauthenticated attackers to modify any user's profile and write arbitrary user metadata on any account, including overwriting an administrator's stored capabilities to strip their access and lock them out.",
-  "severity": [],
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:L"
+    }
+  ],
   "affected": [],
   "references": [
     {
@@ -20,8 +25,10 @@
     }
   ],
   "database_specific": {
-    "cwe_ids": [],
-    "severity": null,
+    "cwe_ids": [
+      "CWE-284"
+    ],
+    "severity": "HIGH",
     "github_reviewed": false,
     "github_reviewed_at": null,
     "nvd_published_at": "2026-12-20T20:26:17Z"

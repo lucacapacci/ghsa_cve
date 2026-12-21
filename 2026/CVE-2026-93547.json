@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-7574-87vg-px7c",
-  "modified": "2026-12-18T20:51:49Z",
+  "modified": "2026-12-21T15:40:04Z",
   "published": "2026-12-18T20:51:46Z",
   "aliases": [
     "CVE-2026-93547"
@@ -47,7 +47,7 @@
               "introduced": "24.0.0"
             },
             {
-              "fixed": "24.9.22"
+              "fixed": "24.4.24"
             }
           ]
         }
@@ -142,7 +142,7 @@
               "introduced": "24.0.0"
             },
             {
-              "fixed": "24.9.22"
+              "fixed": "24.4.24"
             }
           ]
         }
@@ -204,6 +204,82 @@
           ]
         }
       ]
+    },
+    {
+      "package": {
+        "ecosystem": "Maven",
+        "name": "com.vaadin:vaadin"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "24.5.0"
+            },
+            {
+              "fixed": "24.7.15"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "Maven",
+        "name": "com.vaadin:vaadin"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "24.8.0"
+            },
+            {
+              "fixed": "24.9.22"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "Maven",
+        "name": "com.vaadin:vaadin-spreadsheet-flow"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "24.5.0"
+            },
+            {
+              "fixed": "24.7.15"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "Maven",
+        "name": "com.vaadin:vaadin-spreadsheet-flow"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "24.8.0"
+            },
+            {
+              "fixed": "24.9.22"
+            }
+          ]
+        }
+      ]
     }
   ],
   "references": [
@@ -217,23 +293,7 @@
     },
     {
       "type": "WEB",
-      "url": "https://github.com/vaadin/flow-components/pull/9905"
-    },
-    {
-      "type": "WEB",
-      "url": "https://github.com/vaadin/flow-components/pull/9907"
-    },
-    {
-      "type": "WEB",
-      "url": "https://github.com/vaadin/flow-components/pull/9908"
-    },
-    {
-      "type": "WEB",
-      "url": "https://github.com/vaadin/flow-components/pull/9909"
-    },
-    {
-      "type": "WEB",
-      "url": "https://github.com/vaadin/flow-components/pull/9910"
+      "url": "https://github.com/vaadin/spreadsheet/pull/866"
     },
     {
       "type": "WEB",
@@ -241,15 +301,63 @@
     },
     {
       "type": "WEB",
-      "url": "https://github.com/vaadin/spreadsheet/pull/866"
+      "url": "https://github.com/vaadin/flow-components/pull/9910"
     },
     {
-      "type": "PACKAGE",
-      "url": "https://github.com/vaadin/flow-components"
+      "type": "WEB",
+      "url": "https://github.com/vaadin/flow-components/pull/9909"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/vaadin/flow-components/pull/9908"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/vaadin/flow-components/pull/9907"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/vaadin/flow-components/pull/9905"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/vaadin/flow-components/commit/f2fe734f9088f6d722b1f91d2c1922d302cd9077"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/vaadin/flow-components/commit/caf9f55276e27f9dd1ebdc4fba4bed67c725340f"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/vaadin/flow-components/commit/ac6aab2c40f424a3a410fb65eaa3a85a98387cfe"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/vaadin/flow-components/commit/a89d820e0d9ae5c92576bea61887e475b6b36a59"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/vaadin/flow-components/commit/86b6e9a1d1381c7a1c19c9119f7eb01b4c505237"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/vaadin/flow-components/commit/83680d4946042934fe6b96e8c1c83afbb7cc32f8"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/vaadin/flow-components/commit/7e3951a1ef87880b6994dc69966c5969dd730c8a"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/vaadin/flow-components/commit/0a85ca8e9cb3bb7e6dad5fd7e06a8517b9d360f2"
     },
     {
       "type": "WEB",
       "url": "https://vaadin.com/security/cve-2026-93547"
+    },
+    {
+      "type": "PACKAGE",
+      "url": "https://github.com/vaadin/flow-components"
     }
   ],
   "database_specific": {

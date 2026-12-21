@@ -1,0 +1,60 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-jprq-qq73-c582",
+  "modified": "2026-12-21T12:30:57Z",
+  "published": "2026-12-21T12:30:57Z",
+  "aliases": [
+    "CVE-2026-156232"
+  ],
+  "details": "A weakness has been identified in TOTOLINK A3700R 6322. Affected by this issue is the function UploadCustomModule of the file /www/cgi-bin/cstecgi.cgi of the component Custom Module Upload. This manipulation of the argument File causes unrestricted upload. The attack can be initiated remotely. The exploit has been made available to the public and could be used for attacks.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156232"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/w0rkd4tt/Totolink/blob/main/2026/A3700R/01-unauthenticated-custom-cgi-install.md"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/cve/CVE-2026-156232"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/submit/1142092"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/vuln/462002"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/vuln/462002/cti"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.totolink.net"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-284"
+    ],
+    "severity": "HIGH",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-21T09:50:37Z"
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-x452-v492-qvm4",
+  "modified": "2026-12-21T12:31:00Z",
+  "published": "2026-12-21T12:30:59Z",
+  "aliases": [
+    "CVE-2026-156235"
+  ],
+  "details": "A flaw has been found in Seiko Epson L6490 up to 20261121. This issue affects some unknown processing of the component Web Config. Executing a manipulation can lead to use of default credentials. The attack may be launched remotely. The exploit has been published and may be used. There are still doubts about whether this vulnerability truly exists. Vendor disputes the reported vulnerability, claiming the affected L6490 model was not shipped with the device serial number as initial administrator password and that the reported attack chain does not apply to it. Further analysis indicates that the official user documentation lists the device serial number serves as the default administrator password when no password label is present on the product.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:L/A:L"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:L/VA:L/SC:N/SI:N/SA:N/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156235"
+    },
+    {
+      "type": "WEB",
+      "url": "https://download4.epson.biz/sec_pubs/l6490_series/useg/en/GUID-2EAE7050-5613-4F4D-90C6-37823240D973.htm"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/flymd531-cmyk/cve-reports/blob/main/CVE_EPSON_L6490_Default_Credentials_Report_Sanitized.md"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/cve/CVE-2026-156235"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/submit/1110271"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/vuln/462005"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/vuln/462005/cti"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-1392"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-21T09:50:38Z"
+  }
+}

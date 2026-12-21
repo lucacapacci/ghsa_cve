@@ -1,13 +1,18 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-7663-hj6p-76ch",
-  "modified": "2026-12-20T21:31:38Z",
+  "modified": "2026-12-21T09:31:56Z",
   "published": "2026-12-20T21:31:38Z",
   "aliases": [
     "CVE-2026-137776"
   ],
   "details": "The Yoco Payments WordPress plugin before 3.10.1 does not perform any authorization check before returning the contents of its payment gateway log files, allowing unauthenticated users who obtain a log file's name to read the debug data it contains.",
-  "severity": [],
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:L/I:N/A:N"
+    }
+  ],
   "affected": [],
   "references": [
     {
@@ -20,8 +25,10 @@
     }
   ],
   "database_specific": {
-    "cwe_ids": [],
-    "severity": null,
+    "cwe_ids": [
+      "CWE-200"
+    ],
+    "severity": "LOW",
     "github_reviewed": false,
     "github_reviewed_at": null,
     "nvd_published_at": "2026-12-20T20:55:07Z"

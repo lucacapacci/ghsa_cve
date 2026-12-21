@@ -1,13 +1,18 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-53j5-p8f3-h592",
-  "modified": "2026-12-20T21:31:22Z",
+  "modified": "2026-12-21T09:31:43Z",
   "published": "2026-12-20T21:31:21Z",
   "aliases": [
     "CVE-2026-112245"
   ],
   "details": "The All-in-One WP Migration and Backup WordPress plugin before 7.114 does not properly handle serialized data during its backup import process, allowing a value crafted by a Subscriber-level user to be deserialized into a PHP object when an administrator later exports and then imports or restores a backup. Depending on the other software installed on the site, this PHP Object Injection can lead to further impact.",
-  "severity": [],
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:H/PR:L/UI:R/S:U/C:H/I:H/A:H"
+    }
+  ],
   "affected": [],
   "references": [
     {
@@ -20,8 +25,10 @@
     }
   ],
   "database_specific": {
-    "cwe_ids": [],
-    "severity": null,
+    "cwe_ids": [
+      "CWE-502"
+    ],
+    "severity": "HIGH",
     "github_reviewed": false,
     "github_reviewed_at": null,
     "nvd_published_at": "2026-12-20T20:21:55Z"

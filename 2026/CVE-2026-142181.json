@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-c829-xg43-q398",
-  "modified": "2026-12-02T18:31:43Z",
+  "modified": "2026-12-21T12:30:27Z",
   "published": "2026-12-02T18:31:43Z",
   "aliases": [
     "CVE-2026-142181"
@@ -34,6 +34,10 @@
     {
       "type": "WEB",
       "url": "https://github.com/dgraph-io/dgraph/blob/v25.5.1/x/server.go#L98-L140"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/dgraph-io/dgraph/releases/tag/v25.5.2"
     },
     {
       "type": "WEB",

@@ -1,13 +1,18 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-48j2-cg9r-v95r",
-  "modified": "2026-12-20T21:31:17Z",
+  "modified": "2026-12-21T09:31:41Z",
   "published": "2026-12-20T21:31:16Z",
   "aliases": [
     "CVE-2026-105200"
   ],
   "details": "The ERP: Complete HR, Accounting & CRM Suite Built for WooCommerce WordPress plugin before 2.0.0 does not sanitise or escape a department field submitted through one of its HR REST API routes before storing it and later outputting it on an administrative screen, allowing users with a ERP: Complete HR, Accounting & CRM Suite Built for WooCommerce WordPress plugin before 2.0.0-specific HR management role to inject arbitrary web scripts that execute when any higher-privileged user, including an administrator, views that screen.",
-  "severity": [],
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:H/UI:R/S:U/C:H/I:H/A:H"
+    }
+  ],
   "affected": [],
   "references": [
     {
@@ -20,8 +25,10 @@
     }
   ],
   "database_specific": {
-    "cwe_ids": [],
-    "severity": null,
+    "cwe_ids": [
+      "CWE-79"
+    ],
+    "severity": "MODERATE",
     "github_reviewed": false,
     "github_reviewed_at": null,
     "nvd_published_at": "2026-12-20T20:10:52Z"

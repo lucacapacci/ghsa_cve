@@ -1,0 +1,48 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-rvff-rgm6-49xf",
+  "modified": "2026-12-21T12:30:43Z",
+  "published": "2026-12-21T12:30:42Z",
+  "aliases": [
+    "CVE-2026-144471"
+  ],
+  "details": "dcm4che through 5.35.2 contains a path traversal vulnerability in the StoreSCP tool (org.dcm4che3.tool.storescp.StoreSCP in dcm4che-tool-storescp) that, when no --filepath format is configured, uses the Affected SOP Instance UID from a C-STORE request as the file name under the storage directory without validating it. Remote unauthenticated attackers who can open a DICOM association to StoreSCP can send a C-STORE request whose Affected SOP Instance UID contains ../ sequences to create or overwrite arbitrary files with the privileges of the StoreSCP process.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:H"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144471"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/dcm4che/dcm4che/issues/1616"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/dcm4che/dcm4che/commit/271b9050cc7855817f681e81341828b77752a8fc"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/dcm4che/dcm4che"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-22"
+    ],
+    "severity": "HIGH",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-21T09:37:40Z"
+  }
+}

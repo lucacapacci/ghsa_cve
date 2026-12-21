@@ -1,13 +1,18 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-f67v-839q-3hvv",
-  "modified": "2026-12-20T21:31:36Z",
+  "modified": "2026-12-21T09:31:54Z",
   "published": "2026-12-20T21:31:35Z",
   "aliases": [
     "CVE-2026-132086"
   ],
   "details": "The Quiz and Survey Master (QSM)  WordPress plugin before 11.3.4 does not properly sanitise and escape a quiz's custom CSS before outputting it on pages embedding the quiz when the legacy renderer is in use, which could allow users with a role as low as contributor to perform Stored Cross-Site Scripting attacks against high-privilege users such as admins.",
-  "severity": [],
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:H/PR:H/UI:R/S:U/C:H/I:H/A:H"
+    }
+  ],
   "affected": [],
   "references": [
     {
@@ -20,8 +25,10 @@
     }
   ],
   "database_specific": {
-    "cwe_ids": [],
-    "severity": null,
+    "cwe_ids": [
+      "CWE-79"
+    ],
+    "severity": "MODERATE",
     "github_reviewed": false,
     "github_reviewed_at": null,
     "nvd_published_at": "2026-12-20T20:48:22Z"

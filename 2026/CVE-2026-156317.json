@@ -1,0 +1,64 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-w3fg-6gf8-p2gg",
+  "modified": "2026-12-21T12:31:10Z",
+  "published": "2026-12-21T12:31:10Z",
+  "aliases": [
+    "CVE-2026-156317"
+  ],
+  "details": "Floci 1.5.8 before 2.7.0 contains an external control of file path vulnerability in Lambda hot-reload that allows unauthenticated attackers to access the Docker host filesystem. Attackers can call CreateFunction or UpdateFunctionCode with Code.S3Bucket set to hot-reload and an absolute host path in Code.S3Key to bind-mount it at /var/task, reading host files and writing them before 2.2.0.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "WEB",
+      "url": "https://github.com/floci-io/floci/security/advisories/GHSA-jvv3-hmpf-c8qj"
+    },
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156317"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/floci-io/floci/commit/3e60bf464d94917b92544b587302896784b77fec"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/floci-io/floci/blob/2.0.0/src/main/java/io/github/hectorvent/floci/services/lambda/launcher/ContainerLauncher.java#L311"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/floci-io/floci/blob/2.6.0/src/main/java/io/floci/aws/services/lambda/LambdaService.java#L4156-L4195"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/floci-io/floci/blob/2.6.0/src/main/java/io/floci/aws/services/lambda/launcher/ContainerLauncher.java#L340-L341"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/floci-io/floci/releases/tag/2.7.0"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/floci-1.5.8-before-2.7.0-host-filesystem-access-via-lambda-hot-reload-s3key"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-73"
+    ],
+    "severity": "CRITICAL",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-21T09:50:55Z"
+  }
+}

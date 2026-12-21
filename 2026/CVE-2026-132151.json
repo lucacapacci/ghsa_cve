@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-w62j-3jqq-h7fg",
-  "modified": "2026-12-12T21:31:08Z",
+  "modified": "2026-12-21T09:31:39Z",
   "published": "2026-11-19T18:31:54Z",
   "aliases": [
     "CVE-2026-132151"
@@ -21,7 +21,19 @@
     },
     {
       "type": "WEB",
+      "url": "https://access.redhat.com/errata/RHSA-2026:119600"
+    },
+    {
+      "type": "WEB",
+      "url": "https://access.redhat.com/security/cve/CVE-2026-132151"
+    },
+    {
+      "type": "WEB",
       "url": "https://access.redhat.com/security/vulnerabilities/RHSB-2026-022"
+    },
+    {
+      "type": "WEB",
+      "url": "https://bugzilla.redhat.com/show_bug.cgi?id=2584926"
     }
   ],
   "database_specific": {

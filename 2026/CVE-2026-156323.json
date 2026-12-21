@@ -1,0 +1,52 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-6963-vcx7-94c6",
+  "modified": "2026-12-21T12:31:10Z",
+  "published": "2026-12-21T12:31:10Z",
+  "aliases": [
+    "CVE-2026-156323"
+  ],
+  "details": "Fleet through 5.0.1 contains a CSV formula injection vulnerability in report export because formatFieldForCSV does not neutralize leading =, +, - or @ characters. Attackers controlling an enrolled host can return scheduled query results beginning with spreadsheet formulas, which execute when operators open exported CSV files.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:H/PR:L/UI:R/S:C/C:L/I:L/A:N"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:H/AT:P/PR:L/UI:P/VC:L/VI:L/VA:N/SC:L/SI:L/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156323"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/fleetdm/fleet/pull/59764"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/fleetdm/fleet/commit/7eea58544f515605b28b57a43c0a145a26cc62a3"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/fleetdm/fleet/blob/fleet-v5.0.1/frontend/utilities/convert_to_csv/index.ts#L10-L29"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/fleet-through-5.0.1-csv-formula-injection-via-report-export-results"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-1236"
+    ],
+    "severity": "LOW",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-21T09:50:56Z"
+  }
+}

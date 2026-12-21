@@ -1,0 +1,52 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-3h33-hx9j-774g",
+  "modified": "2026-12-21T12:31:18Z",
+  "published": "2026-12-21T12:31:17Z",
+  "aliases": [
+    "CVE-2026-156407"
+  ],
+  "details": "FFmpeg 5.0 through 9.1 contains a heap out-of-bounds read vulnerability in the 32-bit float blur function in libavfilter/vf_varblur.c that converts each radius sample to an int without rejecting NaN, infinite or very large values. Attackers who supply a floating-point radius stream containing such values to the varblur filter can produce a radius that escapes the upper-bound clamps and indexes the summed-area table out of bounds, crashing the process or leaking heap memory into the output picture.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:L/I:N/A:H"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:P/VC:L/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156407"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/FFmpeg/FFmpeg/commit/db86ed61ebf2b9040e6ed404945d218f0d4c15f5"
+    },
+    {
+      "type": "WEB",
+      "url": "https://code.ffmpeg.org/FFmpeg/FFmpeg/pulls/26785"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/FFmpeg/FFmpeg"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/FFmpeg/FFmpeg/blob/n9.1/libavfilter/vf_varblur.c#L163"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-125"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-21T09:51:02Z"
+  }
+}

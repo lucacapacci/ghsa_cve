@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-c6wh-w8c3-cv3g",
-  "modified": "2026-12-04T21:47:55Z",
+  "modified": "2026-12-21T16:26:59Z",
   "published": "2026-12-04T21:47:55Z",
   "aliases": [
     "CVE-2026-144291"
@@ -25,17 +25,14 @@
           "type": "ECOSYSTEM",
           "events": [
             {
-              "introduced": "0"
+              "introduced": "14.0.0"
             },
             {
               "fixed": "14.0.6"
             }
           ]
         }
-      ],
-      "database_specific": {
-        "last_known_affected_version_range": "<= 14.0.5"
-      }
+      ]
     }
   ],
   "references": [

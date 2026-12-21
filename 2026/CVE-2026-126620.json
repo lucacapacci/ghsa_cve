@@ -1,13 +1,18 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-5wvv-44j2-gm7p",
-  "modified": "2026-12-20T21:31:33Z",
+  "modified": "2026-12-21T09:31:52Z",
   "published": "2026-12-20T21:31:32Z",
   "aliases": [
     "CVE-2026-126620"
   ],
   "details": "The Duplicate Post WordPress plugin before 1.5.9 does not properly escape the title of an original post when showing a reference to it on its duplicates, allowing users with the Contributor role and above to perform Stored Cross-Site Scripting attacks against administrators who duplicate their post.",
-  "severity": [],
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:H/PR:H/UI:R/S:U/C:H/I:H/A:H"
+    }
+  ],
   "affected": [],
   "references": [
     {
@@ -20,8 +25,10 @@
     }
   ],
   "database_specific": {
-    "cwe_ids": [],
-    "severity": null,
+    "cwe_ids": [
+      "CWE-79"
+    ],
+    "severity": "MODERATE",
     "github_reviewed": false,
     "github_reviewed_at": null,
     "nvd_published_at": "2026-12-20T20:41:45Z"

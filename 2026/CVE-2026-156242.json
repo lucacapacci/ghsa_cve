@@ -1,0 +1,72 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-6f7x-wmwm-rrc4",
+  "modified": "2026-12-21T12:31:02Z",
+  "published": "2026-12-21T12:31:01Z",
+  "aliases": [
+    "CVE-2026-156242"
+  ],
+  "details": "A weakness has been identified in GPAC up to 26.07.0. Affected is the function gf_m2ts_decode_ait of the file media_tools/ait.c of the component AIT Parser. Executing a manipulation can lead to out-of-bounds write. It is possible to launch the attack remotely. The exploit has been made available to the public and could be used for attacks. This patch is called 47acae685968abf3e375c145dca792ce440d14a2. A patch should be applied to remediate this issue.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:L/A:L"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:L/VA:L/SC:N/SI:N/SA:N/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156242"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/gpac/gpac/issues/3933"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/gpac/gpac/pull/3943"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/gpac/gpac/commit/47acae685968abf3e375c145dca792ce440d14a2"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/gpac/gpac"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/cve/CVE-2026-156242"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/submit/1141929"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/vuln/462011"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/vuln/462011/cti"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.mediafire.com/file/63kmyzxvnkqi17h/poc_gpac_g2.zip/file"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-119"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-21T09:50:40Z"
+  }
+}
