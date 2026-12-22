@@ -1,0 +1,44 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-2g53-hppq-3jf4",
+  "modified": "2026-12-21T18:33:41Z",
+  "published": "2026-12-21T18:33:41Z",
+  "aliases": [
+    "CVE-2026-156667"
+  ],
+  "details": "In composeHandler, the per-route cookie validator config was merged with itself (mergeCookie(validator.cookie.config, validator.cookie?.config ?? {})) instead of with the application-level cookie config. As a result, a route that declares a cookie schema does not inherit the app-level cookie configuration set on new Elysia({ cookie: { ... } }) — including the signing secrets and the httpOnly, secure and sameSite attributes. On such routes signed cookies are therefore handled without the configured secret (so their signatures are not verified against it) and the intended cookie security attributes are not applied. Fixed in 1.4.28 by merging app.config.cookie into the route cookie validator config (PR #1794).",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:L/I:H/A:N"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:L/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156667"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/elysiajs/elysia/pull/1794"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/elysiajs/elysia/commit/ac2da07218b4616f06fe38d62501c196d73cbaae"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-347"
+    ],
+    "severity": "HIGH",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-21T16:18:37Z"
+  }
+}

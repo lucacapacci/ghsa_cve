@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-fcpr-gfpq-jf7q",
+  "modified": "2026-12-21T18:33:17Z",
+  "published": "2026-12-21T18:33:16Z",
+  "aliases": [
+    "CVE-2026-156442"
+  ],
+  "details": "Quantum CatDV Server before 10.8.1 allows authenticated users to degrade confidentiality and integrity via the network, as exploited in the wild in December 2026. This product was formerly named Square Box (aka Squarebox) CatDV.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:H/PR:H/UI:N/S:C/C:H/I:H/A:N"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156442"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.quantum.com/en/service-support/downloads-and-firmware/catdv"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.quantum.com/en/service-support/security-bulletins"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-89"
+    ],
+    "severity": "HIGH",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-21T15:38:27Z"
+  }
+}

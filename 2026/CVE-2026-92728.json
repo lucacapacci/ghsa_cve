@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-pcj8-hcmh-83ph",
-  "modified": "2026-12-10T06:30:34Z",
+  "modified": "2026-12-21T18:31:51Z",
   "published": "2026-12-04T21:31:27Z",
   "aliases": [
     "CVE-2026-92728"
@@ -18,6 +18,10 @@
     {
       "type": "ADVISORY",
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-92728"
+    },
+    {
+      "type": "WEB",
+      "url": "https://access.redhat.com/errata/RHSA-2026:120575"
     },
     {
       "type": "WEB",

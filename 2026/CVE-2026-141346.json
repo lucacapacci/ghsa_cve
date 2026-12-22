@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-fjv2-whfr-f5jg",
+  "modified": "2026-12-21T21:33:41Z",
+  "published": "2026-12-21T21:33:41Z",
+  "aliases": [
+    "CVE-2026-141346"
+  ],
+  "details": "The Sokol: Smart WooCommerce Search WordPress plugin before 3.0.15 does not validate or escape the sort settings of its search widgets before using them in a SQL query, allowing users with the Administrator role to perform SQL injection attacks that run whenever the widget's search is used, which on multisite lets a site administrator read data belonging to the whole network.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:H/UI:R/S:U/C:H/I:N/A:N"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141346"
+    },
+    {
+      "type": "WEB",
+      "url": "https://wpscan.com/vulnerability/78eccafd-20d1-403e-9ff7-50d93e69d7b3"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-89"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-21T19:18:37Z"
+  }
+}

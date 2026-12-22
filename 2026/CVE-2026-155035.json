@@ -1,13 +1,18 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-v743-p5h4-f4vp",
-  "modified": "2026-12-18T03:32:28Z",
+  "modified": "2026-12-21T21:33:23Z",
   "published": "2026-12-18T03:32:28Z",
   "aliases": [
     "CVE-2026-155035"
   ],
   "details": "Template::Provider versions before 3.107 for Perl write and load compiled templates outside COMPILE_DIR via parent-directory elements in a template name.\n\nTemplate::Provider loads and compiles templates.\n\nThe compiled file name is the template's path appended to COMPILE_DIR. With ABSOLUTE or RELATIVE enabled, \"..\" elements in a template name are kept, so the compiled Perl is written to, and later loaded from, a path outside COMPILE_DIR.\n\nOn Windows, the RELATIVE check and the redirect filter's parent-directory check look only for \"/\", so names using \"..\\\" or a drive-relative \"C:x\" are not refused.\n\nAn attacker who controls a template name can make the application write compiled Perl outside COMPILE_DIR, and load and run any compiled template file found at the resulting path.",
-  "severity": [],
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+    }
+  ],
   "affected": [],
   "references": [
     {
@@ -35,7 +40,7 @@
     "cwe_ids": [
       "CWE-22"
     ],
-    "severity": null,
+    "severity": "CRITICAL",
     "github_reviewed": false,
     "github_reviewed_at": null,
     "nvd_published_at": "2026-12-18T01:17:49Z"

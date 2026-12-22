@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-45xv-hww6-3qp6",
+  "modified": "2026-12-21T18:33:35Z",
+  "published": "2026-12-21T18:33:34Z",
+  "aliases": [
+    "CVE-2026-111774"
+  ],
+  "details": "An DLL search order hijacking vulnerability in Apex One (on-premise) could allow a local attacker to execute arbitrary code as SYSTEM on affected installations.\n\nPlease note: an attacker must first obtain the ability to execute low-privileged code on the target system in order to exploit this vulnerability.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-111774"
+    },
+    {
+      "type": "WEB",
+      "url": "https://success.trendmicro.com/en-US/solution/KA-0024778"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-427"
+    ],
+    "severity": "HIGH",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-21T16:18:25Z"
+  }
+}

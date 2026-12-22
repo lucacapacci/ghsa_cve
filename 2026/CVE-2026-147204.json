@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-5wrj-jxqv-h7j4",
+  "modified": "2026-12-21T21:33:47Z",
+  "published": "2026-12-21T21:33:46Z",
+  "aliases": [
+    "CVE-2026-147204"
+  ],
+  "details": "The SureMembers  WordPress plugin before 1.4.4 does not check that a requested file is actually assigned to one of the user's access groups before serving it, allowing members of any group to download protected files of other groups, and other attachments, whose ID partially matches one listed in their own group.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:L/I:N/A:N"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147204"
+    },
+    {
+      "type": "WEB",
+      "url": "https://wpscan.com/vulnerability/84d739fe-2897-4e80-9a7e-559f62eb87df"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-639"
+    ],
+    "severity": "LOW",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-21T19:18:48Z"
+  }
+}

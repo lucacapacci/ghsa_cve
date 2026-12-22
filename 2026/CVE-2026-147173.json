@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-2r97-785r-26w3",
+  "modified": "2026-12-21T21:33:45Z",
+  "published": "2026-12-21T21:33:45Z",
+  "aliases": [
+    "CVE-2026-147173"
+  ],
+  "details": "The Ebook Store WordPress plugin before 6.33 does not restrict the file path its download endpoint reads from order data, nor check the type or owner of the referenced post, allowing users with a role as low as Contributor to read arbitrary files on the server, such as wp-config.php.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:C/C:H/I:N/A:N"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147173"
+    },
+    {
+      "type": "WEB",
+      "url": "https://wpscan.com/vulnerability/79fcc9db-8b94-499c-ba1c-7880e7d95897"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-552"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-21T19:18:46Z"
+  }
+}

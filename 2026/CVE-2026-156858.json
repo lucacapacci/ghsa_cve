@@ -1,0 +1,60 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-wgff-ghpf-gq6f",
+  "modified": "2026-12-21T21:34:00Z",
+  "published": "2026-12-21T21:33:59Z",
+  "aliases": [
+    "CVE-2026-156858"
+  ],
+  "details": "Maigret before 0.6.2 contains a stored cross-site scripting vulnerability in generate_report_template() and enrich_link_str() that allows attackers to inject script by planting unescaped markup in profile data. Attackers controlling a scanned profile can embed markup in name, bio, image, or external URL fields that executes when investigators open HTML or PDF reports or the Maigret web UI.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:L/VI:L/VA:N/SC:L/SI:L/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156858"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/soxoj/maigret/commit/f2e4f8d3a2db33bd518eb72ff0699726cc8e58bf"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/soxoj/maigret/blob/v0.6.1/maigret/report.py#L423-L443"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/soxoj/maigret/blob/v0.6.1/maigret/utils.py#L39-L43"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/soxoj/maigret/releases/tag/v0.6.2"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.aeon.fun/security/advisories/maigret-report-stored-xss"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/maigret-before-0.6.2-stored-xss-via-scanned-profile-data-in-reports"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-79"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-21T19:19:09Z"
+  }
+}

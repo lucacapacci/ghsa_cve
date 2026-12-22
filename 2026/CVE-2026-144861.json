@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-58x9-r586-q5cw",
+  "modified": "2026-12-21T18:33:46Z",
+  "published": "2026-12-21T18:33:45Z",
+  "aliases": [
+    "CVE-2026-144861"
+  ],
+  "details": "PDF24 Creator for Windows improperly renders data from imported JSON invoice files as HTML in the Toolbox feature \"Create invoice visually\". Importing a crafted invoice allows attacker-controlled JavaScript to execute in the embedded WebView. This allows manipulation of content within the application interface. The vulnerability was addressed in version 11.31.1. The issue was confirmed in versions 11.30.1 and 11.31.0. Earlier versions dating back to the introduction of the feature in 11.2.0 are potentially affected but have not been verified.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144861"
+    },
+    {
+      "type": "WEB",
+      "url": "https://creator.pdf24.org/changelog/en.html"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-79"
+    ],
+    "severity": "HIGH",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-21T17:18:10Z"
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-64mh-v6j8-qc3m",
+  "modified": "2026-12-22T00:33:26Z",
+  "published": "2026-12-22T00:33:25Z",
+  "aliases": [
+    "CVE-2026-156956"
+  ],
+  "details": "Bowser 2.8.0 before 2.15.0 contains an inefficient regular expression complexity vulnerability in the Firefox on iPad rules of src/parser-os.js and src/parser-platforms.js. Unauthenticated attackers can send a User-Agent with Macintosh followed by many FxiOS tokens to Bowser.getParser() or Bowser.parse(), blocking the Node.js event loop for seconds.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156956"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/bowser-js/bowser/commit/459d9ea31849883d962964e4c9b59ed6ffa44af9"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/bowser-js/bowser/blob/v2.14.1/src/parser-os.js#L44-L46"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/bowser-js/bowser/blob/v2.14.1/src/parser-platforms.js#L324-L326"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/bowser-js/bowser/releases/tag/v2.15.0"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/bowser-2.8.0-before-2.15.0-redos-via-firefox-on-ipad-user-agent-rule"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-1333"
+    ],
+    "severity": "HIGH",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-21T23:19:09Z"
+  }
+}

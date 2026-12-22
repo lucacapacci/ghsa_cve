@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-cxxp-pp84-crg8",
+  "modified": "2026-12-21T18:33:40Z",
+  "published": "2026-12-21T18:33:40Z",
+  "aliases": [
+    "CVE-2026-155210"
+  ],
+  "details": "Improper access control in the support diagnostic feature in Devolutions Server 2027.1.4.0 through 2027.1.6.0 and 2026.3.19.0 and earlier allows an authenticated user with the support diagnostic permission to read the content and passwords of entries that their entry permissions deny via the entries diagnostic report.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:L/I:N/A:N"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155210"
+    },
+    {
+      "type": "WEB",
+      "url": "https://devolutions.net/security/advisories/DEVO-2026-0056"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-200"
+    ],
+    "severity": "LOW",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-21T16:18:33Z"
+  }
+}

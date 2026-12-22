@@ -1,13 +1,18 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-r959-375j-8pmp",
-  "modified": "2026-12-18T03:32:29Z",
+  "modified": "2026-12-22T00:32:24Z",
   "published": "2026-12-18T03:32:28Z",
   "aliases": [
     "CVE-2026-155039"
   ],
   "details": "Template::Plugin::Image versions before 3.107 for Perl allow cross-site scripting via an unescaped image name in tag().\n\nTemplate::Plugin::Image gives templates access to image sizes and builds img tags.\n\ntag() writes the image name into the src attribute without HTML escaping, while other attributes are escaped. A name containing a double quote closes the attribute and can add event handlers.\n\nAn attacker who controls an image name, such as an uploaded file name, can inject script into pages that render the image with tag().",
-  "severity": [],
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N"
+    }
+  ],
   "affected": [],
   "references": [
     {
@@ -27,7 +32,7 @@
     "cwe_ids": [
       "CWE-79"
     ],
-    "severity": null,
+    "severity": "MODERATE",
     "github_reviewed": false,
     "github_reviewed_at": null,
     "nvd_published_at": "2026-12-18T01:17:50Z"

@@ -1,0 +1,68 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-cvvj-vrq9-pc2p",
+  "modified": "2026-12-21T18:33:26Z",
+  "published": "2026-12-21T18:33:25Z",
+  "aliases": [
+    "CVE-2026-156564"
+  ],
+  "details": "Hyvor Relay before 1.0.8 contains a validate-before-canonicalize vulnerability in the Console API RateLimitListener and IdempotencyListener that allows authenticated attackers to bypass rate limiting and idempotency checks by percent-encoding request paths. Attackers holding a project API key or console session can request paths like /api/%63onsole/sends to send unthrottled emails and exhaust shared instance resources.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:L"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:N/VI:N/VA:L/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156564"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/hyvor/relay/pull/625"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/hyvor/relay/commit/47db2ddbe9bfc2501edcdf537070e6cb97f665c1"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/hyvor/relay/blob/1.0.7/backend/src/Api/Console/Idempotency/IdempotencyListener.php#L33"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/hyvor/relay/blob/1.0.7/backend/src/Api/Console/Idempotency/IdempotencyListener.php#L98"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/hyvor/relay/blob/1.0.7/backend/src/Api/Console/RateLimit/RateLimitListener.php#L33-L35"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/hyvor/relay/blob/1.0.7/backend/src/Api/Console/RateLimit/RateLimitListener.php#L64"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/hyvor/relay/releases/tag/1.0.8"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/hyvor-relay-before-1.0.8-rate-limit-bypass-via-percent-encoded-console-api-path"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-180"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-21T15:38:37Z"
+  }
+}

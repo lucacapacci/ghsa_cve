@@ -1,0 +1,44 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-rg58-3rv3-fjfg",
+  "modified": "2026-12-21T18:33:18Z",
+  "published": "2026-12-21T18:33:17Z",
+  "aliases": [
+    "CVE-2026-156531"
+  ],
+  "details": "OpenPanel before 3.38.2 contains a sensitive information exposure vulnerability in its ingest pipeline, which stores every query parameter, URL fragment, full external referrer, and outgoing link href from tracked pages in Kafka and ClickHouse without filtering. Any project member can query stored properties such as __query and __hash to obtain password-reset tokens, OAuth codes, access tokens, or payment session ids and hijack the corresponding accounts.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:N/A:N"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "WEB",
+      "url": "https://github.com/Openpanel-dev/openpanel/security/advisories/GHSA-jc4f-qjqj-g5xm"
+    },
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156531"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/openpanel-before-3.38.2-sensitive-data-exposure-via-unfiltered-url-query-parameters"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-212"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-21T15:38:30Z"
+  }
+}

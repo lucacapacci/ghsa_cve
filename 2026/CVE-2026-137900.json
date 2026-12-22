@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-52q9-v5q5-q499",
+  "modified": "2026-12-21T18:32:57Z",
+  "published": "2026-12-21T18:32:57Z",
+  "aliases": [
+    "CVE-2026-137900"
+  ],
+  "details": "Improper isolation or compartmentalization vulnerability in Apache Syncope.\n\n\n\nThe Groovy sandbox used for user-provided Implementations in Apache Syncope did not sufficiently restrict execution primitives. An authenticated user or delegated administrator with adequate privileges could bypass sandbox restrictions — including via reflection helpers, thread creation, Groovy process execution helpers and methods invoked on objects returned from sandboxed code — and execute arbitrary operating-system commands with the privileges of the Syncope server.\n\n\n\nThis issue affects Apache Syncope: from 4.0.0-M0 through 4.0.9, from 4.1.0-M0 through 4.1.4.\n\n\n\nUsers are recommended to upgrade to version 4.1.5 / 4.2.0, which fix the issue.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137900"
+    },
+    {
+      "type": "WEB",
+      "url": "https://lists.apache.org/thread.html/m0xvhn8km2dsxqxvyrzroqmml3vzqz3z"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-653"
+    ],
+    "severity": "HIGH",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-21T15:35:54Z"
+  }
+}

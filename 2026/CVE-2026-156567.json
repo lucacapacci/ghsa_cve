@@ -1,0 +1,60 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-439f-j8xm-74w6",
+  "modified": "2026-12-21T18:33:27Z",
+  "published": "2026-12-21T18:33:27Z",
+  "aliases": [
+    "CVE-2026-156567"
+  ],
+  "details": "langchain4j-aideepin before 3.34.0 contains an authorization bypass vulnerability that allows authenticated users to execute other users' private workflows via the POST /workflow/run/{wfUuid} endpoint. Attackers who know a workflow uuid can trigger the owner's HTTP, email, model and webhook nodes and receive output, including internal service responses, through the SSE stream.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:H/I:L/A:N"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:H/AT:P/PR:L/UI:N/VC:H/VI:L/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "WEB",
+      "url": "https://github.com/moyangzhan/langchain4j-aideepin/security/advisories/GHSA-37vf-4wcr-pfjx"
+    },
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156567"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/moyangzhan/langchain4j-aideepin/commit/27e2fc7a086ffd6c00d42496ca30338ebb346e67"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/moyangzhan/langchain4j-aideepin/blob/v3.33.0/server/adi-common/src/main/java/com/moyz/adi/common/service/WorkflowService.java#L200-L206"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/moyangzhan/langchain4j-aideepin/blob/v3.33.0/server/adi-common/src/main/java/com/moyz/adi/common/workflow/WorkflowStarter.java#L59-L77"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/moyangzhan/langchain4j-aideepin/releases/tag/v3.34.0"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/langchain4j-aideepin-before-3.34.0-idor-via-post-workflow-run-wfuuid"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-639"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-21T15:38:38Z"
+  }
+}

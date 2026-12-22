@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-p6rx-3j3g-3hf9",
+  "modified": "2026-12-21T18:33:45Z",
+  "published": "2026-12-21T18:33:45Z",
+  "aliases": [
+    "CVE-2026-154612"
+  ],
+  "details": "Joomla Extension - astroidframe.work - SQL injection in Dynamic Content in Astroid Template Framework extension 3.2.0-3.6.3 - Source, field names, aliases and ordering of a Dynamic Content layout were used in the database query without validation or quoting, and the layout of an Astroid layout module could be saved without the permission to manage templates, allowing backend users to inject SQL. The issue is fixed in version 4.0.0.",
+  "severity": [
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154612"
+    },
+    {
+      "type": "WEB",
+      "url": "https://astroidframe.work"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/templaza/astroid-framework/releases/tag/v4.0.0"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-89"
+    ],
+    "severity": "HIGH",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-21T17:18:13Z"
+  }
+}

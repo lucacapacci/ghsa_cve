@@ -1,0 +1,64 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-77j7-fvq2-xqm7",
+  "modified": "2026-12-21T18:33:42Z",
+  "published": "2026-12-21T18:33:41Z",
+  "aliases": [
+    "CVE-2026-75067"
+  ],
+  "details": "MMGIS before 5.5.5 contains an improper privilege management vulnerability in the POST /api/accounts/generateResetPasswordLink endpoint, which lets any Admin generate a password reset token for any user ID and returns the token in the response. A mission-scoped Admin (permission 110) can generate a token for a higher-privileged account, including a SuperAdmin, and use it with POST /api/users/resetPassword to set that account's password, taking full administrative control of the instance.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-75067"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/NASA-AMMOS/MMGIS/pull/1146"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/NASA-AMMOS/MMGIS/commit/10d74e11b0fca9109394761871d908416498d0f9"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/Caycon/cve-advisories/blob/main/2026/MMGIS/CVE-2026-75067.md"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/NASA-AMMOS/MMGIS/blob/74db6f234a0542b2d0e92711b23e5861b22da5f0/plugins/core/backend/Accounts/routes/accounts.js#L184"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/NASA-AMMOS/MMGIS/blob/74db6f234a0542b2d0e92711b23e5861b22da5f0/plugins/core/backend/Users/routes/users.js#L450"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/NASA-AMMOS/MMGIS/releases/tag/5.5.5"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/mmgis-before-5.5.5-account-takeover-via-unguarded-password-reset-token-generation"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-269"
+    ],
+    "severity": "HIGH",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-21T16:18:39Z"
+  }
+}

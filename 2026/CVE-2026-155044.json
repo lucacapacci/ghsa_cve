@@ -1,13 +1,18 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-qjxx-v6h3-48wj",
-  "modified": "2026-12-18T03:32:30Z",
+  "modified": "2026-12-21T21:33:25Z",
   "published": "2026-12-18T03:32:29Z",
   "aliases": [
     "CVE-2026-155044"
   ],
   "details": "Template::VMethods versions before 3.107 for Perl expose private object members to templates via hash virtual methods.\n\nTemplate::VMethods implements the virtual methods that templates call on variables.\n\nTemplate Toolkit refuses template access to members whose names start with an underscore or a dot. The hash virtual methods, including keys, values, each and item, do not apply that rule to an object, and return its private members. Hash slices and import had the same gap.\n\nA template author can read fields an object keeps private by this convention, such as password hashes or tokens.",
-  "severity": [],
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:N"
+    }
+  ],
   "affected": [],
   "references": [
     {
@@ -35,7 +40,7 @@
     "cwe_ids": [
       "CWE-863"
     ],
-    "severity": null,
+    "severity": "MODERATE",
     "github_reviewed": false,
     "github_reviewed_at": null,
     "nvd_published_at": "2026-12-18T01:17:50Z"

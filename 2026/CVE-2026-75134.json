@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-74xq-2f66-pchm",
-  "modified": "2026-09-02T21:32:08Z",
+  "modified": "2026-12-22T00:31:58Z",
   "published": "2026-09-02T21:32:08Z",
   "aliases": [
     "CVE-2026-75134"
@@ -26,6 +26,14 @@
     {
       "type": "WEB",
       "url": "https://github.com/Elymaro/CVE/blob/main/WordPress/CVE-2026-75134.md"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/seowriting/wordpress-plugin/releases/tag/1.15.1"
+    },
+    {
+      "type": "WEB",
+      "url": "https://plugins.trac.wordpress.org/changeset/3811981/seowriting"
     },
     {
       "type": "WEB",

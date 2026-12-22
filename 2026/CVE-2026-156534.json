@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-p6vx-wwxp-3r4x",
+  "modified": "2026-12-21T18:33:19Z",
+  "published": "2026-12-21T18:33:19Z",
+  "aliases": [
+    "CVE-2026-156534"
+  ],
+  "details": "Docling before 2.142.1 contains an improper handling of highly compressed data vulnerability in ImageResourceLoader that allows attackers to exhaust memory by supplying decompression bomb images. Attackers can embed a small PNG declaring about 170 million pixels in HTML, Markdown, AsciiDoc or JATS documents with image fetching enabled, consuming over 2 GB per image and denying service.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:N/I:N/A:H"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "WEB",
+      "url": "https://github.com/docling-project/docling/security/advisories/GHSA-c96j-6mjg-cc9q"
+    },
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156534"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/docling-project/docling/commit/bae7aa3f24fe98b71e5aee9eb8f0d589e081ba73"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/docling-project/docling/blob/v2.142.0/docling/backend/utils/image_resource_loader.py#L350-L351"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/docling-project/docling/releases/tag/v2.142.1"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/docling-before-2.142.1-memory-exhaustion-via-decompression-bomb-in-imageresourceloader"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-409"
+    ],
+    "severity": "HIGH",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-21T15:38:31Z"
+  }
+}

@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-phc2-g348-384g",
-  "modified": "2024-10-07T18:31:03Z",
+  "modified": "2026-12-21T18:31:26Z",
   "published": "2024-10-04T06:30:44Z",
   "aliases": [
     "CVE-2024-47850"
@@ -29,7 +29,15 @@
     },
     {
       "type": "WEB",
+      "url": "https://security.netapp.com/advisory/ntap-20241011-0002"
+    },
+    {
+      "type": "WEB",
       "url": "https://www.akamai.com/blog/security-research/october-cups-ddos-threat"
+    },
+    {
+      "type": "WEB",
+      "url": "http://www.openwall.com/lists/oss-security/2024/10/04/1"
     }
   ],
   "database_specific": {

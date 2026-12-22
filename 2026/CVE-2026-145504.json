@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-4m3w-6pmw-r6m4",
+  "modified": "2026-12-21T21:33:41Z",
+  "published": "2026-12-21T21:33:41Z",
+  "aliases": [
+    "CVE-2026-145504"
+  ],
+  "details": "The Customer Email Verification for WooCommerce WordPress plugin before 3.3.3 does not check that the current user is allowed to edit the users passed to its manual verification actions, allowing a site administrator on a multisite network to mark users of other sites as verified (bypassing email verification) or unverified (blocking their login).",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:N/I:L/A:L"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145504"
+    },
+    {
+      "type": "WEB",
+      "url": "https://wpscan.com/vulnerability/995fa1ca-f3ff-43af-b9d9-dec970c850d6"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-863"
+    ],
+    "severity": "LOW",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-21T19:18:42Z"
+  }
+}

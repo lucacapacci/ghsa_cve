@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-cxg6-9jhv-3cjv",
+  "modified": "2026-12-22T00:33:17Z",
+  "published": "2026-12-22T00:33:16Z",
+  "aliases": [
+    "CVE-2026-156933"
+  ],
+  "details": "cif2ice before 0.4.2 contains an eval injection vulnerability in read_and_process() in cif2ice/read_cif.py that passes CIF symmetry operation entries to eval() with full builtins. Attackers can supply a crafted CIF file with malicious _symmetry_equiv_pos_as_xyz or _space_group_symop_operation_xyz entries to execute Python code and OS commands as the converting user.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:P/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156933"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/vitroid/cif2ice/issues/1"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/vitroid/cif2ice/commit/54ff72ccd668e16c7fad7bb46facea648741c69b"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/vitroid/cif2ice/commit/a3dcae4138b5cfbaa40c5832f30dbc115d529217"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/vitroid/cif2ice/blob/f051d5a21ca5f5147cb945c418736a4bc35464a8/cif2ice/read_cif.py#L425-L437"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/cif2ice-before-0.4.2-code-execution-via-eval-in-read-and-process"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-95"
+    ],
+    "severity": "HIGH",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-21T23:19:04Z"
+  }
+}

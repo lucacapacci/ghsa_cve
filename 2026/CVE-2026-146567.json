@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-r7g8-6fgx-qv98",
-  "modified": "2026-12-17T00:34:08Z",
+  "modified": "2026-12-21T18:32:09Z",
   "published": "2026-12-16T18:34:24Z",
   "aliases": [
     "CVE-2026-146567"
@@ -22,6 +22,10 @@
     {
       "type": "WEB",
       "url": "https://github.com/SSSD/sssd/pull/9804"
+    },
+    {
+      "type": "WEB",
+      "url": "https://access.redhat.com/errata/RHSA-2026:120002"
     },
     {
       "type": "WEB",

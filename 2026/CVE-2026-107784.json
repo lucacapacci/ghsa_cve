@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-jgcj-v5rv-rwh7",
-  "modified": "2026-11-23T21:31:41Z",
+  "modified": "2026-12-21T18:31:46Z",
   "published": "2026-11-23T18:31:51Z",
   "aliases": [
     "CVE-2026-107784"
@@ -26,6 +26,26 @@
     {
       "type": "WEB",
       "url": "https://github.com/python/cpython/pull/161334"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/python/cpython/commit/0f15713e237d478862c0e948882fba8defd9ca4b"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/python/cpython/commit/2e13a44b2dd5e0b49b68b7c5afc6754c2c1348d7"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/python/cpython/commit/6ac089b3fd42a599872a0291bb18900dc503495b"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/python/cpython/commit/6fea59a043a6467bfccc15f1c4c71c26aefd0a23"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/python/cpython/commit/e4c751ba63d41660332db162ff7836e933631858"
     },
     {
       "type": "WEB",

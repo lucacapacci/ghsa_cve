@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-mq3m-cpw6-xjvx",
+  "modified": "2026-12-21T21:33:42Z",
+  "published": "2026-12-21T21:33:42Z",
+  "aliases": [
+    "CVE-2026-146987"
+  ],
+  "details": "The Slider, Gallery, and Carousel by MetaSlider  WordPress plugin before 3.115.0 does not validate the URL scheme of slide links before outputting them, and does not restrict who can assign media to slideshows, allowing users with the Author role and above to add a slide with a javascript: link to any slideshow, leading to Stored Cross-Site Scripting when a visitor clicks it.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:H/UI:R/S:U/C:H/I:H/A:H"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146987"
+    },
+    {
+      "type": "WEB",
+      "url": "https://wpscan.com/vulnerability/f35d8705-ed72-41b6-8284-a466af1f0a87"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-79"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-21T19:18:44Z"
+  }
+}

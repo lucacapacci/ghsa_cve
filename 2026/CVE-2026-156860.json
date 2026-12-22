@@ -1,0 +1,64 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-cfjj-2hf7-hpvc",
+  "modified": "2026-12-21T21:34:00Z",
+  "published": "2026-12-21T21:33:59Z",
+  "aliases": [
+    "CVE-2026-156860"
+  ],
+  "details": "RAGFlow 0.26.0 before 0.27.3 contains an authorization bypass vulnerability in get_document_image() that allows authenticated users to read other tenants' stored objects by supplying a crafted image_id. Attackers holding any session, API, or beta SDK token can specify another tenant's bucket and object key to retrieve their document images and other shared storage objects.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:N"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156860"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/infiniflow/ragflow/issues/14763"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/infiniflow/ragflow/pull/16080"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/infiniflow/ragflow/commit/9ea0246f8d453a144fb4f903d163b2ba6b91ed2c"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/infiniflow/ragflow/blob/v0.27.2/api/apps/restful_apis/document_api.py#L1831-L1867"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/infiniflow/ragflow/releases/tag/v0.27.3"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.aeon.fun/security/advisories/ragflow-document-read-cross-tenant-authorization"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/ragflow-0.26.0-before-0.27.3-cross-tenant-object-storage-read-via-documents-images"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-639"
+    ],
+    "severity": "HIGH",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-21T19:19:10Z"
+  }
+}

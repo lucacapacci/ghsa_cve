@@ -1,0 +1,60 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-q7j7-w3gj-3m9r",
+  "modified": "2026-12-22T00:33:22Z",
+  "published": "2026-12-22T00:33:21Z",
+  "aliases": [
+    "CVE-2026-156951"
+  ],
+  "details": "Semantic MediaWiki 2.1.0 before 7.5.0 contains a stored cross-site scripting vulnerability in RecordValue and ReferenceValue getValuesFromString(), which call htmlspecialchars_decode() after sanitization. Users with page-edit rights can save Record or Reference in-text annotations containing HTML event handlers to execute script in browsers of viewers, including administrators.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:R/S:C/C:L/I:L/A:N"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:P/VC:L/VI:L/VA:N/SC:L/SI:L/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "WEB",
+      "url": "https://github.com/SemanticMediaWiki/SemanticMediaWiki/security/advisories/GHSA-p8gc-vrvq-8v55"
+    },
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156951"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/SemanticMediaWiki/SemanticMediaWiki/commit/e8bb9cbee491e773c65eb0c62510ac6934413cc5"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/SemanticMediaWiki/SemanticMediaWiki/blob/7.4.1/src/DataValues/RecordValue.php#L62-L70"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/SemanticMediaWiki/SemanticMediaWiki/blob/7.4.1/src/DataValues/ReferenceValue.php#L90-L98"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/SemanticMediaWiki/SemanticMediaWiki/releases/tag/7.5.0"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/semantic-mediawiki-2.1.0-before-7.5.0-stored-xss-via-record-and-reference-annotations"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-79"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-21T23:19:08Z"
+  }
+}

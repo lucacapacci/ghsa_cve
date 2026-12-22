@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-vq6h-98j4-jc5q",
+  "modified": "2026-12-21T21:33:43Z",
+  "published": "2026-12-21T21:33:42Z",
+  "aliases": [
+    "CVE-2026-146977"
+  ],
+  "details": "The MailerLite  WordPress plugin before 1.7.28 does not validate and escape one of its shortcode attributes before outputting it back in the page and in an inline script, which could allow users with the contributor role and above to perform Stored Cross-Site Scripting attacks. This is due to an incomplete fix of CVE-2024-1386.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:H/UI:R/S:U/C:H/I:H/A:H"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146977"
+    },
+    {
+      "type": "WEB",
+      "url": "https://wpscan.com/vulnerability/9f729b89-9845-4409-8a87-6b36743f92cc"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-79"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-21T19:18:43Z"
+  }
+}

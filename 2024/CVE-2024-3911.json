@@ -1,12 +1,12 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-756q-jvx3-cfqc",
-  "modified": "2024-07-03T18:36:39Z",
+  "modified": "2026-12-22T00:31:43Z",
   "published": "2024-04-23T15:30:34Z",
   "aliases": [
     "CVE-2024-3911"
   ],
-  "details": "An unauthenticated remote attacker can deceive users into performing unintended actions due to improper restriction of rendered UI layers or frames. \n",
+  "details": "An unauthenticated remote attacker can deceive users into performing unintended actions due to improper restriction of rendered UI layers or frames. ",
   "severity": [
     {
       "type": "CVSS_V3",

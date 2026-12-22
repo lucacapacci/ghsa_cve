@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-87pm-ww3g-3h3x",
+  "modified": "2026-12-21T21:33:53Z",
+  "published": "2026-12-21T21:33:53Z",
+  "aliases": [
+    "CVE-2026-156493"
+  ],
+  "details": "A flaw was found in ModemManager. Authentication credentials supplied as bearer connection properties through the ModemManager D-Bus interface are not properly escaped before being included in AT commands sent to supported MBM (Ericsson) mobile broadband devices. A local user with an active session on the system could use this to inject arbitrary AT commands on the modem's command channel.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:L/A:L"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156493"
+    },
+    {
+      "type": "WEB",
+      "url": "https://access.redhat.com/security/cve/CVE-2026-156493"
+    },
+    {
+      "type": "WEB",
+      "url": "https://bugzilla.redhat.com/show_bug.cgi?id=2604049"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-88"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-21T19:18:59Z"
+  }
+}

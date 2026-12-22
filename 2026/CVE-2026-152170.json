@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-4r52-5cr5-645v",
+  "modified": "2026-12-21T21:33:50Z",
+  "published": "2026-12-21T21:33:50Z",
+  "aliases": [
+    "CVE-2026-152170"
+  ],
+  "details": "The Kadence Blocks — Page Builder Toolkit for Gutenberg Editor WordPress plugin before 3.9.2 does not escape the typed text strings of its Advanced Heading block before the block editor renders them as HTML, which could allow users with the contributor role and above to perform Stored Cross-Site Scripting attacks against high privilege users such as admins opening the post in the editor.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:H/UI:R/S:U/C:H/I:H/A:H"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152170"
+    },
+    {
+      "type": "WEB",
+      "url": "https://wpscan.com/vulnerability/cd7f1a8a-b097-4dce-8c10-16186f6a6361"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-79"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-21T19:18:54Z"
+  }
+}

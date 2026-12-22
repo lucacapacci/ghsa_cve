@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-vq78-g94j-3ppp",
-  "modified": "2026-11-07T03:31:08Z",
+  "modified": "2026-12-21T18:31:41Z",
   "published": "2026-11-06T15:31:27Z",
   "aliases": [
     "CVE-2026-119170"
@@ -26,6 +26,10 @@
     {
       "type": "WEB",
       "url": "https://github.com/python/cpython/pull/160984"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/python/cpython/commit/7d9da9208fc3dc126bebca6844dfe312afc43c34"
     },
     {
       "type": "WEB",

@@ -1,13 +1,18 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-w2xr-7x93-9634",
-  "modified": "2026-12-18T03:32:28Z",
+  "modified": "2026-12-21T21:33:23Z",
   "published": "2026-12-18T03:32:27Z",
   "aliases": [
     "CVE-2026-155034"
   ],
   "details": "Template::Stash::XS versions before 3.107 for Perl read freed memory when code run during a variable lookup frees the value being read.\n\nTemplate::Stash::XS is the default XS implementation of the Template Toolkit variable store.\n\nA lookup can run Perl code, such as an overloaded key object or a code reference in the stash, and that code can free the value being read. The XS stash takes a key's string before its overload code runs, and uses a hash slice's hash, the intermediate values of a dotted variable and the list join separator without holding a reference to them.\n\nReading freed or out-of-bounds memory can crash the rendering process.",
-  "severity": [],
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:H"
+    }
+  ],
   "affected": [],
   "references": [
     {
@@ -35,7 +40,7 @@
     "cwe_ids": [
       "CWE-416"
     ],
-    "severity": null,
+    "severity": "CRITICAL",
     "github_reviewed": false,
     "github_reviewed_at": null,
     "nvd_published_at": "2026-12-18T01:17:49Z"

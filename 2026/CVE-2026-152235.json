@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-g4mq-37xj-vcff",
+  "modified": "2026-12-21T21:33:50Z",
+  "published": "2026-12-21T21:33:50Z",
+  "aliases": [
+    "CVE-2026-152235"
+  ],
+  "details": "The GiveWP  WordPress plugin before 4.20.0.1 does not properly verify that an attachment belongs to the current donor before storing it as their profile avatar and later deleting it, allowing unauthenticated attackers who create a donor record through a guest donation and use an emailed access link to permanently delete media library attachments that have no author, such as other donors' avatars or imported media.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:L/A:L"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152235"
+    },
+    {
+      "type": "WEB",
+      "url": "https://wpscan.com/vulnerability/33f0a2a7-4174-4bf2-94a0-5399dc5363f6"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-73"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-21T19:18:55Z"
+  }
+}

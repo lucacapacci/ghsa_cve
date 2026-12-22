@@ -1,0 +1,68 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-5626-7wwr-vwpx",
+  "modified": "2026-12-22T00:33:16Z",
+  "published": "2026-12-22T00:33:15Z",
+  "aliases": [
+    "CVE-2026-156522"
+  ],
+  "details": "A flaw has been found in NousResearch hermes-agent up to 0.23.1. Impacted is the function fs_write_text of the file hermes_cli/web_routers/files.py of the component Dashboard Web Server. This manipulation of the argument path causes missing authorization. The attack needs to be launched locally. The exploit has been published and may be used. Upgrading to version 0.23.2 is recommended to address this issue. Patch name: 97039b436b9ddc30ba9aa6f1ae8e62de511fa866. It is suggested to upgrade the affected component.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:L/I:L/A:L"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:L/AC:L/AT:N/PR:L/UI:N/VC:L/VI:L/VA:L/SC:N/SI:N/SA:N/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156522"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/153701"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/NousResearch/hermes-agent/commit/97039b436b9ddc30ba9aa6f1ae8e62de511fa866"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/NousResearch/hermes-agent"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/NousResearch/hermes-agent/releases/tag/v0.23.2"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/cve/CVE-2026-156522"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/submit/1106094"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/vuln/462446"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/vuln/462446/cti"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-862"
+    ],
+    "severity": "LOW",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-21T23:19:02Z"
+  }
+}

@@ -1,12 +1,12 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-63fq-95f6-4xfm",
-  "modified": "2024-04-04T03:52:45Z",
+  "modified": "2026-12-22T00:31:38Z",
   "published": "2023-05-08T21:31:08Z",
   "aliases": [
     "CVE-2023-24506"
   ],
-  "details": "\n\n\nMilesight NCR/camera version 71.8.0.6-r5 exposes credentials through an unspecified request. \n\n \n\n",
+  "details": "Milesight NCR/camera version 71.8.0.6-r5 exposes credentials through an unspecified request.",
   "severity": [
     {
       "type": "CVSS_V3",

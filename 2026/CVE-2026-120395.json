@@ -1,13 +1,18 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-f5j9-w885-6f4f",
-  "modified": "2026-12-17T18:34:38Z",
+  "modified": "2026-12-22T00:32:19Z",
   "published": "2026-12-17T18:34:38Z",
   "aliases": [
     "CVE-2026-120395"
   ],
   "details": "A user who can set their own preferences for spamd can change how other users' mail is scored in SpamAssassin.\nThis issue affects Apache SpamAssassin: from 3.3.0 before 4.0.3.\nUsers are recommended to upgrade to version 4.0.3, which fixes the issue.",
-  "severity": [],
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N"
+    }
+  ],
   "affected": [],
   "references": [
     {
@@ -23,7 +28,7 @@
     "cwe_ids": [
       "CWE-488"
     ],
-    "severity": null,
+    "severity": "HIGH",
     "github_reviewed": false,
     "github_reviewed_at": null,
     "nvd_published_at": "2026-12-17T16:18:16Z"

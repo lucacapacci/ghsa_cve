@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-fg9c-3xvw-7hxf",
+  "modified": "2026-12-21T21:33:45Z",
+  "published": "2026-12-21T21:33:45Z",
+  "aliases": [
+    "CVE-2026-147176"
+  ],
+  "details": "The Ebook Store WordPress plugin before 6.20 does not verify that a download request belongs to a valid, paid order before serving an ebook's files, allowing unauthenticated users to download any paid ebook without purchasing it.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147176"
+    },
+    {
+      "type": "WEB",
+      "url": "https://wpscan.com/vulnerability/11217e21-4ad7-4b59-bac9-e8d865292208"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-862"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-21T19:18:46Z"
+  }
+}

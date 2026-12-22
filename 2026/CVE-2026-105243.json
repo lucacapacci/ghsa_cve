@@ -1,11 +1,12 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-j8mm-w573-8v6c",
-  "modified": "2026-10-07T09:32:18Z",
+  "modified": "2026-12-21T19:13:52Z",
   "published": "2026-10-06T21:31:59Z",
   "aliases": [
     "CVE-2026-105243"
   ],
+  "summary": "Apache log4net: Oversize EventLogAppender record silently discarded",
   "details": "Insufficient Logging vulnerability in the EventLogAppender of Apache log4net.\n\nLong messages were truncated to a fixed size that exceeds what the Windows Event Log accepts once the log and source names are counted, and the event log then stored nothing and reported nothing. A party whose data reaches a log message could suppress the whole record by making it long enough. Only applications on Windows that use EventLogAppender are affected.\n\nThis issue affects Apache log4net: from 1.2.9 before 3.5.0.\n\nUsers are recommended to upgrade to version 3.5.0, which fixes the issue.",
   "severity": [
     {
@@ -13,7 +14,27 @@
       "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:N"
     }
   ],
-  "affected": [],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "NuGet",
+        "name": "log4net"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "1.2.9"
+            },
+            {
+              "fixed": "3.5.0"
+            }
+          ]
+        }
+      ]
+    }
+  ],
   "references": [
     {
       "type": "ADVISORY",
@@ -26,6 +47,14 @@
     {
       "type": "WEB",
       "url": "https://github.com/apache/logging-log4net/commit/28fbfb25678c48a8cc5bc9b94ead0dddfc39ffed"
+    },
+    {
+      "type": "PACKAGE",
+      "url": "https://github.com/apache/logging-log4net"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/apache/logging-log4net/releases/tag/rel/3.5.0"
     },
     {
       "type": "WEB",
@@ -41,8 +70,8 @@
       "CWE-778"
     ],
     "severity": "MODERATE",
-    "github_reviewed": false,
-    "github_reviewed_at": null,
+    "github_reviewed": true,
+    "github_reviewed_at": "2026-12-21T19:13:51Z",
     "nvd_published_at": "2026-10-06T20:17:16Z"
   }
 }

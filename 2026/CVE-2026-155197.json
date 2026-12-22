@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-fcwp-8whm-8q5j",
+  "modified": "2026-12-21T18:33:38Z",
+  "published": "2026-12-21T18:33:37Z",
+  "aliases": [
+    "CVE-2026-155197"
+  ],
+  "details": "Missing authorization in the documentation feature in Devolutions Server 2027.1.4.0 through 2027.1.6.0 and 2026.3.19.0 and earlier allows an authenticated user to read the documentation pages of a shared template they are not allowed to view via the template's identifier.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:L/I:N/A:N"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155197"
+    },
+    {
+      "type": "WEB",
+      "url": "https://devolutions.net/security/advisories/DEVO-2026-0056"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-862"
+    ],
+    "severity": "LOW",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-21T16:18:32Z"
+  }
+}

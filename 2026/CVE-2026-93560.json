@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-258j-9683-m467",
-  "modified": "2026-12-15T12:31:20Z",
+  "modified": "2026-12-21T18:31:36Z",
   "published": "2026-09-18T15:32:17Z",
   "aliases": [
     "CVE-2026-93560"
@@ -22,6 +22,10 @@
     {
       "type": "WEB",
       "url": "https://access.redhat.com/errata/RHSA-2026:111330"
+    },
+    {
+      "type": "WEB",
+      "url": "https://access.redhat.com/errata/RHSA-2026:120604"
     },
     {
       "type": "WEB",

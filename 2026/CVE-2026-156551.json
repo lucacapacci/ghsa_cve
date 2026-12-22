@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-322h-h8xw-r3w7",
+  "modified": "2026-12-21T18:33:22Z",
+  "published": "2026-12-21T18:33:22Z",
+  "aliases": [
+    "CVE-2026-156551"
+  ],
+  "details": "Excelize 2.11.1 contains a NULL pointer dereference vulnerability in File.GetShapes that allows attackers to crash applications by supplying drawings lacking xdr:spPr elements. Attackers can provide a crafted XLSX workbook whose xdr:sp element omits xdr:spPr, causing a panic that crashes the process and denies service.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "WEB",
+      "url": "https://github.com/qax-os/excelize/security/advisories/GHSA-475j-cmcq-vxrg"
+    },
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156551"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/qax-os/excelize/commit/d28776702b2bbf12f3c57447af2d8f3e115bc194"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/qax-os/excelize/blob/v2.11.1/shape.go#L629-L645"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/qax-os/excelize/blob/v2.11.1/shape.go#L673-L688"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/excelize-2.11.1-denial-of-service-via-null-pointer-dereference-in-getshapes"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-476"
+    ],
+    "severity": "HIGH",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-21T15:38:34Z"
+  }
+}

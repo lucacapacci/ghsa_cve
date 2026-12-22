@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-3r7p-3996-7mrq",
-  "modified": "2026-12-01T18:31:38Z",
+  "modified": "2026-12-21T21:32:48Z",
   "published": "2026-11-25T21:30:37Z",
   "aliases": [
     "CVE-2026-77230"
@@ -42,6 +42,10 @@
     {
       "type": "WEB",
       "url": "https://codeant.ai/security-research/cve-2026-77224-camunda-external-task-client-xxe"
+    },
+    {
+      "type": "WEB",
+      "url": "https://codeant.ai/security-research/cve-2026-77230-camunda-8-session-deserialization"
     },
     {
       "type": "WEB",

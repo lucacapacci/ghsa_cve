@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-prcg-gc66-6rwq",
-  "modified": "2026-12-18T21:33:06Z",
+  "modified": "2026-12-22T00:32:29Z",
   "published": "2026-12-18T21:33:06Z",
   "aliases": [
     "CVE-2026-155712"
@@ -29,7 +29,9 @@
     }
   ],
   "database_specific": {
-    "cwe_ids": [],
+    "cwe_ids": [
+      "CWE-74"
+    ],
     "severity": "HIGH",
     "github_reviewed": false,
     "github_reviewed_at": null,

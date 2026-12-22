@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-rch2-2xwq-5x3g",
+  "modified": "2026-12-21T18:33:29Z",
+  "published": "2026-12-21T18:33:29Z",
+  "aliases": [
+    "CVE-2026-156592"
+  ],
+  "details": "Source review identified potential privilege escalation in StreamsHub Console Operator. A tenant-created Console can cause ServiceAccounts in its namespace to receive cluster-scoped permissions, including resource reads and Kafka changes. Optional or default-enabled monitoring paths can add node-proxy or cluster-monitoring access, and a chosen Route hostname can exercise broader operator authority.",
+  "severity": [],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156592"
+    },
+    {
+      "type": "WEB",
+      "url": "https://access.redhat.com/security/cve/CVE-2026-133354"
+    },
+    {
+      "type": "WEB",
+      "url": "https://access.redhat.com/security/cve/CVE-2026-156592"
+    },
+    {
+      "type": "WEB",
+      "url": "https://access.redhat.com/security/vulnerabilities/RHSB-2026-022"
+    },
+    {
+      "type": "WEB",
+      "url": "https://bugzilla.redhat.com/show_bug.cgi?id=2596822"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-269"
+    ],
+    "severity": null,
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-21T15:38:40Z"
+  }
+}

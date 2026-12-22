@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-hq8c-9955-w897",
+  "modified": "2026-12-21T21:33:45Z",
+  "published": "2026-12-21T21:33:45Z",
+  "aliases": [
+    "CVE-2026-147151"
+  ],
+  "details": "The Atarim  WordPress plugin before 5.1.7 does not perform an authorization check before re-saving a post when it is viewed with a public collaboration parameter, allowing unauthenticated users to modify the stored content of published block-editor posts and pages, which also strips any unfiltered HTML they contain.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:N"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147151"
+    },
+    {
+      "type": "WEB",
+      "url": "https://wpscan.com/vulnerability/913fe1c2-5256-4f96-b4d5-bc13a975efdf"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-862"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-21T19:18:46Z"
+  }
+}

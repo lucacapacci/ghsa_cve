@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-fjgf-6xg5-98x5",
+  "modified": "2026-12-21T21:33:47Z",
+  "published": "2026-12-21T21:33:46Z",
+  "aliases": [
+    "CVE-2026-147202"
+  ],
+  "details": "The WPCOM Member WordPress plugin before 1.8.5 does not verify that the requesting user owns a WooCommerce order before rendering its details in the member account page, allowing any authenticated user, such as a subscriber, to view other customers' order contents, totals, customer notes and download links for purchased files.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:N/A:N"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147202"
+    },
+    {
+      "type": "WEB",
+      "url": "https://wpscan.com/vulnerability/a4aa7465-4655-428c-80df-fa6bb3d88718"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-639"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-21T19:18:47Z"
+  }
+}

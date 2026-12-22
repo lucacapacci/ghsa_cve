@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-pfgq-wffp-578h",
+  "modified": "2026-12-21T21:33:46Z",
+  "published": "2026-12-21T21:33:45Z",
+  "aliases": [
+    "CVE-2026-147175"
+  ],
+  "details": "The Ebook Store WordPress plugin before 6.33 does not restrict a block editor ebook listing to ebooks the current user is allowed to read, allowing users with a role as low as Contributor to retrieve the IDs and titles of private ebooks.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:L/I:N/A:N"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147175"
+    },
+    {
+      "type": "WEB",
+      "url": "https://wpscan.com/vulnerability/1deb9e5a-9564-4a9b-b2b2-8d3a15190d14"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-284"
+    ],
+    "severity": "LOW",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-21T19:18:46Z"
+  }
+}

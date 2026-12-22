@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-r85r-mvjp-f5x7",
-  "modified": "2026-10-27T00:32:51Z",
+  "modified": "2026-12-21T18:31:40Z",
   "published": "2026-10-27T00:32:51Z",
   "aliases": [
     "CVE-2026-116811"
@@ -19,6 +19,10 @@
   ],
   "affected": [],
   "references": [
+    {
+      "type": "WEB",
+      "url": "https://github.com/Openpanel-dev/openpanel/security/advisories/GHSA-fmf9-23m7-xg84"
+    },
     {
       "type": "WEB",
       "url": "https://github.com/Openpanel-dev/openpanel/security/advisories/GHSA-mc99-9jf5-22cq"

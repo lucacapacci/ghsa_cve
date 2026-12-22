@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-2fg3-cv8f-fg6w",
+  "modified": "2026-12-21T21:33:47Z",
+  "published": "2026-12-21T21:33:46Z",
+  "aliases": [
+    "CVE-2026-147209"
+  ],
+  "details": "The Contact Form 7  WordPress plugin before 2.5.4 does not perform an authorization check before disconnecting the site's PayPal account, and the nonce it relies on is exposed to every logged-in user, allowing any authenticated user such as a Subscriber to disconnect the site's PayPal account and break PayPal checkout on its payment forms.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:L/A:L"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147209"
+    },
+    {
+      "type": "WEB",
+      "url": "https://wpscan.com/vulnerability/38663f9b-fc36-4d1b-ac1c-27fcac0414cf"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-862"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-21T19:18:48Z"
+  }
+}

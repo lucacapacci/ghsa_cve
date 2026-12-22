@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-fc5p-wccr-h5hh",
+  "modified": "2026-12-21T18:33:08Z",
+  "published": "2026-12-21T18:33:08Z",
+  "aliases": [
+    "CVE-2026-152402"
+  ],
+  "details": "Missing Authorization vulnerability in Code Atlantic LLC Content Control content-control allows Exploiting Incorrectly Configured Access Control Security Levels.This issue affects Content Control: from n/a before 2.7.5.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152402"
+    },
+    {
+      "type": "WEB",
+      "url": "https://patchstack.com/database/wordpress/plugin/content-control/vulnerability/wordpress-content-control-plugin-2-7-5-broken-access-control-vulnerability-2?_s_id=cve"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-862"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-21T15:36:11Z"
+  }
+}

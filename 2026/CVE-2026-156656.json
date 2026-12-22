@@ -1,0 +1,44 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-fx28-9mg9-cgqc",
+  "modified": "2026-12-21T21:33:54Z",
+  "published": "2026-12-21T21:33:53Z",
+  "aliases": [
+    "CVE-2026-156656"
+  ],
+  "details": "A flaw was found in libcomps. A local attacker can trigger this vulnerability by deleting specific dictionary keys that share prefixes with sibling entries, resulting in improper memory cleanup. This flaw leads to a heap use-after-free condition and subsequent NULL pointer dereference, causing an application crash and Denial of Service (DoS).",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:R/S:U/C:N/I:N/A:L"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156656"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/rpm-software-management/libcomps/issues/180"
+    },
+    {
+      "type": "WEB",
+      "url": "https://access.redhat.com/security/cve/CVE-2026-156656"
+    },
+    {
+      "type": "WEB",
+      "url": "https://bugzilla.redhat.com/show_bug.cgi?id=2604226"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-825"
+    ],
+    "severity": "LOW",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-21T19:19:00Z"
+  }
+}

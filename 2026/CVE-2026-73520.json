@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-m478-q229-c52r",
-  "modified": "2026-12-11T18:32:20Z",
+  "modified": "2026-12-21T18:32:05Z",
   "published": "2026-12-11T18:32:19Z",
   "aliases": [
     "CVE-2026-73520"
@@ -26,6 +26,14 @@
     {
       "type": "WEB",
       "url": "https://github.com/libsdl-org/SDL_image/issues/794"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/libsdl-org/SDL_image/commit/0432d6cc08b243fbc38acdda18d96e5c77585c38"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/libsdl-org/SDL_image/commit/4251c0db4a86faae2c3a2b821f9f9a0fd22a0cd4"
     },
     {
       "type": "WEB",

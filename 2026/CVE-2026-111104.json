@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-33h7-q95h-q26f",
+  "modified": "2026-12-21T18:32:48Z",
+  "published": "2026-12-21T18:32:47Z",
+  "aliases": [
+    "CVE-2026-111104"
+  ],
+  "details": "Unauthenticated path traversal in the Centreon AWIE module allows a remote attacker to read and write files on the server.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:L/A:L"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-111104"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/centreon/centreon/releases"
+    },
+    {
+      "type": "WEB",
+      "url": "https://thewatch.centreon.com/latest-security-bulletins-64/cve-security-bulletin-centreon-web-open-tickets-awie-high-severity-6144"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-22"
+    ],
+    "severity": "HIGH",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-21T15:35:40Z"
+  }
+}

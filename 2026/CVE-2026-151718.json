@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-3r4q-m5jq-4h9j",
-  "modified": "2026-12-15T12:32:10Z",
+  "modified": "2026-12-22T00:32:12Z",
   "published": "2026-12-15T12:32:09Z",
   "aliases": [
     "CVE-2026-151718"
@@ -18,6 +18,10 @@
     {
       "type": "ADVISORY",
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151718"
+    },
+    {
+      "type": "WEB",
+      "url": "https://access.redhat.com/errata/RHSA-2026:120687"
     },
     {
       "type": "WEB",

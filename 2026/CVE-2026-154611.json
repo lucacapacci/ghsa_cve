@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-mjh3-r2fx-g4gg",
+  "modified": "2026-12-21T18:33:47Z",
+  "published": "2026-12-21T18:33:46Z",
+  "aliases": [
+    "CVE-2026-154611"
+  ],
+  "details": "Joomla Extension - astroidframe.work - Installation of arbitrary extensions through the template installer in Astroid Template Framework extension 3.1.2-3.6.3 - The template installer accepted any download URL and any extension type and only required the permission to manage templates, allowing backend users without access to the Joomla installer to install arbitrary extensions. The issue is fixed in version 4.0.0.",
+  "severity": [
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154611"
+    },
+    {
+      "type": "WEB",
+      "url": "https://astroidframe.work"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/templaza/astroid-framework/releases/tag/v4.0.0"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-862"
+    ],
+    "severity": "HIGH",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-21T17:18:13Z"
+  }
+}
