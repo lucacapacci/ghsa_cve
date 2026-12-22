@@ -1,0 +1,48 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-64h2-232q-rcq3",
+  "modified": "2026-12-22T09:31:35Z",
+  "published": "2026-12-22T09:31:34Z",
+  "aliases": [
+    "CVE-2026-150083"
+  ],
+  "details": "Inefficient Algorithmic Complexity vulnerability in hackney_altsvc in benoitc hackney allows an HTTP server to consume the CPU of the client node via an Alt-Svc response header of malformed entries. hackney_altsvc:parse_entries/2 checks that the parser made progress with Rest =:= Stripped, which compares the whole remaining header by content for each entry that starts with a non-token byte. The cost of a value such as !,!,!, grows with the square of its length.\n\nhackney_altsvc:parse_and_cache/3 runs in the connection process on every response, with default options. HTTP/1.1 limits the header section to 1 MiB. HTTP/2 has no limit on the decoded header list, and Alt-Svc fields repeated through the HPACK dynamic table decode to megabytes from a header block of a few kilobytes. A client that requests such a server repeatedly stops completing its other requests.\n\nThis issue affects hackney: from 4.0.1 before 4.14.0.",
+  "severity": [
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150083"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/benoitc/hackney/commit/d7b4580fcf6224e596e2819c563085cef9166170"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/benoitc/hackney/commit/e548aba1f97ffa3f4750da7b772998fb78c01894"
+    },
+    {
+      "type": "WEB",
+      "url": "https://cna.erlef.org/cves/CVE-2026-150083.html"
+    },
+    {
+      "type": "WEB",
+      "url": "https://osv.dev/vulnerability/EEF-CVE-2026-150083"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-407"
+    ],
+    "severity": "HIGH",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-22T08:19:03Z"
+  }
+}

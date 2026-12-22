@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-gfxc-c7j5-hrjh",
+  "modified": "2026-12-22T12:30:48Z",
+  "published": "2026-12-22T12:30:47Z",
+  "aliases": [
+    "CVE-2026-154708"
+  ],
+  "details": "Joomla Extension - kubik-rubik.de - Authorization bypass allows unauthenticated modification of arbitrary guestbook entries in EBR - Easybook Reloaded extension 6.1.0.0-6.1.1.0 - The save task used an integer-cast entry id for the permission check but passed the raw request value to the database, and accepted server-controlled fields from the request. This allowed users who may add entries, by default unauthenticated visitors, to overwrite other entries, add a forged administrator comment and change the published state. Fixed in version 6.1.1.1.",
+  "severity": [
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:L/VA:L/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154708"
+    },
+    {
+      "type": "WEB",
+      "url": "https://kubik-rubik.de/ebr-easybook-reloaded"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-639"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-22T12:19:20Z"
+  }
+}

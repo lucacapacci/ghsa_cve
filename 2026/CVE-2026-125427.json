@@ -1,0 +1,35 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-ggwv-qj4p-fm32",
+  "modified": "2026-12-22T12:30:47Z",
+  "published": "2026-12-22T12:30:46Z",
+  "aliases": [
+    "CVE-2026-125427"
+  ],
+  "details": "Stack-based Buffer Overflow vulnerability in Apache Mynewt JSON decoder (encoding/json).\n\nThe decoder checked the length of decoded string values only for regular characters and not for escape sequences. A specially crafted JSON document containing a string with many escape sequences could write attacker controlled data past a buffer on the stack, leading to memory corruption, code execution or denial of service. This issue affects applications that use the JSON decoder to process untrusted input.\n\nThis issue affects Apache Mynewt: through 1.15.0.\n\nUsers are recommended to upgrade to version 1.16.0, which fixes the issue.",
+  "severity": [],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125427"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/apache/mynewt-core/commit/d87a42d832fdd158a5ce337e69ffc18668c74baa"
+    },
+    {
+      "type": "WEB",
+      "url": "https://lists.apache.org/thread/vlr4kzqoj0ht7jljjgqhjso5lto77j8k"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-121"
+    ],
+    "severity": null,
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-22T12:19:20Z"
+  }
+}

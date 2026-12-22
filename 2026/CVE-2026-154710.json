@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-pqr4-mpx7-7g8g",
+  "modified": "2026-12-22T12:30:49Z",
+  "published": "2026-12-22T12:30:49Z",
+  "aliases": [
+    "CVE-2026-154710"
+  ],
+  "details": "Joomla Extension - kubik-rubik.de - CSRF in frontend moderation tasks in EBR - Easybook Reloaded extension 6.1.0.0-6.1.1.0 - The frontend remove and publish tasks did not check a request token. This allowed an attacker to delete, publish or unpublish entries by getting a logged-in moderator to open a crafted link. Fixed in version 6.1.1.1.",
+  "severity": [
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:A/VC:N/VI:L/VA:L/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154710"
+    },
+    {
+      "type": "WEB",
+      "url": "https://kubik-rubik.de/ebr-easybook-reloaded"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-352"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-22T12:19:20Z"
+  }
+}

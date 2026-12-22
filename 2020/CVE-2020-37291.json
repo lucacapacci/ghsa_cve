@@ -1,0 +1,60 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-vc7g-7mjh-6m2p",
+  "modified": "2026-12-22T12:30:34Z",
+  "published": "2026-12-22T12:30:33Z",
+  "aliases": [
+    "CVE-2020-37291"
+  ],
+  "details": "json-merge-patch before 1.0.1 contains a prototype pollution vulnerability in the apply() function in lib/apply.js that fails to exclude the __proto__ key. Attackers controlling a JSON Merge Patch document, such as an HTTP PATCH body, can inject Object.prototype properties to cause denial of service or bypass application logic.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:L/A:L"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:L/VA:L/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2020-37291"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/418sec/json-merge-patch/pull/1"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/pierreinglebert/json-merge-patch/pull/16"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/pierreinglebert/json-merge-patch/commit/f34055032a9434e33bd8d5ce44822b0cc0710e1b"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/pierreinglebert/json-merge-patch/blob/v1.0.0/lib/apply.js#L15-L26"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/pierreinglebert/json-merge-patch/releases/tag/v1.0.1"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/json-merge-patch-before-1.0.1-prototype-pollution-via-apply-function"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-1321"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-22T11:18:26Z"
+  }
+}

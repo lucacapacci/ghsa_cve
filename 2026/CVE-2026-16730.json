@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-77qf-9j4m-ph58",
-  "modified": "2026-09-10T18:31:20Z",
+  "modified": "2026-12-22T09:31:25Z",
   "published": "2026-07-24T12:30:53Z",
   "aliases": [
     "CVE-2026-16730"
@@ -22,6 +22,10 @@
     {
       "type": "WEB",
       "url": "https://github.com/bus1/dbus-broker/issues/435"
+    },
+    {
+      "type": "WEB",
+      "url": "https://access.redhat.com/errata/RHSA-2026:120870"
     },
     {
       "type": "WEB",

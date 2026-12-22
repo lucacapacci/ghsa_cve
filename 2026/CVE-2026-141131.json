@@ -1,0 +1,48 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-f39f-c9v2-cj47",
+  "modified": "2026-12-22T09:31:35Z",
+  "published": "2026-12-22T09:31:34Z",
+  "aliases": [
+    "CVE-2026-141131"
+  ],
+  "details": "Allocation of Resources Without Limits or Throttling vulnerability in hackney_conn and hackney_altsvc in benoitc hackney allows an HTTP/2 server to exhaust the memory of the client node via a response with repeated Alt-Svc header fields.\n\nhackney starts the h2 connection without max_header_list_size, so the decoded header list of an HTTP/2 response has no limit. A header block that adds one alt-svc field to the HPACK dynamic table and then references it many times decodes to megabytes of field values from a few kilobytes on the wire. hackney_altsvc:parse_and_cache/3 runs in the connection process on every response, with default options. It joins all Alt-Svc values into one binary, with a copy of the joined tail for each field, and then trims, lower-cases and parses the whole value. One such response makes the client use gigabytes of memory, and the operating system can stop the node.\n\nThis issue affects hackney: from 4.0.0 before 4.14.0.",
+  "severity": [
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141131"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/benoitc/hackney/commit/511bbef4fb630c75550ad9d1b847b6641cbc6c5e"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/benoitc/hackney/commit/a07a1dc4d006bc8d28f93eac6c85ae4bfc55f2b8"
+    },
+    {
+      "type": "WEB",
+      "url": "https://cna.erlef.org/cves/CVE-2026-141131.html"
+    },
+    {
+      "type": "WEB",
+      "url": "https://osv.dev/vulnerability/EEF-CVE-2026-141131"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-770"
+    ],
+    "severity": "HIGH",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-22T08:19:01Z"
+  }
+}

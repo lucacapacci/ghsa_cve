@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-26wh-vh4m-wfpq",
+  "modified": "2026-12-22T09:31:33Z",
+  "published": "2026-12-22T09:31:33Z",
+  "aliases": [
+    "CVE-2026-155497"
+  ],
+  "details": "Missing Authorization vulnerability in Hallo Welt! GmbH BlueSpice (Extension:BlueSpiceExpiry). The tasks of the API module bs-expiry-tasks identify pages and expiry entries by numeric ids, which the per-page permission check of the task API base class does not resolve, and the tasks do not check the permissions on the target page themselves. A user with read access to the wiki can read the expiry date and comment of any page, including pages in namespaces the user is not allowed to read. A user with the right to set expiry dates can change, overwrite or delete the expiry entry of any page. On wikis that grant these rights to anonymous users, no account is needed.\n\nThis issue affects BlueSpice pro and farm: from 5 through 5.1.12 and from 5.2 through 5.2.8.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:L/A:N"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:L/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155497"
+    },
+    {
+      "type": "WEB",
+      "url": "https://en.wiki.bluespice.com/wiki/Security:Security_Advisories/BSSA-2026-12"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-862"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-22T07:18:18Z"
+  }
+}

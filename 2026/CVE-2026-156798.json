@@ -1,0 +1,62 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-89m5-q328-7jg8",
+  "modified": "2026-12-22T09:31:37Z",
+  "published": "2026-12-22T09:31:36Z",
+  "aliases": [
+    "CVE-2026-156798"
+  ],
+  "details": "A vulnerability was identified in GCPAAS DataRoom 3.0.0/3.5.0. This affects the function TokenService.createToken of the file application-base.yml of the component JWT Signing Key Handler. Such manipulation of the argument dataroom.jwt.secret leads to use of hard-coded cryptographic key\n . The attack may be performed from remote. The name of the patch is 997279df09a7d3e36eab53e5bf7687f48ec305d5. Applying a patch is advised to resolve this issue.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156798"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/gcpaas/DataRoom/pull/27"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/gcpaas/DataRoom/commit/997279df09a7d3e36eab53e5bf7687f48ec305d5"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/gcpaas/DataRoom"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/cve/CVE-2026-156798"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/submit/1146627"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/vuln/462729"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/vuln/462729/cti"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-22T08:19:03Z"
+  }
+}
