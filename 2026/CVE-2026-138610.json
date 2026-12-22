@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-m25f-c2vr-53fg",
+  "modified": "2026-12-22T03:31:28Z",
+  "published": "2026-12-22T03:31:27Z",
+  "aliases": [
+    "CVE-2026-138610"
+  ],
+  "details": "An arbitrary file read vulnerability in the resource-serving servlets of openEQUELLA before 2026.2.0 allows unauthenticated remote attackers to read any file accessible to the openEQUELLA service account, including database credentials and filestore contents. The attack uses a request path containing an absolute URL, such as a file: URL, sent to the /p/r/ resource endpoint or the /icons/ endpoint.",
+  "severity": [
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "WEB",
+      "url": "https://github.com/openequella/openEQUELLA/security/advisories/GHSA-rh4q-96rx-w55f"
+    },
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138610"
+    },
+    {
+      "type": "WEB",
+      "url": "https://openequella.github.io/guides"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-36"
+    ],
+    "severity": "HIGH",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-22T01:18:07Z"
+  }
+}

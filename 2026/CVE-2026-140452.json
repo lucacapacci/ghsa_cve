@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-h3gx-7rc4-r43m",
+  "modified": "2026-12-22T06:31:26Z",
+  "published": "2026-12-22T06:31:26Z",
+  "aliases": [
+    "CVE-2026-140452"
+  ],
+  "details": "External Control of File Name Vulnerability in Hitachi Replication Manager.\n\nThis issue affects Hitachi Replication Manager: before 9.0.3-00.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:H/A:H"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140452"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.hitachi.com/products/it/software/security/info/vuls/hitachi-sec-2026-1151/index.html"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-73"
+    ],
+    "severity": "CRITICAL",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-22T06:19:37Z"
+  }
+}

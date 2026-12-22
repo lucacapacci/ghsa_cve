@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-rgmg-f2fv-4p5h",
-  "modified": "2026-12-02T00:31:35Z",
+  "modified": "2026-12-22T03:31:13Z",
   "published": "2026-12-02T00:31:35Z",
   "aliases": [
     "CVE-2026-138115"

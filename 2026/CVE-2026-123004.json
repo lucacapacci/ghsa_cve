@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-8x78-pjcp-q2pj",
-  "modified": "2026-12-11T03:30:30Z",
+  "modified": "2026-12-22T03:31:16Z",
   "published": "2026-12-11T03:30:29Z",
   "aliases": [
     "CVE-2026-123004"
@@ -38,6 +38,10 @@
     {
       "type": "WEB",
       "url": "https://www.cyberpower.com/content/support/product-security-advisory"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.cyberpowersystems.com/product/software/power-panel-business-software/power-panel-business/powerpanel-business-windows"
     }
   ],
   "database_specific": {

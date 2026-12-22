@@ -1,0 +1,29 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-gw9m-h492-q795",
+  "modified": "2026-12-22T06:31:29Z",
+  "published": "2026-12-22T06:31:29Z",
+  "aliases": [
+    "CVE-2026-97216"
+  ],
+  "details": "The MStore API  WordPress plugin before 4.22.1 does not verify that the WooCommerce order targeted by a delivery-assignment request belongs to the requesting vendor, allowing any authenticated marketplace vendor to reassign the delivery driver of, and force the delivery status on, any order in the store, including orders that contain none of their products.",
+  "severity": [],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-97216"
+    },
+    {
+      "type": "WEB",
+      "url": "https://wpscan.com/vulnerability/895d77de-c2df-43c7-92dc-291fdd93449f"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [],
+    "severity": null,
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-22T06:19:43Z"
+  }
+}

@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-qp72-96p2-g644",
-  "modified": "2022-07-21T21:36:55Z",
+  "modified": "2026-12-22T01:01:35Z",
   "published": "2022-07-12T00:00:58Z",
   "aliases": [
     "CVE-2022-31558"
@@ -43,6 +43,10 @@
     {
       "type": "WEB",
       "url": "https://github.com/tooxie/shiva-server/issues/189"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/pypa/advisory-database/tree/main/vulns/shiva/PYSEC-2026-541.yaml"
     },
     {
       "type": "PACKAGE",

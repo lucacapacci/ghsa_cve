@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-58h8-44mg-r43x",
-  "modified": "2024-09-20T16:54:33Z",
+  "modified": "2026-12-22T00:54:24Z",
   "published": "2022-05-05T00:29:00Z",
   "aliases": [
     "CVE-2013-4409"
@@ -75,6 +75,25 @@
           ]
         }
       ]
+    },
+    {
+      "package": {
+        "ecosystem": "PyPI",
+        "name": "reviewboard"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1.7.15"
+            }
+          ]
+        }
+      ]
     }
   ],
   "references": [
@@ -105,6 +124,10 @@
     {
       "type": "WEB",
       "url": "https://github.com/pypa/advisory-database/tree/main/vulns/djblets/PYSEC-2019-175.yaml"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/pypa/advisory-database/tree/main/vulns/reviewboard/PYSEC-2026-524.yaml"
     },
     {
       "type": "WEB",

@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-gcxg-m83r-2vwm",
+  "modified": "2026-12-22T06:31:29Z",
+  "published": "2026-12-22T06:31:29Z",
+  "aliases": [
+    "CVE-2026-86571"
+  ],
+  "details": "Integer Overflow Vulnerability in Hitachi Volume Replication Driver for Linux.\n\nThis issue affects Hitachi Volume Replication Driver for Linux: from 01-01 before 01-03.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:L/I:H/A:H"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-86571"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.hitachi.com/products/it/software/security/info/vuls/hitachi-sec-2026-159/index.html"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-190"
+    ],
+    "severity": "HIGH",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-22T06:19:40Z"
+  }
+}

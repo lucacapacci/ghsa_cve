@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-8fxr-qfr9-p34w",
-  "modified": "2023-11-01T06:09:57Z",
+  "modified": "2026-12-22T00:59:17Z",
   "published": "2023-10-02T20:39:20Z",
   "aliases": [
     "CVE-2023-43654"
@@ -47,6 +47,10 @@
     {
       "type": "WEB",
       "url": "https://github.com/pytorch/serve/pull/2534"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/pypa/advisory-database/tree/main/vulns/torchserve/PYSEC-2026-553.yaml"
     },
     {
       "type": "PACKAGE",

@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-fppx-r23h-242j",
+  "modified": "2026-12-22T06:31:26Z",
+  "published": "2026-12-22T06:31:26Z",
+  "aliases": [
+    "CVE-2026-135764"
+  ],
+  "details": "Uncontrolled Search Path Element Vulnerability in COBOL2002 Developer Professional(64).\n\n\nThis issue affects COBOL2002 Developer Professional(64): from 04-41 before 05-10-02.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:L/AC:L/PR:L/UI:R/S:U/C:H/I:H/A:H"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-135764"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.hitachi.com/products/it/software/security/info/vuls/hitachi-sec-2026-1163/index.html"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-427"
+    ],
+    "severity": "HIGH",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-22T06:19:36Z"
+  }
+}
