@@ -1,0 +1,41 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-6x3f-4v9v-jmf8",
+  "modified": "2026-12-22T15:34:33Z",
+  "published": "2026-12-22T15:34:33Z",
+  "aliases": [
+    "CVE-2026-157489"
+  ],
+  "details": "In the Linux kernel, the following vulnerability has been resolved:\n\next4: fix WARNING in ext4_journalled_invalidate_folio\n\nCall the ext4_wait_for_tail_page_commit() helper before\next4_truncate_failed_write() from ext4_journalled_write_end(),\nwhich avoids invalidating the folio while it is being committed.",
+  "severity": [],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-157489"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/263f338d312a7a57ce50591142e743e5782c628f"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/3dd6ba441aaa62a9d0db847be2e189f11bc9c9eb"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/deea1d0bc8b8d192afb15b8b63a1e6f1b8d04954"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/f15a81d58cbd5e74200aaae327f03b298544bd23"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [],
+    "severity": null,
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-22T14:20:50Z"
+  }
+}

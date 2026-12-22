@@ -1,0 +1,60 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-94gv-693f-rqwr",
+  "modified": "2026-12-22T18:32:31Z",
+  "published": "2026-12-22T18:32:31Z",
+  "aliases": [
+    "CVE-2026-157915"
+  ],
+  "details": "Ikaros 1.2.1 before 1.2.7 contains a missing authentication vulnerability in the Subsonic-compatible /rest/** API because DefaultSubsonicService.authenticate() accepts any credentials. Unauthenticated attackers can call getArtists, search, stream, and getCoverArt to download the media library, or createPlaylist and deletePlaylist as the administrator.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:L/A:N"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:L/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "WEB",
+      "url": "https://github.com/ikaros-dev/ikaros/security/advisories/GHSA-3r9c-8pcx-4j9m"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/ikaros-dev/ikaros/security/advisories/GHSA-qwx7-wrrw-j2c9"
+    },
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-157915"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/ikaros-dev/ikaros/commit/d02c23675b2ca718d5d127f8ade75859088c831b"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/ikaros-dev/ikaros/blob/v1.2.6/server/src/main/java/run/ikaros/server/core/subsonic/service/impl/DefaultSubsonicService.java#L101-L106"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/ikaros-dev/ikaros/releases/tag/v1.2.7"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/ikaros-1.2.1-before-1.2.7-missing-authentication-on-subsonic-rest-api"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-306"
+    ],
+    "severity": "HIGH",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-22T16:24:17Z"
+  }
+}

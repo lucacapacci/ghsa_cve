@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-35wp-8q6f-5p5m",
-  "modified": "2026-12-01T03:31:14Z",
+  "modified": "2026-12-22T18:31:21Z",
   "published": "2026-12-01T03:31:14Z",
   "aliases": [
     "CVE-2026-140063"
@@ -18,6 +18,10 @@
     {
       "type": "ADVISORY",
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140063"
+    },
+    {
+      "type": "WEB",
+      "url": "https://access.redhat.com/errata/RHSA-2026:112750"
     },
     {
       "type": "WEB",

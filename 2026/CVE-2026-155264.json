@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-4gmp-379f-mqgh",
+  "modified": "2026-12-22T18:32:47Z",
+  "published": "2026-12-22T18:32:47Z",
+  "aliases": [
+    "CVE-2026-155264"
+  ],
+  "details": "Tanium addressed an unauthorized code execution vulnerability in Reveal.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155264"
+    },
+    {
+      "type": "WEB",
+      "url": "https://security.tanium.com/TAN-2026-211"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-78"
+    ],
+    "severity": "HIGH",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-22T17:18:54Z"
+  }
+}

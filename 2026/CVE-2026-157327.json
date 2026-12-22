@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-6g6q-78fw-xjw2",
+  "modified": "2026-12-22T15:33:56Z",
+  "published": "2026-12-22T15:33:55Z",
+  "aliases": [
+    "CVE-2026-157327"
+  ],
+  "details": "Peafowl before commit dedf264 contains a stack-based buffer overflow in check_quic5() in src/inspectors/quic5.c that allows remote attackers to overwrite stack memory via unchecked QUIC connection ID lengths. Attackers can send a QUIC long header packet with a connection ID length above 20 through inspected traffic to overflow dst_conn_id or src_conn_id and crash the process.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-157327"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/DanieleDeSensi/peafowl/pull/48"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/DanieleDeSensi/peafowl/commit/9a8f090387be617bc82a2451f6ae72a251c68aab"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/DanieleDeSensi/peafowl/commit/dedf26446fd8f700e7dd407b6210e6737dea4302"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/DanieleDeSensi/peafowl/blob/7c22c40b22a9564ee76764d335dfbd4fa394abcc/src/inspectors/quic5.c#L417-L427"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/peafowl-before-commit-dedf264-stack-buffer-overflow-via-check-quic5-connection-id-length"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-121"
+    ],
+    "severity": "HIGH",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-22T14:20:32Z"
+  }
+}

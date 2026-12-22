@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-7jqx-q3rm-vfpr",
+  "modified": "2026-12-22T15:33:55Z",
+  "published": "2026-12-22T15:33:54Z",
+  "aliases": [
+    "CVE-2026-157316"
+  ],
+  "details": "Leemons through 1.23.0 contains a server-side request forgery vulnerability that allows any authenticated user to make the server issue HTTP requests by supplying a URL string in the file field of leebrary asset creation. Attackers can send POST requests to /api/v1/leebrary/assets with media-files assets whose unvalidated file value is fetched via got() in uploadFromUrl(), reaching internal services, host-local ports, or cloud instance metadata endpoints.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:N/I:L/A:N"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:N/VI:L/VA:N/SC:N/SI:L/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-157316"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/leemonade/leemons/issues/756"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/leemonade/leemons/blob/1.23.0/plugins/leemons-plugin-leebrary/backend/core/assets/add/handleFileUpload.js#L20-L33"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/leemonade/leemons/blob/1.23.0/plugins/leemons-plugin-leebrary/backend/core/files/upload/download.js#L16-L20"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/leemonade/leemons/blob/1.23.0/plugins/leemons-plugin-leebrary/backend/core/files/upload/getRemoteContentType.js#L11"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/leemons-through-1.23.0-ssrf-via-leebrary-asset-file-field"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-918"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-22T14:20:25Z"
+  }
+}

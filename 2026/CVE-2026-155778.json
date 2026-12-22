@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-742m-wgmf-j6qw",
+  "modified": "2026-12-22T18:32:56Z",
+  "published": "2026-12-22T18:32:56Z",
+  "aliases": [
+    "CVE-2026-155778"
+  ],
+  "details": "Tanium addressed an improper input validation vulnerability in Driver.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:L/AC:H/PR:N/UI:R/S:U/C:L/I:N/A:L"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155778"
+    },
+    {
+      "type": "WEB",
+      "url": "https://security.tanium.com/TAN-2026-175"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-125"
+    ],
+    "severity": "LOW",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-22T17:19:01Z"
+  }
+}

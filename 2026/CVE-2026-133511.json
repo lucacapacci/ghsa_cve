@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-q82c-xmpp-hmmr",
+  "modified": "2026-12-22T18:33:02Z",
+  "published": "2026-12-22T18:33:02Z",
+  "aliases": [
+    "CVE-2026-133511"
+  ],
+  "details": "The Affinity by Canva app before 3.3.4 did not properly validate the layer count when parsing PSD files, leading to a NULL pointer dereference. A threat actor could craft a PSD file that, when opened by a user in Affinity, could result in an application crash.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:L/AC:H/PR:N/UI:R/S:U/C:N/I:N/A:L"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133511"
+    },
+    {
+      "type": "WEB",
+      "url": "https://trust.canva.com/?tcuUid=22ceca77-1c31-4cff-a8fa-5ee3ebc199b3"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-476"
+    ],
+    "severity": "LOW",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-22T18:19:28Z"
+  }
+}

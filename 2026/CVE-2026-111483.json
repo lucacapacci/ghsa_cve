@@ -1,13 +1,18 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-3wwf-vhqx-pj38",
-  "modified": "2026-12-20T21:31:21Z",
+  "modified": "2026-12-22T15:31:51Z",
   "published": "2026-12-20T21:31:21Z",
   "aliases": [
     "CVE-2026-111483"
   ],
   "details": "curl built with GnuTLS, `--cert-status` (`CURLOPT_SSL_VERIFYSTATUS`) only\nchecks that some stapled OCSP response was received. It no longer checks the\nresponse status or the certificate status inside it. A server presenting a\nrevoked certificate can staple a bogus, unsigned 5-byte OCSP response and curl\ncompletes the transfer.",
-  "severity": [],
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
+    }
+  ],
   "affected": [],
   "references": [
     {
@@ -28,8 +33,10 @@
     }
   ],
   "database_specific": {
-    "cwe_ids": [],
-    "severity": null,
+    "cwe_ids": [
+      "CWE-295"
+    ],
+    "severity": "HIGH",
     "github_reviewed": false,
     "github_reviewed_at": null,
     "nvd_published_at": "2026-12-20T20:20:32Z"

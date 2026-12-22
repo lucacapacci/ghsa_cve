@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-2vg4-9m8q-g67r",
+  "modified": "2026-12-22T18:32:43Z",
+  "published": "2026-12-22T18:32:43Z",
+  "aliases": [
+    "CVE-2026-154613"
+  ],
+  "details": "Tanium addressed an improper link resolution before file access vulnerability in the Tanium Default Content.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:L/AC:L/PR:L/UI:R/S:U/C:H/I:N/A:N"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154613"
+    },
+    {
+      "type": "WEB",
+      "url": "https://security.tanium.com/TAN-2026-209"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-59"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-22T17:18:50Z"
+  }
+}

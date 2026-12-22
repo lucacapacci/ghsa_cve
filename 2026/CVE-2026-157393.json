@@ -1,0 +1,33 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-4gpq-322p-93xq",
+  "modified": "2026-12-22T15:34:09Z",
+  "published": "2026-12-22T15:34:09Z",
+  "aliases": [
+    "CVE-2026-157393"
+  ],
+  "details": "In the Linux kernel, the following vulnerability has been resolved:\n\ndrm/amdgpu: keep the commit padding when re-emitting submissions\n\nRe-emitted submissions are written back to back without the padding\namdgpu_ring_commit() added. Pad each one again, as commit did, since\nsome IPs like VCN require every submission to keep that alignment.\n\n(cherry picked from commit 4d5b42281bf89f334c640e0d7edbb3313d44bb8c)",
+  "severity": [],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-157393"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/4da6437456f0ccefba9a2dea98ec25a72372eaea"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/8445b9b5334e49236ca55496e4989197e543cdee"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [],
+    "severity": null,
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-22T14:20:39Z"
+  }
+}

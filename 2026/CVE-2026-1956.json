@@ -1,0 +1,44 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-7wg8-x5gj-qg43",
+  "modified": "2026-12-22T18:32:34Z",
+  "published": "2026-12-22T18:32:34Z",
+  "aliases": [
+    "CVE-2026-1956"
+  ],
+  "details": "Novalys Visual Guard before 2024.9 grants the database role vg_BasicAccess, which is intended to provide basic access for application users, full create, read, update and delete (CRUD) permissions on sensitive tables of the Visual Guard repository database, including dbo.vg_Credentials and dbo.vg_UserProfileValues. In deployments where applications access the repository database directly (Basic Mode), any database user with this role can read the password hashes of all users and modify or delete the credentials and profile data of other users, which allows privilege escalation. Because the Data field of dbo.vg_Credentials is deserialized by the Visual Guard application, this write access can also be used to exploit CVE-2026-1955. Version 2024.9 removes direct table access, but the stored procedures that replace it do not restrict users to their own records, so a residual risk remains.",
+  "severity": [
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:P/PR:L/UI:N/VC:H/VI:H/VA:H/SC:L/SI:H/SA:H/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-1956"
+    },
+    {
+      "type": "WEB",
+      "url": "https://docs.visual-guard.com/docs/visualguard/database-roles/vg_basicaccess"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.schutzwerk.com/en/blog/schutzwerk-sa-2026-002"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.visual-guard.com/EN/business-application-security/visual-guard-architecture.html"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-732"
+    ],
+    "severity": "HIGH",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-22T16:24:24Z"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-6xwm-mq34-7j78",
+  "modified": "2026-12-22T18:33:13Z",
+  "published": "2026-12-22T18:33:12Z",
+  "aliases": [
+    "CVE-2026-156450"
+  ],
+  "details": "The AuthWIFI interface of Yealink CTP25 lacks sufficient input validation. An actor with valid administrator credentials and access to the web management interface may achieve command execution under the context of the system service account, retrieve sensitive status information, and access local services. Further privilege escalation may also be possible.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:A/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156450"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.yealink.com/en/trust-center/security-bulletins/authenticated-improper-input-validation-vulnerability-on-the-authwifi-interface-of-yealink-ctp25"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-20"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-22T18:19:42Z"
+  }
+}

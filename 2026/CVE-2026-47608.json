@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-35pf-ph44-g7fv",
+  "modified": "2026-12-22T15:35:24Z",
+  "published": "2026-12-22T15:35:24Z",
+  "aliases": [
+    "CVE-2026-47608"
+  ],
+  "details": "NVIDIA UFM Enterprise for InfiniBand platforms contains a vulnerability in the SHARP_AM component, where a user on the compute node could cause memory corruption by sending crafted messages. A successful exploit of this vulnerability might lead to data tampering and code execution.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:A/AC:H/PR:L/UI:N/S:C/C:H/I:H/A:H"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-47608"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/NVIDIA/product-security/tree/main/2026/5864"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.cve.org/CVERecord?id=CVE-2026-47608"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-122"
+    ],
+    "severity": "HIGH",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-22T14:21:17Z"
+  }
+}

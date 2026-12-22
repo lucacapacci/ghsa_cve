@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-6j8f-246w-x4v4",
+  "modified": "2026-12-22T15:33:54Z",
+  "published": "2026-12-22T15:33:54Z",
+  "aliases": [
+    "CVE-2026-157313"
+  ],
+  "details": "Proxmox VE spiceterm before 3.4.3 contains a heap out-of-bounds read vulnerability in vmc_write() that allows users with VM.Console permission to leak host memory via oversized clipboard messages. Attackers can send a VD_AGENT_CLIPBOARD message declaring a larger size than it carries, causing root-run spiceterm to copy heap memory to the console pty and echo it back.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:L/I:N/A:L"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:L/VI:N/VA:L/SC:L/SI:N/SA:L/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-157313"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.proxmox.com/?p=spiceterm.git;a=blob;f=src/input.c;hb=a9c0304fa79204b0b3656a1595e947ccfce5bcb1#l623"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.proxmox.com/?p=spiceterm.git;a=commit;h=049834f883599840991371369ccb8785175603de"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.proxmox.com/?p=spiceterm.git;a=commit;h=e67ba3d9c8dd4e178f3c372665f53440c0c9eb0c"
+    },
+    {
+      "type": "WEB",
+      "url": "https://johnjean.io/advisories/proxmox-ve-hypervisor-takeover-from-console"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/proxmox-ve-spiceterm-before-3.4.3-heap-out-of-bounds-read-via-vd-agent-clipboard"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-125"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-22T14:20:25Z"
+  }
+}

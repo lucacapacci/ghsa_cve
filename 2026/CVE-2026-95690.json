@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-g3cx-p9rc-jf32",
-  "modified": "2026-11-18T15:34:28Z",
+  "modified": "2026-12-22T15:31:29Z",
   "published": "2026-11-18T12:31:35Z",
   "aliases": [
     "CVE-2026-95690"
@@ -26,6 +26,22 @@
     {
       "type": "WEB",
       "url": "https://github.com/openssl/openssl/pull/33729"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/openssl/openssl/commit/a454220a11d2deafca7acef43f529712a96e73ee"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/openssl/openssl/commit/de6eb6beefb24aa4d2b61c75f48466d9de074e02"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/openssl/openssl/commit/efa1372d949a1ceb61063aa4cd9fb89caeca1257"
+    },
+    {
+      "type": "WEB",
+      "url": "https://openssl-library.org/news/secadv/20261222.txt"
     }
   ],
   "database_specific": {

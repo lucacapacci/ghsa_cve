@@ -1,0 +1,37 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-92g5-ghw7-cw23",
+  "modified": "2026-12-22T15:35:04Z",
+  "published": "2026-12-22T15:35:03Z",
+  "aliases": [
+    "CVE-2026-157610"
+  ],
+  "details": "In the Linux kernel, the following vulnerability has been resolved:\n\nspi: virtio: fix DMA alignment\n\nThe 'result' field is used for DMA_FROM_DEVICE operations but can share\na cacheline with its neighbors, which are instead written by the CPU.\nOn non-cache-coherent platforms where ARCH_DMA_MINALIGN is larger than\nL1_CACHE_BYTES (e.g.: arm64, where they respectively are 128 and 64),\nthis can lead to data corruption on 'completion'.\n\nEnsure 'result' is placed in his own cacheline. The ____cacheline_aligned\nmarker on 'transfer_head', which is only used for DMA_TO_DEVICE\noperations, can now safely be dropped.",
+  "severity": [],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-157610"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/9469d9ebd3452faddf88d29bca6557a211130e4f"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/a094b355733a15c76528a699d3b3e9127b32c6f3"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/d59338d3f934033afa4c1ef9c28041eedae7aceb"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [],
+    "severity": null,
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-22T14:21:05Z"
+  }
+}

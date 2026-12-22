@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-66p5-362c-v6c8",
+  "modified": "2026-12-22T15:32:59Z",
+  "published": "2026-12-22T15:32:58Z",
+  "aliases": [
+    "CVE-2026-146291"
+  ],
+  "details": "In the Linux kernel, the following vulnerability has been resolved:\n\npmdomain: imx8m-blk-ctrl: Remove the power notifier on probe failure\n\nIf devm_of_platform_populate() fails, the probe returns leaving the\npower notifier registered on the bus power domain, while the memory\nholding it is released. Remove it.",
+  "severity": [],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146291"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/4cec4c77114b5b4b68853da4b183b15ec882a074"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/4ea9ccc93ed7c3e220541a668da49d2d3c4c9a04"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/8e0091f0ca013ec027a321d6727023587e3abad6"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/9468ddbb117217a66b9bc63325e123bf3f8daefc"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/95d45d1436f39781dcf797322bbac604cebe7495"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [],
+    "severity": null,
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-22T14:19:35Z"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-48mm-3qx4-p2m9",
+  "modified": "2026-12-22T15:32:51Z",
+  "published": "2026-12-22T15:32:50Z",
+  "aliases": [
+    "CVE-2026-146254"
+  ],
+  "details": "In the Linux kernel, the following vulnerability has been resolved:\n\nsched_ext: Don't enable or disable a task being forked on class changes\n\nA new task is visible by PID before scx_post_fork() runs and stays in\nSCX_TASK_INIT until then. If another task moves it to or off the ext\nclass with sched_setscheduler() in that window, switching_to_scx()\nenables it or switched_from_scx() disables it, and scx_post_fork() then\nmakes its own transition. ops.enable() runs twice, or ops.disable() runs\nfor a task that was never enabled, and the state check warns:\n\n  [    8.241338] sched_ext: Invalid task state transition 0x4000000 -> 0x8000000 for scxfk[266]\n\nLeave such a task to scx_post_fork() in both callbacks, and make\nscx_post_fork() set READY and check the class under the rq lock that\nthe callbacks hold.",
+  "severity": [],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146254"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/1835dc395c1de887cc876beec84f4adf054eb74f"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/8c8dc4ec717f2ec7cb883b691f67c715e7d2b02a"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/f7aafac81bd5dcc1c4e950b9c292671a94d55848"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [],
+    "severity": null,
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-22T14:19:31Z"
+  }
+}

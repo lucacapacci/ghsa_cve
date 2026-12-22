@@ -1,0 +1,38 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-87m2-8g6c-c7vh",
+  "modified": "2026-12-22T18:33:09Z",
+  "published": "2026-12-22T18:33:09Z",
+  "aliases": [
+    "CVE-2026-155099"
+  ],
+  "details": "A memory-safety weakness in a third-party Java runtime bundled with Ops Manager may be reachable through Base64 decoding of input supplied by an unauthenticated party over the network, on certain CPU hardware. No effect on the confidentiality, integrity, or availability of Ops Manager has been shown, and no released Ops Manager version has been confirmed to include an affected runtime.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:N"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:N/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155099"
+    },
+    {
+      "type": "WEB",
+      "url": "https://jira.mongodb.org/browse/CLOUDP-480719"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [],
+    "severity": "LOW",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-22T18:19:38Z"
+  }
+}

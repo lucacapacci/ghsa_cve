@@ -1,13 +1,13 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-ghwc-95x2-682j",
-  "modified": "2026-06-18T20:07:53Z",
+  "modified": "2026-12-22T16:42:29Z",
   "published": "2026-05-20T21:31:32Z",
   "aliases": [
     "CVE-2026-9082"
   ],
   "summary": "Drupal Core has a SQL Injection issue",
-  "details": "Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection') vulnerability in Drupal Drupal core allows SQL Injection.\n\nThis issue affects Drupal core: from 8.9.0 before 10.4.10, from 10.5.0 before 10.5.10, from 10.6.0 before 10.6.9, from 11.0.0 before 11.1.10, from 11.2.0 before 11.2.12, from 11.3.0 before 11.3.10.",
+  "details": "Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection') vulnerability in Drupal Drupal core allows SQL Injection.\n\nThis SQL injection vulnerability only affects sites using PostgreSQL.\n\nThis issue affects Drupal core: from 8.9.0 before 10.4.10, from 10.5.0 before 10.5.10, from 10.6.0 before 10.6.9, from 11.0.0 before 11.1.10, from 11.2.0 before 11.2.12, from 11.3.0 before 11.3.10.",
   "severity": [
     {
       "type": "CVSS_V3",
@@ -138,6 +138,10 @@
     {
       "type": "PACKAGE",
       "url": "https://github.com/drupal/core"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-9082"
     },
     {
       "type": "WEB",

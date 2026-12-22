@@ -1,0 +1,60 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-2h2x-6fw8-7333",
+  "modified": "2026-12-22T18:32:22Z",
+  "published": "2026-12-22T18:32:21Z",
+  "aliases": [
+    "CVE-2020-37294"
+  ],
+  "details": "libparistraceroute 0.93 before 0.94 contains a stack-based buffer overflow in whois_query() in whois.c that lets attackers write past a 1000-byte stack buffer by sending a WHOIS reply line without a newline. Attackers answering the TCP port 43 WHOIS query sent by paris-traceroute with -A can send an overlong reply to crash it or corrupt its control flow.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:H"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:P/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2020-37294"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/libparistraceroute/libparistraceroute/issues/33"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/libparistraceroute/libparistraceroute/pull/41"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/libparistraceroute/libparistraceroute/commit/fcd2e617a9c4ab5654d58ae749e770260fb365e3"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/libparistraceroute/libparistraceroute/blob/v0.93/libparistraceroute/whois.c#L151-L172"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/libparistraceroute/libparistraceroute/releases/tag/v0.94"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/libparistraceroute-0.93-before-0.94-stack-buffer-overflow-via-whois-query"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-121"
+    ],
+    "severity": "HIGH",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-22T16:19:36Z"
+  }
+}

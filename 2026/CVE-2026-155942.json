@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-pv6f-7w2r-qqj7",
+  "modified": "2026-12-22T18:33:10Z",
+  "published": "2026-12-22T18:33:10Z",
+  "aliases": [
+    "CVE-2026-155942"
+  ],
+  "details": "A flaw was found in kuadrant-operator. Improper role aggregation rules within the Operator Lifecycle Manager (OLM) grant namespace-scoped users unintended Role-Based Access Control (RBAC) privileges through custom resources. An authenticated user with limited namespace access can exploit this issue to achieve privilege escalation. This allows the attacker to access resources beyond their assigned scope, including reading sensitive secrets across namespaces.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:N"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155942"
+    },
+    {
+      "type": "WEB",
+      "url": "https://access.redhat.com/security/cve/CVE-2026-155942"
+    },
+    {
+      "type": "WEB",
+      "url": "https://bugzilla.redhat.com/show_bug.cgi?id=2604523"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-266"
+    ],
+    "severity": "HIGH",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-22T18:19:40Z"
+  }
+}

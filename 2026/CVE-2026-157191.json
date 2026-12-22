@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-85w3-j6mv-9g6g",
+  "modified": "2026-12-22T15:32:44Z",
+  "published": "2026-12-22T15:32:44Z",
+  "aliases": [
+    "CVE-2026-157191"
+  ],
+  "details": "Improper Neutralization of Script-Related HTML Tags in a Web Page (Basic XSS) vulnerability in StaxWP BuddyPress Builder for Elementor – BuddyBuilder stax-buddy-builder allows Code Injection.This issue affects BuddyPress Builder for Elementor – BuddyBuilder: from n/a before 1.9.8.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:N/A:N"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-157191"
+    },
+    {
+      "type": "WEB",
+      "url": "https://patchstack.com/database/wordpress/plugin/stax-buddy-builder/vulnerability/wordpress-buddypress-builder-for-elementor-buddybuilder-plugin-1-9-8-content-injection-vulnerability?_s_id=cve"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-80"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-22T13:19:23Z"
+  }
+}

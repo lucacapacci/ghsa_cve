@@ -1,0 +1,60 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-6hfq-j8v7-v7j2",
+  "modified": "2026-12-22T18:32:29Z",
+  "published": "2026-12-22T18:32:28Z",
+  "aliases": [
+    "CVE-2026-157909"
+  ],
+  "details": "Pinry before 2.1.16 contains an information disclosure vulnerability in BoardSerializer.get_cover() that allows unauthenticated or unrelated users to read private pins by omitting filter_private_pin(). Attackers can query the v2 board API endpoints to retrieve the URL, referer, description, image URLs, tags and submitter of private pins placed first on public boards.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "WEB",
+      "url": "https://github.com/pinry/pinry/security/advisories/GHSA-333p-m4pj-f9gq"
+    },
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-157909"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/pinry/pinry/issues/405"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/pinry/pinry/commit/5b4f07e01f0f961a461bbe2890c4530036e0bdec"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/pinry/pinry/blob/v2.1.15/core/serializers.py#L259-L263"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/pinry/pinry/releases/tag/v2.1.16"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/pinry-before-2.1.16-information-disclosure-of-private-pins-via-board-cover-field"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-200"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-22T16:24:14Z"
+  }
+}

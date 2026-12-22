@@ -1,0 +1,33 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-4rmc-v68v-7chw",
+  "modified": "2026-12-22T15:34:23Z",
+  "published": "2026-12-22T15:34:23Z",
+  "aliases": [
+    "CVE-2026-157452"
+  ],
+  "details": "In the Linux kernel, the following vulnerability has been resolved:\n\nALSA: core: seq: Fix race at SNDRV_SEQ_IOCTL_SET_QUEUE_TIMER ioctl\n\nsnd_seq_ioctl_set_queue_timer() for SET_QUEUE_TIMER ioctl closes and\nreopens the timer for the given queue by calling\nsnd_seq_queue_timer_open() and *_close() with its queue ID.\nMeanwhile, when this queue is deleted and another queue is created\nconcurrently, the new queue object may take the very same queue ID\nwith the currently running queue for SET_QUEUE_TIMER ioctl.  Since\nthose are different queue objects, the protection via q->timer_mutex\ndoesn't cover with each other, hence they can collide and may\neventually lead to an unexpected closing of a new queue's timer, which\ncould result in a UAF.\n\nInstead of re-taking the queue from the queue ID, just pass the\ncurrent queue object to snd_seq_queue_timer_open() and *_close(): this\nworks around the race above.",
+  "severity": [],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-157452"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/b247f532f26bcc4a15371cf4946cd57a02470e9e"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/ffe0f6f3e264b2b1893b02b6568d1192833b651d"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [],
+    "severity": null,
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-22T14:20:46Z"
+  }
+}

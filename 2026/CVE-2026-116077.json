@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-g2wr-gw99-w4xx",
-  "modified": "2026-12-22T12:30:36Z",
+  "modified": "2026-12-22T18:32:01Z",
   "published": "2026-12-22T12:30:36Z",
   "aliases": [
     "CVE-2026-116077"
@@ -18,6 +18,10 @@
     {
       "type": "ADVISORY",
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-116077"
+    },
+    {
+      "type": "WEB",
+      "url": "https://access.redhat.com/errata/RHSA-2026:121497"
     },
     {
       "type": "WEB",

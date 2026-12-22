@@ -1,13 +1,18 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-2j4v-fq7j-8q6r",
-  "modified": "2026-12-20T21:31:21Z",
+  "modified": "2026-12-22T15:31:51Z",
   "published": "2026-12-20T21:31:21Z",
   "aliases": [
     "CVE-2026-111484"
   ],
   "details": "When Apple SecTrust handles certificate chain verification during OCSP\nstapling, curl skips its internal check and defers staple evaluation entirely\nto SecTrust. A staple it cannot validate counts as 'no information' and the\nhandshake succeeds. This makes curl wrongly accept a staple with a forged\nsignature, a stale 'good' staple and an 'unknown' staple.",
-  "severity": [],
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
+    }
+  ],
   "affected": [],
   "references": [
     {
@@ -28,8 +33,10 @@
     }
   ],
   "database_specific": {
-    "cwe_ids": [],
-    "severity": null,
+    "cwe_ids": [
+      "CWE-295"
+    ],
+    "severity": "HIGH",
     "github_reviewed": false,
     "github_reviewed_at": null,
     "nvd_published_at": "2026-12-20T20:20:32Z"

@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-2q4g-6qfh-jpvv",
+  "modified": "2026-12-22T15:34:11Z",
+  "published": "2026-12-22T15:34:10Z",
+  "aliases": [
+    "CVE-2026-157396"
+  ],
+  "details": "In the Linux kernel, the following vulnerability has been resolved:\n\ndrm/amdgpu: fix NULL deref in error path\n\nIf we hit the \"error_free_root\" error path, amdgpu_vm_pt_free_root\nis called which will clear vm->root.bo so calling amdgpu_bo_unreserve\nwill crash.\nSince root_bo is a reference to the BO previously installed as\nvm->root.bo, use it.\n\n(cherry picked from commit b03a5b1e3cce7733467d198570e79a4fcfa4cf61)",
+  "severity": [],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-157396"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/098ff4c5263fb9525526980d6ea623d7b13bc810"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/1cdab5cae9965253982c033ef05385e7c5905b00"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/2d0c0b95fb1cb24a6d92708315c45feffd6eff5b"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/677cb870c2be354109597428f9d8651208465877"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/aba87c5ecabc5a92aa795fa7225c1fd404528339"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [],
+    "severity": null,
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-22T14:20:39Z"
+  }
+}

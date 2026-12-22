@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-f82v-jwr5-mffw",
-  "modified": "2026-03-02T16:59:03Z",
+  "modified": "2026-12-22T16:50:15Z",
   "published": "2025-03-21T15:20:12Z",
   "aliases": [
     "CVE-2025-29927"
@@ -110,6 +110,10 @@
       "url": "https://github.com/vercel/next.js/commit/5fd3ae8f8542677c6294f32d18022731eab6fe48"
     },
     {
+      "type": "WEB",
+      "url": "https://csirt.regione.toscana.it/impiego-di-agenti-di-ia-in-campagne-di-compromissione-automatizzate-bl01-261123-csirt-ita"
+    },
+    {
       "type": "PACKAGE",
       "url": "https://github.com/vercel/next.js"
     },
@@ -123,11 +127,23 @@
     },
     {
       "type": "WEB",
+      "url": "https://github.com/vercel/next.js/releases/tag/v14.2.25"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/vercel/next.js/releases/tag/v15.2.3"
+    },
+    {
+      "type": "WEB",
       "url": "https://security.netapp.com/advisory/ntap-20250328-0002"
     },
     {
       "type": "WEB",
       "url": "https://vercel.com/changelog/vercel-firewall-proactively-protects-against-vulnerability-with-middleware"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2025-29927"
     },
     {
       "type": "WEB",

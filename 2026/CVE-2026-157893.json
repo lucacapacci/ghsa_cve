@@ -1,0 +1,64 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-rh8q-r5h9-9c2p",
+  "modified": "2026-12-22T18:32:25Z",
+  "published": "2026-12-22T18:32:24Z",
+  "aliases": [
+    "CVE-2026-157893"
+  ],
+  "details": "Cypht before 2.15.0 contains a server-side request forgery vulnerability that allows authenticated users to make the server connect to internal hosts via the add server handlers. Attackers can supply loopback, private or link-local addresses in new_imap_address, new_smtp_address, port or new_jmap_address to reach cloud metadata services and enumerate open internal ports from returned errors.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:N/A:N"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-157893"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/cypht-org/cypht/pull/2161"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/cypht-org/cypht/commit/e76e7ce8b74f342dde19b6cf02d5cd1b9b0e26a5"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/cypht-org/cypht/blob/v2.14.0/modules/imap/handler_modules.php#L1610-L1611"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/cypht-org/cypht/blob/v2.14.0/modules/imap/handler_modules.php#L1662-L1679"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/cypht-org/cypht/blob/v2.14.0/modules/smtp/modules.php#L487-L501"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/cypht-org/cypht/releases/tag/v2.15.0"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/cypht-before-2.15.0-ssrf-via-imap-smtp-and-jmap-add-server-forms"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-918"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-22T16:24:06Z"
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-7vx2-vh4w-wx52",
+  "modified": "2026-12-22T18:32:28Z",
+  "published": "2026-12-22T18:32:28Z",
+  "aliases": [
+    "CVE-2026-157904"
+  ],
+  "details": "PiGallery2 1.9.3 before 4.0.0 contains an information disclosure vulnerability in GalleryManager.authoriseMetaFile() that checks only parent directory access for metafile requests. Authenticated users, including sharing-link guests, can request the .saved_searches.pg2conf file via the gallery content metafile route to read the owner's saved search names and queries.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:N/A:N"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "WEB",
+      "url": "https://github.com/bpatrik/pigallery2/security/advisories/GHSA-m8qq-qvv8-wr66"
+    },
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-157904"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/bpatrik/pigallery2/commit/55d5d70a8e70c1afc72a4c4a00620654bc9170af"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/bpatrik/pigallery2/blob/3.8.0/src/backend/model/database/GalleryManager.ts#L380-L382"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/bpatrik/pigallery2/blob/3.8.0/src/backend/routes/GalleryRouter.ts#L132-L147"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/bpatrik/pigallery2/releases/tag/4.0.0"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/pigallery2-1.9.3-before-4.0.0-information-disclosure-via-saved-searches-pg2conf-download"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-200"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-22T16:24:11Z"
+  }
+}

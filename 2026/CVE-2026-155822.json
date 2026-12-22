@@ -1,0 +1,48 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-j959-5w9h-fvqh",
+  "modified": "2026-12-22T18:32:57Z",
+  "published": "2026-12-22T18:32:57Z",
+  "aliases": [
+    "CVE-2026-155822"
+  ],
+  "details": "open62541 1.5.0 through 1.5.11 contains a stack-based buffer overflow vulnerability in setHistoricalEvent() in src/server/ua_subscription_event.c, which passes the EventFilter stored in a node's HistoricalEventFilter property to evaluateWhereClause() without the validation applied to monitored item filters. A WhereClause with more than 64 elements writes past the fixed-size operatorResults array on the stack, and out-of-range ElementOperand indices or operand counts read out of bounds. Authenticated attackers with write access to the HistoricalEventFilter property of an event source on a server with event historizing enabled can corrupt server stack memory when the next event is emitted, crashing the server process.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:N/I:L/A:H"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:P/PR:L/UI:N/VC:N/VI:L/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155822"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/open62541/open62541/pull/8638"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/open62541/open62541/commit/0139b283c8d237c072a7b47686f4f03b4dec8c20"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/open62541-1.5.0-1.5.11-stack-based-buffer-overflow-via-historicaleventfilter-evaluation"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-121"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-22T17:19:02Z"
+  }
+}

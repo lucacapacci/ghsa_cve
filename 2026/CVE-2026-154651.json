@@ -1,0 +1,44 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-27r7-7v53-fmc4",
+  "modified": "2026-12-22T18:32:23Z",
+  "published": "2026-12-22T18:32:22Z",
+  "aliases": [
+    "CVE-2026-154651"
+  ],
+  "details": "Joomla Extension - fsvblr - Insecure direct object reference in quiz result access in QuizTools extension 1.0.0-1.5.4 - The result PDF and certificate download tasks and the AJAX result task did not verify that the requested result belongs to the current user, allowing remote users to read quiz results, result PDFs and certificates of other participants. The issue is fixed in version 1.5.5.",
+  "severity": [
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154651"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/fsvblr/quiztools"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/fsvblr/quiztools/releases/tag/1.5.4"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/fsvblr/quiztools/releases/tag/1.5.5"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-639"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-22T16:23:27Z"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-27x7-78g2-hvq7",
+  "modified": "2026-12-22T15:35:22Z",
+  "published": "2026-12-22T15:35:22Z",
+  "aliases": [
+    "CVE-2026-157688"
+  ],
+  "details": "In the Linux kernel, the following vulnerability has been resolved:\n\ntee: qcomtee: user: check the parameter count from the supplicant\n\nThe qcomtee_cb_params_to_args() walks the argument array QTEE asked for and\nindexes the parameter array the supplicant supplied, but it never looks at\nnum_params. A supplicant that answers TEE_IOC_SUPPL_SEND with fewer\nparameters than the request needs makes that walk read past the end of the\nallocation.\n\nTo fix this, reject a response that is too short, the way ureq_select()\nalready does for the receive direction.",
+  "severity": [],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-157688"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/4c204db6ec47eee09debcd16f974f01c95de529a"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/5f1bad1c10cbd008a6b2042cc4cb486f6b2e29e2"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/954ed41d3481020ab716b680ba65b962d1132809"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [],
+    "severity": null,
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-22T14:21:15Z"
+  }
+}

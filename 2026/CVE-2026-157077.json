@@ -1,0 +1,64 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-r249-v37r-43hp",
+  "modified": "2026-12-22T18:33:14Z",
+  "published": "2026-12-22T18:33:13Z",
+  "aliases": [
+    "CVE-2026-157077"
+  ],
+  "details": "A vulnerability was determined in frangoteam FUXA up to 1.3.6. Impacted is the function processValue of the file client/src/app/gauges/controls/html-iframe/html-iframe.component.ts. Executing a manipulation can lead to cross site scripting. The attack can be executed remotely. The vendor confirms, that \"[s]everal reports concerning the same HtmlIframe vulnerability have already been consolidated under this advisory.\" (GHSA-f7r7-rp5w-r8cv)",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:R/S:U/C:N/I:L/A:N"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:P/VC:N/VI:L/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "WEB",
+      "url": "https://github.com/frangoteam/FUXA/security/advisories/GHSA-f7r7-rp5w-r8cv"
+    },
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-157077"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/frangoteam/FUXA"
+    },
+    {
+      "type": "WEB",
+      "url": "https://mcniyfj5bw9b.feishu.cn/wiki/QXtYwxrati1fLTkfroDc7LlTnRc"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/cve/CVE-2026-157077"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/submit/1117424"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/vuln/463007"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/vuln/463007/cti"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-79"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-22T18:19:43Z"
+  }
+}

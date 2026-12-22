@@ -1,13 +1,18 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-92f7-g74r-2qqx",
-  "modified": "2026-12-17T15:33:00Z",
+  "modified": "2026-12-22T15:31:43Z",
   "published": "2026-12-17T15:32:59Z",
   "aliases": [
     "CVE-2026-140134"
   ],
   "details": "In Apache Pinot 1.6.0, a user who could create or update a materialized view could access data derived from a source table without read permission on that table. Apache Pinot 1.6.1 checks source-table read permissions when a view is created or updated and enforces source-table access policies during refresh. Users should upgrade to Apache Pinot 1.6.1 or later.",
-  "severity": [],
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:N"
+    }
+  ],
   "affected": [],
   "references": [
     {
@@ -31,7 +36,7 @@
     "cwe_ids": [
       "CWE-862"
     ],
-    "severity": null,
+    "severity": "MODERATE",
     "github_reviewed": false,
     "github_reviewed_at": null,
     "nvd_published_at": "2026-12-17T15:23:16Z"

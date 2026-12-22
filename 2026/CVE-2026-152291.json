@@ -1,0 +1,44 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-93xv-c5jr-gqw8",
+  "modified": "2026-12-22T15:35:30Z",
+  "published": "2026-12-22T15:35:30Z",
+  "aliases": [
+    "CVE-2026-152291"
+  ],
+  "details": "Reliance on untrusted inputs in a security decision in request signing for launcher sessions in Posit Software, PBC Posit Workbench before 2026.12 allows remote authenticated users to act as another user in that user's RStudio Pro session, including running code, via a request that Workbench signs with a user identity supplied by the client and that is then delivered to the other user's session port.\n\n\n\nNOTE: the signature also covers a date supplied by the client.",
+  "severity": [
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152291"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/rstudio/rstudio/pull/19944"
+    },
+    {
+      "type": "WEB",
+      "url": "https://docs.posit.co/announcements/posts/PSA-2026-0018.html"
+    },
+    {
+      "type": "WEB",
+      "url": "https://trust.posit.co/updates"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-290"
+    ],
+    "severity": "HIGH",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-22T15:18:28Z"
+  }
+}

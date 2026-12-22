@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-jw46-vh3x-946w",
+  "modified": "2026-12-22T18:32:47Z",
+  "published": "2026-12-22T18:32:47Z",
+  "aliases": [
+    "CVE-2026-155231"
+  ],
+  "details": "Tanium addressed an information disclosure vulnerability in Tanium Client and Tanium Server.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:N/A:N"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155231"
+    },
+    {
+      "type": "WEB",
+      "url": "https://security.tanium.com/TAN-2026-172"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-226"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-22T17:18:53Z"
+  }
+}

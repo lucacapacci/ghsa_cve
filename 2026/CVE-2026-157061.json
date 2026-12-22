@@ -1,0 +1,68 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-qm3m-gp5p-xh5f",
+  "modified": "2026-12-22T18:33:00Z",
+  "published": "2026-12-22T18:32:59Z",
+  "aliases": [
+    "CVE-2026-157061"
+  ],
+  "details": "A vulnerability was identified in Domoticz up to 2026.3. This affects the function GetJSonPage of the file main/WebServer.cpp of the component Web JSON API. Such manipulation of the argument param leads to improper authentication. The attack may be performed from remote. The exploit is publicly available and might be used. Upgrading to version 2026.4 mitigates this issue. It is suggested to upgrade the affected component.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:L/A:L"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:L/VA:L/SC:N/SI:N/SA:N/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "WEB",
+      "url": "https://github.com/domoticz/domoticz/security/advisories/GHSA-rx48-rv43-7j9f"
+    },
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-157061"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/QiLiLab/domoticz-2026.3-auth-bypass-rce"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/domoticz/domoticz"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/cve/CVE-2026-157061"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/submit/1114067"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/vuln/462999"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/vuln/462999/cti"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.domoticz.com/2026.4"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-287"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-22T17:19:13Z"
+  }
+}

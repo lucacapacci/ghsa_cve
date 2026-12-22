@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-phv8-w3jc-2g2f",
+  "modified": "2026-12-22T18:33:13Z",
+  "published": "2026-12-22T18:33:12Z",
+  "aliases": [
+    "CVE-2026-156448"
+  ],
+  "details": "The devctlserver service of Yealink MeetingBar A40 performs insufficient validation and escaping on request content. If the built-in wireless access point is enabled and an actor has access to the wireless network and related services, unexpected command execution may occur. Combined with other security issues, privilege escalation and retrieval of device configuration information may be possible. The impact is primarily limited to the coverage area of the wireless access point.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156448"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.yealink.com/en/trust-center/security-bulletins/command-injection-vulnerability-caused-by-insufficient-input-validation-on-yealink-meetingbar-a40"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-78"
+    ],
+    "severity": "HIGH",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-22T18:19:41Z"
+  }
+}

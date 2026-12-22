@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-gw7g-m6j7-48mw",
-  "modified": "2026-12-18T23:17:29Z",
+  "modified": "2026-12-22T16:15:02Z",
   "published": "2026-12-18T23:17:25Z",
   "aliases": [
     "CVE-2026-110737"
@@ -891,12 +891,44 @@
       "url": "https://github.com/vaadin/flow/commit/fe23e030f758985bf7437dea6c63e0cf714e6151"
     },
     {
-      "type": "PACKAGE",
-      "url": "https://github.com/vaadin/flow"
+      "type": "WEB",
+      "url": "https://github.com/vaadin/flow/releases/tag/25.1.19"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/vaadin/flow/releases/tag/25.2.13"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/vaadin/flow/releases/tag/25.3.4"
     },
     {
       "type": "WEB",
       "url": "https://vaadin.com/security/cve-2026-110737"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/vaadin/flow/releases/tag/24.9.29"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/vaadin/flow/releases/tag/24.4.19"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/vaadin/flow/releases/tag/24.10.15"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/vaadin/flow/releases/tag/23.6.16"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/vaadin/flow/releases/tag/2.13.8"
+    },
+    {
+      "type": "PACKAGE",
+      "url": "https://github.com/vaadin/flow"
     }
   ],
   "database_specific": {

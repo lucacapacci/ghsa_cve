@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-fffq-v7hm-3v7h",
+  "modified": "2026-12-22T18:32:39Z",
+  "published": "2026-12-22T18:32:38Z",
+  "aliases": [
+    "CVE-2026-140087"
+  ],
+  "details": "Tanium addressed an improper input validation vulnerability in multiple client extensions.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:L/AC:L/PR:H/UI:N/S:U/C:L/I:N/A:L"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140087"
+    },
+    {
+      "type": "WEB",
+      "url": "https://security.tanium.com/TAN-2026-173"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-125"
+    ],
+    "severity": "LOW",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-22T17:18:45Z"
+  }
+}

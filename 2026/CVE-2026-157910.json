@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-4wfm-6vjp-w9fw",
+  "modified": "2026-12-22T18:32:29Z",
+  "published": "2026-12-22T18:32:29Z",
+  "aliases": [
+    "CVE-2026-157910"
+  ],
+  "details": "Windmill before 1.910.0 contains an authorization bypass vulnerability in update_app_history() that allows authenticated workspace members to resolve other workspaces' apps by supplying an app id without workspace checks. Attackers can send POST requests to the apps history_update endpoint to inject attacker-controlled deployment messages into another workspace's app deployment history.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:L/A:N"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:L/VI:L/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-157910"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/windmill-labs/windmill/commit/eb1fa6ebc5d76ba40b6044794769f5392e9cfe1f"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/windmill-labs/windmill/blob/v1.909.0/backend/windmill-api/src/apps.rs#L1540-L1546"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/windmill-labs/windmill/blob/v1.909.0/backend/windmill-api/src/apps.rs#L1610-L1640"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/windmill-labs/windmill/releases/tag/v1.910.0"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/windmill-before-1.910.0-cross-workspace-deployment-message-injection-via-history-update"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-639"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-22T16:24:14Z"
+  }
+}

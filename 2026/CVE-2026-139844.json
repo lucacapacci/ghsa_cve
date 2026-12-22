@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-rmxm-5m84-q2c7",
-  "modified": "2026-12-01T00:30:32Z",
+  "modified": "2026-12-22T18:31:21Z",
   "published": "2026-12-01T00:30:32Z",
   "aliases": [
     "CVE-2026-139844"
@@ -18,6 +18,10 @@
     {
       "type": "ADVISORY",
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-139844"
+    },
+    {
+      "type": "WEB",
+      "url": "https://access.redhat.com/errata/RHSA-2026:112750"
     },
     {
       "type": "WEB",

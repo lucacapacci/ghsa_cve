@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-5xrj-4hv6-c3rf",
-  "modified": "2026-12-13T03:30:23Z",
+  "modified": "2026-12-22T18:31:29Z",
   "published": "2026-12-09T21:33:19Z",
   "aliases": [
     "CVE-2026-124957"
@@ -18,6 +18,18 @@
     {
       "type": "ADVISORY",
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-124957"
+    },
+    {
+      "type": "WEB",
+      "url": "https://access.redhat.com/errata/RHSA-2026:121558"
+    },
+    {
+      "type": "WEB",
+      "url": "https://access.redhat.com/errata/RHSA-2026:121569"
+    },
+    {
+      "type": "WEB",
+      "url": "https://access.redhat.com/errata/RHSA-2026:121575"
     },
     {
       "type": "WEB",

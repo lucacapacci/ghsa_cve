@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-hrq9-8hvm-7m44",
+  "modified": "2026-12-22T18:32:53Z",
+  "published": "2026-12-22T18:32:53Z",
+  "aliases": [
+    "CVE-2026-155434"
+  ],
+  "details": "Tanium addressed a denial of service vulnerability in Tanium Server.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155434"
+    },
+    {
+      "type": "WEB",
+      "url": "https://security.tanium.com/TAN-2026-170"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-476"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-22T17:19:00Z"
+  }
+}

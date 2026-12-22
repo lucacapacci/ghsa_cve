@@ -1,13 +1,18 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-66f6-8385-37q5",
-  "modified": "2026-12-18T18:33:23Z",
+  "modified": "2026-12-22T15:31:45Z",
   "published": "2026-12-18T18:33:23Z",
   "aliases": [
     "CVE-2026-153640"
   ],
   "details": "tecnick tcpdf <6.9.3 is vulnerable to Deserialization of Untrusted Data.",
-  "severity": [],
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+    }
+  ],
   "affected": [],
   "references": [
     {
@@ -28,8 +33,10 @@
     }
   ],
   "database_specific": {
-    "cwe_ids": [],
-    "severity": null,
+    "cwe_ids": [
+      "CWE-502"
+    ],
+    "severity": "CRITICAL",
     "github_reviewed": false,
     "github_reviewed_at": null,
     "nvd_published_at": "2026-12-18T18:19:14Z"

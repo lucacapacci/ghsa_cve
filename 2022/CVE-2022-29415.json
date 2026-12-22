@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-9wqw-c6ww-7vcx",
-  "modified": "2022-05-05T00:00:28Z",
+  "modified": "2026-12-22T18:31:12Z",
   "published": "2022-04-29T00:00:22Z",
   "aliases": [
     "CVE-2022-29415"

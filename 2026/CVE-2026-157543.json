@@ -1,0 +1,37 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-7472-w3vp-3437",
+  "modified": "2026-12-22T15:34:49Z",
+  "published": "2026-12-22T15:34:48Z",
+  "aliases": [
+    "CVE-2026-157543"
+  ],
+  "details": "In the Linux kernel, the following vulnerability has been resolved:\n\naccel/rocket: Check allocations before use\n\nCheck the result of kmalloc_objs() in rocket_job_open() before using\nthe allocated buffer.\n\n[tomeu: Rebased and fixed commit message prefix]",
+  "severity": [],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-157543"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/62d03b677de7e18f3c9d5548686a697fb442796b"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/c2565275d64b0a5c2fb71d91e2123b71e56b0b65"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/d341ef030f3ceb8bf25e462b23c0b4addc5d7380"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [],
+    "severity": null,
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-22T14:20:57Z"
+  }
+}
