@@ -1,0 +1,52 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-4559-3m4h-3x2p",
+  "modified": "2026-12-23T00:31:07Z",
+  "published": "2026-12-23T00:31:06Z",
+  "aliases": [
+    "CVE-2026-158285"
+  ],
+  "details": "JsSIP before 3.14.1 contains a NULL pointer dereference vulnerability in RTCSession._receiveNotify() that fails to return after rejecting NOTIFY requests lacking an Event header. Remote session peers can send an in-dialog NOTIFY without an Event header to raise an uncaught TypeError, terminating the hosting Node.js process.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:N/I:N/A:H"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158285"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/versatica/JsSIP/commit/337b4712bb86cae0ccac1b0733e3e3a64de4d9df"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/versatica/JsSIP/blob/3.14.0/src/RTCSession.js#L2331-L2338"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/versatica/JsSIP/releases/tag/3.14.1"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/jssip-before-3.14.1-denial-of-service-via-in-dialog-notify-without-event-header"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-476"
+    ],
+    "severity": "HIGH",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-22T23:18:38Z"
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-3gm2-5chq-j62v",
+  "modified": "2026-12-23T00:30:59Z",
+  "published": "2026-12-23T00:30:58Z",
+  "aliases": [
+    "CVE-2026-158263"
+  ],
+  "details": "Baldwin URL Data Integrity Checker for Magento 2 before 1.6.2 contains a missing authorization vulnerability because its admin UI grid data providers declare no aclResource. Authenticated admin users lacking the catalog_data_integrity permission can request grid data through the mui/index/render endpoint to read category and product URL integrity results.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:L/I:N/A:N"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158263"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/baldwin-agency/magento2-module-url-data-integrity-checker/commit/1bdf4be532ea7b0b1326f142f783a62b347481cf"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/baldwin-agency/magento2-module-url-data-integrity-checker/blob/v1.6.1/view/adminhtml/ui_component/baldwin_urldataintegritychecker_grid_catalog_product_urlkey.xml#L24-L31"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/baldwin-agency/magento2-module-url-data-integrity-checker/releases/tag/v1.6.2"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/baldwin-url-data-integrity-checker-for-magento-2-before-1.6.2-missing-authorization"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-862"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-22T23:18:34Z"
+  }
+}

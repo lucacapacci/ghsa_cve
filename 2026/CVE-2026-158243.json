@@ -1,0 +1,64 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-j9fj-gmw7-55m5",
+  "modified": "2026-12-23T00:30:53Z",
+  "published": "2026-12-23T00:30:52Z",
+  "aliases": [
+    "CVE-2026-158243"
+  ],
+  "details": "Kodbox before 1.71.04 contains an authentication bypass vulnerability in KodSSO::checkToken() that allows unauthenticated attackers to forge identities by spoofing the Host header. Attackers can point the Host, X-Forwarded-Host, or X-Forwarded-Server header at a controlled server returning forged administrator JSON to reach the bundled Adminer database manager.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158243"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/kalcaddle/kodbox/issues/445"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/kalcaddle/kodbox/commit/88c03ef221057f00de3909f427066c3f224953c4"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/kalcaddle/kodbox/blob/1.70.03/app/api/KodSSO.class.php#L179-L210"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/kalcaddle/kodbox/blob/1.70.03/app/api/KodSSO.class.php#L48-L80"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/kalcaddle/kodbox/blob/1.70.03/plugins/adminer/adminer/index.php#L4-L5"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/kalcaddle/kodbox/releases/tag/1.71.04"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/kodbox-before-1.71.04-authentication-bypass-via-host-header-in-kodsso"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-290"
+    ],
+    "severity": "CRITICAL",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-22T23:18:30Z"
+  }
+}

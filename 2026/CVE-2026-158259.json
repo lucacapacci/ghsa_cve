@@ -1,0 +1,64 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-76qr-vjmf-jf6j",
+  "modified": "2026-12-23T00:30:58Z",
+  "published": "2026-12-23T00:30:57Z",
+  "aliases": [
+    "CVE-2026-158259"
+  ],
+  "details": "Filament Breezy 2.2.0 before 2.6.7 and 3.0.0 before 3.2.10 contains an open redirect and cross-site scripting vulnerability in TwoFactorPage::authenticate() via the unvalidated next parameter. Unauthenticated attackers can send crafted two-factor page links so victims entering valid codes are redirected to attacker sites or execute javascript: URLs in their authenticated session.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:L/VI:L/VA:N/SC:L/SI:L/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "WEB",
+      "url": "https://github.com/Jacobtims/filament-breezy/security/advisories/GHSA-w6xp-p2fh-vg3f"
+    },
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158259"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/Jacobtims/filament-breezy/commit/162a091d95806f34ce3c59ee494620e51eae335e"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/Jacobtims/filament-breezy/commit/98a467a2a6fbeffec116047c732630a017c27bd9"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/Jacobtims/filament-breezy/blob/v3.2.9/src/Pages/TwoFactorPage.php#L159-L189"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/Jacobtims/filament-breezy/releases/tag/v2.6.7"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/Jacobtims/filament-breezy/releases/tag/v3.2.10"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/filament-breezy-2.2.0-before-2.6.7-and-3.0.0-before-3.2.10-open-redirect-and-xss"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-601"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-22T23:18:33Z"
+  }
+}

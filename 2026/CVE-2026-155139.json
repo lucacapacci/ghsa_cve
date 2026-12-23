@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-v72w-6g6h-hpq3",
-  "modified": "2026-12-17T18:35:13Z",
+  "modified": "2026-12-22T21:31:45Z",
   "published": "2026-12-17T18:35:13Z",
   "aliases": [
     "CVE-2026-155139"
@@ -18,6 +18,18 @@
     {
       "type": "ADVISORY",
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155139"
+    },
+    {
+      "type": "WEB",
+      "url": "https://access.redhat.com/errata/RHSA-2026:119803"
+    },
+    {
+      "type": "WEB",
+      "url": "https://access.redhat.com/errata/RHSA-2026:119804"
+    },
+    {
+      "type": "WEB",
+      "url": "https://access.redhat.com/errata/RHSA-2026:119805"
     },
     {
       "type": "WEB",

@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-vjf2-p5h6-wg3v",
-  "modified": "2026-10-19T18:32:12Z",
+  "modified": "2026-12-23T00:30:30Z",
   "published": "2026-10-19T18:32:12Z",
   "aliases": [
     "CVE-2026-112363"
@@ -19,6 +19,10 @@
   ],
   "affected": [],
   "references": [
+    {
+      "type": "WEB",
+      "url": "https://github.com/unclecode/crawl4ai/security/advisories/GHSA-qwxw-87g2-26vm"
+    },
     {
       "type": "ADVISORY",
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-112363"
@@ -38,6 +42,10 @@
     {
       "type": "WEB",
       "url": "https://github.com/unclecode/crawl4ai/blob/v0.9.5/deploy/docker/utils.py"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/unclecode/crawl4ai/releases/tag/v0.9.6"
     },
     {
       "type": "WEB",

@@ -1,0 +1,52 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-5fc6-hgcv-c8qq",
+  "modified": "2026-12-22T21:32:52Z",
+  "published": "2026-12-22T21:32:52Z",
+  "aliases": [
+    "CVE-2026-158189"
+  ],
+  "details": "Source review identified potential privilege escalation during Multicluster Global Hub initialization. A tenant-created MulticlusterGlobalHub or MulticlusterGlobalHubAgent can be selected as the singleton instance and cause ServiceAccounts in the tenant's namespace to receive broad cluster permissions. Additional resources can also disrupt reconciliation of an existing instance. The escalation path can expose Secrets or RBAC authority if the generated identities are usable by the tenant.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158189"
+    },
+    {
+      "type": "WEB",
+      "url": "https://access.redhat.com/kb/7151620"
+    },
+    {
+      "type": "WEB",
+      "url": "https://access.redhat.com/security/cve/CVE-2026-133354"
+    },
+    {
+      "type": "WEB",
+      "url": "https://access.redhat.com/security/cve/CVE-2026-158189"
+    },
+    {
+      "type": "WEB",
+      "url": "https://access.redhat.com/security/vulnerabilities/RHSB-2026-022"
+    },
+    {
+      "type": "WEB",
+      "url": "https://bugzilla.redhat.com/show_bug.cgi?id=2596782"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-269"
+    ],
+    "severity": "CRITICAL",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-22T20:19:33Z"
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-jh22-962m-83gq",
+  "modified": "2026-12-23T00:31:07Z",
+  "published": "2026-12-23T00:31:06Z",
+  "aliases": [
+    "CVE-2026-158288"
+  ],
+  "details": "graphql-docs 6.0.0 before 6.0.1 contains a path traversal vulnerability in GraphQLDocs::App#serve_asset that allows unauthenticated attackers to read files outside the layouts/assets directory. Attackers can request /assets/ paths containing ../ sequences to read any file accessible to the Rack server process.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "WEB",
+      "url": "https://github.com/brettchalupa/graphql-docs/security/advisories/GHSA-756g-6v8q-6gj7"
+    },
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158288"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/brettchalupa/graphql-docs/commit/73723690f0e6d9678c2bd698194e4a57f90e00b7"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/brettchalupa/graphql-docs/blob/v6.0.0/lib/graphql-docs/app.rb#L258-L271"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/brettchalupa/graphql-docs/releases/tag/v6.0.1"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/graphql-docs-6.0.0-before-6.0.1-path-traversal-via-assets-route"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-22"
+    ],
+    "severity": "HIGH",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-22T23:18:39Z"
+  }
+}

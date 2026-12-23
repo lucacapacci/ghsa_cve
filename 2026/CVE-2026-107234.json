@@ -1,13 +1,18 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-4p88-wr2q-rwf5",
-  "modified": "2026-12-22T15:32:28Z",
+  "modified": "2026-12-22T21:32:08Z",
   "published": "2026-12-22T12:30:42Z",
   "aliases": [
     "CVE-2026-107234"
   ],
   "details": "Improper Input Validation vulnerability in Apache Mynewt OIC (CoAP) implementation.\n\nThe CoAP option parser did not validate extended option lengths against the remaining message length, the CoAP engine kept a pointer to a freed transaction after sending a non-confirmable message, and the OIC representation parser truncated array element counts, did not check array element types and sizes, ignored CBOR decoding errors and allocation failures, and did not validate the type of discovery response values. A specially crafted CoAP message sent by an unauthenticated network peer, or a response sent by a malicious OIC server, could make the device loop forever, free memory twice, or corrupt heap memory, leading to denial of service or memory corruption. This issue requires OIC support (net/oic) to be enabled; some of these issues require OIC server (OC_SERVER) or client (OC_CLIENT) support.\n\nThis issue affects Apache Mynewt: through 1.15.0.\n\nUsers are recommended to upgrade to version 1.16.0, which fixes the issue.",
-  "severity": [],
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
+    }
+  ],
   "affected": [],
   "references": [
     {
@@ -47,7 +52,7 @@
     "cwe_ids": [
       "CWE-20"
     ],
-    "severity": null,
+    "severity": "HIGH",
     "github_reviewed": false,
     "github_reviewed_at": null,
     "nvd_published_at": "2026-12-22T12:19:18Z"

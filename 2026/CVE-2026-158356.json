@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-444j-wxhc-fq9h",
+  "modified": "2026-12-23T00:31:15Z",
+  "published": "2026-12-23T00:31:14Z",
+  "aliases": [
+    "CVE-2026-158356"
+  ],
+  "details": "GNOME libgxps through 0.3.2 contains a memory allocation with excessive size vulnerability in gxps_archive_read_entry() that passes uncapped ZIP entry sizes to g_malloc(). Attackers can supply a crafted XPS file declaring a huge entry size, such as in a ZIP64 extra field, to abort applications like Evince or xpstopng.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:N/I:N/A:H"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:P/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158356"
+    },
+    {
+      "type": "WEB",
+      "url": "https://gitlab.gnome.org/GNOME/libgxps/-/blob/0.3.2/libgxps/gxps-archive.c#L417-L418"
+    },
+    {
+      "type": "WEB",
+      "url": "https://gitlab.gnome.org/GNOME/libgxps/-/blob/0.3.2/libgxps/gxps-archive.c#L459-L463"
+    },
+    {
+      "type": "WEB",
+      "url": "https://gitlab.gnome.org/GNOME/libgxps/-/commit/a1f3413b477e18ddb4ad5d98bb39477e9176ed28"
+    },
+    {
+      "type": "WEB",
+      "url": "https://gitlab.gnome.org/GNOME/libgxps/-/merge_requests/40"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/gnome-libgxps-through-0.3.2-denial-of-service-via-gxps-archive-read-entry"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-789"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-23T00:19:04Z"
+  }
+}

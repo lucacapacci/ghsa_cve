@@ -1,0 +1,60 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-x5f7-qfgp-hhv9",
+  "modified": "2026-12-23T00:31:08Z",
+  "published": "2026-12-23T00:31:08Z",
+  "aliases": [
+    "CVE-2026-158296"
+  ],
+  "details": "cardiac-geometries before 1.1.9 contains an eval injection vulnerability in populate_data(), Geometry.from_folder(), and load_microstructure() that passes HDF5 function signature attributes to eval(). Attackers can supply a crafted geometry .h5 file with malicious signature attributes to execute arbitrary Python code as the user who loads it.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:P/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158296"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/ComputationalPhysiology/cardiac-geometries/issues/99"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/ComputationalPhysiology/cardiac-geometries/commit/a0c78d3e4433525962e070fac16904731ece5afe"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/ComputationalPhysiology/cardiac-geometries/blob/v1.1.8/src/cardiac_geometries/geometry.py#L227-L256"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/ComputationalPhysiology/cardiac-geometries/blob/v1.1.8/src/cardiac_geometries/geometry.py#L73-L79"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/ComputationalPhysiology/cardiac-geometries/releases/tag/v1.1.9"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/cardiac-geometries-before-1.1.9-code-injection-via-eval-in-geometry-from-file"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-95"
+    ],
+    "severity": "HIGH",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-22T23:18:41Z"
+  }
+}

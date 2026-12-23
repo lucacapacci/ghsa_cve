@@ -1,0 +1,60 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-whgp-rh9f-48rj",
+  "modified": "2026-12-23T00:30:51Z",
+  "published": "2026-12-23T00:30:50Z",
+  "aliases": [
+    "CVE-2026-158237"
+  ],
+  "details": "RMQTT through 0.24.0 contains an authorization bypass vulnerability that allows authenticated attackers to hijack other users' sessions by reusing their client ID in the MQTT CONNECT handshake. Attackers can connect with clean session disabled to resume a victim's session, disconnect the victim, and receive queued and subsequent messages on ACL-denied topics.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:L"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:N/VA:L/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158237"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/rmqtt/rmqtt/pull/565"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/rmqtt/rmqtt/commit/834836ec54feae871dd33248153fd74ff8d01450"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/rmqtt/rmqtt/blob/0.24.0/rmqtt/src/v3.rs#L250-L260"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/rmqtt/rmqtt/blob/0.24.0/rmqtt/src/v3.rs#L334-L338"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/rmqtt/rmqtt/blob/0.24.0/rmqtt/src/v5.rs#L291-L301"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/rmqtt-through-0.24.0-authorization-bypass-via-client-id-session-resumption"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-639"
+    ],
+    "severity": "HIGH",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-22T23:18:29Z"
+  }
+}

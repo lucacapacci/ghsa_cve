@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-j99r-v854-3rcq",
+  "modified": "2026-12-23T00:30:45Z",
+  "published": "2026-12-23T00:30:45Z",
+  "aliases": [
+    "CVE-2026-151015"
+  ],
+  "details": "An improper input validation issue was discovered in Kibana Fleet. An attacker with privileges to manage Fleet agent policies can supply a specially crafted agent policy configuration that bypasses policy validation. When Elastic Agents apply this configuration, it could allow the attacker to read and write arbitrary files on the host running the agent.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:N"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151015"
+    },
+    {
+      "type": "WEB",
+      "url": "https://discuss.elastic.co/t/392687"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-184"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-22T23:18:24Z"
+  }
+}

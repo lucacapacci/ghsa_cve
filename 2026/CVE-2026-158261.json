@@ -1,0 +1,52 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-7vg6-5ff2-655x",
+  "modified": "2026-12-23T00:30:58Z",
+  "published": "2026-12-23T00:30:58Z",
+  "aliases": [
+    "CVE-2026-158261"
+  ],
+  "details": "Scrypted CLI before 1.3.25 contains an incorrect permission assignment vulnerability in doLogin() that allows local users to read the server login token stored in ~/.scrypted/login.json. Local attackers sharing the host can read the world-readable login.json or cert.json files created under a common umask to obtain the Scrypted administrator token.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:N"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:L/AC:L/AT:N/PR:L/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158261"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/koush/scrypted/commit/f8a17d5a683703b3ee8f3f113b690193a1cd4af2"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/koush/scrypted/blob/05034a6b1054ef924f24c08e014ce6c28b8bfa01/packages/cli/src/main.ts#L67-L87"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.npmjs.com/package/scrypted/v/1.3.25"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/scrypted-cli-before-1.3.25-admin-token-disclosure-via-login-json-permissions"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-732"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-22T23:18:34Z"
+  }
+}

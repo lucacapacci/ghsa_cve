@@ -1,11 +1,12 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-2gwh-2hvc-7qgh",
-  "modified": "2025-06-09T21:30:51Z",
+  "modified": "2026-12-22T22:51:54Z",
   "published": "2025-06-09T21:30:51Z",
   "aliases": [
     "CVE-2025-5890"
   ],
+  "summary": "@actions/glob globEscape is vulnerable to inefficient regular expression complexity",
   "details": "A vulnerability classified as problematic has been found in actions toolkit 0.5.0. This affects the function globEscape of the file toolkit/packages/glob/src/internal-pattern.ts of the component glob. The manipulation leads to inefficient regular expression complexity. It is possible to initiate the attack remotely.",
   "severity": [
     {
@@ -14,10 +15,30 @@
     },
     {
       "type": "CVSS_V4",
-      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:N/VI:N/VA:L/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:N/VI:N/VA:L/SC:N/SI:N/SA:N"
     }
   ],
-  "affected": [],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "npm",
+        "name": "@actions/glob"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0.5.0"
+            },
+            {
+              "last_affected": "0.7.0"
+            }
+          ]
+        }
+      ]
+    }
+  ],
   "references": [
     {
       "type": "ADVISORY",
@@ -26,6 +47,14 @@
     {
       "type": "WEB",
       "url": "https://github.com/actions/toolkit/pull/2057"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/actions/toolkit/commit/f1d6d994406ccf553f554631c8aeff565b051950"
+    },
+    {
+      "type": "PACKAGE",
+      "url": "https://github.com/actions/toolkit"
     },
     {
       "type": "WEB",
@@ -45,8 +74,8 @@
       "CWE-400"
     ],
     "severity": "MODERATE",
-    "github_reviewed": false,
-    "github_reviewed_at": null,
+    "github_reviewed": true,
+    "github_reviewed_at": "2026-12-22T22:51:53Z",
     "nvd_published_at": "2025-06-09T19:15:25Z"
   }
 }

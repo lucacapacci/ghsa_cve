@@ -1,0 +1,60 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-gmr5-xqrq-95vv",
+  "modified": "2026-12-22T21:32:53Z",
+  "published": "2026-12-22T21:32:52Z",
+  "aliases": [
+    "CVE-2026-158224"
+  ],
+  "details": "AFFiNE through 0.27.4 contains an authorization bypass vulnerability in the REST document and history endpoints that allows workspace members to read restricted documents by supplying prefixed document IDs. Attackers can request a guid prefixed with page: or space: so the Doc.Read check falls back to workspace defaults, exposing restricted document content and edit history.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:N"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158224"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/toeverything/AFFiNE/pull/15571"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/toeverything/AFFiNE/commit/8c5937111b931ea5ea6eddb96968de9b549c50d0"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/toeverything/AFFiNE/blob/v0.27.4/packages/backend/server/src/core/workspaces/controller.ts#L184-L197"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/toeverything/AFFiNE/blob/v0.27.4/packages/backend/server/src/core/workspaces/controller.ts#L345-L356"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/toeverything/AFFiNE/releases/tag/v0.27.5-beta.2"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/affine-through-0.27.4-authorization-bypass-via-prefixed-document-id"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-639"
+    ],
+    "severity": "HIGH",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-22T20:19:33Z"
+  }
+}

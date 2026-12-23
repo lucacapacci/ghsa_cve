@@ -1,0 +1,44 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-9w9p-3cqw-838f",
+  "modified": "2026-12-22T21:32:44Z",
+  "published": "2026-12-22T21:32:44Z",
+  "aliases": [
+    "CVE-2026-155823"
+  ],
+  "details": "MMDVM-Host prior to commit 3da53d8, including 1.0, contains a signed to unsigned conversion vulnerability in the Transparent Data UDP handler in CMMDVMHost::run(), which stores the -1 returned by CUDPSocket::read() for an empty datagram in an unsigned length that passes the greater-than-zero check, causing CModem::writeTransparentData() to copy 0xFFFFFFFF bytes into a 250-byte stack buffer. Unauthenticated remote attackers who can reach the Transparent Data port (40095 by default), which listens on all interfaces and accepts datagrams from any source, can send a single empty UDP datagram to crash MMDVM-Host and take the repeater or hotspot off the air, causing a denial of service. Only deployments with [Transparent Data] Enable=1 are affected.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155823"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/g4klx/MMDVM-Host/commit/3da53d8a2532854974b122294906d4b745c36ca1"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/mmdvm-host-stack-out-of-bounds-write-via-empty-transparent-data-udp-datagram"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-121"
+    ],
+    "severity": "HIGH",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-22T19:18:33Z"
+  }
+}

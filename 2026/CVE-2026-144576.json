@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-m6gr-936m-pr62",
-  "modified": "2026-12-04T03:30:56Z",
+  "modified": "2026-12-23T00:30:32Z",
   "published": "2026-12-04T03:30:56Z",
   "aliases": [
     "CVE-2026-144576"
@@ -20,12 +20,32 @@
   "affected": [],
   "references": [
     {
+      "type": "WEB",
+      "url": "https://github.com/pdm-project/pdm/security/advisories/GHSA-5cwc-6mr9-96wr"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/pdm-project/pdm/security/advisories/GHSA-m5f8-qvqh-fw7v"
+    },
+    {
       "type": "ADVISORY",
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144576"
     },
     {
       "type": "WEB",
+      "url": "https://github.com/pdm-project/pdm/commit/6a4fc0d47233d659a324cd1135c7d58288ed9fd8"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/pdm-project/pdm/commit/a340882460d1f38a35a3cdf57ce279b90286e1ca"
+    },
+    {
+      "type": "WEB",
       "url": "https://github.com/pdm-project/pdm/blob/2.29.8/src/pdm/models/python.py#L24-L32"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/pdm-project/pdm/blob/2.29.8/src/pdm/project/core.py#L264-L272"
     },
     {
       "type": "WEB",
@@ -34,6 +54,10 @@
     {
       "type": "WEB",
       "url": "https://github.com/pdm-project/pdm/blob/2.29.8/src/pdm/project/core.py#L342-L345"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/pdm-project/pdm/releases/tag/2.30.0"
     },
     {
       "type": "WEB",

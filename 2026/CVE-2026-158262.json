@@ -1,0 +1,60 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-jrcj-qp8h-9hwq",
+  "modified": "2026-12-23T00:31:00Z",
+  "published": "2026-12-23T00:30:59Z",
+  "aliases": [
+    "CVE-2026-158262"
+  ],
+  "details": "Air 1.52.0 before 1.68.0 contains an exposure of resource to the wrong sphere vulnerability in NewProxy() in runner/proxy.go that binds the live-reload proxy to all network interfaces. Unauthenticated attackers on the same network can send requests through the proxy to reach a loopback-only application, receiving its responses and live-reload events.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:U/C:L/I:L/A:N"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:A/AC:L/AT:N/PR:N/UI:N/VC:L/VI:L/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158262"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/air-verse/air/pull/978"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/air-verse/air/commit/c796bca7e1f6f66a26a9a3458abd4d1f9b3672be"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/air-verse/air/blob/v1.67.7/runner/engine.go#L489"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/air-verse/air/blob/v1.67.7/runner/proxy.go#L85-L108"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/air-verse/air/releases/tag/v1.68.0"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/air-1.52.0-before-1.68.0-loopback-app-exposure-via-live-reload-proxy"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-1327"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-22T23:18:34Z"
+  }
+}

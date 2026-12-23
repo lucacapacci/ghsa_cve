@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-5cx9-g9m8-3rr7",
-  "modified": "2026-12-22T15:32:34Z",
+  "modified": "2026-12-22T21:32:12Z",
   "published": "2026-12-22T15:32:33Z",
   "aliases": [
     "CVE-2026-121605"
@@ -22,6 +22,10 @@
     {
       "type": "WEB",
       "url": "https://lists.apache.org/thread/fmk5qf0cnmcnfnp6qn5lo9tdfyqhfh9q"
+    },
+    {
+      "type": "WEB",
+      "url": "http://www.openwall.com/lists/oss-security/2026/12/22/24"
     }
   ],
   "database_specific": {

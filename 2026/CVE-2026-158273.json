@@ -1,0 +1,60 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-875r-vqcp-p9r2",
+  "modified": "2026-12-23T00:31:03Z",
+  "published": "2026-12-23T00:31:03Z",
+  "aliases": [
+    "CVE-2026-158273"
+  ],
+  "details": "serverless-aws-static-file-handler before 5.0.4 contains a path traversal vulnerability in StaticFileHandler.get() that joins request paths onto clientFilesPath without containment checks. Unauthenticated attackers can send request paths containing ../ sequences to read files accessible to the Lambda function, including application source code and bundled secrets.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "WEB",
+      "url": "https://github.com/activescott/serverless-aws-static-file-handler/security/advisories/GHSA-p39w-77mx-rw8j"
+    },
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158273"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/activescott/serverless-aws-static-file-handler/pull/496"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/activescott/serverless-aws-static-file-handler/commit/8f504c4c118c682cd6b4dde345bc1560809fce4d"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/activescott/serverless-aws-static-file-handler/blob/v5.0.3/src/StaticFileHandler.js#L146-L152"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/activescott/serverless-aws-static-file-handler/releases/tag/v5.0.4"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/serverless-aws-static-file-handler-before-5.0.4-path-traversal-via-staticfilehandler-get"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-22"
+    ],
+    "severity": "HIGH",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-22T23:18:36Z"
+  }
+}

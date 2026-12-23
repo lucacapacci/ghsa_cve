@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-9vqw-3vww-ww7r",
+  "modified": "2026-12-22T21:32:51Z",
+  "published": "2026-12-22T21:32:50Z",
+  "aliases": [
+    "CVE-2026-129257"
+  ],
+  "details": "A flaw was found in dbus. A local attacker can cause a denial of service (DoS) by repeatedly sending unexpected control messages containing file descriptors during the initial credential exchange over the local socket. Because the daemon fails to close these unexpected descriptors, repeated connections accumulate open file descriptors until the process limit is reached, causing the service to become unresponsive.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-129257"
+    },
+    {
+      "type": "WEB",
+      "url": "https://access.redhat.com/security/cve/CVE-2026-129257"
+    },
+    {
+      "type": "WEB",
+      "url": "https://bugzilla.redhat.com/show_bug.cgi?id=2462498"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-403"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-22T20:19:12Z"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-r385-rvqj-qp9r",
+  "modified": "2026-12-23T00:31:11Z",
+  "published": "2026-12-23T00:31:11Z",
+  "aliases": [
+    "CVE-2026-60123"
+  ],
+  "details": "Rejected reason: This candidate was withdrawn by its CNA. Further investigation showed that it was not a security issue.",
+  "severity": [],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-60123"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [],
+    "severity": null,
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-22T23:18:55Z"
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-rh5v-qjr7-prm3",
+  "modified": "2026-12-23T00:31:03Z",
+  "published": "2026-12-23T00:31:02Z",
+  "aliases": [
+    "CVE-2026-158276"
+  ],
+  "details": "Tunarr before 2026.12.1 contains a path traversal vulnerability in extractLocalUploadFilename() and deleteIfLocalAndCleared() in iconUtil.ts that allows unauthenticated attackers to delete files by abusing unvalidated backslash sequences. On Windows, attackers can set a channel icon path through the channel update API using backslash traversal, then clear the icon to delete any file writable by the server process.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158276"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/chrisbenincasa/tunarr/commit/07ad7707b3634c4dc10662c477a235c300fb87b2"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/chrisbenincasa/tunarr/blob/v2026.11.3/server/src/util/iconUtil.ts#L24-L28"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/chrisbenincasa/tunarr/blob/v2026.11.3/server/src/util/iconUtil.ts#L53-L70"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/chrisbenincasa/tunarr/releases/tag/v2026.12.1"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/tunarr-before-2026.12.1-arbitrary-file-deletion-via-channel-icon-path-traversal"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-22"
+    ],
+    "severity": "HIGH",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-22T23:18:37Z"
+  }
+}

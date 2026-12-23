@@ -1,0 +1,60 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-c8hc-4wwv-67r6",
+  "modified": "2026-12-23T00:31:10Z",
+  "published": "2026-12-23T00:31:10Z",
+  "aliases": [
+    "CVE-2026-158301"
+  ],
+  "details": "OpenTrashmail 1.5.0 before 1.7.2 contains a server-side request forgery vulnerability in saveWebhook() that allows unauthenticated attackers to bypass host checks using IPv6-mapped addresses or internally resolving hostnames. Attackers can save a webhook through /api/webhook/save and send mail to that mailbox, making the mail server POST attacker-chosen JSON to loopback or internal services.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:N"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:L/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158301"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/HaschekSolutions/opentrashmail/issues/117"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/HaschekSolutions/opentrashmail/commit/8e17ae35e269624a233d110f95cb21b0efceee64"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/HaschekSolutions/opentrashmail/blob/v1.7.0/python/mailserver3.py#L401-L440"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/HaschekSolutions/opentrashmail/blob/v1.7.0/web/inc/OpenTrashmailBackend.class.php#L309-L326"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/HaschekSolutions/opentrashmail/blob/v1.7.2/CHANGELOG.md"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/opentrashmail-1.5.0-before-1.7.2-ssrf-via-per-email-webhook-url"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-918"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-22T23:18:42Z"
+  }
+}

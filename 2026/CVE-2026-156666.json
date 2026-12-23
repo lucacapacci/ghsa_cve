@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-hx75-752j-239f",
+  "modified": "2026-12-23T00:30:48Z",
+  "published": "2026-12-23T00:30:47Z",
+  "aliases": [
+    "CVE-2026-156666"
+  ],
+  "details": "An issue was identified in Kibana Agent Builder where it does not place limits on the resources it allocates when handling requests. If an AI connector is configured, an authenticated attacker with viewer privileges could issue specially crafted requests to consume excessive memory, leading to an out-of-memory condition and a denial of service for all users of the Kibana instance.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156666"
+    },
+    {
+      "type": "WEB",
+      "url": "https://discuss.elastic.co/t/392682"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-770"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-22T23:18:26Z"
+  }
+}
